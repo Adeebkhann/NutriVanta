@@ -1,0 +1,42 @@
+"""Keto preparations by Dr. Khalid Jamil, as source references only.
+
+His book is all rights reserved, so no ingredient, quantity or instruction is held for display: each entry says where to
+read the preparation. These are not library recipes: they are never planned, searched as recipes or given nutrition values.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from .corpus import DATA_DIR
+from .planner import Food, phrase
+
+CAUTION = ("The linked book also gives medical and supplement advice that NutriVanta does not endorse. Do not stop or change "
+           "any medicine because of it. A ketogenic diet can be unsafe with some medical conditions and medicines, in "
+           "pregnancy and for children.")
+
+
+def load(data_dir: Path = DATA_DIR) -> dict:
+    path = data_dir / "food/dr_khalid_jamil/references.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {"entries": []}
+
+
+def fits(entry: dict, diet: str, eggs: bool) -> bool:
+    animal = set(entry["screen"]["animal"])
+    if diet == "non-vegetarian":
+        return True
+    return not animal - ({"egg"} if diet == "vegetarian" and eggs else set())
+
+
+def listing(data: dict, choices: list[tuple[str, bool]], exclusions: list[str], foods: list[str] | None = None) -> dict:
+    """The references every food pattern given allows, less those naming an excluded food. `foods` narrows by ingredient.
+
+    The words used for screening stay on the server."""
+    shown, hidden = [], 0
+    for entry in data["entries"]:
+        words = phrase(" ".join([entry["title"], *entry["screen"]["words"]]))
+        if not all(fits(entry, *c) for c in choices) or any(Food(x).in_line(words) for x in exclusions):
+            hidden += 1
+        elif all(Food(f).in_line(words) for f in foods or []):
+            shown.append({k: v for k, v in entry.items() if k != "screen"})
+    return {**{k: v for k, v in data.items() if k != "entries"}, "entries": shown, "hidden": hidden, "caution": CAUTION}

@@ -1,0 +1,1035 @@
+Dietary hempseed and cardiovascular health: nutritional composition, mechanisms and comparison with other seeds
+
+Cardiovascular disease (CVD) remains the leading cause of global mortality, with dietary habits playing a significant role in its prevention and management. Hempseed (Cannabis sativa L.) has gained recognition as a functional food due to its rich nutritional profile, including high-quality plant proteins, optimal omega-6 to omega-3 fatty acid ratios, and a variety of bioactive compounds such as tocopherols, phytosterols, and polyphenols. This review critically evaluates the potential cardioprotective effects of hempseed, focusing on its impact on lipid metabolism, inflammation, oxidative stress, and other cardiometabolic markers. Preclinical studies suggest that hempseed can improve lipid profiles, reduce blood pressure, and reduce oxidative stress and inflammation, though clinical evidence remains limited and findings from animal models may not directly translate to human cardiovascular benefits due to physiological differences between species. This review further evaluates hempseed’s potential in cardiovascular disease prevention and highlights its potential advantages when compared with other widely consumed seeds (flaxseed and chia seeds), emphasizing its unique fatty acid composition, optimal omega-6 to omega-3 ratio, and diverse bioactive compounds. Despite the promising findings, there is a need for long-term randomized controlled trials to establish the efficacy and safety of hempseed in diverse populations. This review emphasizes the potential of hempseed as a dietary intervention for CVD prevention and calls for further research to optimize its use in clinical and public health settings.
+
+Graphical abstract
+
+Created with BioRender.com.
+
+Introduction
+
+Cardiovascular disease (CVD) remains the leading cause of mortality worldwide and comprises a broad spectrum of disorders affecting the heart and blood vessels, including coronary artery disease, stroke, heart failure, and peripheral artery disease (1, 2). According to recent global estimates, the prevalence of CVD is linked to approximately 17.9 million annual deaths, with ischemic heart disease and stroke representing the leading contributors (3–5). Cardiometabolic disorders (CMD), a cluster of interrelated conditions including obesity, type 2 diabetes mellitus (T2DM), dyslipidemia, and hypertension, significantly elevate the risk of developing CVD through shared pathophysiological mechanisms (6). These mechanisms include insulin resistance, chronic low-grade inflammation, endothelial dysfunction, and oxidative stress, all of which contribute to accelerated atherosclerosis and increased cardiovascular risk (7, 8).
+
+Nutrition is a cornerstone in the prevention and management of CVD and CMD, with compelling evidence from epidemiological studies and clinical trials demonstrating the profound impact of dietary patterns on cardiometabolic risk factors (9, 10). Unhealthy dietary habits, characterized by excessive consumption of refined carbohydrates, saturated fats, and ultra-processed foods, contribute significantly to the development of obesity, dyslipidemia, insulin resistance, and hypertension (11, 12). Conversely, dietary patterns rich in whole foods, fiber, unsaturated fats, and bioactive compounds have been associated with improved lipid profiles, reduced blood pressure, and enhanced glycemic control (13). The protective effects of plant-based diets against CVD and CMD are attributed to their high dietary fiber, polyphenol, unsaturated fatty acid, and essential micronutrient contents (14, 15).
+
+Functional foods, defined as foods or food components that offer physiological advantages or reduce disease risk beyond basic nutrition, have gained significant attention in cardiovascular health research (16). These foods typically contain bioactive compounds, including polyunsaturated fatty acids (PUFAs), dietary fiber, polyphenols, and phytosterols, which positively influence cardiometabolic markers (14, 17). Notable examples with demonstrated cardiovascular benefits include fatty fish rich in omega-3 fatty acids, nuts, seeds high in unsaturated fats and antioxidants, and whole grains, which contribute to improved lipid metabolism and reduced inflammation (18, 19). Plant-based functional foods, in particular, are increasingly being recognized for their potential in preventing CVD while minimizing the harmful effects associated with excessive animal-based food consumption (20).
+
+Hempseed refers to the edible seeds produced by the plant Cannabis sativa L. With a history of cultivation spanning thousands of years across various cultures, from ancient China to Mesopotamia, hemp has long served as a source of fiber, oil, and food (21, 22). Unlike its psychoactive counterpart, marijuana, industrial hempseed contains negligible tetrahydrocannabinol (THC) levels (<0.3%), making it a safe and legal dietary component worldwide (23). The nutritional profile of hempseed is particularly noteworthy, featuring high-quality plant proteins containing all essential amino acids in ratios comparable to those of animal-based proteins (24). Hempseed’s cardiovascular benefits are potentially derived from its optimal 3:1 omega-6: omega-3 fatty acid ratio and rich bioactive profile (including γ-linolenic acid, tocopherols, phytosterols, and polyphenols) (22, 24). Preclinical evidence suggests multiple cardioprotective mechanisms, such as improved lipid profiles, antihypertensive effects, reduced cholesterol absorption, and attenuated oxidative stress and inflammation. However, it is important to note that while preclinical studies show promise, the clinical evidence base remains limited and inconclusive, with some studies reporting conflicting results regarding hempseed’s cardiovascular effects.
+
+Given the substantial global burden of CVD and CMD, coupled with the growing emphasis on dietary strategies for prevention, elucidating the potential of functional foods such as hempseed represents an important scientific and public health priority. This comprehensive review aims to critically evaluate the existing evidence regarding the impact of hempseed on CVD and CMD risk factors, with a particular focus on its effects on lipid metabolism, inflammation, oxidative stress, and other relevant cardiometabolic markers. Additionally, we sought to clarify the underlying mechanisms through which hempseed, and its bioactive components exert their potential cardioprotective effects and critically compare them with other commonly consumed seeds, namely flaxseed and chia seed, from a nutritional perspective. By synthesizing the current findings and identifying research gaps, this review provides a foundation for future clinical investigations and evidence-based dietary recommendations incorporating hempseed for cardiometabolic health promotion.
+
+Methods
+
+A comprehensive literature search was conducted using PubMed, Scopus, Web of Science, and Cochrane Library databases from inception through April 2025. The search strategy employed a combination of MeSH terms and keywords including: (“Cannabis sativa” OR “hempseed” OR “hemp seed”) AND (“cardiovascular” OR “cardioprotective” OR “heart disease” OR “lipid” OR “cholesterol” OR “hypertension” OR “inflammation” OR “oxidative stress”). Boolean operators (AND, OR) were used to combine search terms effectively. Reference lists of included articles were manually screened for additional relevant studies.
+
+Articles published within the last two decades were prioritized to ensure inclusion of recent findings; however, earlier studies were also included to provide critical background. Studies were included if they: (1) investigated hempseed or its components in relation to cardiovascular health outcomes; (2) included preclinical (animal models) or clinical studies; (3) measured relevant biomarkers (lipid profiles, inflammatory markers, blood pressure, vascular function); and (4) were published in peer-reviewed journals. Reviews and meta-analyses were used to contextualize the evidence, summarize consensus, highlight discrepancies, and identify gaps in knowledge. Exclusion criteria included: conference abstracts, studies focusing only on cannabis psychoactive compounds, and studies without cardiovascular-related outcomes. Also, duplicate articles, non-English publications, and articles without full text availability were excluded during screening.
+
+The authors declare that they have no financial or non-financial conflicts of interest that have influenced the selection of research articles, or the outcomes and interpretations presented in this review.
+
+Nutritional composition of hempseed
+
+Hempseed, the edible fruit of Cannabis sativa L., was historically viewed just as a by-product of hemp fiber production (25). However, with the recent revival of industrial hemp cultivation (varieties containing less than 0.3% or 0.2% Δ-9 THC), this seed has gained significant attention because of its exceptional nutritional profile and functional properties (26). The growing interest in hempseed production originates from its remarkable nutrient composition and potential health benefits compared to other edible seeds. Indeed, hempseeds are recognized for their balanced and nutrient-dense macronutrient profiles, which contribute to their appeal as functional foods (27). A typical 30 g serving of hempseeds contains approximately 170 calories, with macronutrients distributed as follows: 10 g of protein, 14 g of fat, and 1 g of carbohydrates (24, 28). This composition makes hempseeds a rich source of plant-based protein and essential fatty acids (EFAs), particularly omega-3 and omega-6, in an optimal ratio, offering potential health benefits for cardiovascular health through improved lipid profiles, reduced inflammation, and enhanced vascular function (22, 29). Figure 1 provides an overview of the nutritional composition of hempseed and its potential effects on cardiovascular health.
+
+A summary of the nutritional composition of hempseed and its impact on cardiovascular health.
+
+Macronutrients
+
+Protein
+
+Hempseed is a high-quality plant-based protein source that contains all nine essential amino acids required for human health. Protein quality depends on the amino acid profile, digestibility, and bioavailability criteria of hempseed protein. The protein content is primarily composed of edestin (60–80%) and albumin, which are both highly digestible and bioavailable (30). Glutamic acid is the most abundant amino acid (3.74–4.58% of the whole seed), followed by arginine (2.28–3.10% of the whole seed). It is important to note that arginine serves as a precursor of nitric oxide (NO), which relaxes and dilates blood vessels, potentially improving vascular health by enhancing blood flow, reducing blood pressure, and improving overall cardiovascular health. Hempseed protein demonstrates digestibility comparable to other plant-based protein sources, such as soy, making it an excellent alternative for plant-based nutrition (31).
+
+Fat
+
+Hempseed oil has an optimal fatty acid profile, containing up to 90% unsaturated fatty acids, with PUFAs comprising 70–80% of this fraction (32). The predominant monounsaturated fatty acid is oleic acid (OA, 18:1, n-9), whereas the most abundant PUFAs are linoleic acid (LA, 18:2, n-6) and α-linolenic acid (ALA, 18:3, n-3) (24, 32). These EFAs cannot be synthesized endogenously in mammals and serve as precursors to biologically active long-chain PUFAs, which are converted to arachidonic acid (AA, 20:4, n-6), while ALA is transformed into docosahexaenoic acid (DHA, 22:6, n-3) and eicosapentaenoic acid (EPA, 20:5, n-3) (33). These conversions are crucial for maintaining cell membrane structure, cardiovascular health, inflammatory regulation, skin integrity, and neurological function.
+
+The n-6/n-3 ratio in hempseed oil ranges from 3:1 to 5:1, which corresponds with the European Food and Safety Authority’s recommendations for health maintenance and chronic disease prevention (21). This balanced ratio mirrors the traditional Japanese and Mediterranean diets associated with low coronary disease incidence, contrasting sharply with the typical Western diets that feature an unhealthy 10:1 ratio (34). While controversy exists regarding optimal omega-6 to omega-3 ratios, with some studies suggesting ratios as low as 1:1 may be ideal for reducing inflammatory responses, the current evidence indicates that ratios between 2:1 to 4:1 provide cardiovascular benefits compared to the typical Western diet ratio of 10–15:1 (35, 36). The debate continues regarding whether absolute intake of these fatty acids or their relative ratios is more important for cardiovascular outcomes, though both factors likely contribute to overall inflammatory status (37).
+
+Hempseed oil also contains γ-linolenic acid (GLA, 18:3, n-6) and stearidonic acid (SDA, 18:4, n-3), which bypass the rate-limiting δ-6-desaturase enzyme and facilitate the conversion to biologically active long-chain PUFAs. GLA specifically exhibits potent anti-inflammatory properties (38). Unlike other GLA-rich sources, such as borage oil (19–23% GLA), hempseed oil provides the added benefit of n-3 PUFAs. The saturated fatty acid content remains below 12%, primarily comprising palmitic acid (PA, 16:0, 2–9%) and stearic acid (SA, 18:0), providing a favorable PUFA/SFA ratio (>10) associated with reduced atherosclerosis and coronary heart disease risk (39).
+
+Carbohydrates and dietary fiber
+
+Hempseed contains minimal carbohydrates (approximately 1 g per 30 g serving), making it suitable for low-carbohydrate diet. The total carbohydrate content typically ranges from 20 to 30% and is predominantly composed of dietary fiber with both soluble and insoluble fractions. Research has shown that hempseed contains high levels of insoluble dietary fiber (25.49 g/100 g), whereas soluble dietary fiber content is significantly lower (0.16 g/100 g), positioning hempseed as one of the richest sources of IDF among high-protein crops (21, 40).
+
+Although a high fiber content may slightly reduce protein digestibility, the health benefits of dietary fiber are substantial. Fiber functions as a prebiotic, enhances insulin sensitivity, reduces appetite and food intake (lowering obesity and diabetes risk), and decreases total cholesterol and low-density lipoprotein (LDL) levels. Furthermore, dietary fiber resists digestion in the small intestine and reaches the large intestine, where the gut microbiota ferments it into short-chain fatty acids with anti-inflammatory properties, further enhancing the role of hempseed in supporting metabolic health (41, 42).
+
+Micronutrients
+
+Vitamins
+
+Hempseed contains a variety of vitamins, including significant levels of vitamin E and B-complex vitamins. Vitamin E, in particular, is a potent antioxidant that protects cells from oxidative stress, which is a key factor in the development of CVDs (43). Hempseed oil is a particularly rich source of tocopherols, the most active form of vitamin E, which has been shown to have protective effects on blood vessels and reduce the risk of atherosclerosis (23).
+
+Hempseed also contains several B-vitamins, including B1 (thiamine), B2 (riboflavin), B3 (niacin), B6 (pyridoxine), and folate, which are essential for energy metabolism, red blood cell production, and maintenance of healthy nerve function (31). These vitamins contribute significantly to the reduction in homocysteine levels, which is a well-established risk factor for CVD (44, 45).
+
+Minerals
+
+Based on the Dietary Reference Value of the European Food Safety Authority’s Dietary Reference Value (DRV) and the Institute of Medicine’s Dietary Reference Intake (DRI), hempseed is an excellent natural source of key macro-elements including phosphorus (P), potassium (K), magnesium (Mg), calcium (Ca), and sodium (Na). Additionally, it contains important trace elements such as iron (Fe), manganese (Mn), zinc (Zn), and copper (Cu) (46).
+
+Magnesium deserves particular attention in the context of cardiovascular health. It is involved in over 300 enzymatic reactions in the body and is essential for maintaining normal heart rhythm, muscle function, and blood pressure regulation (47). Magnesium deficiency has been linked to an increased risk of hypertension and CVD, making it an important mineral for heart health.
+
+Potassium, another key mineral abundant in hempseed, helps maintain proper electrolyte balance, regulates fluid levels, and reduces the risk of hypertension by promoting vasodilation (48). Therefore, potassium is an essential component in the prevention and management of CVDs.
+
+Zinc, a trace element with antioxidant properties found in hempseed, contributes to immune function, protein synthesis, and wound healing. It also plays a significant role in reducing oxidative stress and inflammation, both of which have been implicated in the pathogenesis of CVDs (49).
+
+Bioactive compounds
+
+Tocopherols and tocotrienols
+
+Hempseed contains high concentrations of vitamin E compounds (tocopherols and tocotrienols), which are potent lipophilic antioxidants that may confer cardioprotective benefits. The total tocopherol content in hempseed ranges from to 90–150 mg/100 g, predominantly composed of γ-tocopherol (approximately 85% of the total tocopherol content), followed by α-tocopherol, δ-tocopherol, and β-tocopherol in descending order of concentration (21, 50). This distribution pattern distinguishes hempseed from many other oilseeds that typically contain higher proportions of α-tocopherol.
+
+The presence of γ-tocopherol in hempseed is significantly important when considering cardiovascular health. Although α-tocopherol has traditionally received more attention, emerging evidence suggests that γ-tocopherol may possess superior anti-inflammatory and antioxidant properties in vascular tissues (51). Mechanistically, γ-tocopherol effectively neutralizes reactive nitrogen species and peroxynitrite, which are implicated in endothelial dysfunction and atherosclerosis pathogenesis (52, 53). Additionally, γ-tocopherol has demonstrated the capacity inhibit cyclooxygenase-2 (COX-2) activity, thereby reducing proinflammatory prostaglandin E2 synthesis in vascular tissues (54).
+
+In experimental models, dietary supplementation with γ-tocopherol-rich oils has been associated with reduced platelet aggregation, improved endothelial function, and attenuation of lipid peroxidation (55). Collectively, these effects may contribute to reduced atherosclerotic plaque formation and improved vascular homeostasis (56). Therefore, the rich γ-tocopherol content of hempseed represents a potentially valuable attribute for cardiovascular risk-reduction strategies.
+
+Phytosterols
+
+Hempseed is rich in phytosterols, which are plant-based compounds that are structurally similar to cholesterol. These compounds can compete with cholesterol for absorption in the intestine, potentially leading to a decrease in blood cholesterol levels. The total phytosterol content of hempseed ranges from 4.2–6.7 g/kg, with β-sitosterol (67–70% of total phytosterols), campesterol (15–17%), and stigmasterol (2–4%) representing the predominant sterols (57, 58).
+
+The hypocholesterolemic effects of phytosterols have been well documented in numerous clinical trials, with a recent meta-analysis indicating that the daily consumption of 2–3 g of plant sterols can reduce LDL-cholesterol by 8–15% (59). In addition to their cholesterol-lowering properties, phytosterols exhibit pleiotropic effects that may benefit cardiovascular health, including anti-inflammatory actions, improved endothelial function, and antioxidant activities (60).
+
+β-Sitosterol, the predominant phytosterol in hempseed, has demonstrated particularly promising cardioprotective properties. In experimental models, β-sitosterol treatment reduced the expression of vascular cell adhesion molecule 1 (VCAM-1) and intercellular adhesion molecule 1 (ICAM-1) in endothelial cells, attenuated foam cell formation, and modulated the inflammatory response of macrophages (61, 62). These effects suggest potential antiatherogenic properties that extend beyond cholesterol reduction alone.
+
+Therefore, the phytosterol content of hempseed, particularly when consumed as part of a balanced diet, may contribute to improved lipid profiles and reduced cardiovascular risk via multiple mechanisms.
+
+Polyphenolic compounds
+
+Although hempseed contains a more modest polyphenolic profile compared to some other seeds, its phenolic compounds nonetheless contribute to its overall antioxidant capacity and potential cardioprotective properties. The total phenolic content of hempseed ranges from 2.2–3.7 mg GAE/g (gallic acid equivalents), with phenolic acids representing the major class of phenolic compounds (63, 64).
+
+The predominant phenolic acids identified in hempseed include p-hydroxybenzoic, vanillic, caffeic, chlorogenic, and ferulic acids (65). These compounds demonstrated varying degrees of radical-scavenging activity and may contribute to the overall antioxidant profile of hempseed. Additionally, lignanamides, which are unique phenolic compounds formed from the condensation of phenylpropanoids with amines, have been identified in hempseed, including cannabisin A, B, and D, as well as grossamide (66).
+
+Despite their relatively low concentrations compared to other bioactive compounds in hempseed, these phenolic constituents may still confer cardiovascular benefits. Polyphenolic compounds have demonstrated capacity to modulate endothelial NO production, inhibit platelet aggregation, reduce the expression of proinflammatory cytokines, and attenuate the oxidative modification of LDL particles—all processes implicated in the pathogenesis of atherosclerosis (67, 68).
+
+Therefore, the anti-inflammatory and antioxidant properties of hempseed polyphenols may contribute to a reduction in oxidative stress and inflammatory processes that underlie CVD development and progression.
+
+Mechanisms of action in cardiovascular health
+
+Anti-inflammatory properties
+
+Inflammation plays a crucial role in the development and progression of CVDs (69, 70). Chronic low-grade inflammation is a key factor in the initiation and progression of CVDs (69, 71), and is characterized by the upregulation of circulating pro-inflammatory cytokines, including tumor necrosis factor (TNF), interleukin6 (IL-6) and interleukin-1 beta (IL-1β) (72, 73). Inflammation is involved in all stages of atherosclerotic plaque formation, including the initiation of atherogenic processes, in which endothelial cells are activated by oxidized lipoproteins, leading to the expression and release of inflammatory cytokines (73). Inflammation also participates in the late stage of atherosclerosis by enhancing local accumulation of macrophages, which weakens the fibrous lining of atherogenic plaques by secreting collagen-degrading matrix metalloproteinases (MMPs) (73, 74). Furthermore, inflammation is linked to the development of arrhythmias, and CVD prognosis has been shown to be correlated with the levels of inflammatory markers such as ICAM-1, interleukin-6, C-reactive protein (CRP), and serum amyloid-A (72, 75).
+
+The components of hempseed, including lignanamides, terpenes, fatty acids, and Glaucocalyxin A (GLA), have been shown to have anti-inflammatory properties (23, 32, 76). Lignanamides in hempseed have been shown to have anti-inflammatory properties, particularly in reducing the production of pro-inflammatory cytokines, such as IL-6, TNF-α, and IL-1β (66, 77). These compounds inhibit the nuclear factor kappa B (NF-κB) inflammatory pathway, which is involved in the regulation of inflammatory responses (78). Lignanamides, such as cannabisin F, grossamide, and coumaroylaminobutanol glucopyranoside (CLG), have been shown to decrease the release of inflammatory cytokines in lipopolysaccharide (LPS)-stimulated BV-2 microglial cells (24, 78, 79). Additionally, these compounds have been found to promote the expression of nuclear factor erythroid 2-related factor 2 (Nfr-2), an important protein that modulates redox homeostasis and regulates the cellular antioxidant response against reactive oxygen species (ROS) (24, 80). The effects of hemp seed alone and combined with aerobic exercise in young adults were evaluated in a recent study and found that hempseed supplementation improved metabolic markers and oxidative stress (81). By upregulating the Nfr-2 pathway, lignanamides provide beneficial antioxidant effects and reduce oxidative stress (82, 83). Overall, the anti-inflammatory properties of lignanamides in hempseed highlight their potential for preventing various pathological conditions, including cardiovascular disorders (84).
+
+Studies have identified several terpenes in hempseed, including β-myrcene and β-caryophyllene, which have anti-inflammatory effects (85–87). One of the mechanisms by which terpenes reduce inflammation is by decreasing the production of pro-inflammatory cytokines, such as TNF-α and IL-1β (88, 89). β-caryophyllene, a sesquiterpene found in hempseed, has been shown to bind to the cannabinoid receptors type 2 (CB2), which can lead to anti-inflammatory effects (89). Additionally, terpenes such as β-myrcene have been found to possess anti-inflammatory, analgesic, and anxiolytic properties (85). Furthermore, terpenes can modulate the expression of genes involved in inflammation, such as inducible nitric oxide synthase (iNOS) and COX-2 (90). The anti-inflammatory effects of terpenes in hempseed can be attributed to their ability to interact with neurotransmitter receptors and modulate the signaling pathways involved in inflammation (85).
+
+Specific fatty acids found in hempseed have anti-inflammatory properties (32). The omega-6 and omega-3 fatty acids in hempseed oil have been shown to have different effects on inflammation. Omega-6 fatty acids, such as LA, can promote inflammation, whereas omega-3 fatty acids, such as ALA, can reduce inflammation (91). Oleic acid has been shown to reduce inflammation by inhibiting the production of pro-inflammatory cytokines and eicosanoids (24). The ratio of omega-6 to omega-3 fatty acids in hempseed oil is approximately 3:1, which is considered a healthy ratio (21). The combination of these fatty acids in hempseed oil may have synergistic anti-inflammatory effects (24). A recent case report concluded that, because of its composition, hemp seed oil may serve as an anti-inflammatory agent, offering notable benefits either on its own or in combination with medications (92). The anti-inflammatory effects of hempseed fatty acids are also related to their ability to reduce the production of pro-inflammatory cytokines, such as TNF-α, IL-6, and IL-1β (93). A study on growing female C57BL/6 mice found that dietary supplementation with hempseed oil reduced the serum levels of these cytokines and improved bone parameters and body composition (94).
+
+GLA is a compound found in hempseed oil that has been shown to reduce inflammation (24, 95). GLA found in hempseed has ability to modulate various signaling pathways, including the NF-κB pathway (15). In addition, GLA reduces inflammation by inhibiting the production of pro-inflammatory cytokines such as, IL-1β, IL-6, and TNF-α (15). GLA has been shown to decrease the expression of these cytokines in various cell types, including human renal proximal tubular epithelial cells (HK-2) (96). Another mechanism by which GLA reduces inflammation is the activation of the Akt/Nrf2/HO-1 signaling pathway, which is involved in antioxidant responses and cell protection (96, 97). By activating this pathway, GLA increases the expression of antioxidant enzymes, such as superoxide dismutase (SOD) and haeme oxygenase-1 (HO-1), which help reduce oxidative stress and inflammation. GLA also exerts anti-inflammatory effects by inhibiting the production of leukotriene B4 (LTB4), a pro-inflammatory mediator produced by polymorphonuclear neutrophils (PMN) (24). By increasing the plasma levels of its biological metabolite DGLA, GLA can directly suppress the production of LTB4, leading to reduced inflammation (98).
+
+Antioxidant effects
+
+The overall antioxidant capacity of hempseed reflects the cumulative and potentially synergistic effects of its diverse bioactive compounds, including tocopherols, phytosterols, and phenolic compounds. The oxygen radical absorbance capacity (ORAC) of hempseed ranges from to 18–26 μmol TE/g (Trolox equivalents), which is a moderate antioxidant food source (21, 99).
+
+Hempseed is recognized for its high content of phenolic compounds, particularly hydroxycinnamic acid amides and lignanamides, which significantly contribute to its antioxidant properties (100, 101). These compounds have been found to have strong antioxidant activity, which can be attributed to their ability to scavenge free radicals and chelate metal ions (101). Studies have shown that hempseed oil and hempseed protein extracts have antioxidant activity, as measured by various methods, such as DPPH (2,2-diphenyl-1-picrylhydrazyl) radical scavenging activity (101–104). The antioxidant activity of hempseed oil has been demonstrated in animal models, where it has been shown to improve the redox status under certain conditions (105).
+
+Hempseed has also been shown to induce antioxidant mediators and protein genes that protect cells from oxidative stress injury, including the induction of HO-1, an inducible enzyme that degrades haeme and produces bilirubin, a strong antioxidant (78, 106). The induction of HO-1 has been shown to protect against endothelial dysfunction and oxidative stress. It is proposed that this process may underlie a possible mechanism by which hempseed phenylpropionamides act as a protective agent (106, 107). A study on hyperhomocysteinemic rats found that hempseed supplementation improved endothelial function and reduced oxidative stress (24), whereas another study found that hempseed extract inhibited the formation of ROS and improved endothelial function in human umbilical vein endothelial cells (106).
+
+The anti-inflammatory and antioxidant properties of hempseed oil suggest its potential therapeutic applications for reducing the effects of ischaemia-reperfusion injury. In preclinical models, hempseed oil supplementation has demonstrated multifaceted cardioprotective effects. Wijerathne et al. (108) reported a significant reduction in oxidative stress markers and inflammatory cytokines in a rat model of ischaemia-reperfusion injury following hempseed oil administration. These findings were complemented by Terada et al. (109), who observed decreased apoptotic cell death and improved myocardial contractility in rats with experimentally induced myocardial infarction treated with hempseed oil. Further supporting these cardioprotective mechanisms, Fibbi et al. (110) demonstrated that hempseed oil intervention in a heart failure model attenuated pathological cardiac remodeling while simultaneously enhancing ventricular function parameters. Collectively, these preclinical studies suggest that the bioactive components of hempseed oil may confer protection against myocardial injury by modulating oxidative and inflammatory pathways, warranting further investigation in clinical settings.
+
+Lipid profile modulation
+
+Hempseed has been found to have beneficial effects on cholesterol levels and overall lipid profiles. Studies have shown that hempseed supplementation can reduce dietary cholesterol uptake in the presence of an enriched cholesterol diet (24). In a previous study, hempseed lipid fractions reduced atherosclerotic plaque formation and improved the blood lipid profile in rats fed a high-fat diet (111). Another study found that hempseed oil decreased plasma total cholesterol and triglyceride levels and increased HDL-cholesterol levels in hyperlipidaemic mice (112). Regarding the specific mechanisms by which hempseed exerts its effects on cholesterol levels and lipid profiles, several key compounds have been identified, including PUFAs, such as LA and ALA, and phytosterols, such as beta-sitosterol (24, 79, 113, 114). These compounds have been found to downregulate the expression of the Niemann-Pick C1-Like 1 (NPC1L1) gene, which encodes a key intestinal cholesterol absorption protein (24), and to inhibit the absorption of cholesterol in the intestine (114).
+
+Hempseed has been found to have anti-inflammatory and antioxidant properties, which can also contribute to its beneficial effects on lipid profiles (79, 113). However, it is worth noting that the effects of hempseed on cholesterol levels and lipid profiles can vary depending on the specific study and type of hempseed used. A study found that hempseed oil decreased the concentration of HDL and triglycerides but did not affect total cholesterol levels in obese male Zucker rats (115). Rupasinghe et al. (26) found that daily supplementation of 30 mL of hempseed oil for 4 weeks reduced the total plasma triglycerides (TG) concentration, significantly decreased the TC/HDL-C ratio, lowering the risk of coronary heart disease, and increased the LA, ALA, and GLA amounts in the serum triglycerides and cholesteryl esters. However, the study did not find any significant changes in plasma glucose, insulin, or haemostatic factors, such as fibrinogen, coagulation factor VIIa (FVIIa), and plasminogen activator inhibitor-1 (PAI-1). Despite these promising findings, it should be acknowledged that effects on lipid profiles appear inconsistent across studies, with some research showing minimal or no significant changes in certain lipid parameters, highlighting the need for standardized dosing and study protocols. Further research is needed to fully understand the effects of hempseed on cholesterol levels and lipid profiles in different populations under different conditions.
+
+Blood pressure regulation
+
+Hempseed plays a potential role in blood pressure regulation through various mechanisms. Bioactive peptides derived from hempseed proteins have antihypertensive properties, including the inhibition of renin and angiotensin-converting enzyme (ACE) activities (24, 28, 116, 117). Samsamikor et al. (117) conducted a randomized clinical trial comparing hemp seed protein and its hydrolysates with casein in adults with hypertension. This study found hempseed peptides could effectively modulate systolic and diastolic blood pressure and plasma biomarkers, providing direct evidence of benefit in human cardiovascular risk management. These peptides can also increase NO levels, a potent vasodilator, and reduce oxidative stress, which can contribute to the development of hypertension (28, 83). Studies have also shown that the administration of hempseed protein hydrolysates (HPH) to spontaneously hypertensive rats (SHRs) lowers systolic blood pressure (SBP) and reduces plasma ACE activity (24, 83, 116, 118, 119). HPHs have a hypotensive effect, with 1% alcalase HPH being the most effective in lowering SBP (118). Furthermore, bioactive peptides derived from hempseed proteins may play a role in regulating the renin-angiotensin-aldosterone system (RAAS) (28, 83, 119, 120).
+
+Hempseeds contain magnesium and potassium, which promote vasodilation. Mg plays a crucial role in vasodilation, particularly in regulating endothelial function. It acts as a calcium antagonist, inhibiting the depolarization effect of calcium and the excitation-contraction coupling related to calcium, which results in the attenuation of thoracic aorta contraction and increased vasodilation at high magnesium concentrations (121). In addition to its role in vasodilation, magnesium improves endothelial function and reduces inflammation, as shown in various studies (122–124). Mg supplementation has been found to improve endothelial function in patients with coronary artery disease, heart failure, and diabetes mellitus (125, 126).
+
+Potassium, an essential mineral found in hempseeds, also contributes to vasodilation. Potassium ions promote the relaxation of smooth muscle cells in blood vessels, facilitating vasodilation (127). Overall, the combination of magnesium and potassium in hempseeds makes them a potential natural source of vasodilation, which can be beneficial for cardiovascular health (128).
+
+Vascular function improvement
+
+Hesperidin, a flavonoid found in hempseed, has been shown to have vasoprotective properties (129). Hesperidin can improve endothelial function by increasing NO production and bioavailability (130). Additionally, hesperidin has been shown to reduce oxidative stress and inflammation in blood vessels and to protect against endothelial damage and vascular inflammation (129). A study on rabbits found that dietary hempseed supplementation did not protect against atherosclerotic plaque formation but provided mildly beneficial effects against contractile dysfunction associated with atherosclerotic vessels (24). Al-Khalifa et al. demonstrated in animal models that hempseed supplementation could significantly improve post-ischemic cardiac recovery compared to controls (131). Another study in rats found that 10% hempseed dietary supplementation improved post-ovariectomy complications, including the prevention of bone loss and dyslipidemia (24). Hempseed also contains gamma-tocopherol, a form of vitamin E that has been shown to have antioxidant and anti-inflammatory effects (132). A study on laying hens found that hempseed supplementation increased the amount of γ-tocopherol in egg yolks, which may have positive effects on vascular function (132).
+
+Platelet aggregation and thrombosis
+
+Animal studies have reported inconsistent findings regarding the effects of hempseed on platelet aggregation and thrombosis (112, 133–135). Some studies have suggested that hempseed supplementation can have beneficial effects on platelet aggregation, while others have found no significant effects or even potential negative effects. Lee et al. found that dietary hempseed supplementation downregulated the expression of the NPC1L1 gene, leading to reduced cholesterol uptake and platelet aggregation in Drosophila melanogaster (112). Similarly, Prociuk et al. showed that 8 weeks of 10% hempseed supplementation of a cholesterol-enriched diet in albino New Zealand rabbits led to an approximately 12-fold increase in plasma GLA levels, resulting in the normalization of platelet aggregation (133). However, Gavel et al. suggested that the addition of 10% hempseed to the cholesterol-enriched diet of albino New Zealand rabbits had no effect on atherogenesis or aortic contractile function (134). In contrast, studies have shown that hemin, a component of hempseed, can induce platelet activation and thrombosis. Hemin has been shown to bind to Toll-like receptor (TLR) TLR4 on endothelial cells and result in endothelial cell activation and secretion of Weibel-Palade bodies (135). Additionally, hemin can induce platelet activation via C-type lectin-like receptor-2 (CLEC-2) in both human and mouse platelets (136). Platelet activation by hemin is associated with increased P-selectin expression, GPIIb/IIIa activation, and phosphatidylserine exposure (136). Overall, the effects of hempseed on platelet aggregation and thrombosis appear to be complex and dependent on various factors, including the concentration and composition of hempseed, the animal model used, and the specific mechanisms involved.
+
+In summary, hempseed is rich in key nutrients and bioactive compounds, such as ALA, phytosterols, and vitamin E, which contribute to cardiovascular health by reducing inflammation, lowering cholesterol absorption, and enhancing vascular function (Table 1).
+
+CVD prevention effects of key nutrients and bioactive compounds in hempseed.
+
+Comparison with other seeds
+
+Flaxseed (Linum usitatissimum) and chia seed (Salvia hispanica L.) have gained significant attention as functional foods based on their substantial omega-3 fatty acid content, dietary fiber, and bioactive compounds with documented cardiovascular health benefits. Hempseed and flaxseed are rich sources of PUFAs, particularly omega-3 and omega-6 fatty acids, which have potential cardiovascular benefits (131, 137). Flaxseed has a higher antioxidant capacity than hempseed, and both seeds are good sources of fiber and lipids (138). Dietary hempseed intake has shown cardiovascular benefits in animal studies, improving post-ischemic heart performance (131). However, a 12-week human study found no significant changes in cardiovascular parameters following supplementation with hempseed, flaxseed, or fish oil (137). Similarly, another research demonstrated that the impact of hempseed oil and flaxseed oil on serum lipid profiles varied, showing only modest effects on fasting serum total or lipoprotein lipids, with no meaningful alterations in plasma glucose, insulin, or haemostatic markers (139). Both hempseed and flaxseed contain EFAs, with hempseed being rich in LA and ALA (131). It should be noted that direct head-to-head clinical comparisons of these seeds’ cardiovascular effects are limited in the literature, and most comparative assessments rely on indirect comparisons of their individual study outcomes. Although these seeds offer potential health benefits, further research is needed to fully understand their lipid composition and bioactivity (140).
+
+In contrast, hempseed and chia seeds offer distinct nutritional profiles and potential cardiovascular benefits. Hempseed is rich in omega-3 and omega-6 fatty acids, which may improve cardiovascular health (141). Both seeds demonstrate antioxidant properties, with hempseed containing higher total phenolic and flavonoid contents (142). These findings suggest that both hempseed and chia seeds may offer unique nutritional advantages and potential cardiovascular benefits. Table 2 presents a detailed nutritional comparison of hempseed, flaxseed, and chia seed, including macronutrients, lipids, essential amino acids, vitamins, and minerals. While these nutritional differences suggest potential variations in cardiovascular impact, direct comparative clinical trials examining the relative efficacy of these seeds on cardiovascular outcomes are needed to validate these theoretical advantages.
+
+Nutrient profile of hempseed, flaxseed and chia seed* (21, 24, 26–29, 31, 32, 137, 141, 142, 150, 168).
+
+*All values represent nutrient content per 100 g of seed. Units are as specified in the “Units” column (g = grams, mg = milli-grams, mcg = micrograms, IU = International Units, kcal = kilocalories). n/a = not applicable.
+
+Hempseed exhibits the highest energy density (567 kcal) and protein content (24.8 g) among the three seeds, making it an excellent nutritional source for maintaining a healthy body composition and muscle mass, which are increasingly recognized in cardiovascular health maintenance. Additionally, Hempseed demonstrates a superior essential amino acid profile with higher levels of isoleucine, leucine, lysine, and valine than either flaxseed or chia seed. This comprehensive amino acid composition supports vascular integrity and may contribute to improved endothelial function, a critical factor in CVD prevention (143, 144).
+
+The PUFA content of hempseed (36.2 g) substantially exceeded those of both flaxseed (28.7 g) and chia seed (23.7 g). Most remarkably, hempseed contains 56 g of LA, which is approximately ten times the amount found in flaxseed (5.9 g) and chia seed (5.84 g). Additionally, hempseed uniquely provides GLA (4 g) alongside balanced EFAs, which are absent in other seeds and have been associated with anti-inflammatory effects relevant to atherosclerosis prevention (21, 111, 141).
+
+Although all three seeds contain significant ALA, with hempseed and flaxseed providing comparable amounts (22 g and 22.81 g, respectively), the balanced omega-6 to omega-3 ratio in hempseed may confer optimal inflammatory modulation effects that could mitigate cardiovascular risk factors (111, 141).
+
+The fiber content of these seeds further supports cardiovascular health by improving lipid metabolism and reducing blood cholesterol levels. Chia seed contains the highest total fiber (34.4 g/100 g), followed by hempseed (27.6 g) and flaxseed (27.3 g). However, the fiber in hempseed consists of both soluble and insoluble fractions, aiding in cholesterol regulation and gut microbiota balance, both of which are critical for cardiovascular health (115, 145, 146).
+
+From the micronutrient perspective, hempseed is particularly rich in magnesium (483 mg), phosphorus (1,160 mg), potassium (859 mg), and iron (14 mg), all of which play essential roles in vascular function, blood pressure regulation, and redox balance. In addition, hempseed contains the highest concentrations of zinc (7 mg), copper (2 mg), and manganese (7 mg), which are involved in antioxidant defense systems and metabolic processes relevant to cardiovascular health (147). Moreover, hempseed contains dramatically higher levels of vitamin E than flaxseed (0.31 mg) or chia seed (0.5 mg), providing potent antioxidant protection against lipid peroxidation and endothelial dysfunction (54, 56, 58, 148). Additionally, Hempseed is the only seed among the three that contains significant amounts of vitamin D (2277.5 IU) and substantial amounts of vitamin A (3,800 IU), both of which are implicated in cardiovascular health through anti-inflammatory and immunomodulatory pathways (45). Compared with other functional seeds commonly associated with cardiovascular benefits, hempseed exhibits a distinctive profile of bioactive compounds that may confer unique cardioprotective properties (Table 3).
+
+Comparative bioactive compound profile of hempseed, flaxseed, and chia seed in relation to cardiovascular benefits (140, 141, 150, 168).
+
+While flaxseed contains higher concentrations of phenolic compounds, particularly lignans with demonstrated oestrogenic and antioxidant properties, hempseed has substantially higher γ-tocopherol content. This distinction is noteworthy, given the growing evidence of the superior anti-inflammatory properties of γ-tocopherol in vascular tissues compared to other tocopherol isomers (148, 149).
+
+Similarly, although chia seeds contain a richer flavonoid profile, hempseed provides a variety of phytosterols, which may offer more significant cholesterol-lowering benefits. The unique lignanamide compounds found in hempseed, including cannabisin derivatives, represent another distinguishing feature with potential cardiovascular implications that require further investigation.
+
+While hempseed demonstrates certain nutritional advantages over flaxseed and chia seeds, it is worth noting that other seeds may provide superior benefits in specific areas (150), such as flaxseed’s higher lignan content and chia seed’s greater fiber density, suggesting that no single seed provides optimal cardiovascular protection alone (23, 24, 150). Future research should prioritize randomized controlled trials directly comparing these functional seeds to establish evidence-based recommendations for cardiovascular health, rather than relying on indirect nutritional profile comparisons.
+
+This comparison emphasizes that, while each functional seed offers distinct bioactive profiles and potential health benefits, hempseed contributes a unique constellation of bioactive compounds to the dietary resource against CVD. Therefore, integration of hempseed with other functional seeds in dietary recommendations may provide complementary bioactive compounds for comprehensive cardiovascular protection.
+
+Safety and considerations
+
+Despite its botanical relationship with psychotropic cannabis varieties, hempseed derived from industrial hemp (Cannabis sativa L.) contains negligible Δ-9 THC content and has gained attention for its potential cardiovascular benefits, although safety considerations and regulatory aspects require careful evaluation (141). Legal restrictions on conventional hemp have been addressed by developing cultivars with minimal THC levels. Hempseed cultivars containing less than 0.3% THC, classified as non-drug varieties, have attracted considerable attention for their nutritional and therapeutic applications (26, 27). Although hemp-based food products generally have low safety concerns, some products, such as hemp seed oils, may pose a moderate risk because of their variable THC content.
+
+Allergenic potential
+
+An important safety consideration is the allergenic potential of hempseed consumption. Emerging evidence suggests that certain proteins within hempseed may trigger allergic reactions in susceptible individuals with pre-existing sensitivities to plant-based proteins. Key allergens, such as thaumatin-like proteins and edestin, have been identified as potential triggers (151). Although the overall prevalence of hempseed allergy remains poorly documented, cross-reactivity with other allergenic seeds and nuts has been reported, highlighting the need for further epidemiological research.
+
+Post-harvest processing of hempseed for nutraceutical and nutritional applications not only enhances nutrient bioavailability and palatability but also mitigates the presence of allergens (152). For example, the pre-digestion of hempseed proteins (HSPs) using intestinal brush border hydrolytic enzymes has been shown to substantially reduce allergen levels, including thaumatin-like proteins (151). This indicates that enzymatic hydrolysis effectively degrades allergenic epitope-specific amino acid sequences that trigger allergic reactions. Furthermore, the thermal processing and proteolysis employed in the production of hempseed flour for commercial food products can reduce its allergenicity (151). However, additional research is necessary to ensure that such processing methods do not compromise the stability or health-promoting properties of HSPs and their derived peptides.
+
+Regulatory status and quality control
+
+The legal and regulatory status of hempseed varies considerably across countries owing to its association with Cannabis sativa L. Despite having negligible levels of THC, hempseed classification and acceptance as a food product remain subject to stringent regulatory frameworks worldwide.
+
+In the United States and Canada, federal regulations mandate that hempseed products contain no more than 0.3% THC on a dry weight basis. Similarly, the European Union has set a THC threshold of 0.2% for hemp cultivation and consumption, although some member states have enforced stricter limits on THC levels. Recent policy changes in regions such as Australia, Canada, and the United States have led to the legalization of low-THC hemp varieties for food use (23).
+
+Regulatory compliance remains a challenge, as studies have found that THC concentrations in some consumer-grade hemp seeds exceed legal limits by up to 1,250% (153). In Germany, a significant decrease in THC concentrations in hemp products was observed between 1998 and 2003, which was attributed to EU regulations mandating the use of certified hempseed (154). Despite these improvements, marketing hemp-derived products remains subject to complex regulations, partly due to the presence of cannabidiol (CBD) in pharmaceutical agents and varying policies on cannabis inflorescence (27).
+
+A key challenge in harmonizing global regulations lies in the lack of consensus on acceptable THC limits and potential cross-contamination during cultivation and processing. To address these disparities, international organizations such as the Codex Alimentarius Commission and the World Health Organization (WHO) have begun developing guidelines for hempseed safety and quality. However, the application of these guidelines remains inconsistent, emphasizing the need for ongoing discussions and evidence-based informed policy decisions.
+
+Interactions with anticoagulants
+
+Hempseed is a notable source of omega-3 and omega-6 fatty acids, particularly ALA and GLA, which have been shown to exert antithrombotic effects by modulating platelet aggregation and reducing blood viscosity. Although beneficial for CVD prevention, these properties pose a potential risk to patients receiving anticoagulant therapy. Concurrent consumption of hempseed and anticoagulants may enhance the risk of bleeding due to their additive effects on coagulation pathways, as omega-3 fatty acids can inhibit the synthesis of thromboxane A2, a pro-thrombotic eicosanoid.
+
+Recent studies have explored the potential interactions between cannabinoids and anticoagulants, with a focus on warfarin. Case reports suggest that high doses of cannabis may increase the effects of warfarin, potentially leading to elevated international normalized ratio (INR) levels and increased bleeding risk (155, 156). Cannabis components can inhibit or compete with cytochrome P450 enzymes, potentially affecting the metabolism of anticoagulants and antiplatelet agents (156). Although direct clinical evidence specific to hempseed is limited, caution is warranted, particularly in individuals undergoing chronic anticoagulation therapy (157).
+
+Interactions with antihypertensive medications
+
+Hempseed contains high levels of arginine, a precursor of NO, which plays a crucial role in vasodilation and endothelial function. In addition, hempseed-derived peptides have demonstrated ACE inhibitory activity. When combined with antihypertensive medications, such as ACE inhibitors, calcium channel blockers, or beta-blockers, the vasodilatory and ACE-inhibitory effects of hempseed may potentiate the action of these drugs, leading to excessive reductions in blood pressure. This can result in hypotensive symptoms, particularly in individuals with well-controlled hypertension. Therefore, patients with hypertension should monitor their blood pressure regularly and consult healthcare providers before significantly increasing their intake of hempseed or hempseed-based products (158).
+
+Recommendations for safe consumption
+
+Given the growing interest in hempseed as a functional food with potential cardiovascular benefits, healthcare providers should consider potential food-drug interactions when recommending it as part of a heart-healthy diet. Certain populations may be at increased risk for adverse effects from hempseed consumption (159). Pregnant and lactating women should be cautious due to limited safety data in these populations. Individuals with severe cardiovascular disease, particularly those with unstable angina or recent myocardial infarction, should consult healthcare providers before incorporating hempseed supplements, as the vasodilatory effects may interact with existing cardiovascular instability. Patients with bleeding disorders or those scheduled for surgery should discontinue hempseed consumption at least 2 weeks prior to procedures due to potential anticoagulant effects (156, 160). Although moderate consumption is unlikely to cause significant adverse effects, individuals on anticoagulant or antihypertensive therapy should consult their healthcare providers before increasing their intake.
+
+To fully utilize the health-promoting properties of hempseed in food products, it is essential to ensure their safety through comprehensive toxicity and allergenicity evaluations. Given the increasing incorporation of hempseed-derived ingredients into functional foods, continued risk assessment is essential to ensure consumer safety, particularly in individuals with existing seed or nut allergies.
+
+The food industry’s exploration of hempseed as both a livestock feed supplement and an ingredient to enrich daily foods necessitates more comprehensive investigations to fully understand the role of hempseed in functional foods and human health (24). Future research is needed to explore the clinical significance of potential drug interactions and establish evidence-based dietary guidelines that optimize the cardioprotective benefits of hempseed while minimizing potential risks.
+
+Potential applications in diet
+
+Hempseed is a nutrient-dense functional food that can be seamlessly integrated into diverse dietary patterns worldwide. Its mild, nutty flavor and rich nutritional profile make it a versatile ingredient across various culinary traditions. Given the increasing global emphasis on plant-based nutrition and sustainable food sources, incorporating hempseeds into daily meals offers an innovative approach to enhance dietary quality. Its integration into both traditional and modern food systems represents a promising strategy for promoting balanced, nutrient-dense diets worldwide. For example, in Western dietary patterns, which are characterized by a high intake of processed foods and animal-based products (161), hempseed serves as a valuable supplement to both plant-based and omnivorous diets. It can be incorporated into breakfast cereals, smoothie bowls, and yoghurt products to enhance protein and omega-3 fatty acid intake. Additionally, hempseed flour can be used in baking bread, muffins, and protein bars, offering a gluten-free alternative with improved nutritional value. Similarly, hempseed can complement the Mediterranean dietary pattern by being included in traditional dishes, such as hummus, pesto, and tzatziki, where it enhances the protein content and provides EFAs. Hempseed can also be incorporated into grain-based salads, such as tabbouleh, or added to roasted vegetable dishes to enrich their nutritional profile. In East Asian diets, hempseed can be blended into congee (rice porridge), sprinkled over steamed vegetables, or used as a topping in noodle dishes. In South Asian cuisine, where lentils and legumes form dietary staples (162), hempseed can be incorporated into dals, chutneys, or spiced yoghurt-based side dishes, such as raita. Moreover, in Southeast Asian culinary traditions, hempseed can be included in coconut-based curries or blended with plant-based milk alternatives.
+
+The integration of hempseed into daily dietary practices faces several cultural and regulatory challenges (24, 163). Consumer acceptance remains limited due to persistent associations with psychoactive cannabis, despite hempseed’s negligible THC content (23, 164). Educational initiatives emphasizing the distinction between industrial hemp and marijuana varieties are essential for broader acceptance. Public health strategies must address these cultural stigmas through evidence-based messaging while working with regulatory bodies to establish consistent, science-based guidelines for hempseed products in the food supply.
+
+Hempseed has garnered attention in the formulation of nutraceutical products owing to its rich content of omega-3 and omega-6 fatty acids, high-quality protein, and bioactive compounds (32). Hemp protein powders and snack bars fortified with hempseed offer plant-based alternatives to traditional protein sources, appealing to the growing demand for sustainable and functional foods. Beyond stand-alone products, hempseed has been incorporated into dairy and meat alternatives such as, hemp milk and plant-based burger patties, providing both nutritional and sensory benefits. Functional beverages, including hemp-infused teas and smoothies, have emerged as potential delivery systems for bioactive compounds that support cardiovascular health. Further research on the role of hempseed in cardiovascular health will be instrumental in optimizing its use in targeted food formulations.
+
+Study limitations and evidence quality
+
+The current evidence base for hempseed’s cardiovascular benefits is predominantly derived from preclinical studies, which present significant limitations in translating findings to human health outcomes. Animal models, while significant for mechanistic perception, may not accurately reflect human cardiovascular physiology due to species-specific differences in metabolism, lipid handling, and inflammatory responses. The extrapolation of dosages from animal studies to humans is a particular issue (165, 166), as the bioavailability and metabolic pathways of hempseed bioactive compounds may differ substantially between species.
+
+Furthermore, the limited human clinical trials available exhibit considerable methodological heterogeneity, including variations in study populations, hempseed preparations, dosing regimens, and outcome measurements. Many studies lack adequate statistical power, randomization, or control groups, limiting the reliability of their conclusions. The short-term nature of most human studies (typically 4–12 weeks) fails to capture long-term cardiovascular outcomes or potential adverse effects of chronic hempseed consumption.
+
+Gaps in knowledge and future directions
+
+Despite a growing body of evidence supporting the potential of hempseed in CVD/CMD prevention, several critical research gaps remain that inhibit its broader acceptance and application in clinical and public health settings. While short-term studies have demonstrated the potential effects of hempseed on lipid profiles, inflammation, and oxidative stress (137, 139), there is a lack of long-term randomized controlled trials (RCTs) assessing its sustained impact on CVD/CMD outcomes. It is important to emphasize that the majority of mechanistic evidence comes from in vitro and animal studies, which may not accurately predict clinical outcomes in diverse human populations with varying baseline health status and genetic backgrounds (165, 167). Long-term data are essential to understand the durability of the benefits of hempseed and to identify any potential adverse effects associated with prolonged consumption. In addition, the majority of existing studies are small-scale or conducted in specific populations, and the generalizability of the findings is limited. Large-scale epidemiological studies are needed to establish the relationship between hempseed consumption and CVD/CMD risk across diverse populations, including different age groups, ethnicities, and individuals with varying baseline health statuses. Moreover, the optimal dose of hempseed or its derivatives (e.g., hempseed oil and protein) for CVD/CMD prevention has not been established. Further studies are needed to determine the minimum effective dose, potential upper limits, and whether synergistic effects exist when combined with other dietary components. Furthermore, data on the effects of hempseed in high-risk populations such as, individuals with diabetes, metabolic syndrome, or established CVD, are limited and often inconclusive. Research focusing on these subgroups is critical for tailoring dietary recommendations and assessing the therapeutic potential of hempseed in reducing the progression of diseases.
+
+To address these gaps and elevate the status of hempseed as a functional food for CVD/CMD prevention, well-designed, long-term RCTs should be conducted to evaluate the effects of hempseed consumption on hard CVD endpoints (e.g., myocardial infarction, stroke, and mortality) and intermediate markers (e.g., blood pressure, arterial stiffness, and inflammatory biomarkers). These studies should include diverse populations and incorporate rigorous dietary controls to isolate the effects of hempseed. Large-scale prospective cohort studies are needed to examine the association between habitual hempseed intake and CVD/CMD incidence. The dose–response relationships of hempseed and its derivatives should be investigated to identify optimal doses for specific health outcomes. In addition, the development of standardized formulations with enhanced bioavailability to maximize therapeutic efficacy should be explored. Collaborations among nutrition scientists, cardiologists, food technologists, and public health experts should be established to design comprehensive studies that integrate clinical, biochemical, and dietary perspectives. Such interdisciplinary approaches enhance the robustness and translational relevance of the findings.
+
+Conclusion
+
+In conclusion, hempseed represents a highly promising functional food with significant potential for CVD prevention. Its rich nutritional composition, such as high-quality plant proteins, EFAs, and a variety of bioactive compounds, positions it as a valuable dietary component for improving cardiometabolic health. This review emphasizes several key mechanisms through which hempseed exerts cardioprotective effects, including its ability to modulate lipid profiles, reduce inflammation and oxidative stress, and improve vascular function. These effects are largely attributed to its unique bioactive components, including tocopherols, phytosterols, and polyphenols, which collectively contribute to its anti-inflammatory and antioxidant properties. When comparing hempseed, flaxseed, and chia seed, hempseed might be the most nutritionally balanced option for cardiovascular support. It is crucial to acknowledge that current evidence predominantly relies on animal studies and small-scale human trials, with several studies showing mixed or non-significant results, indicating that the cardiovascular benefits of hempseed may be more modest than initially suggested by early preclinical research.
+
+Future research should prioritize well-designed, multi-center RCTs with specific design features to address current evidence gaps. Priority studies should include: (1) dose–response trials of daily hempseed intake over a wide range of periods in adults, measuring hard endpoints including myocardial infarction and stroke incidence; (2) mechanistic studies using advanced imaging (coronary CT angiography, flow-mediated dilation) to evaluate hempseed’s effects on atherosclerotic plaque progression and endothelial function; (3) pharmacokinetic studies examining bioactive compound absorption and metabolism to optimize formulation and timing of intake; and (4) head-to-head comparisons with established cardioprotective interventions (statins, omega-3 supplements) in high-risk populations. Pragmatic effectiveness trials within existing cohort studies could help evaluate how hempseed fits into dietary patterns across diverse populations. At the same time, safety surveillance studies are needed to monitor potential drug interactions in patients taking anticoagulant or antihypertensive therapy.
+
+The integration of hempseed into various dietary patterns worldwide offers a versatile and sustainable approach to enhance dietary quality and promote cardiovascular health. This review clarifies the importance of continued interdisciplinary collaboration among nutrition scientists, cardiologists, food technologists, and public health experts to advance our understanding of the role of hempseed in CVD prevention and promote its integration into global dietary recommendations.
+
+We would like to acknowledge the assistance of BioRender in creating the graphical abstract.
+
+Author contributions
+
+ÖFK: Conceptualization, Data curation, Software, Visualization, Writing – original draft, Writing – review & editing. TK: Data curation, Software, Writing – original draft, Writing – review & editing. HKK: Conceptualization, Data curation, Supervision, Writing – original draft, Writing – review & editing.
+
+Conflict of interest
+
+The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+Generative AI statement
+
+The authors declare that no Gen AI was used in the creation of this manuscript.
+
+Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.
+
+Publisher’s note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+References
+
+ViraniSSAlonsoAAparicioHJBenjaminEJBittencourtMSCallawayCW. Heart disease and stroke statistics-2021 update: a report from the American Heart Association. Circulation. (2021) 143:e254–743. doi: 10.1161/cir.0000000000000950., PMID: 33501848 PMC13036842
+
+Heart disease and stroke statistics-2021 update: a report from the American Heart Association
+
+VaduganathanMMensahGATurcoJVFusterVRothGA. The global burden of cardiovascular diseases and risk: a compass for future health. J Am Coll Cardiol. (2022) 80:2361–71. doi: 10.1016/j.jacc.2022.11.005, PMID: 36368511
+
+The global burden of cardiovascular diseases and risk: a compass for future health
+
+World Health O. Global status report on noncommunicable diseases 2010. Geneva: World Health Organization (2011).
+
+GBD 2019 Risk Factors Collaborators. Global burden of 87 risk factors in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019. Lancet (London, England). (2020) 396:1223–49. doi: 10.1016/s0140-6736(20)30752-233069327 PMC7566194
+
+Global burden of 87 risk factors in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019
+
+ChongBJayabaskaranJJauhariSMChanSPGohRKuehMTW. Global burden of cardiovascular diseases: projections from 2025 to 2050. Eur J Prev Cardiol. (2024) 32:zwae281. doi: 10.1093/eurjpc/zwae281, PMID: 39270739
+
+Global burden of cardiovascular diseases: projections from 2025 to 2050
+
+EckelRHBornfeldtKEGoldbergIJ. Cardiovascular disease in diabetes, beyond glucose. Cell Metab. (2021) 33:1519–45. doi: 10.1016/j.cmet.2021.07.001, PMID: 34289375 PMC8411849
+
+Cardiovascular disease in diabetes, beyond glucose
+
+YuanTYangTChenHFuDHuYWangJ. New insights into oxidative stress and inflammation during diabetes mellitus-accelerated atherosclerosis. Redox Biol. (2019) 20:247–60. doi: 10.1016/j.redox.2018.09.025, PMID: 30384259 PMC6205410
+
+New insights into oxidative stress and inflammation during diabetes mellitus-accelerated atherosclerosis
+
+TheofilisPSagrisMOikonomouEAntonopoulosASSiasosGTsioufisC. Inflammatory mechanisms contributing to endothelial dysfunction. Biomedicine. (2021) 9:781. doi: 10.3390/biomedicines9070781, PMID: 34356845 PMC8301477
+
+Inflammatory mechanisms contributing to endothelial dysfunction
+
+YangTYiJHeYZhangJLiXKeS. Associations of dietary fats with all-cause mortality and cardiovascular disease mortality among patients with cardiometabolic disease. Nutrients. (2022) 14:3608. doi: 10.3390/nu14173608, PMID: 36079863 PMC9460477
+
+Associations of dietary fats with all-cause mortality and cardiovascular disease mortality among patients with cardiometabolic disease
+
+BelardoDMichosEDBlanksteinRBlumenthalRSFerdinandKCHallK. Practical, evidence-based approaches to nutritional modifications to reduce atherosclerotic cardiovascular disease: an American society for preventive cardiology clinical practice statement. Am J Prev Cardiol. (2022) 10:100323. doi: 10.1016/j.ajpc.2022.100323, PMID: 35284849 PMC8914096
+
+Practical, evidence-based approaches to nutritional modifications to reduce atherosclerotic cardiovascular disease: an American society for preventive cardiology clinical practice statement
+
+MozaffarianDBenjaminEJGoASArnettDKBlahaMJCushmanM. Heart disease and stroke statistics-2016 update: a report from the American Heart Association. Circulation. (2016) 133:e38–e360. doi: 10.1161/cir.0000000000000350.26673558
+
+Heart disease and stroke statistics-2016 update: a report from the American Heart Association
+
+MambriniSPMenichettiFRavellaSPellizzariMDe AmicisRFoppianiA. Ultra-processed food consumption and incidence of obesity and cardiometabolic risk factors in adults: a systematic review of prospective studies. Nutrients. (2023) 15:2583. doi: 10.3390/nu15112583, PMID: 37299546 PMC10255607
+
+Ultra-processed food consumption and incidence of obesity and cardiometabolic risk factors in adults: a systematic review of prospective studies
+
+EstruchRRosESalas-SalvadóJCovasMICorellaDArósF. Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. N Engl J Med. (2018) 378:e34. doi: 10.1056/NEJMoa1800389., PMID: 29897866
+
+Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts
+
+Sharifi-RadJRodriguesCFSharopovFDoceaAOCan KaracaASharifi-RadM. Diet, lifestyle and cardiovascular diseases: linking pathophysiology to cardioprotective effects of natural bioactive compounds. Int J Environ Res Public Health. (2020) 17:2326. doi: 10.3390/ijerph17072326, PMID: 32235611 PMC7177934
+
+Diet, lifestyle and cardiovascular diseases: linking pathophysiology to cardioprotective effects of natural bioactive compounds
+
+WangWLiuYLiYLuoBLinZChenK. Dietary patterns and cardiometabolic health: clinical evidence and mechanism. MedComm. (2023) 4:e212. doi: 10.1002/mco2.212, PMID: 36776765 PMC9899878
+
+Dietary patterns and cardiometabolic health: clinical evidence and mechanism
+
+MartirosyanDMSinghJ. A new definition of functional food by FFC: what makes a new definition unique? Funct Foods Health Dis. (2015) 5:209–23. doi: 10.31989/ffhd.v5i6.183
+
+A new definition of functional food by FFC: what makes a new definition unique?
+
+MilenkovicDMorandCCassidyAKonic-RisticATomás-BarberánFOrdovasJM. Interindividual variability in biomarkers of cardiometabolic health after consumption of major plant-food bioactive compounds and the determinants involved. Adv Nutr. (2017) 8:558–70. doi: 10.3945/an.116.013623, PMID: 28710143 PMC5502866
+
+Interindividual variability in biomarkers of cardiometabolic health after consumption of major plant-food bioactive compounds and the determinants involved
+
+RomanGCJacksonREGadhiaRRománANReisJ. Mediterranean diet: the role of long-chain ω-3 fatty acids in fish; polyphenols in fruits, vegetables, cereals, coffee, tea, cacao and wine; probiotics and vitamins in prevention of stroke, age-related cognitive decline, and Alzheimer disease. Rev Neurol. (2019) 175:724–41. doi: 10.1016/j.neurol.2019.08.005, PMID: 31521398
+
+Mediterranean diet: the role of long-chain ω-3 fatty acids in fish; polyphenols in fruits, vegetables, cereals, coffee, tea, cacao and wine; probiotics and vitamins in prevention of stroke, age-related cognitive decline, and Alzheimer disease
+
+KapoorBKapoorDGautamSSinghRBhardwajS. Dietary polyunsaturated fatty acids (PUFAs): uses and potential health benefits. Current nutrition reports. (2021) 10:232–42. doi: 10.1007/s13668-021-00363-3, PMID: 34255301
+
+Dietary polyunsaturated fatty acids (PUFAs): uses and potential health benefits
+
+NajjarRS. The impacts of animal-based diets in cardiovascular disease development: a cellular and physiological overview. J Cardiovascular Develop Disease. (2023) 10:282. doi: 10.3390/jcdd10070282, PMID: 37504538 PMC10380617
+
+The impacts of animal-based diets in cardiovascular disease development: a cellular and physiological overview
+
+CallawayJC. Hempseed as a nutritional resource: an overview. Euphytica. (2004) 140:65–72. doi: 10.1007/s10681-004-4811-6
+
+Hempseed as a nutritional resource: an overview
+
+SirangeloTMDirettoGFioreAFellettiSChenetTCataniM. Nutrients and bioactive compounds from Cannabis sativa seeds: a review focused on omics-based investigations. Int J Mol Sci. (2025) 26:5219. doi: 10.3390/ijms26115219, PMID: 40508032 PMC12154244
+
+Nutrients and bioactive compounds from Cannabis sativa seeds: a review focused on omics-based investigations
+
+LeonardWZhangPYingDFangZ. Hempseed in food industry: nutritional value, health benefits, and industrial applications. Compr Rev Food Sci Food Saf. (2020) 19:282–308. doi: 10.1111/1541-4337.12517, PMID: 33319519
+
+Hempseed in food industry: nutritional value, health benefits, and industrial applications
+
+FarinonBMolinariRCostantiniLMerendinoN. The seed of industrial hemp (Cannabis sativa L.): nutritional quality and potential functionality for human health and nutrition. Nutrients. (2020) 12. doi: 10.3390/nu12071935, PMID: 32610691 PMC7400098
+
+The seed of industrial hemp (Cannabis sativa L.): nutritional quality and potential functionality for human health and nutrition
+
+McPartlandJMGuyGWHegmanW. Cannabis is indigenous to Europe and cultivation began during the copper or bronze age: a probabilistic synthesis of fossil pollen studies. Veget Hist Archaeobot. (2018) 27:635–48. doi: 10.1007/s00334-018-0678-7
+
+Cannabis is indigenous to Europe and cultivation began during the copper or bronze age: a probabilistic synthesis of fossil pollen studies
+
+RupasingheHPVDavisAKumarSKMurrayBZheljazkovVD. Industrial hemp (Cannabis sativa subsp. sativa) as an emerging source for value-added functional food ingredients and nutraceuticals. Molecules. (2020) 25. doi: 10.3390/molecules25184078, PMID: 32906622 PMC7571072
+
+Industrial hemp (Cannabis sativa subsp. sativa) as an emerging source for value-added functional food ingredients and nutraceuticals
+
+CerinoPBuonerbaCCannazzaGD'AuriaJOttoniEFulgioneA. A review of hemp as food and nutritional supplement. Cannabis and cannabinoid research. (2021) 6:19–27. doi: 10.1089/can.2020.0001, PMID: 33614949 PMC7891210
+
+A review of hemp as food and nutritional supplement
+
+RizzoGStorzMACalapaiG. The role of hemp (Cannabis sativa L.) as a functional food in vegetarian nutrition. Foods. (2023) 12. doi: 10.3390/foods12183505, PMID: 37761214 PMC10528039
+
+The role of hemp (Cannabis sativa L.) as a functional food in vegetarian nutrition
+
+KamleMMahatoDKSharmaBGuptaAShahAKMahmudMMC. Nutraceutical potential, phytochemistry of hemp seed (Cannabis sativa L.) and its application in food and feed: a review. Food Chem Adv. (2024) 4:100671. doi: 10.1016/j.focha.2024.100671
+
+Nutraceutical potential, phytochemistry of hemp seed (Cannabis sativa L.) and its application in food and feed: a review
+
+Tănase ApetroaeiVPricopEMIstratiDIVizireanuC. Hemp seeds (Cannabis sativa L.) as a valuable source of natural ingredients for functional foods—a review. Molecules. (2024) 29. doi: 10.3390/molecules29092097, PMID: 38731588 PMC11085560
+
+Hemp seeds (Cannabis sativa L.) as a valuable source of natural ingredients for functional foods—a review
+
+XuYLiJZhaoJWangWGriffinJLiY. Hempseed as a nutritious and healthy human food or animal feed source: a review. Int J Food Sci Technol. (2021) 56:530–43. doi: 10.1111/ijfs.14755
+
+Hempseed as a nutritious and healthy human food or animal feed source: a review
+
+CrescenteGPiccolellaSEspositoAScognamiglioMFiorentinoAPacificoS. Chemical composition and nutraceutical properties of hempseed: an ancient food with actual functional value. Phytochem Rev. (2018) 17:733–49. doi: 10.1007/s11101-018-9556-2
+
+Chemical composition and nutraceutical properties of hempseed: an ancient food with actual functional value
+
+DasUN. Essential fatty acids: biochemistry, physiology and pathology. Biotechnol J. (2006) 1:420–39. doi: 10.1002/biot.200600012, PMID: 16892270
+
+Essential fatty acids: biochemistry, physiology and pathology
+
+OikonomouEPsaltopoulouTGeorgiopoulosGSiasosGKokkouEAntonopoulosA. Western dietary pattern is associated with severe coronary artery disease. Angiology. (2018) 69:339–46. doi: 10.1177/0003319717721603, PMID: 28731359
+
+Western dietary pattern is associated with severe coronary artery disease
+
+SimopoulosAP. The importance of the ratio of omega-6/omega-3 essential fatty acids. Biomed Pharmacother. (2002) 56:365–79. doi: 10.1016/S0753-3322(02)00253-6, PMID: 12442909
+
+The importance of the ratio of omega-6/omega-3 essential fatty acids
+
+PattersonEWallRFitzgeraldGFRossRPStantonC. Health implications of high dietary omega-6 polyunsaturated fatty acids. J Nut Metabolism. (2012) 2012:539426. doi: 10.1155/2012/539426, PMID: 22570770 PMC3335257
+
+Health implications of high dietary omega-6 polyunsaturated fatty acids
+
+HarrisWSTintleNLImamuraFQianFKoratAVAMarklundM. Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies. Nat Commun. (2021) 12:2329. doi: 10.1038/s41467-021-22370-2, PMID: 33888689 PMC8062567
+
+Blood n-3 fatty acid levels and total and cause-specific mortality from 17 prospective studies
+
+ZibohVAMillerCCChoY. Metabolism of polyunsaturated fatty acids by skin epidermal enzymes: generation of antiinflammatory and antiproliferative metabolites. Am J Clin Nutr. (2000) 71:361S–6S. doi: 10.1093/ajcn/71.1.361S, PMID: 10617998
+
+Metabolism of polyunsaturated fatty acids by skin epidermal enzymes: generation of antiinflammatory and antiproliferative metabolites
+
+Kris-EthertonPMRichterCKBowenKJSkulas-RayACJacksonKHPetersenKS. Recent clinical trials shed new light on the cardiovascular benefits of omega-3 fatty acids. Methodist Debakey Cardiovasc J. (2019) 15:171–8. doi: 10.14797/mdcj-15-3-171, PMID: 31687095 PMC6822654
+
+Recent clinical trials shed new light on the cardiovascular benefits of omega-3 fatty acids
+
+MattilaPMäkinenSEurolaMJalavaTPihlavaJ-MHellströmJ. Nutritional value of commercial protein-rich plant products. Plant Foods Hum Nutr. (2018) 73:108–15. doi: 10.1007/s11130-018-0660-7, PMID: 29500810 PMC5956054
+
+Nutritional value of commercial protein-rich plant products
+
+KorczEKerényiZVargaL. Dietary fibers, prebiotics, and exopolysaccharides produced by lactic acid bacteria: potential health benefits with special regard to cholesterol-lowering effects. Food Funct. (2018) 9:3057–68. doi: 10.1039/C8FO00118A, PMID: 29790546
+
+Dietary fibers, prebiotics, and exopolysaccharides produced by lactic acid bacteria: potential health benefits with special regard to cholesterol-lowering effects
+
+Ben NecibRMancaCLacroixSMartinCFlamandNDi MarzoV. Hemp seed significantly modulates the endocannabinoidome and produces beneficial metabolic effects with improved intestinal barrier function and decreased inflammation in mice under a high-fat, high-sucrose diet as compared with linseed. Front Immunol. (2022) 13:882455. doi: 10.3389/fimmu.2022.882455, PMID: 36238310 PMC9552265
+
+Hemp seed significantly modulates the endocannabinoidome and produces beneficial metabolic effects with improved intestinal barrier function and decreased inflammation in mice under a high-fat, high-sucrose diet as compared with linseed
+
+OstapczukKAporiSOEstradaGTianF. Hemp growth factors and extraction methods effect on antimicrobial activity of hemp seed oil: a systematic review. Separations. (2021) 8:183. doi: 10.3390/separations8100183
+
+Hemp growth factors and extraction methods effect on antimicrobial activity of hemp seed oil: a systematic review
+
+GangulyPAlamSF. Role of homocysteine in the development of cardiovascular disease. Nutr J. (2015) 14:1–10. doi: 10.1186/1475-2891-14-6, PMID: 25577237 PMC4326479
+
+Role of homocysteine in the development of cardiovascular disease
+
+Emekli-AlturfanE. Vitamins and cardiovascular diseases. In: Alturfan AA, Emekli-Alturfan E, editors. A Guide to Vitamins and Their Effects on Diseases. Newcastle upon Tyne: Cambridge Scholars Publishing. (2023). P. 371
+
+EfsaE. Dietary reference values for nutrients summary report. EFSA supporting publication. EFSA J. (2017) 14:e15121E. doi: 10.2903/sp.efsa.2017.e15121
+
+Dietary reference values for nutrients summary report. EFSA supporting publication
+
+RosanoffAWeaverCMRudeRK. Suboptimal magnesium status in the United States: are the health consequences underestimated? Nutr Rev. (2012) 70:153–64. doi: 10.1111/j.1753-4887.2011.00465.x, PMID: 22364157
+
+Suboptimal magnesium status in the United States: are the health consequences underestimated?
+
+AburtoNJHansonSGutierrezHHooperLElliottPCappuccioFP. Effect of increased potassium intake on cardiovascular risk factors and disease: systematic review and meta-analyses. BMJ. (2013) 346:346. doi: 10.1136/bmj.f1378, PMID: 23558164 PMC4816263
+
+Effect of increased potassium intake on cardiovascular risk factors and disease: systematic review and meta-analyses
+
+ChoiSLiuXPanZ. Zinc deficiency and cellular oxidative stress: prognostic implications in cardiovascular diseases. Acta Pharmacol Sin. (2018) 39:1120–32. doi: 10.1038/aps.2018.25, PMID: 29926844 PMC6289396
+
+Zinc deficiency and cellular oxidative stress: prognostic implications in cardiovascular diseases
+
+VonapartisEAubinM-PSeguinPMustafaAFCharronJ-B. Seed composition of ten industrial hemp cultivars approved for production in Canada. J Food Compos Anal. (2015) 39:8–12. doi: 10.1016/j.jfca.2014.11.004
+
+Seed composition of ten industrial hemp cultivars approved for production in Canada
+
+JiangQChristenSShigenagaMKAmesBN. Γ-Tocopherol, the major form of vitamin E in the US diet, deserves more attention. Am J Clin Nutr. (2001) 74:714–22. doi: 10.1093/ajcn/74.6.714, PMID: 11722951
+
+Γ-Tocopherol, the major form of vitamin E in the US diet, deserves more attention
+
+ChristenSWoodallAAShigenagaMKSouthwell-KeelyPTDuncanMWAmesBN. Γ-Tocopherol traps mutagenic electrophiles such as NOx and complements α-tocopherol: physiological implications. Proc Natl Acad Sci USA. (1997) 94:3217–22. doi: 10.1073/pnas.94.7.3217, PMID: 9096373 PMC20349
+
+Γ-Tocopherol traps mutagenic electrophiles such as NOx and complements α-tocopherol: physiological implications
+
+CooneyRVFrankeAAHarwoodPJHatch-PigottVCusterLJMordanLJ. Gamma-tocopherol detoxification of nitrogen dioxide: superiority to alpha-tocopherol. Proc Natl Acad Sci. (1993) 90:1771–5. doi: 10.1073/pnas.90.5.1771, PMID: 8446589 PMC45961
+
+Gamma-tocopherol detoxification of nitrogen dioxide: superiority to alpha-tocopherol
+
+JiangQAmesBN. Γ-Tocopherol, but not α-tocopherol, decreases proinflammatory eicosanoids and inflammation damage in rats. FASEB J. (2003) 17:816–22. doi: 10.1096/fj.02-0877com, PMID: 12724340
+
+Γ-Tocopherol, but not α-tocopherol, decreases proinflammatory eicosanoids and inflammation damage in rats
+
+SaldeenTLiDMehtaJL. Differential effects of α-and γ-tocopherol on low-density lipoprotein oxidation, superoxide activity, platelet aggregation and arterial thrombogenesis. J Am Coll Cardiol. (1999) 34:1208–15. doi: 10.1016/S0735-1097(99)00333-2, PMID: 10520814
+
+Differential effects of α-and γ-tocopherol on low-density lipoprotein oxidation, superoxide activity, platelet aggregation and arterial thrombogenesis
+
+GianazzaEBrioschiMMartinez FernandezACasalnuovoFAltomareAAldiniG. Lipid peroxidation in atherosclerotic cardiovascular diseases. Antioxid Redox Signal. (2021) 34:49–98. doi: 10.1089/ars.2019.7955, PMID: 32640910
+
+Lipid peroxidation in atherosclerotic cardiovascular diseases
+
+LeizerCRibnickyDPoulevADushenkovSRaskinI. The composition of hemp seed oil and its potential as an important source of nutrition. J Nutraceuticals, Functional Med Foods. (2000) 2:35–53. doi: 10.1300/J133v02n04_04
+
+The composition of hemp seed oil and its potential as an important source of nutrition
+
+KrieseUSchumannEWeberWEBeyerMBrühlLMatthäus. Oil content, tocopherol composition and fatty acid patterns of the seeds of 51 Cannabis sativa L. genotypes. Euphytica. (2004) 137:339–51. doi: 10.1023/B:EUPH.0000040473.23941.76
+
+Oil content, tocopherol composition and fatty acid patterns of the seeds of 51 Cannabis sativa L. genotypes
+
+RasRTGeleijnseJMTrautweinEA. LDL-cholesterol-lowering effect of plant sterols and stanols across different dose ranges: a meta-analysis of randomised controlled studies. Br J Nutr. (2014) 112:214–9. doi: 10.1017/S0007114514000750, PMID: 24780090 PMC4071994
+
+LDL-cholesterol-lowering effect of plant sterols and stanols across different dose ranges: a meta-analysis of randomised controlled studies
+
+PlatJBaumgartnerSVanmierloTLütjohannDCalkinsKLBurrinDG. Plant-based sterols and stanols in health & disease:“consequences of human development in a plant-based environment?”. Prog Lipid Res. (2019) 74:87–102. doi: 10.1016/j.plipres.2019.02.003, PMID: 30822462
+
+Plant-based sterols and stanols in health & disease:“consequences of human development in a plant-based environment?”
+
+LoizouSLekakisIChrousosGPMoutsatsouP. β-Sitosterol exhibits anti-inflammatory activity in human aortic endothelial cells. Mol Nutr Food Res. (2010) 54:551–8. doi: 10.1002/mnfr.200900012, PMID: 19937850
+
+β-Sitosterol exhibits anti-inflammatory activity in human aortic endothelial cells
+
+KudoRYuuiKKasudaS. Endothelium-independent relaxation of vascular smooth muscle induced by persimmon-derived polyphenol phytocomplex in rats. Nutrients. (2021) 14:89. doi: 10.3390/nu14010089, PMID: 35010964 PMC8746468
+
+Endothelium-independent relaxation of vascular smooth muscle induced by persimmon-derived polyphenol phytocomplex in rats
+
+IrakliMTsalikiEKalivasAKleisiarisFSarrouECookCM. Effect οf genotype and growing year on the nutritional, phytochemical, and antioxidant properties of industrial hemp (Cannabis sativa L.) seeds. Antioxidants. (2019) 8. doi: 10.3390/antiox8100491, PMID: 31627349 PMC6826498
+
+Effect οf genotype and growing year on the nutritional, phytochemical, and antioxidant properties of industrial hemp (Cannabis sativa L.) seeds
+
+MocciaSSianoFRussoGLVolpeMGLa CaraFPacificoS. Antiproliferative and antioxidant effect of polar hemp extracts (Cannabis sativa L., fedora cv.) in human colorectal cell lines. Int J Food Sci Nutr. (2020) 71:410–23. doi: 10.1080/09637486.2019.1666804, PMID: 31544542
+
+Antiproliferative and antioxidant effect of polar hemp extracts (Cannabis sativa L., fedora cv.) in human colorectal cell lines
+
+PojićMMišanASakačMDapčević HadnađevTŠarićBMilovanovićI. Characterization of byproducts originating from hemp oil processing. J Agric Food Chem. (2014) 62:12436–42. doi: 10.1021/jf5044426, PMID: 25426777
+
+Characterization of byproducts originating from hemp oil processing
+
+YanXTangJdos Santos PassosCNurissoASimões-PiresCAJiM. Characterization of lignanamides from hemp (Cannabis sativa L.) seed and their antioxidant and acetylcholinesterase inhibitory activities. J Agric Food Chem. (2015) 63:10611–9. doi: 10.1021/acs.jafc.5b05282, PMID: 26585089
+
+Characterization of lignanamides from hemp (Cannabis sativa L.) seed and their antioxidant and acetylcholinesterase inhibitory activities
+
+QuiñonesMMiguelMAleixandreA. Beneficial effects of polyphenols on cardiovascular disease. Pharmacol Res. (2013) 68:125–31. doi: 10.1016/j.phrs.2012.10.018, PMID: 23174266
+
+Beneficial effects of polyphenols on cardiovascular disease
+
+DouglasGChannonKM. The pathogenesis of atherosclerosis. Medicine. (2014) 42:480–4. doi: 10.1016/j.mpmed.2014.06.011
+
+The pathogenesis of atherosclerosis
+
+LibbyP. Inflammation and cardiovascular disease mechanisms. Am J Clin Nutr. (2006) 83:456S–60S. doi: 10.1093/ajcn/83.2.456S, PMID: 16470012
+
+Inflammation and cardiovascular disease mechanisms
+
+SunYRawishENordingHMLangerHF. Inflammation in metabolic and cardiovascular disorders—role of oxidative stress. Life. (2021) 11:672. doi: 10.3390/life11070672, PMID: 34357044 PMC8308054
+
+Inflammation in metabolic and cardiovascular disorders—role of oxidative stress
+
+GoliaELimongelliGNataleFFimianiFMaddaloniVPariggianoI. Inflammation and cardiovascular disease: from pathogenesis to therapeutic target. Curr Atheroscler Rep. (2014) 16:1–7. doi: 10.1007/s11883-014-0435-z25037581
+
+Inflammation and cardiovascular disease: from pathogenesis to therapeutic target
+
+PapaporfyriouABartziokasKGompelmannDIdzkoMFoukaEZaneliS. Cardiovascular diseases in COPD: from diagnosis and prevalence to therapy. Life. (2023) 13:1299. doi: 10.3390/life13061299, PMID: 37374082 PMC10301030
+
+Cardiovascular diseases in COPD: from diagnosis and prevalence to therapy
+
+GrishanovaAYPerepechaevaML. Kynurenic acid/AhR Signaling at the junction of inflammation and cardiovascular diseases. Int J Mol Sci. (2024) 25:6933. doi: 10.3390/ijms25136933, PMID: 39000041 PMC11240928
+
+Kynurenic acid/AhR Signaling at the junction of inflammation and cardiovascular diseases
+
+ChiorescuRMMocanMInceuAIBudaAPBlendeaDVlaicuSI. Vulnerable atherosclerotic plaque: is there a molecular signature? Int J Mol Sci. (2022) 23:13638. doi: 10.3390/ijms232113638, PMID: 36362423 PMC9656166
+
+Vulnerable atherosclerotic plaque: is there a molecular signature?
+
+ZouridakisEAvanzasPArroyo-EspligueroRFredericksSKaskiJC. Markers of inflammation and rapid coronary artery disease progression in patients with stable angina pectoris. Circulation. (2004) 110:1747–53. doi: 10.1161/01.CIR.0000142664.18739.92, PMID: 15381646
+
+Markers of inflammation and rapid coronary artery disease progression in patients with stable angina pectoris
+
+ZhouYWangSLouHFanP. Chemical constituents of hemp (Cannabis sativa L.) seed with potential anti-neuroinflammatory activity. Phytochem Lett. (2018) 23:57–61. doi: 10.1016/j.phytol.2017.11.013
+
+Chemical constituents of hemp (Cannabis sativa L.) seed with potential anti-neuroinflammatory activity
+
+MartinezJRMontserrat-de La PazSDe la PuertaRGarcía-GiménezMDFernández-ArcheMÁ. Characterization of bioactive compounds in defatted hempseed (Cannabis sativa L.) by UHPLC-HRMS/MS and anti-inflammatory activity in primary human monocytes. Food Funct. (2020) 11:4057–66. doi: 10.1039/D0FO00066C, PMID: 32329481
+
+Characterization of bioactive compounds in defatted hempseed (Cannabis sativa L.) by UHPLC-HRMS/MS and anti-inflammatory activity in primary human monocytes
+
+WangSLuoQFanP. Cannabisin F from hemp (Cannabis sativa) seed suppresses lipopolysaccharide-induced inflammatory responses in BV2 microglia as SIRT1 modulator. Int J Mol Sci. (2019) 20:507. doi: 10.3390/ijms20030507, PMID: 30691004 PMC6387064
+
+Cannabisin F from hemp (Cannabis sativa) seed suppresses lipopolysaccharide-induced inflammatory responses in BV2 microglia as SIRT1 modulator
+
+SławińskaNOlasB. Selected seeds as sources of bioactive compounds with diverse biological activities. Nutrients. (2022) 15:187. doi: 10.3390/nu15010187, PMID: 36615843 PMC9823554
+
+Selected seeds as sources of bioactive compounds with diverse biological activities
+
+RayPDHuangB-WTsujiY. Reactive oxygen species (ROS) homeostasis and redox regulation in cellular signaling. Cell Signal. (2012) 24:981–90. doi: 10.1016/j.cellsig.2012.01.008, PMID: 22286106 PMC3454471
+
+Reactive oxygen species (ROS) homeostasis and redox regulation in cellular signaling
+
+MohammadrezaeiAKavakebAAbbasalizad-FarhangiMMesgari-AbbasiM. Effects of hemp seed alone and combined with aerobic exercise on metabolic parameters, oxidative stress, and neurotrophic factors in young sedentary men. J Food Biochem. (2022) 46:e14417. doi: 10.1111/jfbc.14417, PMID: 36114824
+
+Effects of hemp seed alone and combined with aerobic exercise on metabolic parameters, oxidative stress, and neurotrophic factors in young sedentary men
+
+WenZ-SXueRDuMTangZXiangX-WZhengB. Hemp seed polysaccharides protect intestinal epithelial cells from hydrogen peroxide-induced oxidative stress. Int J Biol Macromol. (2019) 135:203–11. doi: 10.1016/j.ijbiomac.2019.05.082, PMID: 31108145
+
+Hemp seed polysaccharides protect intestinal epithelial cells from hydrogen peroxide-induced oxidative stress
+
+ZhangJGriffinJLiYWangDWangW. Antioxidant properties of hemp proteins: from functional food to phytotherapy and beyond. Molecules. (2022) 27:7924. doi: 10.3390/molecules27227924, PMID: 36432024 PMC9693028
+
+Antioxidant properties of hemp proteins: from functional food to phytotherapy and beyond
+
+MallardoMPacificoSPiccolellaSDi MeoIRizzoMRDanieleA. Exploring the neuroprotective activity of a lignanamides-rich extract in human neuroblastoma SH-SY5Y cells under dimethyl sulfoxide-induced stress. Front Cell Develop Biol. (2024) 12:1374626. doi: 10.3389/fcell.2024.1374626, PMID: 38544817 PMC10965797
+
+Exploring the neuroprotective activity of a lignanamides-rich extract in human neuroblastoma SH-SY5Y cells under dimethyl sulfoxide-induced stress
+
+PellatiFBrighentiVSperleaJMarchettiLBertelliDBenvenutiS. New methods for the comprehensive analysis of bioactive compounds in Cannabis sativa L.(hemp). Molecules. (2018) 23. doi: 10.3390/molecules23102639, PMID: 30322208 PMC6222702
+
+New methods for the comprehensive analysis of bioactive compounds in Cannabis sativa L.(hemp)
+
+VigilJMMonteraMAPentkowskiNSDiviantJPOrozcoJOrtizAL. The therapeutic effectiveness of full spectrum hemp oil using a chronic neuropathic pain model. Life. (2020) 10:69. doi: 10.3390/life10050069, PMID: 32443500 PMC7281216
+
+The therapeutic effectiveness of full spectrum hemp oil using a chronic neuropathic pain model
+
+KabdyHAzraidaHAgouramFOufquirSLaadraouiJBaslamA. Antiarthritic and anti-inflammatory properties of Cannabis sativa essential oil in an animal model. Pharmaceuticals. (2023) 17:20. doi: 10.3390/ph17010020, PMID: 38256854 PMC10819254
+
+Antiarthritic and anti-inflammatory properties of Cannabis sativa essential oil in an animal model
+
+KimTSongBChoKSLeeI-S. Therapeutic potential of volatile terpenes and terpenoids from forests for inflammatory diseases. Int J Mol Sci. (2020) 21:2187. doi: 10.3390/ijms21062187, PMID: 32235725 PMC7139849
+
+Therapeutic potential of volatile terpenes and terpenoids from forests for inflammatory diseases
+
+KaminskyNHubertJGuerinCMazlaniMKotlandAPozzobonV. Deciphering the phytochemical potential of hemp hairy roots: a promising source of Cannabisins and triterpenes as bioactive compounds. Molecules. (2024) 29:5792. doi: 10.3390/molecules29235792, PMID: 39683949 PMC11643499
+
+Deciphering the phytochemical potential of hemp hairy roots: a promising source of Cannabisins and triterpenes as bioactive compounds
+
+DuangninNKlangjorhorJTipparatPPinmaneeSPhitakTPothacharoenP. Anti-inflammatory effect of methanol extracts of hemp leaf in IL-1β-induced synovitis. Trop J Pharm Res. (2017) 16:1553–63. doi: 10.4314/tjpr.v16i7.13
+
+Anti-inflammatory effect of methanol extracts of hemp leaf in IL-1β-induced synovitis
+
+InnesJKCalderPC. Omega-6 fatty acids and inflammation. Prostaglandins Leukot Essent Fat Acids. (2018) 132:41–8. doi: 10.1016/j.plefa.2018.03.004, PMID: 29610056
+
+Omega-6 fatty acids and inflammation
+
+TomassoneDAlbaneseGSpagnoliDRossiE. Use of hemp seed oil in sciatica pain: an Italian clinical case report. Ann Case Rep. (2022) 7:846. doi: 10.29011/2574-7754.100846
+
+Use of hemp seed oil in sciatica pain: an Italian clinical case report
+
+FruscianteLGeminianiMShababBOlmastroniTRoncucciNMastroeniP. Enhancing industrial hemp (Cannabis sativa) leaf by-products: bioactive compounds, anti-inflammatory properties, and potential health applications. Int J Mol Sci. (2025) 26:548. doi: 10.3390/ijms26020548, PMID: 39859264 PMC11765263
+
+Enhancing industrial hemp (Cannabis sativa) leaf by-products: bioactive compounds, anti-inflammatory properties, and potential health applications
+
+BlantonCABarrottJJKunzKBundeEStreffHMSparksCA. The impact of hempseed consumption on bone parameters and body composition in growing female C57BL/6 mice. Int J Environ Res Public Health. (2022) 19:5839. doi: 10.3390/ijerph19105839, PMID: 35627377 PMC9140819
+
+The impact of hempseed consumption on bone parameters and body composition in growing female C57BL/6 mice
+
+TaaifiYBelhajKMansouriFRbahYMelhaouiRHoumyN. The effect of feeding laying hens with nonindustrial hemp seed on the fatty acid profile, cholesterol level, and tocopherol composition of egg yolk. Int J Food Sci. (2023) 2023:1360276. doi: 10.1155/2023/136027637273530 PMC10239304
+
+The effect of feeding laying hens with nonindustrial hemp seed on the fatty acid profile, cholesterol level, and tocopherol composition of egg yolk
+
+HosohataKJinDTakaiS. Glaucocalyxin a ameliorates hypoxia/reoxygenation-induced injury in human renal proximal tubular epithelial cell line HK-2 cells. Int J Mol Sci. (2021) 23:446. doi: 10.3390/ijms23010446, PMID: 35008870 PMC8745506
+
+Glaucocalyxin a ameliorates hypoxia/reoxygenation-induced injury in human renal proximal tubular epithelial cell line HK-2 cells
+
+PengZZhangRPanLPeiHNiuZWangH. Glaucocalyxin a protects H9c2 cells against hypoxia/reoxygenation-induced injury through the activation of Akt/Nrf2/HO-1 pathway. Cell Transplant. (2020) 29:0963689720967672. doi: 10.1177/0963689720967672, PMID: 33172292 PMC7784558
+
+Glaucocalyxin a protects H9c2 cells against hypoxia/reoxygenation-induced injury through the activation of Akt/Nrf2/HO-1 pathway
+
+DasUN. Essential fatty acids and their metabolites in the pathobiology of inflammation and its resolution. Biomolecules. (2021) 11:1873. doi: 10.3390/biom11121873, PMID: 34944517 PMC8699107
+
+Essential fatty acids and their metabolites in the pathobiology of inflammation and its resolution
+
+HaytowitzDBBhagwatS. USDA database for the oxygen radical absorbance capacity (ORAC) of selected foods, release 2. US Department of Agriculture. (2010) 3:10–48.
+
+USDA database for the oxygen radical absorbance capacity (ORAC) of selected foods, release 2
+
+BenkiraneCMoumenABFauconnierM-LBelhajKAbidMCaidHS. Bioactive compounds from hemp (Cannabis sativa L.) seeds: optimization of phenolic antioxidant extraction using simplex lattice mixture design and HPLC-DAD/ESI-MS 2 analysis. RSC Adv. (2022) 12:25764–77. doi: 10.1039/D2RA04081F, PMID: 36199301 PMC9465696
+
+Bioactive compounds from hemp (Cannabis sativa L.) seeds: optimization of phenolic antioxidant extraction using simplex lattice mixture design and HPLC-DAD/ESI-MS 2 analysis
+
+CattaneoCGivonettiACavalettoM. Protein mass fingerprinting and antioxidant power of hemp seeds in relation to plant cultivar and environment. Plants. (2023) 12:782. doi: 10.3390/plants12040782, PMID: 36840130 PMC9966504
+
+Protein mass fingerprinting and antioxidant power of hemp seeds in relation to plant cultivar and environment
+
+CanteleCBertolinoMBakroFGiordanoMJędryczkaMCardeniaV. Antioxidant effects of hemp (Cannabis sativa L.) inflorescence extract in stripped linseed oil. Antioxidants. (2020) 9. doi: 10.3390/antiox9111131, PMID: 33202647 PMC7697792
+
+Antioxidant effects of hemp (Cannabis sativa L.) inflorescence extract in stripped linseed oil
+
+FengXSunGFangZ. Effect of hempseed cake (Cannabis sativa L.) incorporation on the physicochemical and antioxidant properties of reconstructed potato chips. Foods. (2022) 11:211. doi: 10.3390/foods11020211, PMID: 35053943 PMC8775051
+
+Effect of hempseed cake (Cannabis sativa L.) incorporation on the physicochemical and antioxidant properties of reconstructed potato chips
+
+KhalesiMGcazaLFitzGeraldRJ. In vitro digestibility, biological activity, and physicochemical characterization of proteins extracted from conventionally and organically cultivated hempseed (Cannabis sativa L.). Molecules. (2023) 28:915. doi: 10.3390/molecules28030915, PMID: 36770583 PMC9921050
+
+In vitro digestibility, biological activity, and physicochemical characterization of proteins extracted from conventionally and organically cultivated hempseed (Cannabis sativa L.)
+
+VitorovićJJokovićNRadulovićNMihajilov-KrstevTCvetkovićVJJovanovićN. Antioxidant activity of hemp (Cannabis sativa L.) seed oil in Drosophila melanogaster larvae under non-stress and H2O2-induced oxidative stress conditions. Antioxidants. (2021) 10. doi: 10.3390/antiox10060830, PMID: 34067432 PMC8224776
+
+Antioxidant activity of hemp (Cannabis sativa L.) seed oil in Drosophila melanogaster larvae under non-stress and H2O2-induced oxidative stress conditions
+
+MaralaniMNMovahedianAJavanmardSH. Antioxidant and cytoprotective effects of L-serine on human endothelial cells. Res Pharm Sci. (2012) 7:209–15.23248671 PMC3523412
+
+Antioxidant and cytoprotective effects of L-serine on human endothelial cells
+
+ZhouYWangSJiJLouHFanP. Hemp (Cannabis sativa L.) seed phenylpropionamides composition and effects on memory dysfunction and biomarkers of neuroinflammation induced by lipopolysaccharide in mice. ACS omega. (2018) 3:15988–95. doi: 10.1021/acsomega.8b02250, PMID: 30556022 PMC6288804
+
+Hemp (Cannabis sativa L.) seed phenylpropionamides composition and effects on memory dysfunction and biomarkers of neuroinflammation induced by lipopolysaccharide in mice
+
+WijerathneCUBMadduma HewageSSiowYLOK. Kidney ischemia-reperfusion decreases hydrogen sulfide and increases oxidative stress in the heart. Biomolecules. (2020) 10:1565. doi: 10.3390/biom10111565, PMID: 33212962 PMC7698428
+
+Kidney ischemia-reperfusion decreases hydrogen sulfide and increases oxidative stress in the heart
+
+TeradaHHirataNSawashitaYOhnoSYoshikawaYYamakageM. Acute hypobaric and hypoxic preconditioning reduces myocardial ischemia-reperfusion injury in rats. Cardiol Res Pract. (2021) 2021:1–7. doi: 10.1155/2021/6617374, PMID: 33815836 PMC7990552
+
+Acute hypobaric and hypoxic preconditioning reduces myocardial ischemia-reperfusion injury in rats
+
+FibbiBMarronciniGNaldiLPeriA. The yin and yang effect of the apelinergic system in oxidative stress. Int J Mol Sci. (2023) 24:4745. doi: 10.3390/ijms24054745, PMID: 36902176 PMC10003082
+
+The yin and yang effect of the apelinergic system in oxidative stress
+
+KaushalNDhadwalSKaurP. Ameliorative effects of hempseed (Cannabis sativa) against hypercholesterolemia associated cardiovascular changes. Nutr Metab Cardiovasc Dis. (2020) 30:330–8. doi: 10.1016/j.numecd.2019.09.006, PMID: 31668458
+
+Ameliorative effects of hempseed (Cannabis sativa) against hypercholesterolemia associated cardiovascular changes
+
+LeeJARohS-SLeeWRShinM-R. Effect of hemp seed oil on lipid metabolism in rats fed a high-cholesterol diet. J Nutr Health. (2023) 56:361–76. doi: 10.4163/jnh.2023.56.4.361
+
+Effect of hemp seed oil on lipid metabolism in rats fed a high-cholesterol diet
+
+FotschkiBOpydPJuśkiewiczJWiczkowskiWJurgońskiA. Comparative effects of dietary hemp and poppy seed oil on lipid metabolism and the antioxidant status in lean and obese zucker rats. Molecules. (2020) 25:2921. doi: 10.3390/molecules25122921, PMID: 32630455 PMC7356234
+
+Comparative effects of dietary hemp and poppy seed oil on lipid metabolism and the antioxidant status in lean and obese zucker rats
+
+LiJBollatiCBartolomeiMMazzolariAArnoldiAVistoliG. Hempseed (Cannabis sativa) peptide H3 (IGFLIIWV) exerts cholesterol-lowering effects in human hepatic cell line. Nutrients. (2022) 14:1804. doi: 10.3390/nu14091804, PMID: 35565772 PMC9101684
+
+Hempseed (Cannabis sativa) peptide H3 (IGFLIIWV) exerts cholesterol-lowering effects in human hepatic cell line
+
+MajewskiMJurgońskiA. The effect of hemp (Cannabis sativa L.) seeds and hemp seed oil on vascular dysfunction in obese male zucker rats. Nutrients. (2021) 13. doi: 10.3390/nu13082575, PMID: 34444734 PMC8398088
+
+The effect of hemp (Cannabis sativa L.) seeds and hemp seed oil on vascular dysfunction in obese male zucker rats
+
+BarancikMGresovaLBartekováMDovinováI. Nrf2 as a key player of redox regulation in cardiovascular diseases. Physiol Res. (2016) 65 Suppl 1:S1–S10. doi: 10.33549/physiolres.933403, PMID: 27643930
+
+Nrf2 as a key player of redox regulation in cardiovascular diseases
+
+SamsamikorMMackayDSMollardRCAlashiAMAlukoRE. Hemp seed protein and its hydrolysate compared with casein protein consumption in adults with hypertension: a double-blind crossover study. Am J Clin Nutr. (2024) 120:56–65. doi: 10.1016/j.ajcnut.2024.05.001, PMID: 38710445 PMC11251217
+
+Hemp seed protein and its hydrolysate compared with casein protein consumption in adults with hypertension: a double-blind crossover study
+
+MalomoSAAlukoRE. Conversion of a low protein hemp seed meal into a functional protein concentrate through enzymatic digestion of fibre coupled with membrane ultrafiltration. Innov Food Sci Emerg Technol. (2015) 31:151–9. doi: 10.1016/j.ifset.2015.08.004
+
+Conversion of a low protein hemp seed meal into a functional protein concentrate through enzymatic digestion of fibre coupled with membrane ultrafiltration
+
+SamtiyaMAcharyaSPandeyKKAlukoREUdenigweCCDhewaT. Production, purification, and potential health applications of edible seeds’ bioactive peptides: a concise review. Foods. (2021) 10:2696. doi: 10.3390/foods10112696, PMID: 34828976 PMC8621896
+
+Production, purification, and potential health applications of edible seeds’ bioactive peptides: a concise review
+
+DrummondHAMitchellZLAbrahamNGStecDE. Targeting heme oxygenase-1 in cardiovascular and kidney disease. Antioxidants. (2019) 8:181. doi: 10.3390/antiox8060181, PMID: 31216709 PMC6617021
+
+Targeting heme oxygenase-1 in cardiovascular and kidney disease
+
+WangDLiZ-XJiangD-MLiuY-ZWangXLiuY-P. Magnesium ions improve vasomotor function in exhausted rats. PLoS One. (2023) 18:e0279318. doi: 10.1371/journal.pone.0279318, PMID: 36780490 PMC9925009
+
+Magnesium ions improve vasomotor function in exhausted rats
+
+ShechterMSharirMLabradorMJPForresterJSilverBBairey MerzCN. Oral magnesium therapy improves endothelial function in patients with coronary artery disease. Circulation. (2000) 102:2353–8. doi: 10.1161/01.CIR.102.19.2353, PMID: 11067788
+
+Oral magnesium therapy improves endothelial function in patients with coronary artery disease
+
+BarbagalloMDominguezLJGaliotoAPineoABelvedereM. Oral magnesium supplementation improves vascular function in elderly diabetic patients. Magnes Res. (2010) 23:131–7. doi: 10.1684/mrh.2010.0214, PMID: 20736142
+
+Oral magnesium supplementation improves vascular function in elderly diabetic patients
+
+CunhaARD’El-ReiJMedeirosFUmbelinoBOigmanWTouyzRM. Oral magnesium supplementation improves endothelial function and attenuates subclinical atherosclerosis in thiazide-treated hypertensive women. J Hypertens. (2017) 35:89–97. doi: 10.1097/HJH.0000000000001129, PMID: 27759579
+
+Oral magnesium supplementation improves endothelial function and attenuates subclinical atherosclerosis in thiazide-treated hypertensive women
+
+CunhaARUmbelinoBCorreiaMLNevesMF. Magnesium and vascular changes in hypertension. Int J Hypertens. (2012) 2012:754250. doi: 10.1155/2012/75425022518291 PMC3299255
+
+Magnesium and vascular changes in hypertension
+
+MofradMDDjafarianKMozaffariHShab-BidarS. Effect of magnesium supplementation on endothelial function: a systematic review and meta-analysis of randomized controlled trials. Atherosclerosis. (2018) 273:98–105. doi: 10.1016/j.atherosclerosis.2018.04.020, PMID: 29709832
+
+Effect of magnesium supplementation on endothelial function: a systematic review and meta-analysis of randomized controlled trials
+
+DoganMFYildizOArslanSOUlusoyKG. Potassium channels in vascular smooth muscle: a pathophysiological and pharmacological perspective. Fundam Clin Pharmacol. (2019) 33:504–23. doi: 10.1111/fcp.12461, PMID: 30851197
+
+Potassium channels in vascular smooth muscle: a pathophysiological and pharmacological perspective
+
+ArangoSKojićJPerovićLĐermanovićBStojanovNSikoraV. Chemical characterization of 29 industrial hempseed (Cannabis sativa L.) varieties. Foods. (2024) 13. doi: 10.3390/foods13020210, PMID: 38254511 PMC10814438
+
+Chemical characterization of 29 industrial hempseed (Cannabis sativa L.) varieties
+
+KowalczykA. Hesperidin, a potential antiviral agent against SARS-CoV-2: the influence of citrus consumption on COVID-19 incidence and severity in China. Medicina. (2024) 60:892. doi: 10.3390/medicina60060892, PMID: 38929512 PMC11206107
+
+Hesperidin, a potential antiviral agent against SARS-CoV-2: the influence of citrus consumption on COVID-19 incidence and severity in China
+
+KapoorMPMoriwakiMAbeAMorishimaSOzekiMSatoN. Hesperetin-7-O-glucoside/β-cyclodextrin inclusion complex induces acute vasodilator effect to inhibit the cold sensation response during localized cold-stimulate stress in healthy human subjects: a randomized, double-blind, crossover, and placebo-controlled study. Nutrients. (2023) 15:3702. doi: 10.3390/nu15173702, PMID: 37686734 PMC10489958
+
+Hesperetin-7-O-glucoside/β-cyclodextrin inclusion complex induces acute vasodilator effect to inhibit the cold sensation response during localized cold-stimulate stress in healthy human subjects: a randomized, double-blind, crossover, and placebo-controlled study
+
+Al-KhalifaAMaddafordTGChahineMNAustriaJAEdelALRichardMN. Effect of dietary hempseed intake on cardiac ischemia-reperfusion injury. Am J Phys Regul Integr Comp Phys. (2007) 292:R1198–203. doi: 10.1152/ajpregu.00661.2006, PMID: 17122327
+
+Effect of dietary hempseed intake on cardiac ischemia-reperfusion injury
+
+SkřivanMEnglmaierováMVítTSkřivanováE. Hempseed increases gamma-tocopherol in egg yolks and the breaking strength of tibias in laying hens. PLoS One. (2019) 14:e0217509. doi: 10.1371/journal.pone.0217509, PMID: 31136626 PMC6538247
+
+Hempseed increases gamma-tocopherol in egg yolks and the breaking strength of tibias in laying hens
+
+ProciukMAEdelALGavelNDenisetJGangulyRAustriaJA. The effects of dietary hempseed on cardiac ischemia/reperfusion injury in hypercholesterolemic rabbits. Exp Clin Cardiol. (2006) 11:198.18651032 PMC2276149
+
+The effects of dietary hempseed on cardiac ischemia/reperfusion injury in hypercholesterolemic rabbits
+
+GavelNTEdelALBassettCMWeberAMMerchantMRodriguez-LeyvaD. The effect of dietary hempseed on atherogenesis and contractile function in aortae from hypercholesterolemic rabbits. Acta Physiol Hung. (2011) 98:273–83. doi: 10.1556/APhysiol.98.2011.3.4, PMID: 21893466
+
+The effect of dietary hempseed on atherogenesis and contractile function in aortae from hypercholesterolemic rabbits
+
+VinchiFTolosanoE. Therapeutic approaches to limit hemolysis-driven endothelial dysfunction: scavenging free heme to preserve vasculature homeostasis. Oxidative Med Cell Longev. (2013) 2013:396527. doi: 10.1155/2013/396527, PMID: 23781294 PMC3678425
+
+Therapeutic approaches to limit hemolysis-driven endothelial dysfunction: scavenging free heme to preserve vasculature homeostasis
+
+BourneJHColicchiaMDiYMartinESlaterARoumeninaLT. Heme induces human and mouse platelet activation through C-type-lectin-like receptor-2. Haematologica. (2020) 106:626. doi: 10.3324/haematol.2020.246488PMC784955332354867
+
+Heme induces human and mouse platelet activation through C-type-lectin-like receptor-2
+
+KaulNKremlRAustriaJARichardMNEdelALDibrovE. A comparison of fish oil, flaxseed oil and hempseed oil supplementation on selected parameters of cardiovascular health in healthy volunteers. J Am Coll Nutr. (2008) 27:51–8. doi: 10.1080/07315724.2008.10719674, PMID: 18460481
+
+A comparison of fish oil, flaxseed oil and hempseed oil supplementation on selected parameters of cardiovascular health in healthy volunteers
+
+AndronieLPopIDSoboluRDiaconeasaZTruţăAHegeduşC. Characterization of flax and hemp using spectrometric methods. Appl Sci. (2021) 11:8341. doi: 10.3390/app11188341
+
+Characterization of flax and hemp using spectrometric methods
+
+Schwab US, CCallawayJErkkiläATGyntherJMIJUJärvinenT. Effects of hempseed and flaxseed oils on the profile of serum lipids, serum total and lipoprotein lipid concentrations and haemostatic factors. Eur J Nutr. (2006) 45:470–7. doi: 10.1007/s00394-006-0621-z, PMID: 17103080
+
+Effects of hempseed and flaxseed oils on the profile of serum lipids, serum total and lipoprotein lipid concentrations and haemostatic factors
+
+MagalhãesPDominguesRMAlvesE. Hemp seeds, flaxseed, and açaí berries: health benefits and nutritional importance with emphasis on the lipid content. Curr Nutr Food Sci. (2022) 18:4–14. doi: 10.2174/1573401317666210624142643
+
+Hemp seeds, flaxseed, and açaí berries: health benefits and nutritional importance with emphasis on the lipid content
+
+Rodriguez-LeyvaDPierceGN. The cardiac and haemostatic effects of dietary hempseed. Nutrition & metabolism. (2010) 7:32–9. doi: 10.1186/1743-7075-7-3220409317 PMC2868018
+
+The cardiac and haemostatic effects of dietary hempseed
+
+BarsbyJPCowleyJMLeemaqzSYGriegerJAMcKeatingDRPerkinsAV. Nutritional properties of selected superfood extracts and their potential health benefits. PeerJ. (2021) 9:e12525. doi: 10.7717/peerj.12525, PMID: 34900436 PMC8628624
+
+Nutritional properties of selected superfood extracts and their potential health benefits
+
+LiMWuYYeL. The role of amino acids in endothelial biology and function. Cells. (2022) 11:1372. doi: 10.3390/cells11081372, PMID: 35456051 PMC9030017
+
+The role of amino acids in endothelial biology and function
+
+PriceDJacksonKGLovegroveJAGivensDI. The effects of whey proteins, their peptides and amino acids on vascular function. Nutr Bull. (2022) 47:9–26. doi: 10.1111/nbu.12543, PMID: 36045079
+
+The effects of whey proteins, their peptides and amino acids on vascular function
+
+BusnelliMManziniSSirtoriCRChiesaGParoliniC. Effects of vegetable proteins on hypercholesterolemia and gut microbiota modulation. Nutrients. (2018) 10:1249. doi: 10.3390/nu10091249, PMID: 30200592 PMC6164761
+
+Effects of vegetable proteins on hypercholesterolemia and gut microbiota modulation
+
+FanSZhangZDuncanGJMorrisAScobbieLHendersonD. Bioprocessing of hempseed (Cannabis sativa L.) food by-products increased nutrient and phytochemical in vitro bioavailability during digestion and microbial fermentation. Appl Sci. (2023) 13. doi: 10.3390/app13095781, PMID: 40881048
+
+Bioprocessing of hempseed (Cannabis sativa L.) food by-products increased nutrient and phytochemical in vitro bioavailability during digestion and microbial fermentation
+
+MohammadifardNHumphriesKHGotayCMena-SánchezGSalas-SalvadóJEsmaillzadehA. Trace minerals intake: risks and benefits for cardiovascular health. Crit Rev Food Sci Nutr. (2019) 59:1334–46. doi: 10.1080/10408398.2017.1406332, PMID: 29236516
+
+Trace minerals intake: risks and benefits for cardiovascular health
+
+JiangQ. Natural forms of vitamin E: metabolism, antioxidant, and anti-inflammatory activities and their role in disease prevention and therapy. Free Radic Biol Med. (2014) 72:76–90. doi: 10.1016/j.freeradbiomed.2014.03.035, PMID: 24704972 PMC4120831
+
+Natural forms of vitamin E: metabolism, antioxidant, and anti-inflammatory activities and their role in disease prevention and therapy
+
+Es-SaiBWahnouHBenayadSRabbaaSLaaziouezYEl KebbajR. Gamma-tocopherol: a comprehensive review of its antioxidant, anti-inflammatory, and anticancer properties. Molecules. (2025) 30:653. doi: 10.3390/molecules30030653, PMID: 39942758 PMC11821177
+
+Gamma-tocopherol: a comprehensive review of its antioxidant, anti-inflammatory, and anticancer properties
+
+AlasalvarCChangSKBollingBOhWYShahidiF. Specialty seeds: nutrients, bioactives, bioavailability, and health benefits: a comprehensive review. Compr Rev Food Sci Food Saf. (2021) 20:2382–427. doi: 10.1111/1541-4337.12730, PMID: 33719194
+
+Specialty seeds: nutrients, bioactives, bioavailability, and health benefits: a comprehensive review
+
+MamoneGPicarielloGRamondoANicolaiMAFerrantiP. Production, digestibility and allergenicity of hemp (Cannabis sativa L.) protein isolates. Food Res Int. (2019) 115:562–71. doi: 10.1016/j.foodres.2018.09.017, PMID: 30599980
+
+Production, digestibility and allergenicity of hemp (Cannabis sativa L.) protein isolates
+
+TeteryczDSobotaAPrzygodzkaDŁysakowskaP. Hemp seed (Cannabis sativa L.) enriched pasta: physicochemical properties and quality evaluation. PLoS One. (2021) 16:e0248790. doi: 10.1371/journal.pone.0248790, PMID: 33735229 PMC7971538
+
+Hemp seed (Cannabis sativa L.) enriched pasta: physicochemical properties and quality evaluation
+
+YangYLewisMMBelloAMWasilewskiEClarkeHAKotraLP. Cannabis sativa (hemp) seeds, Δ9-tetrahydrocannabinol, and potential overdose. Cannabis Cannabinoid Res. (2017) 2:274–81. doi: 10.1089/can.2017.0040, PMID: 29098190 PMC5665515
+
+Cannabis sativa (hemp) seeds, Δ9-tetrahydrocannabinol, and potential overdose
+
+LachenmeierDWWalchSG. Current status of THC in German hemp food products. J Ind Hemp. (2006) 10:5–17. doi: 10.1300/J237v10n02_02
+
+Current status of THC in German hemp food products
+
+SmytheMAWuWGarwoodCL. Anticoagulant drug–drug interactions with cannabinoids: a systematic review. Pharmacotherapy. (2023) 43:1327–38. doi: 10.1002/phar.2881, PMID: 37740600
+
+Anticoagulant drug–drug interactions with cannabinoids: a systematic review
+
+GregerJBatesVMechtlerLGengoF. A review of cannabis and interactions with anticoagulant and antiplatelet agents. J Clin Pharmacol. (2020) 60:432–8. doi: 10.1002/jcph.1557, PMID: 31724188
+
+A review of cannabis and interactions with anticoagulant and antiplatelet agents
+
+SolaimanianSRahmaniBShiri-ShahsavarMR. The impact of hemp seed oil on drug-drug interactions: a comprehensive review of potential mechanisms and clinical implications. (2023).
+
+The impact of hemp seed oil on drug-drug interactions: a comprehensive review of potential mechanisms and clinical implications
+
+GodosJCurrentiWAngelinoDMenaPCastellanoSCaraciF. Diet and mental health: review of the recent updates on molecular mechanisms. Antioxidants. (2020) 9:346. doi: 10.3390/antiox9040346, PMID: 32340112 PMC7222344
+
+Diet and mental health: review of the recent updates on molecular mechanisms
+
+SteinmetzFPNahlerGWakefieldJC. How safe are hemp-based food products? A review and risk assessment of analytical data from Germany. Nutr Food Sci. (2023) 53:489–99. doi: 10.1108/NFS-04-2022-0129
+
+How safe are hemp-based food products? A review and risk assessment of analytical data from Germany
+
+CordierWSteenkampV. Herbal remedies affecting coagulation: a review. Pharm Biol. (2012) 50:443–52. doi: 10.3109/13880209.2011.611145, PMID: 22136282
+
+Herbal remedies affecting coagulation: a review
+
+ParisJMGFalkenbergTNöthlingsUHeinzelCBorgemeisterCEscobarN. Changing dietary patterns is necessary to improve the sustainability of Western diets from a one health perspective. Sci Total Environ. (2022) 811:151437. doi: 10.1016/j.scitotenv.2021.151437, PMID: 34748829
+
+Changing dietary patterns is necessary to improve the sustainability of Western diets from a one health perspective
+
+AnomaACollinsRMcNeilD. The value of enhancing nutrient bioavailability of lentils: the Sri Lankan scenario. Afr J Food Agric Nutr Dev. (2014) 14:9529–43.
+
+The value of enhancing nutrient bioavailability of lentils: the Sri Lankan scenario
+
+AlooSOMwitiGNgugiLWOhD-H. Uncovering the secrets of industrial hemp in food and nutrition: the trends, challenges, and new-age perspectives. Crit Rev Food Sci Nutr. (2024) 64:5093–112. doi: 10.1080/10408398.2022.2149468, PMID: 36440859
+
+Uncovering the secrets of industrial hemp in food and nutrition: the trends, challenges, and new-age perspectives
+
+MetcalfDAWienerKKKSalibaASugdenN. Evaluating the acceptance of hemp food in Australian adults using the theory of planned behavior and structural equation modelling. Foods. (2021) 10:2071. doi: 10.3390/foods10092071, PMID: 34574182 PMC8470473
+
+Evaluating the acceptance of hemp food in Australian adults using the theory of planned behavior and structural equation modelling
+
+VenugopalaKN. Posological review of dose extrapolation methodologies in animal studies, early-phase clinical trials and special populations. Int J Res Pharm Sci. (2020) 11:6079–84.
+
+Posological review of dose extrapolation methodologies in animal studies, early-phase clinical trials and special populations
+
+HickeyAJMaloneySEKuehlPJPhillipsJEWolffRK. Practical considerations in dose extrapolation from animals to humans. J Aerosol Med Pulm Drug Deliv. (2024) 37:77–89. doi: 10.1089/jamp.2023.0041, PMID: 38237032 PMC11807867
+
+Practical considerations in dose extrapolation from animals to humans
+
+MartignoniMGroothuisGMMde KanterR. Species differences between mouse, rat, dog, monkey and human CYP-mediated drug metabolism, inhibition and induction. Expert Opin Drug Metab Toxicol. (2006) 2:875–94. doi: 10.1517/17425255.2.6.875, PMID: 17125407
+
+Species differences between mouse, rat, dog, monkey and human CYP-mediated drug metabolism, inhibition and induction
+
+Agriculture USDA, 2019. USDA FoodData central for SR legacy. (2025). Available online at: https://fdc.nal.usda.gov.
+
+USDA FoodData central for SR legacy
+
+Glossary
+
+Arachidonic acid
+
+Angiotensin-converting enzyme
+
+α-linolenic acid
+
+Cannabinoid receptors type 2
+
+C-type lectin-like receptor-2
+
+Coumaroylaminobutanol glucopyranoside
+
+Cardiometabolic disorders
+
+Cyclooxygenase-2
+
+C-reactive protein
+
+Cardiovascular disease
+
+Docosahexaenoic acid
+
+2,2-diphenyl-1-picrylhydrazyl
+
+Dietary Reference Intake
+
+Dietary Reference Value
+
+Essential fatty acid
+
+Eicosapentaenoic acid
+
+Fibrinogen, coagulation factor VIIa
+
+Gallic acid equivalents
+
+γ-linolenic acid
+
+Haeme oxygenase-1
+
+Hempseed protein hydrolysates
+
+Intercellular adhesion molecule 1
+
+interleukin6
+
+interleukin-1 beta
+
+inducible nitric oxide synthase
+
+Low-density lipoprotein
+
+Lipopolysaccharide
+
+Matrix metalloproteinases
+
+Nuclear factor kappa B
+
+Nuclear factor erythroid 2-related factor 2
+
+Nitric oxide
+
+Niemann-Pick C1-Like 1
+
+Oxygen radical absorbance capacity
+
+Plasminogen activator inhibitor-1
+
+Polyunsaturated fatty acid
+
+Randomized controlled trial
+
+Reactive oxygen species
+
+Stearic acid
+
+Systolic blood pressure
+
+Stearidonic acid
+
+Saturated fatty acid
+
+Type 2 diabetes mellitus
+
+Trolox equivalents
+
+Triglycerides
+
+Tetrahydrocannabinol
+
+Tumor necrosis factor
+
+Vascular cell adhesion molecule 1
+
+World Health Organisation

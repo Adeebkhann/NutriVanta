@@ -1,0 +1,1587 @@
+[
+ {
+  "id": "R01",
+  "split": "dev",
+  "style": "plain",
+  "question": "Does boiling vegetables reduce their vitamin C?",
+  "documents": [
+   "pmc8791706"
+  ],
+  "pattern": "vitamin C.{0,120}(boil|steam|cook)|(boil|steam|cook).{0,120}vitamin C",
+  "expected_chunk_ids": [
+   "pmc8791706-c0001",
+   "pmc8791706-c0013",
+   "pmc8791706-c0015",
+   "pmc8791706-c0016",
+   "pmc8791706-c0019",
+   "pmc8791706-c0020"
+  ]
+ },
+ {
+  "id": "R02",
+  "split": "test",
+  "style": "plain",
+  "question": "How much vitamin C is lost when green leafy vegetables are steamed?",
+  "documents": [
+   "pmc8791706"
+  ],
+  "pattern": "(reduction|loss|losses|lost).{0,80}vitamin C|vitamin C.{0,80}(reduction|loss|losses|lost)",
+  "expected_chunk_ids": [
+   "pmc8791706-c0001",
+   "pmc8791706-c0013",
+   "pmc8791706-c0015",
+   "pmc8791706-c0016",
+   "pmc8791706-c0019"
+  ]
+ },
+ {
+  "id": "R03",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Which minerals do vegetables keep after being cooked at home?",
+  "documents": [
+   "pmc11820475"
+  ],
+  "pattern": "(retention|retained).{0,100}(mineral|K,|Fe|Zn)|mineral.{0,100}retention",
+  "expected_chunk_ids": [
+   "pmc11820475-c0001",
+   "pmc11820475-c0003",
+   "pmc11820475-c0004",
+   "pmc11820475-c0018",
+   "pmc11820475-c0022",
+   "pmc11820475-c0031"
+  ]
+ },
+ {
+  "id": "R04",
+  "split": "test",
+  "style": "plain",
+  "question": "Is steaming or microwaving better for keeping minerals in potatoes?",
+  "documents": [
+   "pmc11820475"
+  ],
+  "pattern": "[Pp]otato.{0,160}(steaming|microwave)|(steaming|microwave).{0,160}[Pp]otato",
+  "expected_chunk_ids": [
+   "pmc11820475-c0001",
+   "pmc11820475-c0014",
+   "pmc11820475-c0021",
+   "pmc11820475-c0025",
+   "pmc11820475-c0026",
+   "pmc11820475-c0028",
+   "pmc11820475-c0030"
+  ]
+ },
+ {
+  "id": "R05",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Does soaking and sprouting pulses lower anti-nutrients?",
+  "documents": [
+   "pmc12061842"
+  ],
+  "pattern": "germination.{0,160}(phytic|trypsin|saponin|tannin|antinutri)",
+  "expected_chunk_ids": [
+   "pmc12061842-c0001",
+   "pmc12061842-c0004",
+   "pmc12061842-c0020",
+   "pmc12061842-c0025",
+   "pmc12061842-c0026",
+   "pmc12061842-c0027",
+   "pmc12061842-c0029"
+  ]
+ },
+ {
+  "id": "R06",
+  "split": "test",
+  "style": "plain",
+  "question": "What happens to phytic acid in chickpeas when they sprout?",
+  "documents": [
+   "pmc12061842"
+  ],
+  "pattern": "phytic acid.{0,200}chickpea|chickpea.{0,200}phytic acid",
+  "expected_chunk_ids": [
+   "pmc12061842-c0001",
+   "pmc12061842-c0020"
+  ]
+ },
+ {
+  "id": "R07",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Do different kinds of lentils differ in protein and fibre?",
+  "documents": [
+   "pmc13512426"
+  ],
+  "pattern": "(red|green|brown|black|yellow).{0,60}lentil.{0,200}(protein|fib)",
+  "expected_chunk_ids": [
+   "pmc13512426-c0001",
+   "pmc13512426-c0012",
+   "pmc13512426-c0013",
+   "pmc13512426-c0014",
+   "pmc13512426-c0020",
+   "pmc13512426-c0021",
+   "pmc13512426-c0023"
+  ]
+ },
+ {
+  "id": "R08",
+  "split": "test",
+  "style": "plain",
+  "question": "Does cooking change the fibre in red lentils?",
+  "documents": [
+   "pmc13512426"
+  ],
+  "pattern": "(cooked|cooking).{0,150}(fiber|fibre)|(fiber|fibre).{0,150}cooked",
+  "expected_chunk_ids": [
+   "pmc13512426-c0001",
+   "pmc13512426-c0003",
+   "pmc13512426-c0013",
+   "pmc13512426-c0014",
+   "pmc13512426-c0020",
+   "pmc13512426-c0021",
+   "pmc13512426-c0024"
+  ]
+ },
+ {
+  "id": "R09",
+  "split": "dev",
+  "style": "plain",
+  "question": "Are millets rich in calcium and iron?",
+  "documents": [
+   "pmc12932221",
+   "pmc13246393",
+   "pmc13763196",
+   "pmc13536604"
+  ],
+  "pattern": "millet.{0,200}(calcium|iron)|(calcium|iron).{0,200}millet",
+  "expected_chunk_ids": [
+   "pmc12932221-c0003",
+   "pmc12932221-c0014",
+   "pmc12932221-c0031",
+   "pmc13246393-c0001",
+   "pmc13246393-c0002",
+   "pmc13246393-c0004",
+   "pmc13246393-c0028",
+   "pmc13246393-c0041",
+   "pmc13763196-c0015",
+   "pmc13763196-c0023",
+   "pmc13763196-c0032",
+   "pmc13763196-c0049",
+   "pmc13763196-c0050",
+   "pmc13763196-c0052",
+   "pmc13763196-c0053",
+   "pmc13763196-c0065",
+   "pmc13536604-c0002",
+   "pmc13536604-c0015",
+   "pmc13536604-c0016",
+   "pmc13536604-c0017",
+   "pmc13536604-c0020",
+   "pmc13536604-c0025",
+   "pmc13536604-c0032",
+   "pmc13536604-c0035",
+   "pmc13536604-c0036",
+   "pmc13536604-c0037",
+   "pmc13536604-c0038",
+   "pmc13536604-c0044",
+   "pmc13536604-c0045",
+   "pmc13536604-c0047",
+   "pmc13536604-c0048",
+   "pmc13536604-c0051",
+   "pmc13536604-c0052"
+  ]
+ },
+ {
+  "id": "R10",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "How can the anti-nutrients in millets be reduced?",
+  "documents": [
+   "pmc12932221",
+   "pmc12730047"
+  ],
+  "pattern": "(soaking|germination|fermentation|malting|roasting).{0,200}(antinutri|phytate|phytic|tannin)|(antinutri|phytate|phytic|tannin).{0,200}(soaking|germination|fermentation|malting)",
+  "expected_chunk_ids": [
+   "pmc12932221-c0001",
+   "pmc12932221-c0017",
+   "pmc12932221-c0018",
+   "pmc12932221-c0020",
+   "pmc12932221-c0021",
+   "pmc12932221-c0022",
+   "pmc12932221-c0024",
+   "pmc12932221-c0027",
+   "pmc12932221-c0030",
+   "pmc12932221-c0032",
+   "pmc12932221-c0034",
+   "pmc12730047-c0010",
+   "pmc12730047-c0011",
+   "pmc12730047-c0014",
+   "pmc12730047-c0016",
+   "pmc12730047-c0018",
+   "pmc12730047-c0024",
+   "pmc12730047-c0046"
+  ]
+ },
+ {
+  "id": "R11",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "How does vitamin C help the body take up iron from plant foods?",
+  "documents": [
+   "pmc11352176",
+   "pmc9564482",
+   "pmc12189169"
+  ],
+  "pattern": "(vitamin C|ascorbic acid).{0,200}(non-heme|nonheme|iron absorption|ferric)|(non-heme|iron absorption).{0,200}(vitamin C|ascorbic)",
+  "expected_chunk_ids": [
+   "pmc11352176-c0001",
+   "pmc11352176-c0002",
+   "pmc11352176-c0004",
+   "pmc11352176-c0005",
+   "pmc9564482-c0001",
+   "pmc9564482-c0005",
+   "pmc9564482-c0009",
+   "pmc9564482-c0024",
+   "pmc9564482-c0027"
+  ]
+ },
+ {
+  "id": "R12",
+  "split": "test",
+  "style": "plain",
+  "question": "Do vegans absorb more non-heme iron over time?",
+  "documents": [
+   "pmc12189169"
+  ],
+  "pattern": "(vegan).{0,200}(adapt|absorption)|(adapt).{0,200}(vegan)",
+  "expected_chunk_ids": [
+   "pmc12189169-c0001",
+   "pmc12189169-c0004",
+   "pmc12189169-c0014",
+   "pmc12189169-c0015",
+   "pmc12189169-c0016",
+   "pmc12189169-c0017",
+   "pmc12189169-c0018",
+   "pmc12189169-c0019"
+  ]
+ },
+ {
+  "id": "R13",
+  "split": "dev",
+  "style": "plain",
+  "question": "How do soy, almond and oat drinks compare with cow's milk for protein?",
+  "documents": [
+   "pmc12861291",
+   "pmc12968081",
+   "pmc13338838"
+  ],
+  "pattern": "(soy|almond|oat).{0,200}(protein)|protein.{0,200}(soy|almond|oat)",
+  "expected_chunk_ids": [
+   "pmc12861291-c0004",
+   "pmc12861291-c0012",
+   "pmc12861291-c0013",
+   "pmc12861291-c0018",
+   "pmc12861291-c0020",
+   "pmc12861291-c0025",
+   "pmc12861291-c0027",
+   "pmc12861291-c0028",
+   "pmc12861291-c0029",
+   "pmc12861291-c0030",
+   "pmc12861291-c0031",
+   "pmc12861291-c0032",
+   "pmc12861291-c0033",
+   "pmc12861291-c0041",
+   "pmc12861291-c0044",
+   "pmc12861291-c0047",
+   "pmc12861291-c0050",
+   "pmc12861291-c0052",
+   "pmc12968081-c0004",
+   "pmc12968081-c0006",
+   "pmc12968081-c0009",
+   "pmc12968081-c0010",
+   "pmc12968081-c0011",
+   "pmc12968081-c0012",
+   "pmc12968081-c0015",
+   "pmc12968081-c0016",
+   "pmc12968081-c0018",
+   "pmc12968081-c0022",
+   "pmc12968081-c0025",
+   "pmc12968081-c0026",
+   "pmc13338838-c0007",
+   "pmc13338838-c0024",
+   "pmc13338838-c0044",
+   "pmc13338838-c0046",
+   "pmc13338838-c0049",
+   "pmc13338838-c0053",
+   "pmc13338838-c0055"
+  ]
+ },
+ {
+  "id": "R14",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "Which nutrients might fall short if dairy is replaced with plant-based drinks?",
+  "documents": [
+   "pmc13734843",
+   "pmc12102094"
+  ],
+  "pattern": "(replac|substitut).{0,200}(iodine|calcium|vitamin B12|riboflavin|protein)|(iodine|calcium|B12|riboflavin).{0,200}(replac|substitut)",
+  "expected_chunk_ids": [
+   "pmc13734843-c0002",
+   "pmc13734843-c0004",
+   "pmc13734843-c0005",
+   "pmc13734843-c0007",
+   "pmc13734843-c0011",
+   "pmc13734843-c0012",
+   "pmc13734843-c0015",
+   "pmc13734843-c0016",
+   "pmc13734843-c0020",
+   "pmc13734843-c0021",
+   "pmc13734843-c0022",
+   "pmc13734843-c0023",
+   "pmc13734843-c0024",
+   "pmc13734843-c0025",
+   "pmc12102094-c0001",
+   "pmc12102094-c0004",
+   "pmc12102094-c0005",
+   "pmc12102094-c0008",
+   "pmc12102094-c0009",
+   "pmc12102094-c0010",
+   "pmc12102094-c0012",
+   "pmc12102094-c0014",
+   "pmc12102094-c0015",
+   "pmc12102094-c0017",
+   "pmc12102094-c0019",
+   "pmc12102094-c0020",
+   "pmc12102094-c0021",
+   "pmc12102094-c0022",
+   "pmc12102094-c0023",
+   "pmc12102094-c0024",
+   "pmc12102094-c0025",
+   "pmc12102094-c0026",
+   "pmc12102094-c0027",
+   "pmc12102094-c0028"
+  ]
+ },
+ {
+  "id": "R15",
+  "split": "dev",
+  "style": "plain",
+  "question": "Is brown rice more nutritious than white rice?",
+  "documents": [
+   "pmc10418706"
+  ],
+  "pattern": "(brown rice).{0,200}(white rice)|(white rice).{0,200}(brown rice)",
+  "expected_chunk_ids": [
+   "pmc10418706-c0001",
+   "pmc10418706-c0002",
+   "pmc10418706-c0003",
+   "pmc10418706-c0005",
+   "pmc10418706-c0008",
+   "pmc10418706-c0015",
+   "pmc10418706-c0016",
+   "pmc10418706-c0017",
+   "pmc10418706-c0018",
+   "pmc10418706-c0020",
+   "pmc10418706-c0021",
+   "pmc10418706-c0022",
+   "pmc10418706-c0026",
+   "pmc10418706-c0027"
+  ]
+ },
+ {
+  "id": "R16",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "What does parboiling do to the glycaemic response to rice?",
+  "documents": [
+   "pmc12155248"
+  ],
+  "pattern": "parboiled.{0,200}(glucose|glycem|glycaem|insulin)",
+  "expected_chunk_ids": [
+   "pmc12155248-c0004"
+  ]
+ },
+ {
+  "id": "R17",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Which grains and legumes have a lower glycaemic index?",
+  "documents": [
+   "pmc12691718"
+  ],
+  "pattern": "(legume|pulse|lentil|chickpea|barley|oat).{0,200}(low|lower).{0,80}(glycemic|GI)|(low|lower).{0,80}(glycemic|GI).{0,200}(legume|pulse|lentil|chickpea|barley|oat)",
+  "expected_chunk_ids": [
+   "pmc12691718-c0027",
+   "pmc12691718-c0028",
+   "pmc12691718-c0030"
+  ]
+ },
+ {
+  "id": "R18",
+  "split": "test",
+  "style": "plain",
+  "question": "What is tempeh and how is it made?",
+  "documents": [
+   "pmc13066425"
+  ],
+  "pattern": "[Tt]empeh.{0,200}(ferment|Rhizopus|soybean)",
+  "expected_chunk_ids": [
+   "pmc13066425-c0001",
+   "pmc13066425-c0002",
+   "pmc13066425-c0003",
+   "pmc13066425-c0004",
+   "pmc13066425-c0006",
+   "pmc13066425-c0007",
+   "pmc13066425-c0010",
+   "pmc13066425-c0011",
+   "pmc13066425-c0012",
+   "pmc13066425-c0013",
+   "pmc13066425-c0014",
+   "pmc13066425-c0015",
+   "pmc13066425-c0016",
+   "pmc13066425-c0017",
+   "pmc13066425-c0018",
+   "pmc13066425-c0019",
+   "pmc13066425-c0020",
+   "pmc13066425-c0021",
+   "pmc13066425-c0022",
+   "pmc13066425-c0023",
+   "pmc13066425-c0024",
+   "pmc13066425-c0025",
+   "pmc13066425-c0026",
+   "pmc13066425-c0027",
+   "pmc13066425-c0028",
+   "pmc13066425-c0029",
+   "pmc13066425-c0030",
+   "pmc13066425-c0031",
+   "pmc13066425-c0033",
+   "pmc13066425-c0036",
+   "pmc13066425-c0037"
+  ]
+ },
+ {
+  "id": "R19",
+  "split": "dev",
+  "style": "plain",
+  "question": "Are lentil and chickpea proteins good quality?",
+  "documents": [
+   "pmc13770633",
+   "pmc13702649"
+  ],
+  "pattern": "(lentil|chickpea).{0,200}(protein quality|digestib|amino acid|PDCAAS|DIAAS)",
+  "expected_chunk_ids": [
+   "pmc13770633-c0001",
+   "pmc13770633-c0005",
+   "pmc13770633-c0006",
+   "pmc13770633-c0012",
+   "pmc13770633-c0029",
+   "pmc13770633-c0033",
+   "pmc13770633-c0035",
+   "pmc13770633-c0041"
+  ]
+ },
+ {
+  "id": "R20",
+  "split": "test",
+  "style": "plain",
+  "question": "Do vegetarians get enough iodine?",
+  "documents": [
+   "pmc12094987"
+  ],
+  "pattern": "(vegetarian|vegan).{0,200}iodine|iodine.{0,200}(vegetarian|vegan)",
+  "expected_chunk_ids": [
+   "pmc12094987-c0001",
+   "pmc12094987-c0007",
+   "pmc12094987-c0008",
+   "pmc12094987-c0009",
+   "pmc12094987-c0010",
+   "pmc12094987-c0011",
+   "pmc12094987-c0012",
+   "pmc12094987-c0013",
+   "pmc12094987-c0014",
+   "pmc12094987-c0015"
+  ]
+ },
+ {
+  "id": "R21",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Which foods give vegetarians and vegans their protein and micronutrients?",
+  "documents": [
+   "pmc12971779"
+  ],
+  "pattern": "(food sources|main sources|contributed|contribution).{0,200}(protein|iron|zinc|calcium|vitamin)",
+  "expected_chunk_ids": [
+   "pmc12971779-c0003",
+   "pmc12971779-c0010",
+   "pmc12971779-c0015",
+   "pmc12971779-c0016",
+   "pmc12971779-c0019",
+   "pmc12971779-c0022"
+  ]
+ },
+ {
+  "id": "R22",
+  "split": "test",
+  "style": "plain",
+  "question": "How do vitamin B12 and folate levels compare between vegetarian and meat-eating women?",
+  "documents": [
+   "pmc13661663"
+  ],
+  "pattern": "(B12|folate).{0,200}(vegetarian|omnivore)|(vegetarian|omnivore).{0,200}(B12|folate)",
+  "expected_chunk_ids": [
+   "pmc13661663-c0001",
+   "pmc13661663-c0002",
+   "pmc13661663-c0003",
+   "pmc13661663-c0004",
+   "pmc13661663-c0005",
+   "pmc13661663-c0006",
+   "pmc13661663-c0007",
+   "pmc13661663-c0008",
+   "pmc13661663-c0017",
+   "pmc13661663-c0018",
+   "pmc13661663-c0020",
+   "pmc13661663-c0021",
+   "pmc13661663-c0023",
+   "pmc13661663-c0024",
+   "pmc13661663-c0025",
+   "pmc13661663-c0026",
+   "pmc13661663-c0027",
+   "pmc13661663-c0028",
+   "pmc13661663-c0029",
+   "pmc13661663-c0030",
+   "pmc13661663-c0031",
+   "pmc13661663-c0032",
+   "pmc13661663-c0035",
+   "pmc13661663-c0038",
+   "pmc13661663-c0039"
+  ]
+ },
+ {
+  "id": "R23",
+  "split": "dev",
+  "style": "plain",
+  "question": "Do older vegetarians and vegans eat enough protein?",
+  "documents": [
+   "pmc13814741"
+  ],
+  "pattern": "(vegetarian|vegan).{0,200}(protein)|protein.{0,200}(vegetarian|vegan)",
+  "expected_chunk_ids": [
+   "pmc13814741-c0001",
+   "pmc13814741-c0003",
+   "pmc13814741-c0004",
+   "pmc13814741-c0014",
+   "pmc13814741-c0017",
+   "pmc13814741-c0018",
+   "pmc13814741-c0019",
+   "pmc13814741-c0020",
+   "pmc13814741-c0021",
+   "pmc13814741-c0023",
+   "pmc13814741-c0024",
+   "pmc13814741-c0025",
+   "pmc13814741-c0026",
+   "pmc13814741-c0028"
+  ]
+ },
+ {
+  "id": "R24",
+  "split": "test",
+  "style": "plain",
+  "question": "What nutrients do hemp seeds contain?",
+  "documents": [
+   "pmc12540152"
+  ],
+  "pattern": "hemp.{0,200}(protein|fat|fibre|fiber|mineral|omega|linoleic)",
+  "expected_chunk_ids": [
+   "pmc12540152-c0001",
+   "pmc12540152-c0003",
+   "pmc12540152-c0006",
+   "pmc12540152-c0007",
+   "pmc12540152-c0009",
+   "pmc12540152-c0010",
+   "pmc12540152-c0012",
+   "pmc12540152-c0017",
+   "pmc12540152-c0018",
+   "pmc12540152-c0020",
+   "pmc12540152-c0022",
+   "pmc12540152-c0024",
+   "pmc12540152-c0028",
+   "pmc12540152-c0029",
+   "pmc12540152-c0030",
+   "pmc12540152-c0034",
+   "pmc12540152-c0037",
+   "pmc12540152-c0041",
+   "pmc12540152-c0042",
+   "pmc12540152-c0044",
+   "pmc12540152-c0046"
+  ]
+ },
+ {
+  "id": "R25",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "How does roasting change the nutrients in almonds?",
+  "documents": [
+   "pmc13298565"
+  ],
+  "pattern": "(roast|thermal|heat).{0,200}(almond).{0,200}(nutri|fat|protein|vitamin|tocopherol)|(almond).{0,200}(roast).{0,200}(fat|protein|vitamin|tocopherol|nutri)",
+  "expected_chunk_ids": [
+   "pmc13298565-c0001",
+   "pmc13298565-c0003",
+   "pmc13298565-c0005",
+   "pmc13298565-c0006",
+   "pmc13298565-c0018",
+   "pmc13298565-c0021",
+   "pmc13298565-c0024",
+   "pmc13298565-c0026",
+   "pmc13298565-c0029",
+   "pmc13298565-c0031",
+   "pmc13298565-c0032",
+   "pmc13298565-c0034",
+   "pmc13298565-c0035",
+   "pmc13298565-c0036",
+   "pmc13298565-c0038"
+  ]
+ },
+ {
+  "id": "R26",
+  "split": "test",
+  "style": "plain",
+  "question": "What does fermenting legumes do to their nutrients?",
+  "documents": [
+   "pmc13409413"
+  ],
+  "pattern": "ferment.{0,200}(nutrient|bioaccessib|antinutri|protein|digestib)",
+  "expected_chunk_ids": [
+   "pmc13409413-c0003",
+   "pmc13409413-c0004",
+   "pmc13409413-c0006",
+   "pmc13409413-c0007",
+   "pmc13409413-c0009",
+   "pmc13409413-c0013",
+   "pmc13409413-c0015",
+   "pmc13409413-c0018",
+   "pmc13409413-c0019",
+   "pmc13409413-c0020",
+   "pmc13409413-c0021",
+   "pmc13409413-c0022",
+   "pmc13409413-c0023",
+   "pmc13409413-c0024",
+   "pmc13409413-c0027",
+   "pmc13409413-c0028",
+   "pmc13409413-c0030",
+   "pmc13409413-c0031",
+   "pmc13409413-c0032",
+   "pmc13409413-c0040",
+   "pmc13409413-c0042",
+   "pmc13409413-c0044",
+   "pmc13409413-c0045",
+   "pmc13409413-c0046"
+  ]
+ },
+ {
+  "id": "R27",
+  "split": "dev",
+  "style": "plain",
+  "question": "What is the nutrient composition of pearl millet?",
+  "documents": [
+   "pmc13763196"
+  ],
+  "pattern": "pearl millet.{0,200}(protein|fat|fibre|fiber|mineral|iron|zinc|calcium)",
+  "expected_chunk_ids": [
+   "pmc13763196-c0004",
+   "pmc13763196-c0005",
+   "pmc13763196-c0011",
+   "pmc13763196-c0012",
+   "pmc13763196-c0013",
+   "pmc13763196-c0015",
+   "pmc13763196-c0021",
+   "pmc13763196-c0022",
+   "pmc13763196-c0026",
+   "pmc13763196-c0030",
+   "pmc13763196-c0031",
+   "pmc13763196-c0032",
+   "pmc13763196-c0033",
+   "pmc13763196-c0037",
+   "pmc13763196-c0047",
+   "pmc13763196-c0049",
+   "pmc13763196-c0050",
+   "pmc13763196-c0052",
+   "pmc13763196-c0053",
+   "pmc13763196-c0056",
+   "pmc13763196-c0065",
+   "pmc13763196-c0066"
+  ]
+ },
+ {
+  "id": "R28",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "Why is the whole grain better than the refined grain?",
+  "documents": [
+   "pmc10989233",
+   "uk-eatwell-booklet",
+   "pmc10619389"
+  ],
+  "pattern": "(whole ?grain|wholegrain).{0,200}(refined|fibre|fiber|bran)",
+  "expected_chunk_ids": [
+   "pmc10989233-c0001",
+   "pmc10989233-c0002",
+   "pmc10989233-c0004",
+   "pmc10989233-c0010",
+   "pmc10989233-c0012",
+   "pmc10989233-c0014",
+   "pmc10989233-c0015",
+   "pmc10989233-c0016",
+   "uk-eatwell-booklet-c0016",
+   "pmc10619389-c0015",
+   "pmc10619389-c0018"
+  ]
+ },
+ {
+  "id": "R29",
+  "split": "dev",
+  "style": "plain",
+  "question": "What is soluble fibre good for?",
+  "documents": [
+   "pmc10619389"
+  ],
+  "pattern": "soluble.{0,200}(fib|gel|cholesterol|glucose)",
+  "expected_chunk_ids": [
+   "pmc10619389-c0004",
+   "pmc10619389-c0005",
+   "pmc10619389-c0008",
+   "pmc10619389-c0010",
+   "pmc10619389-c0012",
+   "pmc10619389-c0028"
+  ]
+ },
+ {
+  "id": "R30",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "Which pulses are suggested as part of an everyday healthy diet?",
+  "documents": [
+   "uk-eatwell-booklet",
+   "pmc10989235"
+  ],
+  "pattern": "(beans|pulses|lentils).{0,160}(every|daily|portion|healthy|sustainable)",
+  "expected_chunk_ids": [
+   "uk-eatwell-booklet-c0001",
+   "uk-eatwell-booklet-c0017",
+   "pmc10989235-c0002"
+  ]
+ },
+ {
+  "id": "R31",
+  "split": "dev",
+  "style": "plain",
+  "question": "Why is iron deficiency common in India?",
+  "documents": [
+   "pmc8537570"
+  ],
+  "pattern": "(iron deficiency|anaemia|anemia).{0,200}(India|diet|vegetarian)",
+  "expected_chunk_ids": [
+   "pmc8537570-c0001",
+   "pmc8537570-c0005",
+   "pmc8537570-c0006",
+   "pmc8537570-c0008",
+   "pmc8537570-c0009",
+   "pmc8537570-c0011",
+   "pmc8537570-c0012",
+   "pmc8537570-c0018",
+   "pmc8537570-c0020",
+   "pmc8537570-c0022",
+   "pmc8537570-c0023"
+  ]
+ },
+ {
+  "id": "R32",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "Can plant foods supply enough vitamin B12?",
+  "documents": [
+   "pmc5188422",
+   "pmc13661663"
+  ],
+  "pattern": "(plant|vegetable|vegetarian).{0,200}(B12|cobalamin)|(B12|cobalamin).{0,200}(plant|vegetarian)",
+  "expected_chunk_ids": [
+   "pmc5188422-c0001",
+   "pmc5188422-c0003",
+   "pmc5188422-c0016",
+   "pmc5188422-c0027",
+   "pmc5188422-c0028",
+   "pmc5188422-c0029",
+   "pmc5188422-c0031",
+   "pmc13661663-c0001",
+   "pmc13661663-c0002",
+   "pmc13661663-c0003",
+   "pmc13661663-c0004",
+   "pmc13661663-c0005",
+   "pmc13661663-c0006",
+   "pmc13661663-c0007",
+   "pmc13661663-c0008",
+   "pmc13661663-c0017",
+   "pmc13661663-c0018",
+   "pmc13661663-c0021",
+   "pmc13661663-c0023",
+   "pmc13661663-c0024",
+   "pmc13661663-c0025",
+   "pmc13661663-c0026",
+   "pmc13661663-c0027",
+   "pmc13661663-c0028",
+   "pmc13661663-c0029",
+   "pmc13661663-c0030",
+   "pmc13661663-c0031",
+   "pmc13661663-c0033",
+   "pmc13661663-c0035",
+   "pmc13661663-c0038",
+   "pmc13661663-c0039"
+  ]
+ },
+ {
+  "id": "R33",
+  "split": "dev",
+  "style": "plain",
+  "question": "What does a food label's serving size tell me?",
+  "documents": [
+   "us-fda-nutrition-label"
+  ],
+  "pattern": "serving size",
+  "expected_chunk_ids": [
+   "us-fda-nutrition-label-c0002",
+   "us-fda-nutrition-label-c0003",
+   "us-fda-nutrition-label-c0009"
+  ]
+ },
+ {
+  "id": "R34",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "How do I know if a food has a lot of a nutrient on the label?",
+  "documents": [
+   "us-fda-nutrition-label"
+  ],
+  "pattern": "(5%|20%).{0,200}(DV|Daily Value)",
+  "expected_chunk_ids": [
+   "us-fda-nutrition-label-c0008",
+   "us-fda-nutrition-label-c0009"
+  ]
+ },
+ {
+  "id": "R35",
+  "split": "dev",
+  "style": "plain",
+  "question": "What is the difference between heme and non-heme iron absorption?",
+  "documents": [
+   "pmc10870973"
+  ],
+  "pattern": "heme",
+  "expected_chunk_ids": [
+   "pmc10870973-c0005",
+   "pmc10870973-c0009",
+   "pmc10870973-c0010",
+   "pmc10870973-c0012",
+   "pmc10870973-c0016",
+   "pmc10870973-c0027",
+   "pmc10870973-c0028",
+   "pmc10870973-c0029",
+   "pmc10870973-c0030",
+   "pmc10870973-c0031",
+   "pmc10870973-c0041",
+   "pmc10870973-c0042",
+   "pmc10870973-c0043",
+   "pmc10870973-c0044",
+   "pmc10870973-c0045",
+   "pmc10870973-c0059"
+  ]
+ },
+ {
+  "id": "R36",
+  "split": "test",
+  "style": "paraphrase",
+  "question": "Which amino acids are low in cereals and legumes?",
+  "documents": [
+   "pmc10417564",
+   "pmc10989235"
+  ],
+  "pattern": "(limiting|limited|low|lacking).{0,100}(lysine|methionine|cysteine|tryptophan)|(lysine|methionine|cysteine|tryptophan).{0,100}(limiting|limited|low)",
+  "expected_chunk_ids": [
+   "pmc10417564-c0002",
+   "pmc10417564-c0003",
+   "pmc10417564-c0009",
+   "pmc10417564-c0020",
+   "pmc10989235-c0002"
+  ]
+ },
+ {
+  "id": "R37",
+  "split": "dev",
+  "style": "plain",
+  "question": "Do germinated brown rice grains have more bioactive compounds?",
+  "documents": [
+   "pmc13443118"
+  ],
+  "pattern": "germinated brown rice.{0,200}(GABA|bioactive|phenolic|fiber|fibre|nutri)",
+  "expected_chunk_ids": [
+   "pmc13443118-c0003"
+  ]
+ },
+ {
+  "id": "R38",
+  "split": "test",
+  "style": "plain",
+  "question": "What colours of rice are called pigmented rice and what do they contain?",
+  "documents": [
+   "pmc12683476"
+  ],
+  "pattern": "(pigmented|black|red|purple).{0,100}rice.{0,200}(anthocyanin|phenolic|antioxidant|fibre|fiber|mineral)",
+  "expected_chunk_ids": [
+   "pmc12683476-c0001",
+   "pmc12683476-c0009",
+   "pmc12683476-c0010",
+   "pmc12683476-c0011",
+   "pmc12683476-c0012",
+   "pmc12683476-c0016",
+   "pmc12683476-c0017",
+   "pmc12683476-c0020",
+   "pmc12683476-c0022",
+   "pmc12683476-c0024",
+   "pmc12683476-c0027",
+   "pmc12683476-c0028",
+   "pmc12683476-c0029",
+   "pmc12683476-c0030",
+   "pmc12683476-c0034",
+   "pmc12683476-c0036",
+   "pmc12683476-c0037",
+   "pmc12683476-c0038",
+   "pmc12683476-c0043",
+   "pmc12683476-c0046",
+   "pmc12683476-c0049",
+   "pmc12683476-c0051",
+   "pmc12683476-c0052",
+   "pmc12683476-c0055",
+   "pmc12683476-c0058",
+   "pmc12683476-c0060",
+   "pmc12683476-c0061",
+   "pmc12683476-c0062",
+   "pmc12683476-c0064",
+   "pmc12683476-c0067",
+   "pmc12683476-c0069",
+   "pmc12683476-c0071",
+   "pmc12683476-c0072",
+   "pmc12683476-c0074",
+   "pmc12683476-c0075",
+   "pmc12683476-c0078",
+   "pmc12683476-c0079",
+   "pmc12683476-c0080",
+   "pmc12683476-c0081",
+   "pmc12683476-c0083"
+  ]
+ },
+ {
+  "id": "R39",
+  "split": "dev",
+  "style": "plain",
+  "question": "Are fermented millet foods more nutritious?",
+  "documents": [
+   "pmc12730047",
+   "pmc12932221"
+  ],
+  "pattern": "ferment.{0,200}(millet|nutri|bioavail)",
+  "expected_chunk_ids": [
+   "pmc12730047-c0011",
+   "pmc12730047-c0012",
+   "pmc12730047-c0013",
+   "pmc12730047-c0016",
+   "pmc12730047-c0031",
+   "pmc12730047-c0034",
+   "pmc12730047-c0045",
+   "pmc12932221-c0001",
+   "pmc12932221-c0004",
+   "pmc12932221-c0017",
+   "pmc12932221-c0023",
+   "pmc12932221-c0024",
+   "pmc12932221-c0025",
+   "pmc12932221-c0027",
+   "pmc12932221-c0028",
+   "pmc12932221-c0032",
+   "pmc12932221-c0034"
+  ]
+ },
+ {
+  "id": "R40",
+  "split": "test",
+  "style": "plain",
+  "question": "What are plant-based milk alternatives made from?",
+  "documents": [
+   "pmc12968081",
+   "pmc12861291",
+   "pmc13338838"
+  ],
+  "pattern": "(soy|oat|almond|rice|coconut|pea).{0,100}(milk|beverage|drink).{0,150}(made|produced|derived|extract|prepared)",
+  "expected_chunk_ids": [
+   "pmc12968081-c0008",
+   "pmc12968081-c0011",
+   "pmc12968081-c0014",
+   "pmc12968081-c0015",
+   "pmc12968081-c0027",
+   "pmc12968081-c0031",
+   "pmc12861291-c0015",
+   "pmc12861291-c0033",
+   "pmc12861291-c0053",
+   "pmc12861291-c0056",
+   "pmc12861291-c0066"
+  ]
+ },
+ {
+  "id": "R41",
+  "split": "dev",
+  "style": "indirect",
+  "question": "Is dal healthy to eat every day?",
+  "documents": [
+   "pmc10989235",
+   "pmc13512426",
+   "uk-eatwell-booklet"
+  ],
+  "pattern": "(pulses|legumes|lentils|beans).{0,200}(every day|daily|regular consumption|intake)",
+  "expected_chunk_ids": [
+   "pmc10989235-c0002",
+   "pmc10989235-c0006",
+   "pmc10989235-c0009",
+   "pmc10989235-c0011",
+   "pmc10989235-c0017",
+   "pmc13512426-c0003",
+   "pmc13512426-c0018",
+   "pmc13512426-c0019"
+  ]
+ },
+ {
+  "id": "R42",
+  "split": "test",
+  "style": "indirect",
+  "question": "Will chana lose protein when cooked?",
+  "documents": [
+   "pmc13512426",
+   "pmc12061842",
+   "pmc13409413"
+  ],
+  "pattern": "(chickpea|lentil|legume).{0,200}(cooked|cooking).{0,200}protein|protein.{0,200}(cooked|cooking).{0,200}(chickpea|lentil)",
+  "expected_chunk_ids": [
+   "pmc13512426-c0001",
+   "pmc13512426-c0012",
+   "pmc13512426-c0020",
+   "pmc13512426-c0021"
+  ]
+ },
+ {
+  "id": "R43",
+  "split": "dev",
+  "style": "indirect",
+  "question": "What can replace milk in tea or cereal?",
+  "documents": [
+   "pmc12861291",
+   "pmc12968081",
+   "pmc13338838"
+  ],
+  "pattern": "(alternative|substitute|replace).{0,200}(milk|dairy)",
+  "expected_chunk_ids": [
+   "pmc12861291-c0001",
+   "pmc12861291-c0002",
+   "pmc12861291-c0003",
+   "pmc12861291-c0004",
+   "pmc12861291-c0005",
+   "pmc12861291-c0006",
+   "pmc12861291-c0007",
+   "pmc12861291-c0015",
+   "pmc12861291-c0017",
+   "pmc12861291-c0018",
+   "pmc12861291-c0021",
+   "pmc12861291-c0022",
+   "pmc12861291-c0024",
+   "pmc12861291-c0025",
+   "pmc12861291-c0028",
+   "pmc12861291-c0029",
+   "pmc12861291-c0032",
+   "pmc12861291-c0033",
+   "pmc12861291-c0034",
+   "pmc12861291-c0035",
+   "pmc12861291-c0038",
+   "pmc12861291-c0040",
+   "pmc12861291-c0048",
+   "pmc12861291-c0049",
+   "pmc12861291-c0062",
+   "pmc12861291-c0063",
+   "pmc12861291-c0068",
+   "pmc12861291-c0069",
+   "pmc12968081-c0001",
+   "pmc12968081-c0003",
+   "pmc12968081-c0007",
+   "pmc12968081-c0010",
+   "pmc12968081-c0011",
+   "pmc12968081-c0013",
+   "pmc12968081-c0029",
+   "pmc12968081-c0033",
+   "pmc12968081-c0036",
+   "pmc13338838-c0001",
+   "pmc13338838-c0003",
+   "pmc13338838-c0004",
+   "pmc13338838-c0005",
+   "pmc13338838-c0023",
+   "pmc13338838-c0024",
+   "pmc13338838-c0026",
+   "pmc13338838-c0047",
+   "pmc13338838-c0053",
+   "pmc13338838-c0054",
+   "pmc13338838-c0057"
+  ]
+ },
+ {
+  "id": "R44",
+  "split": "test",
+  "style": "indirect",
+  "question": "Which food has more fibre, whole wheat roti or maida?",
+  "documents": [
+   "pmc10989233",
+   "pmc10619389"
+  ],
+  "pattern": "(whole.?grain|wholemeal|whole wheat).{0,200}(refined).{0,200}(fib)|(refined).{0,200}(whole.?grain).{0,200}(fib)|(bran).{0,100}(fib)",
+  "expected_chunk_ids": [
+   "pmc10989233-c0012",
+   "pmc10989233-c0014",
+   "pmc10619389-c0004",
+   "pmc10619389-c0010"
+  ]
+ },
+ {
+  "id": "R45",
+  "split": "dev",
+  "style": "indirect",
+  "question": "Do sprouts have less phytate than dry beans?",
+  "documents": [
+   "pmc12061842"
+  ],
+  "pattern": "germination.{0,200}(phytic|phytate)",
+  "expected_chunk_ids": [
+   "pmc12061842-c0001",
+   "pmc12061842-c0004",
+   "pmc12061842-c0020",
+   "pmc12061842-c0021",
+   "pmc12061842-c0029"
+  ]
+ },
+ {
+  "id": "R46",
+  "split": "test",
+  "style": "indirect",
+  "question": "Is it fine to rely on soya for protein?",
+  "documents": [
+   "pmc10989235",
+   "pmc13702649",
+   "pmc10417564"
+  ],
+  "pattern": "[Ss]oy.{0,300}(protein)",
+  "expected_chunk_ids": [
+   "pmc10989235-c0002",
+   "pmc13702649-c0010",
+   "pmc13702649-c0067",
+   "pmc10417564-c0018",
+   "pmc10417564-c0019",
+   "pmc10417564-c0020",
+   "pmc10417564-c0022"
+  ]
+ },
+ {
+  "id": "R47",
+  "split": "dev",
+  "style": "indirect",
+  "question": "What's the best way to cook greens so they keep their nutrients?",
+  "documents": [
+   "pmc8791706",
+   "pmc11820475",
+   "pmc13585253",
+   "pmc9069990"
+  ],
+  "pattern": "(steaming|boiling|stir.?fry|microwave|cooking method).{0,200}(retain|retention|loss|antioxidant|vitamin)",
+  "expected_chunk_ids": [
+   "pmc8791706-c0001",
+   "pmc8791706-c0003",
+   "pmc8791706-c0013",
+   "pmc8791706-c0015",
+   "pmc8791706-c0019",
+   "pmc11820475-c0001",
+   "pmc11820475-c0002",
+   "pmc11820475-c0003",
+   "pmc11820475-c0004",
+   "pmc11820475-c0011",
+   "pmc11820475-c0015",
+   "pmc11820475-c0018",
+   "pmc11820475-c0019",
+   "pmc11820475-c0025",
+   "pmc11820475-c0027",
+   "pmc13585253-c0001",
+   "pmc13585253-c0003",
+   "pmc13585253-c0021",
+   "pmc13585253-c0023",
+   "pmc13585253-c0025",
+   "pmc13585253-c0026",
+   "pmc13585253-c0027",
+   "pmc13585253-c0028",
+   "pmc13585253-c0030",
+   "pmc9069990-c0004",
+   "pmc9069990-c0018",
+   "pmc9069990-c0020"
+  ]
+ },
+ {
+  "id": "R48",
+  "split": "test",
+  "style": "indirect",
+  "question": "Why do some people say rice raises blood sugar fast?",
+  "documents": [
+   "pmc12155248",
+   "pmc12691718",
+   "pmc10418706"
+  ],
+  "pattern": "(rice).{0,200}(glycemic|glycaemic|blood glucose|postprandial)",
+  "expected_chunk_ids": [
+   "pmc12155248-c0001",
+   "pmc12155248-c0004",
+   "pmc12155248-c0005",
+   "pmc12155248-c0009",
+   "pmc12155248-c0024",
+   "pmc12155248-c0025",
+   "pmc12691718-c0021",
+   "pmc12691718-c0028",
+   "pmc10418706-c0018",
+   "pmc10418706-c0026"
+  ]
+ },
+ {
+  "id": "R49",
+  "split": "dev",
+  "style": "plain",
+  "question": "How much fibre should adults eat and where does it come from?",
+  "documents": [
+   "pmc10619389",
+   "uk-eatwell-booklet"
+  ],
+  "pattern": "(fibre|fiber).{0,200}(g per day|g/day|grams|recommend|intake)",
+  "expected_chunk_ids": [
+   "pmc10619389-c0001",
+   "pmc10619389-c0002",
+   "pmc10619389-c0004",
+   "pmc10619389-c0005",
+   "pmc10619389-c0009",
+   "pmc10619389-c0010",
+   "pmc10619389-c0011",
+   "pmc10619389-c0015",
+   "pmc10619389-c0016",
+   "pmc10619389-c0017",
+   "pmc10619389-c0018",
+   "pmc10619389-c0019",
+   "pmc10619389-c0020",
+   "pmc10619389-c0021",
+   "pmc10619389-c0022",
+   "pmc10619389-c0023",
+   "pmc10619389-c0024",
+   "pmc10619389-c0025",
+   "pmc10619389-c0026",
+   "pmc10619389-c0028",
+   "pmc10619389-c0030"
+  ]
+ },
+ {
+  "id": "R50",
+  "split": "test",
+  "style": "indirect",
+  "question": "What do whole grains add to a vegetarian diet?",
+  "documents": [
+   "pmc10989233",
+   "pmc13163209"
+  ],
+  "pattern": "(whole.?grain|cereal).{0,200}(vegetarian|plant-based)|(vegetarian|plant-based).{0,200}(whole.?grain|cereal)",
+  "expected_chunk_ids": [
+   "pmc13163209-c0002",
+   "pmc13163209-c0006",
+   "pmc13163209-c0022",
+   "pmc13163209-c0027",
+   "pmc13163209-c0033"
+  ]
+ },
+ {
+  "id": "R51",
+  "split": "dev",
+  "style": "plain",
+  "question": "What are antinutrients in beans and how are they removed?",
+  "documents": [
+   "pmc12061842",
+   "pmc13409413",
+   "pmc10989235"
+  ],
+  "pattern": "antinutri.{0,200}(soaking|cooking|germination|fermentation|reduce|removed)",
+  "expected_chunk_ids": [
+   "pmc12061842-c0025",
+   "pmc12061842-c0029",
+   "pmc12061842-c0030",
+   "pmc13409413-c0004",
+   "pmc13409413-c0006",
+   "pmc13409413-c0032",
+   "pmc13409413-c0034",
+   "pmc13409413-c0042"
+  ]
+ },
+ {
+  "id": "R52",
+  "split": "test",
+  "style": "indirect",
+  "question": "Is yoghurt a good source of calcium compared with plant-based alternatives?",
+  "documents": [
+   "pmc13099306",
+   "pmc12102094",
+   "pmc13734843"
+  ],
+  "pattern": "calcium.{0,300}(dairy|yogurt|yoghurt|milk)",
+  "expected_chunk_ids": [
+   "pmc13099306-c0001",
+   "pmc13099306-c0011",
+   "pmc13099306-c0017",
+   "pmc13099306-c0029",
+   "pmc13099306-c0033",
+   "pmc13099306-c0035",
+   "pmc13099306-c0036",
+   "pmc13099306-c0043",
+   "pmc13099306-c0046",
+   "pmc12102094-c0001",
+   "pmc12102094-c0003",
+   "pmc12102094-c0004",
+   "pmc12102094-c0009",
+   "pmc12102094-c0010",
+   "pmc12102094-c0012",
+   "pmc12102094-c0013",
+   "pmc12102094-c0026",
+   "pmc12102094-c0027",
+   "pmc13734843-c0003",
+   "pmc13734843-c0007",
+   "pmc13734843-c0011",
+   "pmc13734843-c0012",
+   "pmc13734843-c0020",
+   "pmc13734843-c0021",
+   "pmc13734843-c0025"
+  ]
+ },
+ {
+  "id": "R53",
+  "split": "dev",
+  "style": "paraphrase",
+  "question": "Which vegetables lose the most minerals when boiled?",
+  "documents": [
+   "pmc11820475"
+  ],
+  "pattern": "(spinach|chard|eggplant|carrot|potato|bean|zucchini|cauliflower).{0,200}(boil|loss|retention)",
+  "expected_chunk_ids": [
+   "pmc11820475-c0001",
+   "pmc11820475-c0004",
+   "pmc11820475-c0018",
+   "pmc11820475-c0023",
+   "pmc11820475-c0024",
+   "pmc11820475-c0025"
+  ]
+ },
+ {
+  "id": "R54",
+  "split": "test",
+  "style": "indirect",
+  "question": "Do beans give vegetarians enough zinc and iron?",
+  "documents": [
+   "pmc10870973",
+   "pmc13163209",
+   "pmc12971779",
+   "pmc10989235"
+  ],
+  "pattern": "(legume|pulse|bean|lentil).{0,200}(zinc|iron)|(zinc|iron).{0,200}(legume|pulse|bean|lentil)",
+  "expected_chunk_ids": [
+   "pmc10870973-c0001",
+   "pmc10870973-c0008",
+   "pmc10870973-c0011",
+   "pmc10870973-c0057",
+   "pmc10870973-c0062",
+   "pmc13163209-c0009",
+   "pmc13163209-c0020",
+   "pmc12971779-c0015",
+   "pmc12971779-c0016",
+   "pmc12971779-c0018",
+   "pmc10989235-c0002",
+   "pmc10989235-c0003"
+  ]
+ },
+ {
+  "id": "R55",
+  "split": "dev",
+  "style": "plain",
+  "question": "What is the role of tempeh and natto in a plant-based diet?",
+  "documents": [
+   "pmc13066425",
+   "pmc5188422"
+  ],
+  "pattern": "(tempeh|natto)",
+  "expected_chunk_ids": [
+   "pmc13066425-c0003",
+   "pmc13066425-c0020",
+   "pmc13066425-c0021",
+   "pmc13066425-c0024",
+   "pmc13066425-c0028",
+   "pmc13066425-c0033",
+   "pmc5188422-c0026"
+  ]
+ },
+ {
+  "id": "R56",
+  "split": "test",
+  "style": "indirect",
+  "question": "Can eating nuts and seeds help me get omega-3?",
+  "documents": [
+   "pmc12540152",
+   "pmc13163209"
+  ],
+  "pattern": "(seed|nut|flax|hemp|walnut).{0,200}(omega-3|alpha-linolenic|ALA|polyunsaturated)",
+  "expected_chunk_ids": [
+   "pmc12540152-c0001",
+   "pmc12540152-c0003",
+   "pmc12540152-c0006",
+   "pmc12540152-c0018",
+   "pmc12540152-c0022",
+   "pmc12540152-c0023",
+   "pmc12540152-c0027",
+   "pmc12540152-c0028",
+   "pmc12540152-c0029",
+   "pmc12540152-c0030",
+   "pmc12540152-c0037",
+   "pmc12540152-c0041",
+   "pmc12540152-c0042",
+   "pmc13163209-c0001",
+   "pmc13163209-c0005",
+   "pmc13163209-c0019",
+   "pmc13163209-c0021",
+   "pmc13163209-c0022",
+   "pmc13163209-c0031",
+   "pmc13163209-c0032",
+   "pmc13163209-c0033"
+  ]
+ },
+ {
+  "id": "R57",
+  "split": "dev",
+  "style": "plain",
+  "question": "Do kids need special millet foods?",
+  "documents": [
+   "pmc12540089"
+  ],
+  "pattern": "(millet).{0,200}(child|infant|toddler|feeding)",
+  "expected_chunk_ids": [
+   "pmc12540089-c0001",
+   "pmc12540089-c0005",
+   "pmc12540089-c0006",
+   "pmc12540089-c0007",
+   "pmc12540089-c0008",
+   "pmc12540089-c0009",
+   "pmc12540089-c0011",
+   "pmc12540089-c0012",
+   "pmc12540089-c0014",
+   "pmc12540089-c0015",
+   "pmc12540089-c0018",
+   "pmc12540089-c0019",
+   "pmc12540089-c0020",
+   "pmc12540089-c0021",
+   "pmc12540089-c0023",
+   "pmc12540089-c0024",
+   "pmc12540089-c0025"
+  ]
+ },
+ {
+  "id": "R58",
+  "split": "test",
+  "style": "plain",
+  "question": "How do ultra-processed foods affect what Indians eat?",
+  "documents": [
+   "pmc10755415"
+  ],
+  "pattern": "ultra-?processed.{0,200}(India|energy|sugar|intake)",
+  "expected_chunk_ids": [
+   "pmc10755415-c0001",
+   "pmc10755415-c0002",
+   "pmc10755415-c0003",
+   "pmc10755415-c0009",
+   "pmc10755415-c0013",
+   "pmc10755415-c0015",
+   "pmc10755415-c0018",
+   "pmc10755415-c0019",
+   "pmc10755415-c0020",
+   "pmc10755415-c0021",
+   "pmc10755415-c0023"
+  ]
+ },
+ {
+  "id": "R59",
+  "split": "dev",
+  "style": "indirect",
+  "question": "Are processed or ready-made foods lower in nutrients than home cooked?",
+  "documents": [
+   "pmc13414597",
+   "pmc10755415"
+  ],
+  "pattern": "(processed|ultra-?processed).{0,200}(nutrient|fibre|fiber|micronutrient|quality)",
+  "expected_chunk_ids": [
+   "pmc13414597-c0001",
+   "pmc13414597-c0003",
+   "pmc13414597-c0012",
+   "pmc13414597-c0013",
+   "pmc13414597-c0033",
+   "pmc13414597-c0034",
+   "pmc13414597-c0037",
+   "pmc13414597-c0038",
+   "pmc10755415-c0001",
+   "pmc10755415-c0002",
+   "pmc10755415-c0003",
+   "pmc10755415-c0006",
+   "pmc10755415-c0009",
+   "pmc10755415-c0018",
+   "pmc10755415-c0019",
+   "pmc10755415-c0020",
+   "pmc10755415-c0021",
+   "pmc10755415-c0023"
+  ]
+ },
+ {
+  "id": "R60",
+  "split": "test",
+  "style": "indirect",
+  "question": "Which plant foods have a lot of protein per serving?",
+  "documents": [
+   "pmc10417564",
+   "pmc10989235",
+   "pmc13702649",
+   "pmc13770633"
+  ],
+  "pattern": "(legume|pulse|soy|lentil|chickpea|seed|nut).{0,200}(high|rich|good).{0,100}protein|protein.{0,100}(content|source).{0,200}(legume|pulse|soy|lentil)",
+  "expected_chunk_ids": [
+   "pmc10417564-c0003",
+   "pmc10417564-c0018",
+   "pmc10417564-c0019",
+   "pmc10417564-c0020",
+   "pmc10417564-c0022",
+   "pmc10417564-c0025",
+   "pmc10989235-c0002",
+   "pmc10989235-c0003",
+   "pmc13702649-c0007",
+   "pmc13702649-c0011",
+   "pmc13702649-c0090",
+   "pmc13770633-c0004",
+   "pmc13770633-c0005",
+   "pmc13770633-c0008",
+   "pmc13770633-c0021",
+   "pmc13770633-c0034",
+   "pmc13770633-c0038"
+  ]
+ }
+]

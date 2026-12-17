@@ -1,0 +1,230 @@
+{
+ "reviewed": "2026-12-16",
+ "reviewer": "Claude Code (AI), by eye on contact sheets; not reviewed by a person",
+ "rejected": {
+  "p00000.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Strawberry Rhubarb Pie"
+  },
+  "p00063.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Cream Wafers"
+  },
+  "p00090.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Eärgon Salsa"
+  },
+  "p00091.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Tomato Juice"
+  },
+  "p00175.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Sweet Peach Cobbler"
+  },
+  "p00193.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Microwaved Basmati Rice"
+  },
+  "p00228.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Percolator Punch"
+  },
+  "p00326.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Shopska Salata (Tomato, Cucumber, and Bell Pepper Salad)"
+  },
+  "p00179.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Pot Stickers"
+  },
+  "p00311.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Tuwon Dawa (Nigerian Sorghum Swallow)"
+  },
+  "p00053.png": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Cake Pan Goop"
+  },
+  "p00050.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Steamed Basmati Rice"
+  },
+  "p00186.jpg": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Yoghurt Bread"
+  },
+  "p00200.png": {
+   "reason": "shows raw ingredients, equipment or a method step, not the dish",
+   "recipe": "Pain au Levain Naturel"
+  },
+  "p00003.jpg": {
+   "reason": "shows a document or people rather than the dish",
+   "recipe": "Almond Gambols"
+  },
+  "p00032.jpg": {
+   "reason": "shows a document or people rather than the dish",
+   "recipe": "Chapati"
+  },
+  "p00203.jpg": {
+   "reason": "shows a document or people rather than the dish",
+   "recipe": "Damper (Australian Campfire Bread)"
+  },
+  "p00214.jpg": {
+   "reason": "shows a document or people rather than the dish",
+   "recipe": "Nshima"
+  },
+  "p00013.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Injera (Ethiopian Teff Flatbread)"
+  },
+  "p00015.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Amala Ọgẹdẹ (Nigerian Plantain Fufu)"
+  },
+  "p00016.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Amala (Yoruba Yam Swallow)"
+  },
+  "p00067.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Creamed Spinach"
+  },
+  "p00071.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Shitha"
+  },
+  "p00076.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Ofada rice"
+  },
+  "p00105.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Frito Pie (Baked)"
+  },
+  "p00112.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Eba (Cassava Flake Swallow)"
+  },
+  "p00208.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Coconut Rice (Nasi Lemak)"
+  },
+  "p00213.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Nigiri Sushi"
+  },
+  "p00222.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Pinakbet"
+  },
+  "p00239.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Pounded Yam"
+  },
+  "p00261.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Roast Butternut, Biltong and Brown Rice Salad"
+  },
+  "p00270.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Semo (Nigerian Cooked Semolina)"
+  },
+  "p00056.jpg": {
+   "reason": "shows or appears to show meat, fish or egg",
+   "recipe": "Camotes Enmielados (Mexican Sweet Yams)"
+  },
+  "p00217.jpg": {
+   "reason": "does not look like the named dish, or looks copied from a screen",
+   "recipe": "Okpa (Boiled Bambara Bean Pudding)"
+  },
+  "p00237.jpg": {
+   "reason": "does not look like the named dish, or looks copied from a screen",
+   "recipe": "Tattie Scones"
+  },
+  "p00244.jpg": {
+   "reason": "does not look like the named dish, or looks copied from a screen",
+   "recipe": "Puttu (Steamed Rice Flour and Coconut)"
+  },
+  "p00304.jpg": {
+   "reason": "does not look like the named dish, or looks copied from a screen",
+   "recipe": "Tubani (Nigerian Corn and Soybean Fritter)"
+  },
+  "p00339.jpg": {
+   "reason": "method step",
+   "recipe": "Apple Crumb Cake"
+  },
+  "p00347.png": {
+   "reason": "a diagram, not a photo of the dish",
+   "recipe": "8 Desserts in 1 Pan"
+  },
+  "p00352.jpg": {
+   "reason": "raw, before cooking",
+   "recipe": "Jalapeno Sausage and Bacon Appetizers (Atomic Buffalo Turds)"
+  },
+  "p00438.jpg": {
+   "reason": "method step",
+   "recipe": "Chicken Marsala I"
+  },
+  "p00447.jpg": {
+   "reason": "ingredients before mixing",
+   "recipe": "Egg Butter"
+  },
+  "p00459.jpg": {
+   "reason": "method step",
+   "recipe": "Raisin Oatmeal Muffins"
+  },
+  "p00460.jpg": {
+   "reason": "method step",
+   "recipe": "Refried Beans"
+  },
+  "p00487.jpg": {
+   "reason": "equipment",
+   "recipe": "Chocolate Pecan Pie"
+  },
+  "p00514.jpg": {
+   "reason": "equipment",
+   "recipe": "Roast Potatoes"
+  },
+  "p00542.jpg": {
+   "reason": "raw ingredients",
+   "recipe": "Goulash"
+  },
+  "p00616.jpg": {
+   "reason": "a packet label",
+   "recipe": "Mohingha (Burmese Fish Noodle Soup)"
+  },
+  "p00629.jpg": {
+   "reason": "mostly raw ingredients",
+   "recipe": "Bánh Chưng"
+  },
+  "p00671.jpg": {
+   "reason": "raw ingredients",
+   "recipe": "Pineapple Upside-Down Cake I"
+  },
+  "p00724.jpg": {
+   "reason": "distorted image in which the dish cannot be seen clearly",
+   "recipe": "Salmon with Rice and Sauce"
+  },
+  "p00734.jpg": {
+   "reason": "method step",
+   "recipe": "Austrian Napkin Dumpling (Serviettenknödel)"
+  },
+  "p00760.jpg": {
+   "reason": "equipment and method step",
+   "recipe": "Spaetzle"
+  },
+  "p00790.jpg": {
+   "reason": "a tree, not the dish",
+   "recipe": "Miyan Lalo (Hausa Jute Leaf Soup)"
+  },
+  "p00806.jpg": {
+   "reason": "a diagram, not a photo of the dish",
+   "recipe": "Börek (Turkish Filled Pastries)"
+  },
+  "p00821.jpg": {
+   "reason": "raw, before cooking",
+   "recipe": "Roast Chicken"
+  }
+ }
+}

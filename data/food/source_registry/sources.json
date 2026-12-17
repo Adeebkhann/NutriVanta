@@ -1,0 +1,331 @@
+[
+  {
+    "dataset": "usda_foundation",
+    "dataset_name": "USDA FoodData Central - Foundation Foods",
+    "version": "10/2026 (file dated 2026-10-29)",
+    "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+    "landing_page": "https://fdc.nal.usda.gov/download-datasets/",
+    "retrieval_date": "2026-12-14",
+    "licence": "CC0 1.0 Universal (public domain dedication)",
+    "files": [
+      {
+        "path": "raw_sources/usda_foundation/extracted/acquisition_samples.csv",
+        "bytes": 155847,
+        "sha256": "a3399af35b9e17036c6e67e60e4609ada51c51ee6600d24bc8a25a778b9e6dea"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/agricultural_samples.csv",
+        "bytes": 38059,
+        "sha256": "413837d6b1bce0b1b934446fb9db53c690d869bff661761eddf95279e4b6526d"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food.csv",
+        "bytes": 8304210,
+        "sha256": "4555052c224ed98094327d66b01a45e3ce14943666aceaf66b551040a4049158"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_attribute.csv",
+        "bytes": 753585,
+        "sha256": "5a9d52b73f638d4f39e294f119aa761aa43aa2346e07afd1c9b468d176833ff4"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_attribute_type.csv",
+        "bytes": 331,
+        "sha256": "35ac614cc9958eaa5f43402bb592b595902b5cc43dad4b947958a0057287adde"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_calorie_conversion_factor.csv",
+        "bytes": 12815,
+        "sha256": "c3d39d2bfdb6f5652256009d4ae49c26346b250f54a6fd0d49f21636ecc996e5"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_category.csv",
+        "bytes": 997,
+        "sha256": "a8e05c18cf010d44303f2a02765637a21f9ad621f90b4f811ab4a4a436cfedd9"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_component.csv",
+        "bytes": 158565,
+        "sha256": "fc3b0541c43022fa46814b31919e4c4a4826573cc896dd4ea12c8c0721ee5178"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_nutrient.csv",
+        "bytes": 11228192,
+        "sha256": "e6ce322e471e765763661e7d471e28e539b7083fd2b4113f396005143960f7fb"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_nutrient_conversion_factor.csv",
+        "bytes": 198554,
+        "sha256": "0b6927df394599c0ef4f0df5e04022e0d7c36c3d910a2201bcff8b0f3a1c48f5"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_portion.csv",
+        "bytes": 714051,
+        "sha256": "7af765126593f2bc3ca7befff30af23c5b4921714c51848b9424150c52f68bab"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_protein_conversion_factor.csv",
+        "bytes": 6311,
+        "sha256": "689a757fee90b21217ee0b63154ffc3e372d0da1c3f65f4b79a7b6d8f7829666"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/food_update_log_entry.csv",
+        "bytes": 6019375,
+        "sha256": "08d23d13d9fde5ee553a162d5a056b1a554718a261bb641fbec84083db63deef"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/foundation_food.csv",
+        "bytes": 18053,
+        "sha256": "4c4296ee78ee9a2f17aca1b0b89e8fc0ceb1a8b9e75fa72176af90d4da4367ef"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/input_food.csv",
+        "bytes": 328945,
+        "sha256": "c0997848680e7521d5861c4a91a5eb5d6dc18bad44cacf3c8afd1587db75fee4"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/lab_method.csv",
+        "bytes": 13084,
+        "sha256": "8d3ff3b58b69afc19df1d15575ac1fef3e576a13c478abd5cf53acbe4481244b"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/lab_method_code.csv",
+        "bytes": 4582,
+        "sha256": "02769767d96fcd57272b6a58b2aa23dd57e1678f4ff9b1f7b015246da7a447cb"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/lab_method_nutrient.csv",
+        "bytes": 9480,
+        "sha256": "2e5e569f1fa4e9aef8b05bf9f76edbf29b52eefa69c136cc6feae6af837bef4a"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/market_acquisition.csv",
+        "bytes": 917658,
+        "sha256": "4be7271719d748a755ed48baae3f6d332d024fd626654240dfad7331215d51ea"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/measure_unit.csv",
+        "bytes": 1969,
+        "sha256": "62cde43ede7257a7748bb03d1b62f6905fab3ee0014efd41c9a040ac404da4d6"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/nutrient.csv",
+        "bytes": 21556,
+        "sha256": "226ba937d1a73e8c87bd7fdcdd577524699bef4025c9232ee474b7d3083498ff"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/sample_food.csv",
+        "bytes": 39368,
+        "sha256": "6617d0e20e00c2959dbc1a94fd458e1f3a7337fd1cb7cc1992265809db0aadee"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/sub_sample_food.csv",
+        "bytes": 1747571,
+        "sha256": "1163c35683c2a11734a7427f8e0df23ba0bf171072ee6b4c367e78f27efbcab2"
+      },
+      {
+        "path": "raw_sources/usda_foundation/extracted/sub_sample_result.csv",
+        "bytes": 5820403,
+        "sha256": "5c2a89d6e07040a4431a79037a2f7700afcc990b66e93948d9fbcdec0fffa285"
+      },
+      {
+        "path": "raw_sources/usda_foundation/FoodData_Central_foundation_food_csv_2026-10-29.zip",
+        "bytes": 4209875,
+        "sha256": "c3158a5d1b758f56ef20ec76d93603d2bf872e739d51f5f3079e3ef46181351a"
+      },
+      {
+        "path": "raw_sources/usda_foundation/licence_evidence/fdc_api_guide.html",
+        "bytes": 125096,
+        "sha256": "041da103f09f8291692f578cb770cd45e77cb85c238d3a8ebfb39c2b2c7eee93"
+      },
+      {
+        "path": "raw_sources/usda_foundation/licence_evidence/fdc_download_datasets.html",
+        "bytes": 184526,
+        "sha256": "b1ebc882b23f9b741daf1b228e4cfecd2952ffb74a80ec38fbca5bf2bc95dc3d"
+      }
+    ],
+    "licence_evidence": [
+      {
+        "url": "https://fdc.nal.usda.gov/api-guide/",
+        "quote": "USDA FoodData Central data are in the public domain and they are not copyrighted. They are published under CC0 1.0 Universal (CC0 1.0)"
+      },
+      {
+        "url": "https://fdc.nal.usda.gov/api-guide/",
+        "quote": "No permission is needed for their use, but we request that users list FoodData Central as the source of the data, and when possible, notify us of the product that uses the data so we may better track how FDC is being used in the public domain."
+      }
+    ],
+    "requested_citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov."
+  },
+  {
+    "dataset": "usda_sr_legacy",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "version": "04/2018",
+    "download_url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+    "landing_page": "https://fdc.nal.usda.gov/download-datasets/",
+    "retrieval_date": "2026-12-14",
+    "licence": "CC0 1.0 Universal (public domain dedication)",
+    "files": [
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/all_downloaded_table_record_counts.csv",
+        "bytes": 291,
+        "sha256": "bd97b400ba871b3946de402e820deac1b9c3bd39ccf008d49e6c4327762b8418"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food.csv",
+        "bytes": 793104,
+        "sha256": "de8b0390058db4f102368c9fbdfde144790b480ff4cb0507c0e060ef99805dee"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_attribute.csv",
+        "bytes": 63688,
+        "sha256": "28bfbd79d77e56a2e8cc74f3c7bd5e4066a87c70e598f01377bb4ed2cd3da3ec"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_attribute_type.csv",
+        "bytes": 331,
+        "sha256": "35ac614cc9958eaa5f43402bb592b595902b5cc43dad4b947958a0057287adde"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_calorie_conversion_factor.csv",
+        "bytes": 129904,
+        "sha256": "c7a4f50bca01230171e76f398d35102d3c7821556010b4516dbf98fa2ddbe740"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_category.csv",
+        "bytes": 997,
+        "sha256": "a8e05c18cf010d44303f2a02765637a21f9ad621f90b4f811ab4a4a436cfedd9"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_nutrient.csv",
+        "bytes": 36366059,
+        "sha256": "6d07e6fc062b09750c4d95112be5a5cdb56a2346efcfd0c96b7a7d705812d4bd"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_nutrient_conversion_factor.csv",
+        "bytes": 183104,
+        "sha256": "472cdbf40f5ef747bb5f0aaa970a03ff05a2f13e6b3021f8617a1c625a50b004"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_nutrient_derivation.csv",
+        "bytes": 6853,
+        "sha256": "f2b18b55d77bd7e7421de59d8a519c0edfb70fea6e064231983fd991e318a99d"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_nutrient_source.csv",
+        "bytes": 602,
+        "sha256": "9b0a3f8bd746d8cf7428253442c91190d45479de448ce160cd9ff3af0a1ae302"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_portion.csv",
+        "bytes": 918790,
+        "sha256": "6332e29da61e13f7bd950b759461af73303c76e8b0e64dc9df4e41d5347cf3d1"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_protein_conversion_factor.csv",
+        "bytes": 90043,
+        "sha256": "6ad52bf942befd72188ff906c0e5f32c2402740a2022a08c328706f58d0468f9"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/food_update_log_entry.csv",
+        "bytes": 623888,
+        "sha256": "a0b985eafbe2b70be4f99067528c65bcf0526aa4708d8b24e3e608f21987c552"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/measure_unit.csv",
+        "bytes": 1955,
+        "sha256": "c1396ffebbe6337260fe4de6276aa91847c7f41ff31a4f69080764a5b36ba155"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/nutrient.csv",
+        "bytes": 21464,
+        "sha256": "466ab9d011094cc1ad8d939b246693988b56817c42d0e40a98820723695c6084"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/retention_factor.csv",
+        "bytes": 13304,
+        "sha256": "4597c4a11fe4b8b61000ec04d3616aff61d6e8955322c4b579989df2d751df0e"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/extracted/sr_legacy_food.csv",
+        "bytes": 130404,
+        "sha256": "ff0fe85a469aa6d6702d68348850fc79dee35e9515324026964f1209a0e3544d"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+        "bytes": 6074592,
+        "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/licence_evidence/fdc_api_guide.html",
+        "bytes": 125096,
+        "sha256": "041da103f09f8291692f578cb770cd45e77cb85c238d3a8ebfb39c2b2c7eee93"
+      },
+      {
+        "path": "raw_sources/usda_sr_legacy/licence_evidence/fdc_download_datasets.html",
+        "bytes": 184526,
+        "sha256": "b1ebc882b23f9b741daf1b228e4cfecd2952ffb74a80ec38fbca5bf2bc95dc3d"
+      }
+    ],
+    "licence_evidence": [
+      {
+        "url": "https://fdc.nal.usda.gov/api-guide/",
+        "quote": "USDA FoodData Central data are in the public domain and they are not copyrighted. They are published under CC0 1.0 Universal (CC0 1.0)"
+      },
+      {
+        "url": "https://fdc.nal.usda.gov/api-guide/",
+        "quote": "No permission is needed for their use, but we request that users list FoodData Central as the source of the data, and when possible, notify us of the product that uses the data so we may better track how FDC is being used in the public domain."
+      }
+    ],
+    "requested_citation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov."
+  },
+  {
+    "dataset": "cofid",
+    "dataset_name": "McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)",
+    "version": "2021 (page last updated 19 March 2021)",
+    "download_url": "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+    "landing_page": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+    "retrieval_date": "2026-12-14",
+    "licence": "Open Government Licence v3.0 (except where otherwise stated)",
+    "files": [
+      {
+        "path": "raw_sources/cofid/licence_evidence/govuk_cofid_publication.html",
+        "bytes": 78788,
+        "sha256": "62efa299534b426b0f36422ec9dd4e9d274e6faedc258e302951bb7340b75f4a"
+      },
+      {
+        "path": "raw_sources/cofid/licence_evidence/ogl_v3.html",
+        "bytes": 10450,
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      },
+      {
+        "path": "raw_sources/cofid/McCance_and_Widdowsons_CoFID_2021_user_guide.pdf",
+        "bytes": 777103,
+        "sha256": "cbac83af403531f1db260a15de058ceca1c1bae6707a8748ee3788fee7f945ec"
+      },
+      {
+        "path": "raw_sources/cofid/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+        "bytes": 4629542,
+        "sha256": "436e9445ef2adb2a75f3d7edd51302de3adad25385f9795fc94ba58bd030e97d"
+      }
+    ],
+    "licence_evidence": [
+      {
+        "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+        "quote": "All content is available under the Open Government Licence v3.0, except where otherwise stated"
+      },
+      {
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "quote": "exploit the Information commercially and non-commercially for example, by combining it with other Information, or by including it in your own product or application."
+      },
+      {
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "quote": "This licence does not cover:",
+        "note": "Listed exemptions include personal data, logos/crests, military insignia, 'third party rights the Information Provider is not authorised to license', patents/trade marks/design rights, identity documents."
+      }
+    ],
+    "required_attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "open_issues": [
+      "No dataset-specific exception found on the publication page or in the user guide text search; many rows cite third-party literature (e.g. FAO, USDA), so third-party rights per row are not independently cleared."
+    ]
+  }
+]

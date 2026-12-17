@@ -1,0 +1,765 @@
+Millets for food and nutritional security in semi-arid Bundelkhand, India: historical, scientific, and socio-economic perspectives
+
+Millets are ancient cereal grains cultivated for over 10,000 years across more than 90 countries. They are nutritionally rich, providing carbohydrates, high-quality protein, fiber, vitamins, and micronutrients (such as iron and zinc), making them crucial for food and nutritional security. Despite their intrinsic nutritional and ecological value, the total area under millet cultivation declined substantially after the mid-20th century Green Revolution, as government-backed agricultural policies largely incentivized cereal based agronomy. Central India's Bundelkhand region faces food and nutrition insecurity due to erratic rainfall, low soil fertility, land degradation, frequent droughts, and other natural calamities. In this challenging context, the systematic revitalization of millet cultivation is increasingly recognized as a critical intervention. Historically integral to Bundelkhand's traditional farming systems, these indigenous crops offer a reliable climate-resilient alternative to water-intensive major cereals. Globally, millet production is about 30 million tons (with an average yield of ~1 t/ha), of which India contributes roughly 40%−43% (approximately 16.4 mt from 13.3 million hectares). However, millet cultivation in Bundelkhand lag significantly below the national average in terms of net cultivated area, production and productivity. This review outlines the historical trajectory of millet cultivation in Bundelkhand, its decline in post-Green Revolution era, and its emerging role in ensuring food and nutritional security. The review also explores recent advances in millet improvement research, specifically highlighting the development of high-yielding, stress-tolerant, and biofortified varieties. Furthermore, their nutritional benefits, the efficacy of supportive public policies, and the impact of community-driven revival initiatives. By integrating agronomic, genetic, and socio-economic perspectives, the review highlights millet's potential to diversify cropping systems, restore degraded agro-ecosystems, and strengthen the livelihoods of smallholder farmers and resilience in climate-vulnerable regions like Bundelkhand, thus contributing to sustainable, resilient, and equitable food and nutrition systems.
+
+Introduction
+
+Global food and nutrition security is under severe strain from population growth, climate change, and persistent malnutrition, especially in developing countries. Intensive cereal monocropping has further undermined this system by depleting soil health and resilience. To address these issues, there is increasing agreement among scientists and policymakers that urgent action is needed to diversify the food system by revitalizing traditional, climate-smart crops that were overlooked during the Green Revolution in India (1). Millets, a diverse group of coarse grains (2), are central to this effort, offering a balanced nutritional profile, low input requirements, and the ability to thrive in adverse environments. They are often hailed as “future crops” for sustainable and health-focused agriculture, especially in arid and semiarid tropical regions (3). Based on grain size millets are broadly classified into major and minor millets. Major millets include pearl millet (Pennisetum glaucum), sorghum (Sorghum bicolor), and finger millet (Eleusine coracana), and minor millets include foxtail millet (Setaria italica), barnyard millet (Echinochloa spp.), proso millet (Panicum miliaceum), kodo millet (Paspalum scrobiculatum), and little millet (Panicum sumatrense). FAO and several governments have recently designated millets as climate-resilient crops, recognizing their role in tackling hunger and environmental stress. The Bundelkhand region of central India, covering 14 districts, seven each in Uttar Pradesh and Madhya Pradesh. Farmers in the Bundelkhand region face numerous environmental challenges, such as unpredictable rainfall, frequent, prolonged droughts, and erosion-prone, nutrient-deficient soil (4, 5). These factors collectively severely affect crop production and productivity (6, 7). Agriculture in this region is predominantly rain-fed, serving as the primary livelihood for approximately 60% of the local population. Nevertheless, the increasing unpredictability of climate, has substantially constrained agricultural productivity. Consequently, farm-dependent families have been forced to migrate, while food insecurity has become a recurring regional problem rather than an occasional crisis. Millets, which historically formed the backbone of Bundelkhand's food security, are well-suited to the region's harsh agroecology and have served as a resilient safeguard. However, the shift to input-intensive crops, such as wheat and rice, after the Green Revolution has systematically weakened the socio-ecological system that supported millets. Despite their marginalization, millets remain highly suitable for the region's agroecological conditions.
+
+Unfortunately, the revival of millets faces barriers such as limited financial support, the unavailability of improved high-yield varieties (8, 9), weak extension services, and marketing hurdles (10, 11).
+
+Therefore, reviving millets in the Bundelkhand region will require more than just restoring traditional agriculture; it demands an innovative, integrated approach that draws lessons from history, science, and socioeconomic realities. The present review brings together historical, nutritional, agronomic, and policy evidence to re-evaluate millet's role in the nutritional and economic security of Bundelkhand. Leveraging integrated evidence, we propose a tripartite strategy to rebuild the millet value chain: (1) Crop improvement to develop and disseminate high-performing, locally adapted millet varieties; (2) Value addition to expand processing and product development results in improved profitability and nutrition; and (3) Market and policy support to strengthen market linkages and enact policies that ensure market neutrality for millet farmers. Based on these objectives, the review outlines how millets can be repositioned from “lost crops” to keystones of a climate-resilient, nutrition-secure agriculture in Bundelkhand.
+
+Nutritional composition of millets and health benefits
+
+The Bundelkhand region suffers from nationwide most severe rates of malnutrition. Recent demographic surveys indicate that approximately 40–45% of children under five years of age are underweight, and anemia among women is common, reflecting deficiencies in essential dietary micronutrients (12, 13). Similarly, one out of four adults was suffering from chronic energy deficiency, estimates suggest that over 80% of Bundelkhand's total population suffers from some form of anaemia (14). The National Family Health Survey-5 (NFHS-5) reports 40.2% stunting among children under five and 59.1% anemia among women ages 15–49, both driven by socioeconomic and environmental stressors (15). Similar vulnerabilities are observed in nearby tribal communities, highlighting food insecurity and ecological constraints (16). Millets, often termed traditional “nutri-cereals,” can offer a nutritionally strategic solution to directly address these deficits. Millets typically contain ~60%−75% complex carbohydrates, ~7%−12% protein, and 2%−5% fat, with 2%−7% dietary fiber. Moreover, millets provide essential minerals and vitamins, enhancing their nutritional value. They are especially high in dietary fiber, have a low glycemic index (17), and are excellent sources of essential micronutrients, such as calcium, iron, zinc, phosphorus, and B-complex vitamins (thiamine, riboflavin, niacin, and folic acid). Among millets, finger millet stands out with exceptionally high calcium content (364 mg/100 g), whereas barnyard and little millets provide significant iron and fiber. Compared to rice and wheat, millet proteins are more balanced in essential amino acids, including lysine, methionine, and cysteine. Furthermore, millets exhibit notable mineral diversity–foxtail, finger, and little millets are particularly rich in micronutrients (Figure 1) like calcium (10–348 mg/100 g), iron (2.2–17.7 mg/100 g), zinc (0.4–2.8 mg/100 g), and phosphorus (189–293 mg/100 g); and vitamins such as thiamine (0.15–0.60 mg/100 g), niacin (0.89–4.6 mg/100 g), and riboflavin (0.9–0.28 mg/100 g) (18, 19) (Table 1). Millets also contain health-promoting phytochemicals and antioxidants that impart therapeutic properties for various disorders and diseases, thereby conferring nutraceutical value (20). Regular, consumption of millets may help in managing metabolic and lifestyle-related disorders such as diabetes, obesity, high cholesterol, and cardiovascular diseases, while also supporting bone health, gut health, and colon function (Figure 1) (21–24). Their high nutritional value, climate resilience, and adaptability to marginal conditions make millets a sustainable and health-friendly alternative to major grain cereals.
+
+Summary of different nutritional aspects of millets and their associated health benefits.
+
+Nutrient composition of selected major and minor millets, in comparison to staple cereals per 100 g edible portion.
+
+Source: Anitha et al. (118); Longvah et al. (119).
+
+To incorporate millets in the diet, modern interventions, such as Integrated Child Development Services (ICDS), face cultural and logistical barriers (25). Conversely, indigenous nutritional practices, embedded in IKS, utilize drought-tolerant millets, pulses, and wild greens, offering a culturally resonant solution (26, 27). Revitalizing millet-based food systems, as highlighted by traditional recipes and culinary heritage in Bundelkhand, can enhance nutritional security and resilience to climate challenges in the region (28).
+
+Scenario of millet cultivation in India
+
+India produces about 20% of the world's millet, ranking as the top producer, followed by Niger (13%), China (5%), and Sudan (3%) in global millet production and trade (29). A 25-year study of millet production and productivity in India shows a sharp decrease in cultivated area but an increase in both output and efficiency (Table 2) (2). In the 2023–24 agricultural year, millet production reached 17.57 million metric tons (MMT) from a cultivated area of 13.09 million hectares (hereafter mha), with an average yield of 1,342 kg per hectare (30). While national statistics offer a broad overview, assessing production at the state level is necessary to understand the distribution and spatial patterns of cultivation in India. Millet cultivation is unevenly distributed, mainly concentrated in a few states with arid and semi-arid climates. Rajasthan leads with nearly 4.77 mha, followed by Maharashtra with 2.29 mha, Karnataka with 1.72 mha, and Uttar Pradesh with 1.35 mha dedicated to millet cultivation. Production follows the trend of area under millet cultivation, with Rajasthan as the leading producer with 4.89 MMT, accounting for nearly 31% of India's total millet output. Karnataka follows with 2.70 MMT (18%), while Maharashtra and Uttar Pradesh each contributed 14% and 12%, respectively (Figure 2). These four states together account for roughly 75% of India's total millet production, underscoring their key role in the millet supply chain (31).
+
+Trends in area (‘000 ha), production ('000 tons), and productivity (t/ha) of millets in India.
+
+CAGR denotes the compound annual growth rate in per cent, and TE refers to the triennium ending.
+
+State-wise share of millet production in India during 2024–25. Rajasthan accounted for the largest share of national millet production (31%), followed by Karnataka (18%), Maharashtra (14%), and Uttar Pradesh (12%), indicating a strong concentration of millet production in drought-prone and semi-arid states.
+
+An analysis of the 56-year trend from the triennium ending (TE) 1968-69 to TE 2024-25 on the area, production, and productivity of millets is shown in Table 2 and Figure 3. The growth rate analysis revealed negative growth for all millets, with small millets experiencing the largest decline, followed by jowar and ragi. The two crops, bajra and ragi, showed increases in production to 5.00 million tons and 0.29 lakh tons, respectively, during this period, mainly due to rising productivity levels over the years. Productivity increased from 0.36 to 1.39 t/ha for bajra (with a CAGR of 24.9%), from 0.79 to 1.45 t/ha for ragi (CAGR of 10.7%), and from 0.37 to 0.93 t/ha for small millets (CAGR of 15.5%).
+
+Long-term trends in area, production, and productivity (y-axis) of major millets in India across triennium-ending periods from 1968–69 to 2024–25 with compound annual growth rate (CAGR) (x-axis). Source: Department of Agriculture & Farmers Welfare, UPAg Portal (131).
+
+The increase in production and productivity of pearl millet and sorghum has prompted systematic research on the availability of suitable male-sterile lines, exploitation of heterosis, and development of high-yielding hybrids, as well as varieties suitable for different agro-climatic zones of India. Finger millet, a major millet grown in many parts of India, also benefited from focused research on developing high-yielding varieties by a planned hybridization program along with mutation breeding for development of early-maturing types as well as development of complete and partial male sterile lines for practical hybrid development. Major research and development activities are insufficient for remaining minor millets; therefore, their area, production, and productivity declined.
+
+A comparative analysis of millets vs. major cereals like wheat, rice, and maize shows a significant increase in area and production for these cereals, along with a sharp decrease in area and production for millets (Table 3, Figure 4).
+
+Area, production, and productivity of millets, in comparison to major cereals (wheat, rice and maize) in India.
+
+Trends of area, production, and productivity of major millets with wheat, rice, and maize in India. The figure highlights the relatively lower cultivated area and production of millet crops compared with major cereals, while productivity varies substantially among crops.
+
+Similarly, the share of millets in the total food grain area has gone down from 31.71% in TE 1968–69 to 9.84% in TE 2022–23. The corresponding decrease in production is 20.04% to 5.34% (Table 4).
+
+Long-term changes in the contribution of millets to total foodgrain area and production in India based on triennium-ending (TE) averages, 1968–69 to 2022–23.
+
+The decline in millet production relative to major cereals (wheat, rice, maize) is driven by post-Green Revolution policies prioritizing high-yield staples, lack of minimum support prices (MSP), and high processing costs for millets. Conversely, better subsidies, irrigation, and market demand incentivized farmers to switch to rice and wheat (120).
+
+History and scenario of millets cultivation in Bundelkhand
+
+The Bundelkhand region
+
+The Bundelkhand region includes seven districts from Uttar Pradesh—Banda, Chitrakoot, Hamirpur, Jalaun, Jhansi, Lalitpur, and Mahoba—as well as seven districts from Madhya Pradesh: Chhatarpur, Datia, Damoh, Panna, Sagar, Niwari, and Tikamgarh (Figure 5). Despite sharing a common cultural heritage and traditions, the region was divided after independence based on recommendations from the States Reorganization Commission. Located in north-central India, Bundelkhand spans Uttar Pradesh and Madhya Pradesh, lying between the Indo-Gangetic Plain to the north and the Vindhya Range to the south. Its northern boundary is marked by the Yamuna River, and the Sind River forms its western edge. The Narmada flows near its southern boundary, close to Sagar district. However, these rivers are not central to the region's economy. Instead, the main rivers that influence Bundelkhand's economy flow from south to north and include the Ken, Betwa, and their tributaries, along with several other streams, the most significant of which is the Baghain.
+
+Geographical location of Bundelkhand in central India, showing the region across southern Uttar Pradesh and northern Madhya Pradesh. The highlighted districts represent the Bundelkhand agro-ecological zone considered in the present study.
+
+Due to its geographic location, the region is vulnerable to drought and experiences irregular, low rainfall. This has made agriculture heavily dependent on the monsoons, often leading to crop failures and hardships for farmers (32). Due to several ecological constrains, the Bundelkhand region has limited irrigation, large areas of wasteland, lower rainfall, and poorer soil quality than the state averages in Uttar Pradesh and Madhya Pradesh (33–35). Recently, the region has faced many challenges, including poverty, drought, and underdevelopment (36). It is one of the most severely degraded ecosystems, characterized by rugged terrain, heavily eroded and fragmented land, depleted soil fertility, and low water retention capacity.
+
+History of millet cultivation in Bundelkhand
+
+Before the introduction of high-yielding cereal varieties, millets were the backbone of the food and agriculture system. Bundelkhand's tradition and cropping system included a variety of coarse grains, especially sorghum (jowar), pearl millet (bajra), and various small millets like kodo millet (kodo), little millet (kutki or sami), barnyard millet (sawa), and finger millet (ragi or madua). These crops were not only sources of sustenance during repeated droughts but also part of the region's cultural heritage. During agricultural crises, these grains provided essential support. Socio-economic reports from the 2015 agrarian crisis indicated that at least 17% of families survived solely by consuming “ghas ki roti” (colloquially translated as grass bread). However, agronomically, this term actually refers to fikar (foxtail millet) and samai (little millet), which are highly nutritious, indigenous, and drought-resilient traditional grains of Bundelkhand region (132, 137). Beyond statistics, the story emphasizes millet's role in regional food security, a role that has waned over time.
+
+Scenario of millets cultivation in Bundelkhand
+
+In Bundelkhand, the main challenges in agriculture include water scarcity, depletion of natural resources, and low crop yields (1–1.5 q/ha). The region has a low rainwater-use efficiency of 35%−45% and faces issues, such as erosion, poor soil fertility, frequent droughts, insufficient irrigation, and limited vegetation cover. It experiences extreme temperature fluctuations, with summer heat exceeding 45 °C and winter temperatures dropping to nearly 1 °C. Rainfall occurrence and distribution are also unpredictable. A comprehensive drought-risk assessment identified eight districts of Bundelkhand experience moderate to severe vulnerability to drought (34). In recent decades, millet cultivation has declined due to several factors, including the shift toward cash crops, lack of market infrastructure, and changing dietary preferences. Nonetheless, there is increasing recognition of the importance of revitalizing millet farming to improve food security, nutrition, and climate resilience.
+
+A 56-year trend analysis shows that the area under millet cultivation has significantly decreased in India, including in the states of Uttar Pradesh and Madhya Pradesh. Despite this, pearl millet production has risen considerably across India (136.42%), UP (274.11%), and MP (421.57%). Conversely, sorghum (jowar) and small millet production have fallen (Table 5). The Bundelkhand region has very low productivity for all millets compared to national and state averages (Table 6). Over the past 4 years, district-wise data from Bundelkhand UP reveal that Banda district experienced the highest growth in pearl millet area (44%), production (456%), and yield (1%), while other districts saw declines. In districts such as Hamirpur, Jalaun, Jhansi, Lalitpur, and Mahoba, the area under sorghum production and productivity has increased. Lalitpur district recorded a sharp increase in the area, production, and productivity of small millets (Table 7). Similarly, in Bundelkhand, MP, districts Datia and Sagar have seen increases in pearl millet area, production, and productivity over the last 4 years. Sagar district also reported increased sorghum production, as did Panna for small millets (Table 8).
+
+Long-term changes in area and production of selected millets in India, Madhya Pradesh, and Uttar Pradesh, based on triennium-ending (TE) averages for 1968–69 and 2022–23.
+
+Source: Ministry of Agriculture and Farmer's Welfare (121); Ramadas et al. (122).
+
+Comparative status of millets area, production, and productivity in India, Uttar Pradesh, Madhya Pradesh, and the Bundelkhand region during crop year 2022–23.
+
+mha, million hectares, mt, million ton.
+
+Source: Ministry of Agriculture and Farmer's Welfare (121).
+
+District-wise distribution of millets area, production, and productivity in the Bundelkhand region of Uttar Pradesh.
+
+Source: Ministry of Agriculture and Farmer's Welfare (121). % change values are indicated in bold.
+
+District-wise distribution of millets area, production, and productivity in the Bundelkhand region of Madhya Pradesh.
+
+Source: Ministry of Agriculture and Farmer's Welfare (121). % change values are indicated in bold.
+
+In Lalitpur district of Uttar Pradesh and Panna district of Madhya Pradesh, a substantial increase in area and production of small millets is observed. These districts have tribal communities with minor millet-based food systems. Moreover, millets' promotional activities also help to increase the production of small millets in these districts. Region-specific promotional policies for millets revival after IYM, 2023, have helped create awareness of these miracle grains and thereby increased the area of these crops in some districts.
+
+Growing potential and opportunities of millet cultivation in central India
+
+Millet cultivation is steadily increasing in Bundelkhand due to the crop's ability to adapt to the region's climatic and edaphic conditions. Moreover, large areas of fallow land provide an opportunity to expand cultivation without competing for limited farmland. Furthermore, as tourism in Bundelkhand grows, the local millet industry can benefit by promoting millet-based products, which can generate extra income and help raise awareness of the crop beyond the region. The high nutritional value of millet makes it an ideal crop to fight malnutrition in Bundelkhand, offering a sustainable way to boost both economic stability and food security.
+
+Adaptive traits of millets for Bundelkhand's agroecology
+
+Millets possess multiple complementary adaptations that confer resilience to heat, drought, and degraded soils. From a physiological viewpoint, millets typically have short life cycles (≈12–14 weeks), compact short-statured canopies supported by dense and highly efficient fibrous roots (37). As C4 grasses, millets concentrate CO2 around RuBisCO, suppress photorespiration and enhance photosynthetic efficiency at high temperatures (38). This specialized C4 photosynthetic mechanism yields water-use efficiencies up to 1.5 to 4 times greater than those observed in C3 crops, such as rice and wheat (39). In practice, pearl and foxtail millets exhibit “remarkable drought and heat tolerance” along with high nutrient-use efficiency under low-input conditions (40). Seedlings rapidly extend primary roots, far faster than maize/wheat and develop prolific lateral and crown roots (41). These deep roots can penetrate compacted subsoils to extract water. Together, these traits allow millets to thrive on marginal, low-fertility soils with minimal irrigation or fertilizer and can even prosper in acidic, saline, or aluminum-toxic soils (42).
+
+Fallow land as an opportunity for expansion
+
+According to available data, out of the total geographical area of Bundelkhand (7.09 mha), about 61% is arable land, while the rest is designated for various other uses, including 20.45% forest cover (43). Table 9 shows that the region has 4.04 million hectares of net sown area and 7.05 million hectares of gross cropped area. The cropping intensity is 175%, which is considerably lower than the national average (43). The region has 2,074.43 thousand ha under net irrigation, representing only 48% of the total cultivable area and 54% of the net sown area. In contrast, about 2,305 thousand ha area remains rainfed (43), relying solely on rainfall for moisture. The average landholding size is 1.54 hectares, and 77% of landowners own just 39% of the land (44). Persistent water scarcity, a longstanding problem in the region, plays a significant role in its low agricultural productivity. Main crops grown in the cultivated areas include cereals, pulses, and oilseeds. Farmers primarily cultivate food grains, while fruits and vegetables are mostly grown for family consumption, with limited commercialization (45). Since most farmers operate on small plots and grow crops mainly for household needs, thus, farmers often rear small numbers of livestock such as buffaloes, cows, goats, and sheep, which provide vital supplementary income and nutrition for their families.
+
+Land use pattern in Bundelkhand region of India (2015–16 and 2022–23).
+
+Source: Calculations from data from Directorate of Economics and Statistics, GOI (123).
+
+(Figures in parentheses are the percentage of the total geographical area).
+
+Improved mechanization for higher millet production
+
+Although these traditional grains offer substantial, empirically proven benefits for long-term climate change adaptation and nutritional security, their cultivation and consumption remain limited (46). This is mainly due to challenges such as low yields, high labor demands, costly production, and minimal profits (46, 47). Agricultural mechanization, which involves the systematic use of tools, equipment, and machinery for farming activities, helps replace manual labor with animal power, fossil fuels, or renewable energy throughout the agricultural value chain (48) and (49). Mechanization levels for crops like rice, wheat, maize, sorghum, millets, pulses, oilseeds, cotton, and sugarcane vary widely, with an overall rate of 40% in the country, lower than in comparable developing nations like China (59.5%) and Brazil (75%) (50). Efficient harvesting and threshing processes are vital for millet cultivation, as millets have small seeds that require specialized methods to separate them from mature plants. Developed machinery includes the Multi millet thresher (134); finger millet thresher-cum-pearler (51); multi-millet crop thresher (52); millet thresher (53); axial flow motorized sorghum thresher (54). Furthermore, numerous post-harvest machines have been developed for millet crops, such as the millet mill dehusker (55); foxtail millet dehuller (56); tabletop centrifugal dehuller for small millets (18); finger millet thresher-cum-pearler (57); minor millet dehuller Kodo and Little millet (58); dehulling machines for foxtail and proso millet (59); compact foxtail millet deshelling machine (batch type) (60); barnyard millet dehuller (51); and double-stage dehuller (61).
+
+Millets as an opportunity to combat malnutrition in Bundelkhand
+
+Malnutrition is a significant problem in Bundelkhand, which will be discussed in detail later in this study. Millets, a nutrient-dense crop rich in essential amino acids, vitamins, and a variety of vital micronutrients, can serve as an excellent dietary option to combat this issue in Bundelkhand. By promoting millet consumption and encouraging its cultivation, the region can address food security challenges while providing a sustainable, affordable source of nutrition for its population. The role of millet in improving local diets can greatly impact public health, offering long-term benefits for community wellbeing. Nutri-rich bars or locally produced millets made into “ready-to-use therapeutic foods” (RUTF) can be promoted within local communities to fight malnutrition among the poor. The Central Government has encouraged State Governments and Union Territory Administrations to consider introducing millets into the PM POSHAN Scheme, especially in districts where millet consumption is already a cultural norm (62).
+
+Tourism as a revenue stream for millet products
+
+Bundelkhand, known for its rich history, culture, and natural beauty, has long attracted both Indian and international tourists. Its numerous historical sites, including impressive forts like Orchha, Jhansi, and Kalinjar, as well as the UNESCO World Heritage site of Khajuraho, along with wildlife sanctuaries such as Panna Tiger Reserve, Madhav National Park, and Ken Gharial Sanctuary, have consistently drawn visitors. The region also features many pilgrimage sites such as Chitrakoot, Orchha, and various Jain temples in Khajuraho and Lalitpur, which increase its appeal. As tourism expands in Bundelkhand, there's a great opportunity to promote millet-based products to visitors, generating additional income for local farmers (133). Bundelkhand can highlight millet products as regional specialties, attracting tourists interested in local cuisine. These initiatives can elevate the profile of millet farming in the area and create new income sources, further supporting the region's economy (36, 63).
+
+Major constraints of millets cultivation in Bundelkhand
+
+Millet cultivation in Bundelkhand faces natural, economic, and infrastructural challenges. Tackling these issues will require a collective effort to improve soil and water management, increase awareness of new varieties and cultural practices, and enhance post-harvest management and value addition. It also involves providing improved access to quality inputs, financial support, and market linkages (Figure 6).
+
+Major constraints of millet cultivation in Bundelkhand; constrains are largely abiotic stresses, delayed or inadequate availability of quality inputs, poor agronomic and post-harvest practices, limited financial and credit access, weak market linkages, inadequate extension support, and smallholder socio-economic limitations.
+
+Abiotic stress
+
+Millets known for their resilience to climate challenges, but they face various stressor factors during growth that affect their yield, productivity, and usefulness. These stressors are typically categorized as abiotic or biotic types. The primary stresses affecting millet production include drought, waterlogging, crop lodging, and soil salinity.
+
+Erratic rainfall and drought-prone region
+
+The Bundelkhand region is geographically vulnerable to recurrent droughts, unpredictable rainfall, and water scarcity. Meteorological droughts commonly coincide with the onset of the kharif season and may extend through August or September, exposing rainfed crops to prolonged moisture stress during critical stages of growth (7). Such long dry spells cause significant economic losses for local communities, mainly through decreased crop production and yields. Adaptation methods such as crop scheduling, providing supplementary irrigation during these droughts (136), and drought-resistant millet varieties are crucial for reducing the negative effects of climate variability.
+
+Climate variations
+
+Climatic modeling experiments show that temperatures in the Bundelkhand region are expected to rise by approximately 2 to 3.5 °C by the end of this century (64). Furthermore, projections indicate a 5%−10% increase in rainfall by the 2050s, with fewer but more intense rainy days (65). These changes are significant because higher temperatures and uneven rainfall impact millet's productivity. Econometric analysis suggests that a 1% increase in the annual average temperature results in a 3.06% decrease in millet yield (6).
+
+Heat stress
+
+The Bundelkhand region has a hot, semi-arid climate with large temperature fluctuations. Summer temperatures frequently exceed 40 °C, especially in May and June, while winter temperatures can drop to as low as 1 °C in December and January. The average annual temperature is around 25 °C, with the hottest months in late spring and the coldest in winter. Such extreme temperatures during flowering or grain filling can disrupt pollination and grain development, resulting in poor yield.
+
+Inadequate irrigation infrastructure and depleting groundwater
+
+Water scarcity is a defining characteristic of the dryland ecosystem (135) in Bundelkhand, where only a small fraction of the agricultural land is irrigated. The majority of cultivation in this region remains rainfed and highly dependent on the erratic and uneven distribution of monsoon rainfall (51). Long-term rainfall data from 23 stations in Uttar Pradesh, part of the Bundelkhand region (seven districts), show a 200 mm decline in annual rainfall over six decades, increasing the region's vulnerability (66–68). The persistent, threats of recurrent droughts, prolonged dry spells, and uncertainty in seasonal rainfall patterns make local farmers highly hesitant to risk capital by planting kharif crops. Consequently, they typically cultivate only a single crop during the rabi (post-monsoon) season, relying on residual moisture or supplemental irrigation (68, 69). The traditional practice of decentralized rainwater harvesting, known as the haveli system, has recently become ineffective due to social apathy and neglect (68, 70). About 70%−80% of the region depends on shallow groundwater systems for farming and household use, which are under stress because these wells function for only a few months (68, 71). Farmers typically follow calendar-based irrigation schedules and still use traditional flood irrigation methods, which have low distribution efficiency and require more energy (66).
+
+Erosion-prone and low-fertility soil
+
+In general, Bundelkhand soils can be classified into four types based on their properties: rakar (17.6%), parua (38.5%), kabar (31.4%), and mar (12.4%). Rakar soils are coarse-textured, shallow, and highly permeable, whereas parua soils are alluvial, consisting of a mixture of red and brown soils with moderate infiltration rates. Mar and kabar are black soils that extend to a depth of 1 m, and are characterized by fine texture, having swelling and shrinking properties, and crack development during summer (5). Predominating red soils are newly formed, contain gravels, and are quite shallow (4). These soils typically have poor moisture retention and cannot support rabi crops solely on residual moisture.
+
+Availability of quality inputs on time
+
+Seed, fertilizer, and crop protection products, along with seedlings, feeds, and machinery that support crop and allied production, are examples of agricultural inputs (72). Agricultural inputs are external resources improve crop performance and productivity, ranging from high-quality seeds to advanced machinery like tractors. Indian farmers are characterized by small and fragmented land holdings, dependence on rain for irrigation, use of traditional farming practices, involvement in subsistence farming, and lack of resources, education, and media access (73–75). Agricultural markets are still underdeveloped and lack proper infrastructure and processes (76). The major constraints are:
+
+Improved cultivars
+
+Globally, millets have received very limited research on developing plant varieties to improve yield traits and resistance to biotic and abiotic stress (9). The level of research has historically been low for millets compared to wheat, rice, and maize (77). There is a lack of improved cultivars for this region and no dedicated center to develop cultivars that meet the needs of Bundelkhand farmers. The extensive germplasm collections of millets, which include over 138,000 accessions preserved at the International Crops Research Institute for the Semi-Arid Tropics (ICRISAT) and the National Bureau of Plant Genetic Resources gene banks, serve as a valuable resource for genetic improvement of millet crops. Adequate genetic variation has been reported for various agronomic, adaptation, and grain quality traits (78, 79).
+
+Quality seeds
+
+Many farmers rely on low-quality or saved seeds, leading to reduced productivity and higher vulnerability to diseases due to limited access to improved, high-yield millet seed varieties. The lack of investment in research and development remains a key barrier to the global expansion of millet cultivation. Despite their nutritional benefits and resilience in harsh environments, millets face challenges such as slow technological progress, low-yield varieties, and weak market infrastructure, which hinder their widespread adoption and commercialization. The Agriculture and Allied Activities Sector accounts for about 16% of the country's GDP for FY24 (PE) (80). This sector remains essential to national income, employment (supporting approximately 46.1% of the population), food security, and economic growth, and it affects other sectors of the economy. Funding for agricultural research and development through DARE has increased only slightly by 0.65%, to Rs. 9,941 crore for 2024–25 from Rs. 9,876 crore the previous year. This amounts to roughly 0.2% of the agricultural gross domestic product (GDP), which is about Rs. 47 lakh crore at current prices in 2023–24. This is markedly lower than in other major emerging economies like China and Brazil, which allocate 0.6% and 1.6%, respectively (81). These limited funds restrict efforts to develop improved millet varieties and limit the availability of high-quality seeds (8).
+
+Fertilizers, weedicides, and pesticides
+
+Timely and affordable access to fertilizers, pesticides, and herbicides is crucial for establishing healthy crops. Having these inputs available at key stages of crop growth can help prevent losses in millet yields. Marginal farmers more often face these challenges due to limited credit, which hinders their ability to invest in their farms and increase productivity (82).
+
+Poor agricultural practices
+
+Low adoption of improved cultural practices
+
+Since independence, Indian agricultural policies have consistently aimed to improve farming infrastructure, promote better agricultural practices, and support the socio-economic development of farming communities. Despite a significant rise in agricultural output over the years, many farming communities in India still face poverty (83). The economic unsustainability of the crop production sector, especially for small and marginal farmers, is causing an agrarian crisis that could negatively impact the future of agriculture in the country (84). Educating farmers on the efficient use of agricultural inputs and encouraging the adoption of improved farming techniques can greatly cut crop production costs. In areas like Bundelkhand, initiatives such as accelerated seed replacement—substituting varieties older than 10 years with new ones—and incentivizing the public sector while enabling the private sector to boost quality seed production will be crucial to increasing crop output per unit of time and space (85). Farmers should also be encouraged to follow recommended agronomic practices and ensure proper calibration and balanced use of various agricultural inputs.
+
+Low adoption of mechanization
+
+Challenges in this area include a lack of awareness about new machines, limited availability of equipment designed for millet cultivation, inadequate financial support for adopting new technologies, and insufficient training of extension workers in machine functionality and compliance with standards (86). The use of agricultural machinery such as tractors, planters, and harvesters is low in Bundelkhand due to high costs and limited access to credit, leading to labor-intensive and less efficient farming.
+
+Inadequate post-harvest management
+
+India faces significant grain storage losses exceeding 14 million tons annually (87). Millets are no exception; they are vulnerable to spoilage if not stored at proper moisture levels in adequate storage facilities. Inadequate post-harvest technologies for value addition, along with a lack of awareness, knowledge, and skills among farming communities regarding processing technologies to add value, further diminish the potential to maximize profits from the harvest (88, 89).
+
+Financial and credit issues
+
+Limited access to credit
+
+Credit is undoubtedly a vital input, acting as a catalyst for development. However, it can only supplement, not replace, other factors. India's role in the rural credit mechanism mainly involves working through commercial banks, rural regional banks, and cooperative banks. This limits their capacity to invest in better inputs and technologies (10). Access to institutional credit is higher in the western district than in the Bundelkhand region of Uttar Pradesh (45). The total institutional credit to the agricultural sector increased from Rs. 39,305 crores in 2015–16 to Rs. 169,585 crores in 2022–23 in Uttar Pradesh, and from Rs. 3,952.24 crores to Rs. 9,451.25 crores in Bundelkhand during the same period. The credit disbursed per hectare of Gross Cropped Area (GCA) was highest in Jhansi at Rs. 64,870 and lowest in Chitrakoot at Rs. 11,026 (10). In 2022–23, the highest investment credits in the Bundelkhand region went to Hamirpur (58.44%), Jalaun (23.75%), and Lalitpur (5.72%). Conversely, Banda (0.45%), Chitrakoot (2.59%), and Mahoba (4.54%) received the lowest shares of investment credit. These district disparities in outreach may stem from differences in resource endowments and technological adoption. Based on disbursement data, commercial banks provided the largest share of credit (51.88%), followed by RRBs (33.66 %) and cooperative banks (13.92%) in 2021–22 in Bundelkhand. Agricultural credit disbursed per hectare of GCA was Rs. 31,833 in 2022–23. Notably, the highest per-hectare credit was in Jhansi at Rs. 64,870, followed by Jalaun at Rs. 46,146, Hamirpur at Rs. 37,550, and Lalitpur at Rs. 27,837. Conversely, the lowest credits were in Chitrakoot at Rs. 11,026, Mahoba at Rs. 12,840, and Banda at Rs. 13,722.
+
+Insurance gaps
+
+Agricultural insurance is widely recognized as a crucial tool for helping farmers and herders mitigate some of the negative financial consequences of adverse natural events (11). Clearly, many countries have used insurance to manage agricultural risks (90–92). However, the adoption of crop insurance in Bundelkhand remains limited. Farmers often shoulder the losses from crop failures caused by drought, pests, or disease without sufficient compensation from the government.
+
+Marketing constraints
+
+Limited access to markets is a major obstacle in establishing millets as an alternative to major cereals. Farmers in Bundelkhand often sell their produce to local traders at lower prices due to small quantities and transportation issues. This monopoly causes high price fluctuations. The solution to limited market access is seen in adding value to primary produce, but the lack of processing infrastructure makes it just wishful thinking.
+
+Extension and information issues
+
+The main reasons for the low adoption of modern production techniques in millet farming in Bundelkhand are poor extension services, lack of farmer education, training programs, and incentive schemes. The absence of these factors prevents farmers from learning about government programs that could help them, such as subsidies for irrigation equipment, improved seeds, or financial aid.
+
+Socio-economic constraints
+
+Most farmers in Bundelkhand are small or marginal, owning less than two hectares of land. This limits their ability to invest in expensive inputs and technology, making them more vulnerable to crop failures. Due to limited employment opportunities, many families in Bundelkhand migrate to cities in search of work, leaving fewer members to manage the farm, which hurts agricultural productivity.
+
+R & D scenario of millets in India
+
+Millet research in India started early in the 20th century. Pre-independence systematic breeding of finger millet began at Zonal Agricultural Research Station, V.C. Farm, Mandya, in 1913 under Leslie C. Coleman, enabling the development of pure line cultivar H 22 in 1918. Following, independence, breeding work continued under coordinated research programs, in 1956 the ICAR started the Project for Intensification of Regional Research on Cotton, Oilseeds, and Millets (PIRRCOM) at 17 centers, several focused on sorghum and pearl millet neglecting others, possibly the Indian millet research strategy was influenced by the success of CMS based sorghum and pearl millet hybrids in the United States (93). The All-India Coordinated Sorghum Improvement Project was established in December 1969 with the primary goal of enhancing grain and forage sorghum through multiple collaborating centers nationwide. The regional station of the Indian Agricultural Research Institute (IARI) in Hyderabad was transformed into the National Research Center for Sorghum (NRCS) in 1987, which later merged with the All-India Coordinated Sorghum Improvement Project (AICSIP). In 2009, NRCS was upgraded to the Directorate of Sorghum Research (DSR), which expanded in 2015 into the Indian Institute of Millets Research (IIMR) to focus on all millet crops. It was proposed in 2023 to develop it as a center of excellence (94). The All India Coordinated Millet Improvement Project (AICMIP) was established in 1965. In 1985, pearl millet was separated from other millet crops, leading to the formation of the All India Coordinated Pearl Millet Improvement Project (AICPMIP). Since then, AICPMIP has led the development of diverse improved breeding lines, hybrids, and parental lines, playing a pioneering role in millet crop enhancement (67).
+
+The coordinated breeding efforts have yielded hundreds of improved varieties and hybrids. To date (2014–2023), the Central Variety Release Committee has approved 229 millet varieties for diverse ecologies: 67 sorghum, 68 pearl millet, 19 little millet, 11 kodo, 10 foxtail, 7 proso, 6 barnyard, 40 finger millet, and 1 brown top millet (95). Substantial improvements have been made in sorghum and pearl millet, with over 100 cultivars developed under the AICRP system. Numerous hybrids producing 30%−50% higher yields were introduced for both crops. Successful hybrid development in these mostly cross-pollinated crops was facilitated by the availability of a male sterility system for hybrid seed production. These hybrids have increased yield potential, reaching 5–7 tons per hectare under irrigation in summer. Similarly, in Finger millet, early improvement by recombination breeding among Indian and African ecotypes resulted in 16 Indo-African varieties designated as “INDAF” series, resulting in an increase in productivity (2.5 quintalhec-1) with 50% increase in Karnataka (96). Male sterility sources have been identified in finger millet, such as the GMS line INFM 95001; their utilization in hybrid breeding has remained limited (97). Unlike sorghum and pearl millet, where cytoplasmic male sterility (CMS) systems facilitate large-scale hybrid seed production. Conversely, the small millets (little, foxtail, proso, barnyard, kodo) have lagged in varietal development. Breeding has been constrained by a narrow genetic base, the absence of sterility systems (98), and insufficient funding for improvement programs. While some varieties exist, most are based on pure line selection and hybridization among diverse ecotypes.
+
+Status of malnutrition and biofortified varieties
+
+Malnutrition results from factors at the individual, household, and community levels (99). Child malnutrition is often linked to poor food quality, inadequate food intake, and severe, recurrent infectious diseases, or combinations of these factors (100, 101). According to the United Nations Children's Fund (UNICEF), stunting, or low height for age, causes irreversible physical and mental harm to children (102). Child health and nutritional development require a comprehensive approach involving multiple sectors to fight malnutrition among children (103–106). However, under-resourced areas or underdeveloped regions with complex socio-demographic factors may also contribute to child malnutrition (99, 107, 108). Studies show significant economic disparities in children's health status and the utilization of Integrated Child Development Scheme (ICDS) services in India (107, 109–111). Although nutrition is crucial for achieving Sustainable Development Goals (SDGs) in any country (112), it remains an underprioritized and neglected sector in India. This sector, encompassing nutrition and related areas such as food security, agriculture, water and sanitation, health practices, gender, and health communities, is advocating strongly for nutrition within the SDGs framework (92, 107, 113). India has yet to effectively improve the nutritional health of children, particularly issues related to underweight, wasting, and stunting.
+
+Malnutrition is a serious issue in Bundelkhand. Across 13 districts in Bundelkhand, the proportion of children under 5 who are stunted has increased between 2015–16 and 2020–21. The recently released data from the National Family Health Survey (NFHS), 2020–21, show that nationwide, the percentage of children under 5 who are stunted decreased from 38.4% to 35.5% between 2015–16 and 2019–21, a decline of 2.9% points (Figure 7). In Madhya Pradesh, the percentage of children under 5 who are stunted decreased from 42.0% to 35.7% between 2015–16 and 2020–21, a reduction of 6.3% points. In Uttar Pradesh, the same metric dropped from 46.3% to 39.7% during the same period, a decrease of 6.6% points (Figure 7) (114).
+
+Comparative status of child malnutrition indicators in India and Bundelkhand districts based on NFHS-4 (2015–16) and NFHS-5 (2019–21). The figure presents district-wise changes in the percentage of children under five years who are stunted, wasted, and underweight across selected districts of Uttar Pradesh and Madhya Pradesh.
+
+Indian NARES (National Agricultural Research and Education System), along with ICRISAT, is leading the development of biofortified millet varieties. Its biofortification breeding program for pearl millet follows a three-phase strategy: Phases I, II, and III. The first phase is a short-term approach focused on trait genetics, germplasm screening, and the generation of genetic diversity. The second phase is a medium-term approach that involves validating high-iron and zinc breeding lines and hybrid parents identified through conventional breeding to rapidly develop biofortified varieties or hybrids. The third phase is a long-term approach that develops breeding lines rich in iron and zinc, along with hybrid parent varieties, while maintaining genetic diversity through the ongoing integration of micronutrient traits (115). Collaborative efforts between national and international programs have led to the development of 12 millet varieties: 8 pearl millet, 3 finger millet, and 1 small millet. The finger millet varieties CFMV 1 and 2 are high in calcium, iron, and zinc, while the small millet variety CCLMV1 has elevated levels of iron and zinc (Table 10). Additionally, the Extension Division of ICAR has launched two special programs—Nutri-sensitive Agricultural Resources and Innovations (NARI) and Value Addition and Technology Incubation Centers in Agriculture (VATICA)—to promote the adoption of biofortified varieties through its Krishi Vigyan Kendras (KVKs) (94).
+
+Recently released high-yielding biofortified millet varieties and hybrids with enhanced nutritional traits.
+
+Strategies for revival of millets in Bundelkhand
+
+Bundelkhand, once a prosperous region for growing various millet types, faced a significant decline in millet farming due to the adoption of new agricultural methods and crops. The effort to revive millet farming in Bundelkhand is gaining momentum, supported by initiatives from the central and state governments. The plan for millet revival in Bundelkhand focuses on improving farming techniques, expanding market links, and leveraging the region's climate for millet cultivation.
+
+The strengths, weaknesses, opportunities, and threats (SWOT) of millet cultivation in Central India are presented in Figure 8.
+
+SWOT framework for millet production and value-chain development in Bundelkhand, India.
+
+The revival process involves strategic interventions across various fronts.
+
+Policy support
+
+The Government of India celebrated the year 2023 as the “International Year of Millets” to turn it into a people's movement, promoting Indian millets, recipes, and value-added products worldwide. Millets gained prominence during India's G20 presidency through events like the Millet Culinary Carnival, international trade shows, a chef's conference, exhibitions by Farmers Producer Organizations (FPOs), roadshows, kisan melas, chef training for paramilitary forces, and the ASEAN India Millet Festival in Indonesia. To establish India as a global hub for “Shree Anna,” the Indian Institute of Millets Research (IIMR) in Hyderabad has been designated as the Global Center of Excellence for sharing best practices, research, and technology at both national and international levels (95). Additionally, the new Regional Research Center for Bajra in Gudamalani, near Barmer, Rajasthan, was inaugurated on September 27th, 2023. To enhance global research collaboration and public awareness of millets, a new initiative named “Millets and OtHer Ancient GRains International ReSearcH Initiative (MAHARISHI)” has been launched during the G20 Presidency. Such promotional policies need to be continued to support millet cultivation.
+
+Similarly, the Union Cabinet approved the increase in the Minimum Support Prices (MSP) for all millets for the marketing Season 2024–25. Pearl millet observed an increase of Rs. 125 over the previous year, with an MSP of Rs. 2,625 q. Sorghum hybrid (3,371 Rs/q) and sorghum maldandi (3,421 Rs/q) had increased by Rs, 191 and 196, respectively, from last year. Finger millet observed the highest increase in MSP of RS 444 with MSP of Rs. 4,290 Rs/q (30).
+
+Tailoring new generation varieties and hybrids
+
+For Bundelkhand, millet improvement breeding programs, should be focused on region-specific plant ideotypes; combining drought tolerance, early maturity, stable yield, efficient canopy architecture, biotic-stress resistance, and improved grain nutritional quality. Such ideotypes can be developed more efficiently through the integration of conventional breeding with high-throughput phenotyping, omics-assisted trait discovery, genomic selection, and genome editing (116).
+
+Crop production
+
+This step involves adopting agronomic practices that are resilient to climate change, specifically tailored to the semi-arid conditions of the region. Emphasizing standardization of sowing dates, intercropping, cropping systems, and low-input sustainable farming techniques will be crucial for enhancing millet productivity while preserving soil health. Weeds are a major problem for millets, as no recommended herbicides are present, particularly for minor crops. Research efforts should be focused in these directions.
+
+Nutritional profiling of soils in Bundelkhand will help develop biofortified varieties rich in iron, zinc, and calcium, ensuring they not only survive but also thrive in local soil conditions and provide higher nutritional value to consumers.
+
+Crop protection technologies
+
+This step involves incorporating crop protection methods that reduce biotic stresses. Developing affordable, eco-friendly pest and disease management solutions specifically for millet crops will help maintain these crops without imposing additional costs on farmers.
+
+Millets distribution
+
+Millets can also be distributed through the public distribution system (PDS), although only a few states currently supply them through ration shops. The PDS can be strengthened by emphasizing the high nutritional quality of these millets across the country (117).
+
+Processing
+
+Secondary and tertiary processing, including milling, puffing, and incorporating millets into ready-to-eat products, will further add value and expand market opportunities, leading to higher profits for farmers and entrepreneurs in the region. There is a need to develop and provide suitable machinery and training for farmers.
+
+Development of millet clusters and support systems
+
+Creating seed hubs for these millets will ensure access to high-quality seeds, increase seed output, and develop a sustainable supply chain. Establishing buyback agreements between farmers and local processing units can ensure market stability and provide a consistent income.
+
+Entrepreneurship and marketing
+
+Millet-based products face significant challenges in Bundelkhand due to limited market access, weak supply chains, and low consumer demand. To address these issues, entrepreneurship hubs should focus on developing value-added products such as millet flour, snacks, and beverages, while encouraging youth and women to enter agribusiness. Establishing processing units will improve product shelf life and marketability, and targeted marketing campaigns can raise awareness of millet's nutritional benefits and connect Bundelkhand's farmers to a broader market. The journey of millet revival is not just about reintroducing a forgotten crop; it is about restoring ecological balance, supporting farmers' livelihoods, and nourishing future generations. In Bundelkhand, resilient millet will rise again stronger and more relevant than ever.
+
+Conclusion
+
+Millets can provide both climate resilience and nutritional security to climate-vulnerable regions like Bundelkhand. However, over the years, the region has experienced a significant decline in millet cultivation, often driven by shifts toward input-intensive monocropping or biases in government procurement policies. The analysis presented here emphasizes that reviving millets in Bundelkhand cannot rely solely on crop attributes; instead, strategic interventions are necessary to overcome barriers in seed system extension services, market linkages, credit access, and crop insurance. In addition to investments in processing and mechanization, adding value will be essential to increase profitability. We also recommend incorporating millets into the public distribution system and midday meals to connect production with demand. The SWOT analysis results reveal sufficient opportunities for Bundelkhand to establish itself as a hub for climate-smart, nutrient-rich grains, provided weaknesses and threats are systematically addressed. Reviving millet farming will not only diversify cropping systems but also improve food security, decrease vulnerability to climate variability, and generate livelihood opportunities through agri-entrepreneurship and tourism-driven value chains.
+
+Acknowledgments
+
+We acknowledge the ICAR-Indian Institute of Millets Research, Hyderabad, for gathering the millets statistics.
+
+Edited by: Teodora Ivanova, Bulgarian Academy of Sciences, Bulgaria
+
+Reviewed by: Tiatou Souho, Université de Kara, Togo
+
+Dhruvisha Mehta, Bhakta Kavi Narsinh Mehta University Department of Life Sciences, India
+
+Author contributions
+
+RK: Conceptualization, Writing – review & editing, Writing – original draft, Software, Data curation. SS: Writing – original draft, Methodology. SY: Writing – review & editing, Software. JT: Conceptualization, Data curation, Writing – original draft, Writing – review & editing. AR: Formal analysis, Visualization, Software, Writing – original draft. NK: Writing – review & editing, Formal analysis, Software. MS: Investigation, Writing – review & editing. DJ: Conceptualization, Supervision, Writing – original draft, Writing – review & editing. PR: Writing – review & editing, Formal analysis, Data curation.
+
+Conflict of interest
+
+The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+Generative AI statement
+
+The author(s) declared that generative AI was not used in the creation of this manuscript.
+
+Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.
+
+Publisher's note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+References
+
+HarishMS BhukerA ChauhanBS. Millet production, challenges, and opportunities in the Asia-pacific region: a comprehensive review. Front Sustain Food Syst. (2024) 8:1386469. doi: 10.3389/fsufs.2024.1386469
+
+Millet production, challenges, and opportunities in the Asia-pacific region: a comprehensive review
+
+TiwariH NareshRK BhattR BhatiaA KumarY PhaugatM . Underutilized nutrient rich millets: challenges and solutions for India's food and nutritional security: a review. Int J Plant Soil Sci. (2023) 35:45–56. doi: 10.9734/ijpss/2023/v35i22758
+
+Underutilized nutrient rich millets: challenges and solutions for India's food and nutritional security: a review
+
+VeerabadhranV GoliP RajeshwariB PalakuruHR. A critical review of the history and practices of millets in India. J Drug Res Ayurvedic Sci. (2023) 8:S18–25. doi: 10.4103/jdras.jdras_113_23
+
+A critical review of the history and practices of millets in India
+
+LakariaBL NarayanD KatiyarVS BiswasH JhaP SomasundaramJ. Runoff and soil loss under varying rainfall magnitudes and its prediction for different vegetative cover s in Bundelkhand region. Indian J Soil Conserv. (2011) 39:1–8.
+
+Runoff and soil loss under varying rainfall magnitudes and its prediction for different vegetative cover s in Bundelkhand region
+
+SomasundaramJ LalR SinhaNK DalalR ChitralekhaA ChaudharyRS . Cracks and potholes in vertisols: characteristics, occurrence, and management. Adv Agron. (2018) 149:93–159. doi: 10.1016/bs.agron.2018.01.001
+
+Cracks and potholes in vertisols: characteristics, occurrence, and management
+
+JadaunKK KhanAA. Impact of Climate Change on Millet Yield in India since 1991: An Econometric Analysis, Vol. 51 (2023). p. 129–39. Available online at: https://agris.fao.org/search/en/providers/122664/records/64b529416e070f62ec8394e3 (Accessed October 30, 2025).
+
+KarSK ThomasT SinghRM. Identification of drought prone areas and trend analysis of rainfall phenomenon in Dhasan Basin. Indian J Dryland Agric Res Dev. (2016) 31:9. doi: 10.5958/2231-6701.2016.00017.8
+
+Identification of drought prone areas and trend analysis of rainfall phenomenon in Dhasan Basin
+
+MuskanF RedhuM RedhuS RahimiM. Millets in the global market: a critical review of challenges and opportunities. Food Prod Process Nutr. (2025) 7:1–14. doi: 10.1186/s43014-025-00316-1
+
+Millets in the global market: a critical review of challenges and opportunities
+
+YiJ LiH ZhaoY ShaoM ZhangH LiuM. Assessing soil water balance to optimize irrigation schedules of flood-irrigated maize fields with different cultivation histories in the arid region. Agric Water Manag. (2022) 265:107543. doi: 10.1016/j.agwat.2022.107543
+
+Assessing soil water balance to optimize irrigation schedules of flood-irrigated maize fields with different cultivation histories in the arid region
+
+ParvatS. Assessing the growth performance of millet in Uttar Pradesh: a decomposition analysis. Bhartiya Krishi Anusandhan Patrika. (2024) 39:282–7.
+
+Assessing the growth performance of millet in Uttar Pradesh: a decomposition analysis
+
+GeorgeT-M Kwadzo KuwornuJKM AmaduISB. Food crop farmers' willingness to participate in market-based crop insurance scheme: evidence from Ghana. Res Appl Econ. (2013) 5:1–21. doi: 10.5296/rae.v5i1.2617
+
+Food crop farmers' willingness to participate in market-based crop insurance scheme: evidence from Ghana
+
+MishraPS ChaurasiaH. Nutrition status and socio-economic inequality among children (0-59 months) across different regions of Uttar Pradesh. Int J Sci Rep. (2021) 7:532–43. doi: 10.18203/issn.2454-2156.IntJSciRep20214102
+
+Nutrition status and socio-economic inequality among children (0-59 months) across different regions of Uttar Pradesh
+
+SinhaRK DuaR BijalwanV RohatgiS KumarP. Determinants of stunting, wasting, and underweight in five high-burden pockets of four Indian States. Indian J Commun Med. (2018) 43:279–83. doi: 10.4103/ijcm.IJCM_151_18PMC631929130662180
+
+Determinants of stunting, wasting, and underweight in five high-burden pockets of four Indian States
+
+BoirojuNK VenkaiahK. Nutritional status of the population in Bundelkhand region. Indian J Nutr Diet. (2018) 55:334–44. doi: 10.21048/ijnd.2018.55.3.20165
+
+Nutritional status of the population in Bundelkhand region
+
+Ministry of Health and Family Welfare. National Family Health Survey-5: Uttar Pradesh Report. Government of India (2020).
+
+Ghosh-JerathS SinghA MagsumbolMS LyngdohT KhandpurN BabuS. Dimensions of nutritional vulnerability: Assessment of women and children in Sahariyatribal community of Madhya Pradesh in India. Indian J Public Health. (2013) 57:260–7. doi: 10.4103/0019-557X.12326824351389
+
+Dimensions of nutritional vulnerability: Assessment of women and children in Sahariyatribal community of Madhya Pradesh in India
+
+GeethaK YankanchiGM HulamaniS HiremathN. Glycemic index of millet based food mix and its effect on pre diabetic subjects. J Food Sci Technol. (2020) 57:2732–8. doi: 10.1007/s13197-020-04309-532549623 PMC7270244
+
+Glycemic index of millet based food mix and its effect on pre diabetic subjects
+
+GowdaNAN SiliveruK PrasadPVV BhattY NetravatiBP GurikarC. Modern processing of Indian millets: a perspective on changes in nutritional properties. Foods. (2022) 11:499. doi: 10.3390/foods1104049935205975 PMC8871339
+
+Modern processing of Indian millets: a perspective on changes in nutritional properties
+
+KheyaSA TalukderSK DattaP YeasminS RashidMH HasanAK . Millets: the future crops for the tropics - Status, challenges and future prospects. Heliyon. (2023) 9:e22123. doi: 10.1016/j.heliyon.2023.e2212338058626 PMC10695985
+
+Millets: the future crops for the tropics - Status, challenges and future prospects
+
+GaikwadV RasaneP SinghJ IdateA KumthekarS. Millets: nutritional potential and utilization. Pharm Innov J. (2021) 10:310–3. doi: 10.22271/tpi.2021.v10.i5e.6225
+
+Millets: nutritional potential and utilization
+
+JacobJ KrishnanV AntonyC BhavyasriM ArunaC MishraK . The nutrition and therapeutic potential of millets: an updated narrative review. Front Nutr. (2024) 11:1346869. doi: 10.3389/fnut.2024.134686938746941 PMC11091339
+
+The nutrition and therapeutic potential of millets: an updated narrative review
+
+ChandrasekaraA ShahidiF. Inhibitory activities of soluble and bound millet seed phenolics on free radicals and reactive oxygen species. J Agric Food Chem. (2011) 59:428–36. doi: 10.1021/jf103896z21133411
+
+Inhibitory activities of soluble and bound millet seed phenolics on free radicals and reactive oxygen species
+
+SinghV HwangN KoG TatsuyaU. Effects of digested Cheonggukjang on human microbiota assessed by in vitro fecal fermentation. J Microbiol. (2021) 59:217–27. doi: 10.1007/s12275-021-0525-x33527320
+
+Effects of digested Cheonggukjang on human microbiota assessed by in vitro fecal fermentation
+
+WangH FuY ZhaoQ LiuZ WangC XueY . Effects of heat-treated starch and protein from foxtail millet (Setaria italica) on type 2 diabetic mice. Food Chem. (2023) 404:134735. doi: 10.1016/j.foodchem.2022.13473536444094
+
+Effects of heat-treated starch and protein from foxtail millet (Setaria italica) on type 2 diabetic mice
+
+DrèzeJ KheraR. Recent social development in India: some lessons from the nutrition debate. Econ Polit Wkly. (2013) 48:45–52. doi: 10.2139/ssrn.2800699
+
+Recent social development in India: some lessons from the nutrition debate
+
+KuhnleinHV ErasmusB SpigelskiD. Indigenous peoples' food systems: the many dimensions of nutrition. Rome: FAO (2009).
+
+Food and Agriculture Organization. The state of food security and nutrition in the world 2021. Rome: FAO (2021).
+
+OjhaPK KumarA OjhaP. Revitalizing millet-based food systems in Bundelkhand: a review of culinary heritage and local recipes. Int J Innov Sci Res Technol. (2025) 10:971–3. doi: 10.38124/ijisrt/25jun134
+
+Revitalizing millet-based food systems in Bundelkhand: a review of culinary heritage and local recipes
+
+U.S Department of Agriculture. Home | USDA Foreign Agricultural Service. Government Website (2025). Available online at: https://www.fas.usda.gov/home (Accessed November 11, 2025).
+
+Press Information Bureau. Cabinet approves Minimum Support Prices (MSP) for Kharif Crops for Marketing Season 2024-25. New Delhi (2024). Available online at: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2026697 (Accessed November 11, 2025).
+
+Ministry of Agriculture and Farmer's Welfare. Home | Department of Agriculture and Farmers Welfare | MoA and FW | Government of India, India (2024). Available online at: https://agriwelfare.gov.in/ (Accessed November 11, 2025).
+
+PrakashB SatyaS GhoshSN ChourasiaLP. Problems and potentials of Bundelkhand with special reference to water resource base. New Delhi: Indian Institute of Technology, Centre for Rural Development and Technology (1998).
+
+AnujaAR. Analysis of factors triggering distress migration in Bundelkhand Region of Central India. Econ Aff. (2018) 63:1055–9. doi: 10.30954/0424-2513.4.2018.31
+
+Analysis of factors triggering distress migration in Bundelkhand Region of Central India
+
+GuptaN SrivastavaAK PandeyVN. Biodiversity and nutraceutical quality of some Indian millets. Proc Natl Acad Sci India Section B Biol Sci. (2012) 82:265–73. doi: 10.1007/s40011-012-0035-z
+
+Biodiversity and nutraceutical quality of some Indian millets
+
+SandhuL GautamU GhoshP DubeyS SinghA KumarR SinghH. Agro-climatic Region Centered Research and Development Planning (Technical Report). Jhansi: ICAR-Indian Grassland and Fodder Research Institute (IGFRI) (2016). Available online at: https://www.researchgate.net/publication/323280087_Agro-climatic_Region_Centered_Research_and_Development_Planning_Central_Plateau_and_Hill_Region (Accessed November 11, 2025).
+
+NITIAayog. Annual Report 2018-19. NITI Aayog (2018). Available online at: https://www.niti.gov.in/sites/default/files/2023-02/AnnualReport2019.pdf (Accessed November 11, 2025).
+
+BandyopadhyayT MuthamilarasanM PrasadM. Millets for next generation climate-smart agriculture. Front Plant Sci. (2017) 8:1266. doi: 10.3389/fpls.2017.0126628769966 PMC5513978
+
+Millets for next generation climate-smart agriculture
+
+AubryS BrownNJ HibberdJM. The role of proteins in C3 plants prior to their recruitment into the C4 pathway. J Exp Bot. (2011) 62:3049–59. doi: 10.1093/jxb/err01221321052
+
+The role of proteins in C3 plants prior to their recruitment into the C4 pathway
+
+SageRF ZhuX-G. Exploiting the engine of C4 photosynthesis. J Exp Bot. (2011) 62:2989–3000. doi: 10.1093/jxb/err17921652533
+
+Exploiting the engine of C4 photosynthesis
+
+ZhaoY LiuJ KuerbanZ WangH YangB WangH-J . Drought tolerance evaluation and classification of foxtail millet core germplasms using comprehensive tolerance indices. Life. (2025) 15:1485. doi: 10.3390/life1509148541010427 PMC12471440
+
+Drought tolerance evaluation and classification of foxtail millet core germplasms using comprehensive tolerance indices
+
+PassotS GnackoF MoukouangaD LucasM Guyomarc'hS OrtegaBM . Characterization of pearl millet root architecture and anatomy reveals three types of lateral roots. Front Plant Sci. (2016) 7:829. doi: 10.3389/fpls.2016.0082927379124 PMC4904005
+
+Characterization of pearl millet root architecture and anatomy reveals three types of lateral roots
+
+MukherjeeB JhaRK SattarA DuttaS BhattacharyaU SamantaS . Harnessing the potential of millets for climate-resilient and sustainable agriculture. Front Plant Sci. (2025) 16:1574699. doi: 10.3389/fpls.2025.157469940567416 PMC12188307
+
+Harnessing the potential of millets for climate-resilient and sustainable agriculture
+
+Department Department of Agriculture & Farmers Welfare and and Ministry of Agriculture & Farmers Welfare. Annual Report- 2021-22 (Annual Report). New Delhi: Government of India (2021). Available online at: https://agriwelfare.gov.in/Documents/annual-report-2021-22.pdf (Accessed November 11, 2025).
+
+UNDP. National Human Development Report [India] | United Nations Development Programme (2012). Available online at: https://www.undp.org/india/publications/national-human-development-report-india (Accessed November 11, 2025).
+
+KumarD RanjanR MeenaMK YadavRS GuptaG JingerD . Exploring conservation agricultural practices in Bundelkhand Region, Central India. In:JayaramanS DalalRC PatraAK ChaudhariSK, editors. Conservation Agriculture: A Sustainable Approach for Soil Health and Food Security. Singapore: Springer (2021). p. 195–222.
+
+Exploring conservation agricultural practices in Bundelkhand Region, Central India
+
+PhiriK DubeT MoyoP NcubeC NdlovuS. Full article: Small grains “resistance”? Making sense of Zimbabwean smallholder farmers' cropping choices and patterns within a climate change context (2019). Available online at: https://www.tandfonline.com/doi/full/10.1080/23311886.2019.1622485 (Accessed November 4, 2025).
+
+MathewA. The feasibility of small grains as an adoptive strategy to climate change. Russ J Agric Soc Econ Sci. (2015) 41:40–55. doi: 10.18551/rjoas.2015-05.04
+
+The feasibility of small grains as an adoptive strategy to climate change
+
+MwangiE WetterhallF DutraE GiuseppeFD. Forecasting droughts in East Africa. Hydrol Earth Syst Sci. (2014) 18:10209–30. doi: 10.5194/hessd-10-10209-2013
+
+Forecasting droughts in East Africa
+
+DaumT BirnerR. Agricultural mechanization in Africa: myths, realities and an emerging research agenda. Glob Food Secur. (2020) 26:100393. doi: 10.1016/j.gfs.2020.100393
+
+Agricultural mechanization in Africa: myths, realities and an emerging research agenda
+
+FangC. Development of agricultural mechanization in China. Presentation (2017). Available online at: https://forum2017.iamo.de/microsites/forum2017.iamo.de/fileadmin/presentations/B5_Fang.pdf (Accessed November 11, 2025).
+
+SinghKP MishraA MishraHN. Fuzzy analysis of sensory attributes of bread prepared from millet-based composite flours. Lebensm Wiss Technol. (2012) 48:276–82. doi: 10.1016/j.lwt.2012.03.026
+
+Fuzzy analysis of sensory attributes of bread prepared from millet-based composite flours
+
+SinghalR. Design of multi-crop thresher: a case study, Madanlal Kumawat (2024). Available online at: https://www.scribd.com/document/714117837/Design-of-Multi-Crop-Thresher-Case-Study (Accessed February 5, 2024).
+
+GbaboA GanaIM AmotoMS. Design, fabrication and testing of a millet thresher (2013). Available online at: https://www.semanticscholar.org/paper/Design%2C-fabrication-and-testing-of-a-millet-Gbabo-Gana/a3a4acff196c2f7db9180178f5fbcb8993d0ca82 (Accessed October 30, 2025).
+
+SimonyanKJ. Development of a motorized stationary sorghum thresher. Agricultural Mechan Asia Afr Latin Am. (2009) 40:47–55.
+
+Development of a motorized stationary sorghum thresher
+
+BhandariGR GauchanD BhandariB JoshiBK PantaS. Advancement, simplification and piloting of electrical Proso Millet De-Husker (Chino Kutak). J Nepal Agric Res Council. (2021) 7:67–74. doi: 10.3126/jnarc.v7i1.36922
+
+Advancement, simplification and piloting of electrical Proso Millet De-Husker (Chino Kutak)
+
+Chikkaballapur KrishnappaS SaravananS NatarajanV. Development and performance evaluation of foxtail millet (Setaria italica L) dehuller. J Food Process Eng. (2022) 45:e13937. doi: 10.1111/jfpe.13937
+
+Development and performance evaluation of foxtail millet (Setaria italica L) dehuller
+
+PowarRV AwareVV PatilSB ShaharePU. Development and evaluation of finger millet thresher-cum-pearler. J Biosyst Eng. (2019) 44:194–206. doi: 10.1007/s42853-019-00029-7
+
+Development and evaluation of finger millet thresher-cum-pearler
+
+PatilM GuptaA NayakP. Design, development and performance evaluation of minor millet de-husker. Int J Farm Sci. (2018) 8:63. doi: 10.5958/2250-0499.2018.00015.0
+
+Design, development and performance evaluation of minor millet de-husker
+
+BasnetA KhadkaN. Design and fabrication of De-husking machine using Cam follower mechanism for Proso (cheeno), Fox-tail (Kaguno) millet. Eng Arch. (2020). doi: 10.31224/osf.io/v5n4g
+
+Design and fabrication of De-husking machine using Cam follower mechanism for Proso (cheeno), Fox-tail (Kaguno) millet
+
+UllegaddiMM Mahandra BabuNC FaisalAR MohammadM ShreenidhiMS AnjumS. Design and development of compact Foxtail millet deshelling machine. Mater Today Proc. (2021) 42:781–5. doi: 10.1016/j.matpr.2020.11.314
+
+Design and development of compact Foxtail millet deshelling machine
+
+KaleemullahS ReddyMR PrabhakarB. Performance evaluation of minor millet processing machines suitable for small and medium scale industries. Pharm Innov J. (2023) 12:2726–9.
+
+Performance evaluation of minor millet processing machines suitable for small and medium scale industries
+
+Press Information Bureau Government Government of India. PM POSHAN (Press release). PIB Delhi: Ministry of Women and Child Development (2022). Available online at: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1812421 (Accessed November 11, 2025).
+
+Ministry Ministry of Tourism Government Government of India 2022. (2022). Available online at: https://tourism.gov.in/ (Accessed November 11, 2025).
+
+KediaS. Forming the basis for integration of local climate governance into development plans for resilient livelihood transformations in Bundelkhand Region: two opposing perspectives. SSRN Electron J. (2010). doi: 10.2139/ssrn.1604180
+
+Forming the basis for integration of local climate governance into development plans for resilient livelihood transformations in Bundelkhand Region: two opposing perspectives
+
+BishtH ShaikhGG. Climate resilient development in Bundelkhand region of Madhya Pradesh- mainstreaming Climate Change Adaptation in Policy and Planning (2015). Available online at: https://devalt.org/images/L2_ProjectPdfs/ClimateResilientDevelopmentInBundelkhandRegionof%20MadhyaPradesh_SynthesisReport.pdf (Accessed November 11, 2025).
+
+GargKK WaniSP PatilMD. A simple and farmer-friendly decision support system for enhancing water use efficiency in agriculture: tool development, testing and validation. Curr Sci. (2016) 110:1716–29. doi: 10.18520/cs/v110/i9/1716-1729
+
+A simple and farmer-friendly decision support system for enhancing water use efficiency in agriculture: tool development, testing and validation
+
+RaoBD ReddyS SeetharamaN. Reorientation of Investment in R & D of Millets for Food Security: The Case of Sorghum in India (2007).
+
+ThomasT JaiswalRB NayakPC GhoshNC. Comprehensive evaluation of the changing drought characteristics in Bundelkhand region of Central India. Meterol Atmos Phys. (2015) 127:163–82. doi: 10.1007/s00703-014-0361-1
+
+Comprehensive evaluation of the changing drought characteristics in Bundelkhand region of Central India
+
+SinghS NayakS KanojiaRK. Farmers' perception and micro-level climate adaptation strategies in Bundelkhand region, India. Asian J Adv Agric Res. (2020) 12:28–41. doi: 10.9734/ajaar/2020/v12i330086
+
+Farmers' perception and micro-level climate adaptation strategies in Bundelkhand region, India
+
+SahuRK RawatAK RaoDLN. Traditional rainwater management system (‘Haveli') in Vertisols of central India improves carbon sequestration and biological soil fertility. Agric Ecosyst Environ. (2015) 200:94–101. doi: 10.1016/j.agee.2014.11.005
+
+Traditional rainwater management system (‘Haveli') in Vertisols of central India improves carbon sequestration and biological soil fertility
+
+ShahT. Climate change and groundwater: India's opportunities for mitigation and adaptation (2013). Available online at: https://hdl.handle.net/10568/37229 (Accessed October 30, 2025).
+
+PathaniaA. Constraints in farmers' purchase decisions of agricultural inputs in High Hills Temperate Wet Zone of Himachal Pradesh. Econ Aff. (2024) 69:849–55. doi: 10.46852/0424-2513.3.2024.9
+
+Constraints in farmers' purchase decisions of agricultural inputs in High Hills Temperate Wet Zone of Himachal Pradesh
+
+KumarN KapoorS. Extensiveness of farmers' buying process of agri-inputs in India: implications for marketing. J Agribus Dev Emerg Econ. (2017) 7:35–51. doi: 10.1108/JADEE-02-2015-0013
+
+Extensiveness of farmers' buying process of agri-inputs in India: implications for marketing
+
+Ministry of Agriculture. State of Indian Agriculture 2012-13 (annual report) (2014). Available online at: http://164.100.47.132/paperlaidfiles/AGRICULTURE/State%20of%20Indian%20Agriculture%202012-13%20%28English%29%20with%20cover.pdf (Accessed June 25, 2015).
+
+National National Council of Educational Research and Technology NewDelhi. Land resource and agriculture, India People and Economy. In: India People and Economy. New Delhi: National Council of Educational Research and Technology (2015). 21–40.
+
+Land resource and agriculture, India People and Economy
+
+Ministry of Agriculture. Annual Report 2014-15, Volume II (No. Volume II). New Delhi (2014). Available online at: https://agriwelfare.gov.in/Documents/AR-2014-15.pdf (Accessed November 11, 2025).
+
+NAAS. IYoM2023: Mainstreaming Millets for Better Nutrition Outcomes. National Academy of Agricultural Sciences (NAAS) (2022). Available online at: https://naas.org.in/News/NN22042022.pdf (Accessed November 11, 2025).
+
+UpadhyayaHD Thomas Hash CJr SenapathyS VarshneyRK HoisingtonDA RaiKN . Development of composite collection and genotyping of pearl millet [Pennisetum glaucum (L.) R. Br.]. Presented at the Annual Research Meeting. Generation Challenge Program 2006 (2006). Available online at: https://researchportal.murdoch.edu.au/esploro/outputs/conferencePresentation/Development-of-composite-collection-and-genotyping/991005544860707891 (Accessed October 30, 2025).
+
+YadavO UpadhyayaH ReddyKN JukantiAK PandeyS TyagiR. Genetic resources of pearl millet: status and utilization. Indian J Plant Genet Resour. (2017) 30:31–47. doi: 10.5958/0976-1926.2017.00004.3
+
+Genetic resources of pearl millet: status and utilization
+
+Government Government of India Ministry Ministry of Finance. Economic Survey, Government of India 2024-25. New Delhi: Ministry of Finance, Government of India (2025). Available online at: https://www.indiabudget.gov.in/economicsurvey/ (Accessed November 11, 2025).
+
+ReddyAA LingareddyT. India must increase investment in agricultural research to strengthen climate resilience. The Wire (2024). Available online at: https://thewire.in/agriculture/india-must-increase-investment-in-agricultural-research-to-strengthen-climate-resilience (Accessed November 11, 2025).
+
+India must increase investment in agricultural research to strengthen climate resilience
+
+ICRISAT. ICRISAT Annual Report 2019 In Focus: Special lift out on Modernizing Breeding (Annual Report). Patancheru, Telengana (2019). Available online at: https://www.icrisat.org/wp-content/uploads/2020/08/Annual-Report-2019.pdf (Accessed November 11, 2025).
+
+BhoiBB KunduS KishoreV SuganthiD. Supply Chain Dynamics and Food Inflation in India (2019). Available online at: https://www.researchgate.net/publication/348993994_Supply_Chain_Dynamics_and_Food_Inflation_in_India (Accessed November 11, 2025).
+
+ChandR. Doubling farmers' income: strategy and prospects. Indian J Agric Econ. (2017) 72:1–23.
+
+Doubling farmers' income: strategy and prospects
+
+ChoudharyJ ShelarR ThakurK SinghR Rimpika. Millets in India: production, consumption and impact on food security. Asian J Agric Ext Econ Sociol. (2023) 41:151–62. doi: 10.9734/ajaees/2023/v41i81991
+
+Millets in India: production, consumption and impact on food security
+
+ChakrabortyS DasS GarjePKT BariaK. Millets: the wholesome supplement of contemporary times. Int J Adv Biochem Res. (2025) 9:276–81. doi: 10.33545/26174693.2025.v9.i1d.3473
+
+Millets: the wholesome supplement of contemporary times
+
+BishekoMJ RejikumarG IbirogbaD KikonyogoS. Traditional grain storage methods: an exploration of their contribution to the sustainability of Indian agriculture. Cogent Food Agric. (2023) 9:2276559. doi: 10.1080/23311932.2023.2276559
+
+Traditional grain storage methods: an exploration of their contribution to the sustainability of Indian agriculture
+
+ChapkeRR BurukasriKS MuppidiS. Traditional post-harvest operations of millets and drudgery of women. Indian J Tradit Knowl. (2024) 23:805–11. doi: 10.56042/ijtk.v23i8.13123
+
+Traditional post-harvest operations of millets and drudgery of women
+
+JeevaC JoshiK SinghA BeheraBC. Engendering finger millet-based value chains for livelihood and nutritional security of women in agriculture. Curr Sci. (2019) 116:1893. doi: 10.18520/cs/v116/i11/1893-1896
+
+Engendering finger millet-based value chains for livelihood and nutritional security of women in agriculture
+
+de JanvryA DequiedtV SadouletE. The demand for insurance against common shocks. J Dev Econ. (2014) 106:227–38. doi: 10.1016/j.jdeveco.2013.10.001
+
+The demand for insurance against common shocks
+
+HillRV KumarN MagnanN MakhijaS de NicolaF SpielmanDJ . Ex ante and ex post effects of hybrid index insurance in Bangladesh. J Dev Econ. (2019) 136:1–17. doi: 10.1016/j.jdeveco.2018.09.00331007349 PMC6472668
+
+Ex ante and ex post effects of hybrid index insurance in Bangladesh
+
+SmithLC HaddadL. Reducing child undernutrition: past drivers and priorities for the post-MDG era. World Dev. (2015) 68:180–204. doi: 10.1016/j.worlddev.2014.11.014
+
+Reducing child undernutrition: past drivers and priorities for the post-MDG era
+
+StephensJC HollandRF. Cytoplasmic male-sterility for hybrid sorghum seed production. Agron J. (1954) 46:20–3. doi: 10.2134/agronj1954.00021962004600010006x
+
+Cytoplasmic male-sterility for hybrid sorghum seed production
+
+TiwariJK SinghAK KhanR AbrolG. Food System for sustainability and profitability of millets (Strategy paper) (2024).
+
+Ministry of Agriculture and Farmers Welfare. Promoting the Production of Millets. New Delhi: Government of India; Department of Agriculture and Farmers Welfare (2023). Available online at: https://sansad.in/getFile/loksabhaquestions/annex/1714/AU1543.pdf?source=pqals (Accessed May 19, 2026).
+
+SeetharamA RileyKW HarinarayanaG. Small millets in global agriculture. In: Proceedings of the First International Small Millets Workshop (1990). Available online at: https://agris.fao.org/search/en/providers/122621/records/6473968c3ed73003714ccd19 (Accessed May 19, 2026).
+
+Small millets in global agriculture
+
+GuptaSC MuzaFR AndrewsDJ. Registration of INFM 95001 finger millet genetic male-sterile line. Crop Sci. (1997) 37. doi: 10.2135/cropsci1997.0011183X003700040097x
+
+Registration of INFM 95001 finger millet genetic male-sterile line
+
+NagarajaTE Gazala ParveenS MeenakshiJ MurtujasabS Chetana ManjunathaM . Panorama of small millets breeding: a review. Plant Breed. (2024) 143:810–27. doi: 10.1111/pbr.13211
+
+Panorama of small millets breeding: a review
+
+StoryWT CarpianoRM. Household social capital and socioeconomic inequalities in child undernutrition in rural India. Soc Sci Med. (2017) 181:112–21. doi: 10.1016/j.socscimed.2017.03.04328390226
+
+Household social capital and socioeconomic inequalities in child undernutrition in rural India
+
+CorsiDJ Mejía-GuevaraI SubramanianSV. Risk factors for chronic undernutrition among children in India: estimating relative importance, population attributable risk and fractions. Soc Sci Med. (2016) 157:165–85. doi: 10.1016/j.socscimed.2015.11.01426625852
+
+Risk factors for chronic undernutrition among children in India: estimating relative importance, population attributable risk and fractions
+
+de OnisM BlössnerM. The World Health Organization Global Database on Child Growth and Malnutrition: methodology and applications. Int J Epidemiol. (2003) 32:518–26. doi: 10.1093/ije/dyg09912913022
+
+The World Health Organization Global Database on Child Growth and Malnutrition: methodology and applications
+
+GhatakS. The under-nutrition problem in Bundelkhand should receive equalattention of the policymakers, if not more. ResearchGate. (2021) 6.
+
+The under-nutrition problem in Bundelkhand should receive equalattention of the policymakers, if not more
+
+AwasthiS VermaT SanghviT FrongilloEA. Path to severe acute malnutrition in children below 2 years of age: findings of qualitative research in Uttar Pradesh, North India. Clin Epidemiol Glob Health. (2019) 7:246–52. doi: 10.1016/j.cegh.2018.11.001
+
+Path to severe acute malnutrition in children below 2 years of age: findings of qualitative research in Uttar Pradesh, North India
+
+International Food Policy Research Institute. Global nutrition report 2016: from promise to impact: ending malnutrition by 2030. Washington, DC: IFPRI Synopses (2016). Available online at: https://ideas.repec.org//p/fpr/synops/9780896292239.html (Accessed October 31, 2025).
+
+KumarV. Trends and Patterns in Agriculture Credit in India: A District Level Analysis of Uttar Pradesh (Report). Mumbai: National Bank for Agriculture and Rural Development (2021). Available online at: https://www.nabard.org/auth/writereaddata/tender/2501235626trends-and-patterns-in-agriculture-credit-in-india.pdf (Accessed November 11, 2025).
+
+MohantySK. Multidimensional poverty and child survival in India. PLoS ONE. (2011) 6:e26857. doi: 10.1371/journal.pone.002685722046384 PMC3203176
+
+Multidimensional poverty and child survival in India
+
+BalarajanY ReichMR. Political economy of child nutrition policy: a qualitative study of India's Integrated Child Development Services (ICDS) scheme. Food Policy. (2016) 62:88–98. doi: 10.1016/j.foodpol.2016.05.001
+
+Political economy of child nutrition policy: a qualitative study of India's Integrated Child Development Services (ICDS) scheme
+
+PathakPK SinghA. Trends in malnutrition among children in India: growing inequalities across different economic groups. Soc Sci Med. (2011) 73:576–85. doi: 10.1016/j.socscimed.2011.06.02421798638
+
+Trends in malnutrition among children in India: growing inequalities across different economic groups
+
+Ministry Ministry of Health and Family Welfare and and Government of India. National Family Health Survey (NFHS-3) 2005-06 (Survey repory\t). India (2007). Available online at: https://dhsprogram.com/pubs/pdf/frind3/frind3-vol1andvol2.pdf (Accessed November 11, 2025).
+
+Ministry Ministry of Health and Family Welfare GOI. National Family Health Survey (NFHS-4) 2015-16. Mumbai (2017). Available online at: https://dhsprogram.com/pubs/pdf/fr339/fr339.pdf (Accessed November 11, 2025).
+
+NandyS IrvingM GordonD SubramanianSV SmithGD. Poverty, child undernutrition and morbidity: new evidence from India. Bull World Health Organ. (2005) 83:210–6.15798845 PMC2624218
+
+Poverty, child undernutrition and morbidity: new evidence from India
+
+UNSCN. United Nations System Standing Committee on Nutrition (UNSCN). Sustainable Development Knowledge Platform (2014). Available online at: https://sustainabledevelopment.un.org/index.php?page=viewandtype=30022andnr=120andmenu=3170 (Accessed November 11, 2025).
+
+BayeK. The sustainable development goals cannot be achieved without improving maternal and child nutrition. J Public Health Policy. (2017) 38:137–45. doi: 10.1057/s41271-016-0043-y28275250
+
+The sustainable development goals cannot be achieved without improving maternal and child nutrition
+
+Ministry of Health & Family Welfare & Government of India. National Family Health Survey (NFHS-5) 2019-21. New Delhi (2021). Available online at: https://dhsprogram.com/pubs/pdf/FR375/FR375.pdf (Accessed November 11, 2025).
+
+GovindarajM RaiKN CherianB PfeifferWH KanattiA ShivadeH. Breeding biofortified pearl millet varieties and hybrids to enhance millet markets for human nutrition. Agriculture. (2019) 9:106. doi: 10.3390/agriculture9050106
+
+Breeding biofortified pearl millet varieties and hybrids to enhance millet markets for human nutrition
+
+ElangovanM VenkateshK PandeyS PandeyCD. International Year of Millets 2023: opportunity for enhancing the use of Indian millets Germplasm. Indian J Plant Genet Resour. (2022) 35:90–4. doi: 10.5958/0976-1926.2022.00048.1
+
+International Year of Millets 2023: opportunity for enhancing the use of Indian millets Germplasm
+
+GowriMU PrabhuR. Millet production and its scope for revival in India with special reference to Tamil Nadu. Int J Farm Sci. (2007) 7:88–93.
+
+Millet production and its scope for revival in India with special reference to Tamil Nadu
+
+AnithaS Kane-PotakaJ TsusakaTW BothaR RajendranA GivensDI . A systematic review and meta-analysis of the potential of millets for managing and reducing the risk of developing diabetes mellitus. Front Nutr. (2021) 8:687428. doi: 10.3389/fnut.2021.68742834395493 PMC8355360
+
+A systematic review and meta-analysis of the potential of millets for managing and reducing the risk of developing diabetes mellitus
+
+LongvahT AnanthanR BhaskaracharyK VenkaiahK. Indian Food Composition Tables. Telangana: National Institute of Nutrition, Ministry of Health and Family Welfare, GOI (2017). Available online at: https://www.nin.res.in/ebooks/IFCT2017.pdf (Accessed November 11, 2025).
+
+GowriMU ShivakumarKM. Millet scenario in India. Econ Aff. (2020) 65:363–70. doi: 10.46852/0424-2513.3.2020.7
+
+Millet scenario in India
+
+Ministry of Agriculture and Farmer's Welfare. Home | Official website of Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India (2025). Available online at: https://desagri.gov.in/ (Accessed November 11, 2025).
+
+Home | Official website of Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India
+
+RamadasS JosephJ PanathadyAM DeviTS. Status of millets in India: trends and prospects. In: Sensitizing the Millet Farming, Consumption and Nutritional Security Challenges and Opportunities. Puducherry: Pandit Jawaharlal Nehru College of Agriculture and Research Institute (PAJANCOA and RI) (2023). p. 15–25.
+
+Status of millets in India: trends and prospects
+
+Directorate Directorate of Economics and Statistics GOI. Home | Official website of Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India (2024). Available online at: https://desagri.gov.in/ (Accessed November 11, 2025).
+
+HueySL VenkatramananS UdipiSA FinkelsteinJL GhugreP HaasJD . Acceptability of iron- and zinc-biofortified pearl millet (Dhanashakti)-based [corrected] complementary foods among children in an Urban Slum of Mumbai, India. Front Nutr. (2017) 4:39. doi: 10.3389/fnut.2017.0003928971097 PMC5609630
+
+Acceptability of iron- and zinc-biofortified pearl millet (Dhanashakti)-based [corrected] complementary foods among children in an Urban Slum of Mumbai, India
+
+RaiKN PatilHT YadavOP GovindarajM KhairwalIS CherianB . Dhanashakti: a high-iron pearl millet variety. Indian Farm. (2015) 64.
+
+Dhanashakti: a high-iron pearl millet variety
+
+SatyavathiCT AmbawatS KhandelwalV SrivastavaRK. Pearl millet: a climate-resilient nutricereal for mitigating hidden hunger and provide nutritional security. Front Plant Sci. (2021) 12:659938. doi: 10.3389/fpls.2021.65993834589092 PMC8475763
+
+Pearl millet: a climate-resilient nutricereal for mitigating hidden hunger and provide nutritional security
+
+AnushreeRK AgarkarBS PawarVS. Comparative analysis of physico-chemical properties of Parbhani Shakti sorghum and evaluation of its nutritional profile under different pre-treatments. EDP Sci. (2025) 178:3004. doi: 10.1051/bioconf/202517803004
+
+Comparative analysis of physico-chemical properties of Parbhani Shakti sorghum and evaluation of its nutritional profile under different pre-treatments
+
+IngleKP SuprasannaP NarkhedeGW CeasarA AbdiG RainaA . Biofortified foxtail millet: towards a more nourishing future. Plant Growth Regul. (2023) 99:25–34. doi: 10.1007/s10725-022-00900-2
+
+Biofortified foxtail millet: towards a more nourishing future
+
+VinothA RavindhranR. Biofortification in millets: a sustainable approach for nutritional security. Front Plant Sci. (2017) 8:29. doi: 10.3389/fpls.2017.0002928167953 PMC5253353
+
+Biofortification in millets: a sustainable approach for nutritional security
+
+HariprasannaK. Biofortified millets to alleviate micronutrient malnourishment. Indian Farm. (2023). 73:84–7.
+
+Biofortified millets to alleviate micronutrient malnourishment
+
+Department Department of Agriculture & Farmer's Welfare UPAgPortal. UPAg - Unified Portal for Agricultural Statistics (2024). Available online at: https://upag.gov.in/ (Accessed November 11, 2025).
+
+Sreenivasan. In Drought-Hit Uttar Pradesh, the Poor Are Eating Rotis Made of Grass (2015). Www.Ndtv.Com; NDTV. Available online at: https://www.ndtv.com/india-news/in-drought-hit-uttar-pradesh-the-poor-are-eating-rotis-made-of-grass-1252317?utm
+
+NITIAyog. Annual Report 2022-23. NITI Ayog (2023). Available online at: https://niti.gov.in/sites/default/files/2023-02/Annual-Report-2022-2023-English_06022023_compressed.pdf
+
+SinghKP PoddarRR AgrawalKN HotaS SinghMK. Development and evaluation of multi millet thresher. J Appl Nat Sci. (2015) 7:939–48. doi: 10.31018/jans.v7i2.711
+
+Development and evaluation of multi millet thresher
+
+SchlaepferDR BradfordJB LauenrothWK MunsonSM TietjenB HallSA . Climate change reduces extent of temperate drylands and intensifies drought in deep soils. Nat Commun. (2017) 8:14196. doi: 10.1038/ncomms1419628139649 PMC5290328
+
+Climate change reduces extent of temperate drylands and intensifies drought in deep soils
+
+ThomasT JaiswalRK NayakPC GhoshNC. Comprehensive evaluation of the changing drought characteristics in Bundelkhand region of Central India. Meteorol. Atmos. Phys. (2015) 127:163–82. doi: 10.1007/s00703-014-0361-1
+
+Comprehensive evaluation of the changing drought characteristics in Bundelkhand region of Central India
+
+Ministry of Agriculture and Farmers Welfare. Minimum Support Prices (MSP) for Kharif Crops for Marketing Season 2024-25. Press Information Bureau; Government of India (2024). Available online at: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2026697&reg=3&lang=2

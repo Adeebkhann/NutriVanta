@@ -1,0 +1,1123 @@
+Recent Advances in Plant‐Based Dairy Alternatives: Technological Innovations, Nutritional Enhancement, Sustainability, and Consumer Perspectives
+
+ABSTRACT
+
+Plant‐based beverages (PBBs) have attracted considerable attention from the global dairy industry as a viable substitute to the milk industry due to their sustainability, nutritional value, and economics. An emerging trend is PBBs, which can be an affordable option for low‐income populations in developing nations and in areas where there is a limited supply of cow's milk. The PBB market is projected to reach a value of $7.3 billion by 2032, growing at a compound annual growth rate (CAGR) of 10.3% from 2023 to $2.8 billion in 2022. The increase of vegans around the world is the main factor propelling the PBB market's expansion. Cereals, legumes, nuts, and seeds are the sources that may be utilized for manufacturing vegetal beverages. The present possibilities and obstacles related to PBB development are explored in this review. This review summarizes novel insights on PBB, the use of novel ingredients, traditional and technologically advanced methods, health benefits, and risks related to consuming these beverages. This comprehensive review also briefly describes the production processes utilized for producing PBBs, the bioavailability of nutrients, their impact on gut microbiota, and the sustainability of PBBs for the circular economy. These insights are intended to assist scientists and food producers in choosing and refining appropriate processing techniques to enhance the nutritional attributes, shelf life, and consumer acceptability of PBBs.
+
+Plant based beverages (PBBs) Raw materials (cereals, nuts, legume, seed and tuber) Market increase: 30 billion USD in 2023 to 160 billion USD by 2030 Protein: cow, quinoa, soy, and a chickpea > 3g Carbohydrate: ↑quinoa, coconut, chickpea, and rice milk Fat: ↑coconut and sesame milk Authentication technologies (For fraud prevention (almonds, pistachios, and cashews) Fingerprinting techniques Raman spectroscopy High‐resolution mass spectrometry Conventional techniques Pasteurization, thermization, and ultra‐high temperature Emerging techniques High hydrostatic pressure, ultrasound, cold plasma and pulsed electric field Health concerns: Microbiological, Mycotoxin, Allergens, Antinutritional Regulatory bodies and labelling European union (EU), Food Safety and inspection Service (FSIS) and Codex Alimentarius commission, Food and drug administration (FDA) Sustainability and environmental impact ↓carbon footprint ↓ land use ↓ global warming potential.
+
+Introduction
+
+The term dairy substitutes refer to plant‐based dairy alternatives that can be consumed instead of traditional mammalian milk‐based products, especially for people who cannot tolerate dairy products (Moshtaghian et al. 2024). Almost 65% of the population worldwide is lactose intolerant (Bayless et al. 2017). In addition, because they are allergic to milk proteins, many individuals avoid dairy items due to high cholesterol, lifestyle preferences, cost considerations, ethical beliefs, and sustainability concerns (Sethi et al. 2016). Currently, plant‐based beverages (PBBs) are becoming more popular. A number of health‐related factors influence people's decision to choose PBBs. For example, while eating a lot of animal‐based foods raises cholesterol and promotes cardiovascular problems, grains, legumes, seeds, and nuts are good sources of dietary fiber, vitamins, minerals, and antioxidants. According to Aydar et al. (2020), these foods are also classified as functional and nutraceutical foods. Pistollato et al. (2018) demonstrate that plant‐based foods such as nuts and soybeans lower the incidence of cognitive diseases like Alzheimer disorder in addition to its impact on a decline in cardiovascular diseases. The market for plant‐based products is predicted to increase from 30 billion USD in 2023 to 160 billion USD by 2030, showing a significant demand for manufacturing of foods and beverages (Silva et al. 2024). By 2032, plant‐based dairy substitutes are expected to expand at an average yearly growth rate of 9% worldwide (Moshtaghian et al. 2024). A plant‐based food has become more popular recently because of awareness, livestock cruelty, and a need for healthier habits (Sebastiani et al. 2019). A reduction in lactose digestion has been observed in 65% of the global population, as per a study reported in 2020 by the U.S. National Library of Medicine. Lactose intolerance affects 70%–100% of people in East Asia. Plant sources (cereals, legumes, seeds, and nuts) contain antioxidants, micronutrients, and fibers (Tufail et al. 2025a, 2025b). They lowered the chances of heart disease and neurological issues (Pistollato et al. 2018). Because cereals are widely available and reasonably priced, they are the primary component in many plant‐based goods and are recognized as the primary source of micro‐ and macronutrients globally (Gobbetti et al. 2020). Due to their higher antioxidant levels and fatty acid content, PBBs are beneficial since they lower the incidence of diabetes, atherosclerosis, cancer, and cardiovascular illnesses (Zujko and Witkowska 2014). Consumer awareness of food choices and environmental sustainability contributes to increased demand for PBBs (Montemurro et al. 2021).
+
+Plant‐based milk substitutes (PBMS) have seen a rise in sales over the past 10 years and are expected to continue. The global market for PBBs was estimated to be worth $2.8 billion in 2022 and is expected to expand at a compound annual growth rate (CAGR) of 10.3% from 2023 to $7.3 billion by 2032 (Allied Market Research 2023). Many PBBs are widely available in the market and have a long history in every culture (Bernat et al. 2015). Even though some PBBs are deficient in calcium and protein, they are consumed in diets due to their low calorie, lactose, cholesterol, and allergy concerns (Mäkinen et al. 2016). This might raise consumer awareness, raising sales patterns (Jeske et al. 2018). Fermentation is one of the oldest techniques to preserve plant‐derived products. Lowering the amount of sugars and raising quantities of vitamin B1, vitamin B3, and L‐lysine enhances the finished product's nutrient content and sensory appeal (Rasika et al. 2021). Additionally, 45% more protein in boiling soybeans was absorbed through fermentation, which impacted human health (Ketnawa and Ogawa 2019). Lactic acid fermentation can preserve PBB, which yields organic acid and antimicrobial components (Chinsembu et al. 2015). Fermentation is one way to address the problem of lower bioavailability of vitamins and minerals due to certain anti‐nutrients and polyphenols (Dubey and Patel 2018). Additionally, nutritional profile of PBB is improved via fermentation, which increases the amount of essential protein and vitamins and medicinal properties like anticancer (Costa et al. 2020; Grom et al. 2020).
+
+One practical way to minimize the risk of chronic diseases and provide a complete, nutritious drink for those with or at risk of deficiencies in calcium, vitamin D, and other critical minerals is through the fortification process of PBBs (Pandey et al. 2025). However, there are several negative health impacts associated with PBBs, such as inadequate protein content and poor mineral and vitamin bioavailability. The primary obstacle for nonconventional beverages, particularly those made with legumes, is their complicated processing and unsatisfactory sensory evaluation (Kaur et al. 2026). To address these issues, both conventional and unconventional food processing techniques have been studied to enhance the nutritional content, stability, sensory attributes, and shelf life (Sethi et al. 2016). Due to conventional pasteurization, many heat‐sensitive substances can be lost, and also the quality of the food can be affected due to the off flavor (Barba et al. 2013). To minimize their effects, different nonthermal techniques like HHP (high hydrostatic pressure), HPH (high‐pressure homogenization), ultrasound treatment, and PEF (pulsed electric field) have been contemplated. The scientific assessment of these emerging technologies demonstrated positive outcomes for maintaining nutritional qualities and minimizing the degradation of bioactive substances in PBB (Sethi et al. 2016). This review offers a comprehensive overview of recent advances in PBBs, processing methods, nutritional enhancement, and emerging preservation technologies together with knowledge of sustainability. This review also provides valuable insight into major allergens and contaminants and also the effect of PBBs on gut microbiota and sensory profile.
+
+Plant‐Based Beverages (PBBs)
+
+The issue of providing healthy food supplies is becoming a constant concern for companies and consumers, as the number of people who need to be fed rises annually. Raw materials used for the processing of PBBs are shown in Figure 1. Consequently, PBBs have been available for quite some time, and acceptance rises daily due to their increasing sensory appeal (Jeske et al. 2018). Table 1 shows the effect of processing conditions on different types of PBBs. Prior research has explored the possibility that soy products high in protein can lower triglycerides and total cholesterol (Weisse et al. 2010). It has been discovered that fermentation of soy products is significantly effective against diabetes, high blood pressure, cardiovascular disease, and cancerous problems (Jayachandran and Xu 2019). Previous studies showed that in comparison with unfermented soy milk, fermentation of soy milk boosted antioxidant, antibacterial, and anti‐inflammatory properties (Sadeghi et al. 2020; Singh et al. 2020). Early in the 1990s, almond milk was revealed to be free of lactose, cholesterol, and saturated fat. Almond milk is low‐caloric, making it ideal for lactose intolerant individuals (Manzoor 2017a). A recent study found that phenolic contents in almond milk fermented with lactic acid bacteria had antioxidant properties which may lower the risk of diseases linked to oxidative stress (Wansutha et al. 2018). Figure 2 illustrates the processing step for the production of PBBs. Peanut milk is a yellow liquid that is low in fat and high in protein. According to (Arya et al. 2016), it is made by crushing the peanuts with water until the pH reaches 9. The fat is then removed using a cream separator. Lactic acid bacteria (LAB) can ferment peanut milk, yielding a beverage. It is rich in proteins, dietary fibers, minerals, and lipid profiles like phytic and oleic acids. Furthermore, it has been discovered that peanuts contain p‐coumaric acid, known for its positive impacts as an antioxidant (Bansal et al. 2016). Peanuts are abundant in polyphenol compounds like phytosterol, phenolic acid, resveratrol, and flavonoids that have been shown to inhibit the digestion of lipids from consumed food (Arya et al. 2016). Oat b‐glucan has been shown to have anticancer properties, as it significantly lowers blood pressure and blood cholesterol levels while reducing substances that cause colon cancer (Rasane et al. 2015). However, the value of oats in a daily diet is further increased by essential amino acids, such as linoleic acid (36.2%–40.4%) (Sterna et al. 2016). Additionally, it contains vitamins, phenolic compounds, and other micronutrients with various biological and therapeutic properties, like antitumor and antioxidant properties (Babolani Mogadam et al. 2022).
+
+Raw materials of PBBs.
+
+Effect of processing conditions on different types of PBBs.
+
+Processing steps of PBBs.
+
+Li and Lu (2015) studied that sesame can be referred to as the “crown of eight grains” and is a nutrient‐rich grain that is a “multipurpose nutritional store.” Due to its higher calcium level, relatively low cholesterol level, and vital amino acid content, it can also serve as an alternative to mammalian milk (Dharini et al. 2023). Small levels of tannins and the anti‐nutritional elements like phytic acid and oxalic acids are the primary constituents of sesame seeds. Additionally, coconut milk is high in nutrients and minerals like potassium, sodium, calcium, magnesium, and iron. Apart from its antiviral, antibacterial, and antitumor effects, consuming coconut milk is associated with health benefits. Furthermore, it contains lauric acid and saturated fat, which are present in mother's milk and have been linked to mental development (Tulashie et al. 2022).
+
+Hemp seeds are abundant in vital nutrients like zinc, magnesium, iron, sulfur, potassium, calcium, iron, and phosphorus, alongside carbohydrates (20%–30%), oil (24.5%–35.5%), carotenoid and sulfur‐rich proteins (20%–25%), and proteins like arginine. The hemp seeds possess various biological properties, including potential blood pressure‐lowering effects and antioxidant activity (Ustun‐Argon 2019; Wang et al. 2018). Tiger nuts have long been known for their nutritional and health‐related advantages. It has about 10% protein, 50% digestible carbs, and 9% dietary fiber, including cellulose and lignin (Munekata et al. 2021). A unique nutritious beverage, chickpea milk has no cholesterol and is high in proteins, carbs, and isoflavones. Unlike other PBBs, this one does not cause allergic responses (Zhang et al. 2022). Because it can lessen the environmental impact of cattle production, chickpea milk has drawn significant attention. Chickpea milk is a darker color and has a more noticeable yellow hue than mammalian milk. One of its unique qualities is its beany flavor, which is typical of numerous products made from legumes that can be eliminated through fermentation, boiling, germination, and other processing methods (Rincon et al. 2020). Quinoa seeds have more protein than most cereals but less than legumes. Quinoa seeds are a type of gluten‐free grain. More energy, fiber, calcium, phosphorus, and iron can be found in quinoa seeds than in regular cereals. The powerful advantages derived from polyphenols are linked to the activity of antioxidants, which function as anticarcinogenic and immunological resistance against cancer (Salwa 2019).
+
+Nutritional Values of PBBs
+
+A growing number of people are experiencing dietary constraints, driving up consumer preference for dairy free milk substitutes. The kind and amount of the ingredients, the manufacturing process, and the additional components all have an impact on the nutritional content of PBBs (Rachtan‐Janicka et al. 2025). Table 2 shows the nutritional value of PBBs in comparison with cow milk. According to Clay et al. (2022), some PBBs have arisen, such as soybean, almond, oat, peanut, and sesame. High‐quality proteins can be produced at a minimal cost by using soy milk. Furthermore, in comparison with cow milk, it contains a substantial quantity of calories (51.7/100 g), proteins (3.89 g/100 g), and lipids (2.39 g/100 g) (Mazumder and Begum 2016).
+
+Nutritional values of PBBs.
+
+4.37 (g/100 g)
+
+(Silva et al. 2024)
+
+8.2 (g)
+
+(Ramsing and Santo 2023)
+
+2.81 (%)
+
+(Matejic et al. 2023)
+
+1.8 (g)
+
+(Ramsing and Santo 2023)
+
+0.42 (g/100 mL)
+
+1.54 (g)
+
+(Sunidhi et al. 2021)
+
+0.08 (%)
+
+(Matejic et al. 2023)
+
+0.7 (g)
+
+(Ramsing and Santo 2023)
+
+0.28 (g/100 mL)
+
+1.85 (g)
+
+(Thuy et al. 2020)
+
+0.36 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+1.5 (g)
+
+(Sunidhi et al. 2021)
+
+2.65 (%)
+
+(Vahini and Mary 2021)
+
+6.1 (g)
+
+(Ramsing and Santo 2023)
+
+7 (g)
+
+(Sunidhi et al. 2021)
+
+1.8 (%)
+
+(Matejic et al. 2023)
+
+2.7 (g)
+
+(Ramsing and Santo 2023)
+
+2.5 (g)
+
+(Sunidhi et al. 2021)
+
+3–3.5 (g/100 mL)
+
+(Le et al. 2025)
+
+3.8 (%)
+
+(Jain et al. 2013)
+
+2.90 (g/100 g)
+
+(Tulashie et al. 2022)
+
+1.58%
+
+(Shalabi 2023)
+
+4.5 g
+
+(Zafar et al. 2018)
+
+3.54 (g/100 mL)
+
+(Seifu et al. 2025)
+
+4.9 (g/100 mL)
+
+(Antunes et al. 2025)
+
+9.17 (g/100 mL)
+
+11.2 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+1.67 (g/100 mL)
+
+2.6 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+16 (g)
+
+(Sunidhi et al. 2021)
+
+8.3 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+4.7 (%)
+
+(Yadav et al. 2018)
+
+5.5 g/100 g
+
+(Tulashie et al. 2022)
+
+3.61%
+
+(Shalabi 2023)
+
+5.0 g
+
+(Zafar et al. 2018)
+
+8.57 (g/100 mL)
+
+(Seifu et al. 2025)
+
+3.27 (g/100 mL)
+
+1.04 (g/100 mL)
+
+1.10 (g/100 mL)
+
+2 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+0.97 (g/100 mL)
+
+1.67 (g/100 mL)
+
+1.8 (g/100 mL)
+
+(Pérez‐Rodríguez et al. 2023)
+
+4.5 (%)
+
+(Abou‐Dobara et al. 2016)
+
+23.8 g/100 g
+
+(Tulashie et al. 2022)
+
+1.72%
+
+(Shalabi 2023)
+
+2.8 g
+
+(Zafar et al. 2018)
+
+0.94 (g/100 mL)
+
+(Seifu et al. 2025)
+
+0.72 (g/100 g)
+
+(Sterup Moore et al. 2024)
+
+0.15 (g/100 g)
+
+(Sterup Moore et al. 2024)
+
+0.16 (%)
+
+(Jain et al. 2013)
+
+0.7 (g/100 g)
+
+(Tulashie et al. 2022)
+
+0.61%
+
+(Shalabi 2023)
+
+85.23 (g/100 mL)
+
+(Seifu et al. 2025)
+
+Almonds greatly reduce the incidence of cardiac issues because they are high in fatty acids, minerals, and polyphenols (Manzoor 2017a). Almond milk also contains other nutrients, including zinc, potassium, phosphorus, magnesium, and calcium (Vanga and Raghavan 2018). Peanuts and peanut milk products are exceptionally rich in amino acids, minerals, and essential lipids like oleic and linoleic acids, which are highly valued in human nutrition (Bensmira and Jiang 2012). According to Gamli and Atasoy (2018), peanut milk has more fat, protein, and calories than cow's milk. The phenolic substances, avenanthramides, saponins, phytic acid, sterols, and numerous other nutrients found in oat milk contribute to antioxidant properties. Oats include significant levels of starch, about 60%, and somewhat balanced amounts of protein ranging from 11%–15% and fats (5%–8%). In addition, oats contain 0.54% calcium and range from 2.3 to 8.5 dietary fibers (Rasane et al. 2015). The benefits of calcium, lipids, and protein can be obtained by incorporating sesame into milk or pastes. On the other hand, when it comes to protein content, sesame seeds are the most underestimated. Methionine and cysteine are abundant in sesame protein, which is also extremely heat stable (Dharini et al. 2023). Soymilk is more protein‐rich than milk from mammals, but it lacks the lactose or sugar needed for bacterial growth; soymilk supplemented with lactose or glucose meets the requirements for lactic acid fermentation (Kim and Park 2012). It was discovered that using dairy strains to ferment cashew milk improved the end product's flavor, creating new possibilities for using LAB for plant‐based milk fermentation (Shori and Al Zahrani 2021). The protein content of rice milk is insufficient (Mori et al. 2015). A milk substitute that can be used to make kefir is rice milk. LAB also aids in the fermentation of rice milk, resulting in the production of cheese and yoghurt (Fawzi et al. 2022).
+
+Fortifications of PBBs
+
+Oat, almond, coconut, rice, and soy milk are among the most significant segments of this growing industry for plant‐based substitutes for cow's milk (Aydar et al. 2020). Concerns have been raised over their nutritional characteristics despite their well‐established ethical and environmental advantages (McClements 2020b). For instance, a lot of PBBs lack essential minerals (such as calcium and vitamin D), which might cause long‐term health issues if not acquired in adequate amounts from different sources (Aydar et al. 2020). Therefore, one effective method of preventing deficiency in these micronutrients may be the nutritional fortification of PBBs (Zhou et al. 2021). The fortification of various PBBs varieties is shown in Table 3. Size‐reduction techniques that use mechanical, chemical, and/or enzymatic means to break down the original plant tissue structure are commonly used to produce PBB (McClements 2020a). This results in the release of the oil bodies in cashews, coconuts, oats, soybeans, and almonds. These oil components are colloidal substances with a phospholipid/protein coating covering a triglyceride‐rich core (Nikiforidis 2019). The botanical origin of the seeds determines the fatty acid (FA) structure of the oil components. For example, the oil bodies of soybeans are mostly made up of polyunsaturated long‐chain FA, while those of coconuts are primarily made up of medium‐chain saturated FA. The oil bodies' surface phospholipid/protein monolayer affects their colloidal stability, including the ability to assemble under various environmental circumstances (Wang et al. 2019). Since the majority of the triacylglycerol‐rich core of oil bodies is hydrophobic, hydrophobic nutraceuticals can be accommodated there. These health‐promoting bioactive substances can therefore be added to PBBs (McClements 2020b). However, due to the presence of a hydrophilic aqueous phase around them, it is frequently difficult to incorporate highly hydrophobic molecules into an oil body solution. In a prior investigation, we demonstrated that the pH‐driven loading technique could be used to incorporate curcumin into the oil bodies in soymilk, improving its in vitro bioaccessibility and storage stability (Zheng et al. 2021). Furthermore, both the soymilk (59%) and the cow milk (40%) made using the pH‐driven approach had significantly higher curcumin bioaccessibilities (Zheng et al. 2021).
+
+Fortifications of PBBs.
+
+Popular PBBs are soy milk and almond milk. Adding chia and sesame seeds to soymilk and almond milk to increase their nutritious content is the aim of this endeavor. Chia and sesame seeds were chosen due to their high‐quality proteins and affordability. According to (Ramsing and Santo 2023), this fortification strategy might be advantageous, especially for people who are vegan or lactose intolerant. While soymilk and almond milk are good sources of protein for vegans and lactose intolerant people, they do not provide all of the necessary amino acids (Katunzi‐Kilewela et al. 2021).
+
+Effects of PBBs on the Gut Microbiota (GM)
+
+The gut microbiota is characterized by certain microbial species that are more common in the gut environment and their specific presence and function (Gallo et al. 2024). The phyla Firmicutes and Bacteroidetes make up as much as 90% of the overall makeup of the healthy gut microbiota (Tian et al. 2022). Vegetable beverages are recognized as functional foods despite having fewer nutrients than dairy milks due to their phytonutrient‐driven nutritional advantages (Kehinde et al. 2020). Consequently, PBBs might be the best way to give probiotics to people who are lactose intolerant or allergic to milk proteins (Cakebread et al. 2022). Fermented vegetable beverages can serve as a substitute for fermented milk in order to satisfy consumer demand (Ziarno et al. 2019). The majority of traditional PBBs are produced by spontaneous fermentation, which shortens their shelf life (Rasika et al. 2021). Fermented items may benefit from the addition of probiotics and starter cultures (Freire et al. 2017). Almond extract is a major source of vitamins, particularly vitamin E (alpha‐tocopherol). This potent antioxidant must be obtained through diet or supplements since the body is unable to produce it. Almonds can reduce serum cholesterol levels and may have prebiotic qualities (Sethi et al. 2016). Furthermore, a variety of Lactobacillus and Bifidobacterium strains can be used to ferment almond xylooligosaccharide (XOS). It comprises fiber and polyphenols that encourage microbial fermentation, changing the gut microbiota's makeup (Zahrani and Shori 2023).
+
+Coconut milk may be the perfect fermentative source to promote probiotic growth, according to the development of all these products and the assessment of probiotic survival under refrigeration temperatures for 21 to 28 days. The survival of probiotics is not adversely affected by the addition of components like tapioca (Vitheejongjaroen et al. 2024). A coconut beverage that was kept for 30 days showed that the viability of Lb. reuteri DSM 17,938 and Lb. reuteri LR 92 was reduced by 0.8% and 6.1%, respectively (Mauro and Garcia 2019). Oats are a dependable supply of β‐glucan, which benefits intestinal health in humans (Benmeziane and Belleili 2023). Chen et al. (2020) found that the viability of a fermented beverage enhanced with Lb. fermentum remained steady up to 14 days during storage. The capacity of probiotics to proliferate in a homemade oat extract in comparison to its commercial version was examined by Łopusiewicz (2023). When considering the number of bioactive components and antioxidant activity, they found that produced oat milk demonstrated a more favorable profile. When making probiotic products, soy extract is frequently used as a vegetable source (Rana et al. 2024). According to Costa et al. (2017), a fermented beverage had fewer than 106 CFU/g of Lb. acidophilus and Bifidobacterium subspecies because it lacks enough vitamins and amino acids.
+
+Soy beverages have received a lot of attention when it comes to their impact on GM (Fujisawa et al. 2017; Sadeghi et al. 2020), whereas others, such as almond beverages, have not gotten as much attention (Cakebread et al. 2022). Because oats include a variety of dietary fiber and polyphenol content, ingesting them can help the colon produce Short‐chain fatty acids (Fabiano et al. 2025). On a global scale, the GM's outcomes following the administration of vegetable beverages might be deemed advantageous (Fujisawa et al. 2017; Inoguchi et al. 2012). For lactobacilli, the same outcome was found (Cakebread et al. 2022; Gurung et al. 2023; Lee et al. 2015). According to a prior study, soy protein administration led to positive modifications in the GM when compared to cow milk (CM) protein ingestion (Sadeghi et al. 2020). However, some outcomes cannot be advantageous to the host. For instance, piglets fed a plant‐based formula showed an increase in Fusobacterium and Salmonella enterica (Gurung et al. 2023). A genus of bacteria called Fusobacterium is linked to the occurrence of colon cancer (Qin et al. 2024). Additionally, a rise in the ratio of Firmicutes to Bacteroidetes was noted (Lee et al. 2015), which could be advantageous for GM. Since a decrease in GM was shown following soymilk consumption in other studies, the increase in Proteobacteria appears inconsistent (Fujisawa et al. 2017). Finally, after consuming soymilk in a mouse model, no appreciable modifications in the GM were seen in other studies (Wang et al. 2013). When the results for vegetable beverages were compared, it was discovered that almond milk ingestion produced a greater relative abundance than soymilk in a rat model (Cakebread et al. 2022). It is interesting to note that the same study's findings on bone density prevention revealed comparable outcomes for CM, soy, and almond beverages (Cakebread et al. 2022). With a few notable exceptions—increases in Fusobacterium or Salmonella enterica —the majority of the results were positive. According to the authors, these increases were slight and only made up a small amount of the bacterial groups in the GM (Gurung et al. 2023).
+
+Effect of Emerging Techniques on PBBs
+
+The production of PBBs presents significant technological challenges, particularly in ensuring physical stability while minimizing reliance on additives. Emerging processing technologies, including ultrasound, PEFs, ohmic heating, and various homogenization techniques, offer promising solutions by inactivating microorganisms, reducing particle size, and improving viscosity (Alehosseini et al. 2025). Various microorganisms may naturally arise during processing, thus heat treatments must be carried out. To eliminate the harmful germs and render PBBs safe for consumption, a number of thermal techniques have been used, including pasteurization, thermization, and ultra‐high temperature (UHT). Pasteurization is the thermal procedure that keeps at (72°C: 15 min) and then quickly cools it down. Thermization reduces the microbial spoilage load of milk by heating it to 63°C for 5 s. UHT involves heating the product for 5–10 s at a temperature between 135°C and 150°C (Zandona 2021). Plant based milk products use different heat treatment parameters. It should be mentioned that differing materials and additives may cause variations in processing time and heat temperature. Heat treatment is typically used to reduce antinutrients such as trypsin inhibitors in addition to inactivating bacteria. Heat treatment may lessen the soymilk's trypsin inhibitory action (Romulo 2022a, 2022b). Trypsin inhibitors are undesirable because they may interfere with the absorption of proteins and lower their bioavailability (Aydar et al. 2020). It has been found that additional heating methods, including steaming and blanching, inactivate enzymes (lipase + lipoxygenase), and raise the yield of total solids and protein. According to Popova and Mihaylova (2019), overheating PBBs resulted in the breakdown of amino acids, a reduction in nutritional content, and other detrimental responses. Heat treatment is in charge of starch gelatinization and the formation of the product's gel consistency in PBBs with high starch content, like cereal‐based milk, which lowers consumer acceptability (Silva et al. 2020).
+
+Traditional pasteurization processes have the potential to cause adverse reactions and degrade heat‐sensitive components, thereby affecting physicochemical properties and contributing to unpleasant flavor (Barba et al. 2013). To overcome these limitations, new technologies including pulsed electric fields, high hydrostatic pressure, high‐pressure homogenization, and ultrasound are used. The scientific assessment of these emerging technologies demonstrated favorable outcomes in enhancing shelf life and preserving nutritional properties in plant‐based products (Sethi et al. 2016). Figure 3 shows the effects of emerging techniques on PBBs.
+
+Effect of emerging techniques on different types of PBBS.
+
+To enhance the stability and physicochemical properties of PBBs emulsions while minimizing the impact on their nutritional values, an alternative food processing technique called high‐pressure homogenization (HPH) can be employed (Bernat et al. 2015). The impact of emerging technologies on quality parameters of different types of PBBs (Table 4). By the reduction of colloidal particle size and the generation of more evenly sized particles, the high‐pressure technique may optimize the consistency associated with PBBs (Valencia‐Flores et al. 2013). Soymilk's beany flavor can be subdued with ultra‐high‐pressure homogenization (UHPH) (Poliseli‐Scopel et al. 2013). Compared to soymilks processed using a different method (pasteurization and UHPH at 200 MPa: 55°C), the soymilks treated with UHPH (200 MPa: 75°C) had lower grass and beany sensory ratings. Research has demonstrated several interesting ways to remove the off flavors from PBBs (Tripathi et al. 2015), but further work is needed to refine the actual structure and understand how different methods and technologies work. One crucial aspect of PBBs is their product stability. Colloidal particles tend to settle to the bottom of storage containers, rendering PBBs unstable. Particle dispersion and precipitation primarily affect the sensory qualities of PBBs, which may show diminished ratings in terms of odor, consistency, and flavor (Gul et al. 2018). The sedimentation formation of particles during storage was prevented using UHPH technology, which operates at 200 MPa at 55°C and 75°C (Poliseli‐Scopel et al. 2013). Although UHPH resulted in a more stable product, pasteurization enhanced dispersed particles' stabilization immediately following processing and throughout storage. Soymilk treated with calcium and heated with hydrophilic polymer had a comparable result during processing (Manassero et al. 2016). Samples subjected to thermal treatment (80°C and 90°C at 0.1 MPa) and prepared with 15 mmol Ca/L exhibited a rise in particle sedimentation after 5 days of storage as a result of calcium addition.
+
+Effect of emerging processing on the preservation of PBBs.
+
+High‐intensity pulsed electric fields
+
+Low intensity pulse electric field
+
+Almond milk
+
+Pulse width (40 μs), electric field strength (7–28 kVcm−1: 200 μs)
+
+High‐pressure processing, sometimes called HHP, makes use of pressures (100–800 MPa), sometimes along with heat (Balasubramaniam et al. 2015). When applied to food, the combined effect of heat and pressure may change its physicochemical properties in several ways. The sort of food determines whether a batch or semi‐continuous procedure is best suited for HHP. Using HHP changes milk's texture, sensory qualities, and nutritional value while modifying its features, particularly its proteins. (Bernat et al. 2015) investigated the influence of heat treatment and high‐pressure homogenization (HPH) on the size of the particles of hazelnut and almond milk, both separately and together. Thermal treated liquids had a larger volume mean diameter than untreated beverages. The use of HPH and thermal treatment helped to control the size of the particles that were suspended between the two liquids. It was found that a higher volume was linked to an increase in temperature in the combined treatment, lending credence to the idea that almond and hazelnut beverages can be stabilized by the application of HPH, followed by low heat treatment. A combination of effective times and temperatures acts as a way to lessen influence of thermal processing on the standards of PBBs. Pasteurization within 100°C, sterilization to 20 min at 121°C, and UHT ranging from 135°C to 150°C have all been tried thus far (Sethi et al. 2016). Another study focused on the physical and oxidative stability of hemp milk made without additives using the pH shift and HPH procedure. In an effort to preserve the final product's original flavor and palatability, emulsifiers and heat treatments were not employed. Protein interaction was encouraged by the pH shift treatment before HPH, leading to the creation of significant masses and aggregates that stabilized the emulsion. Moderate aggregation of protein generated a sterile stabilization of oil droplets from oxidative agents, as evidenced by the fact that hemp milk with such interaction structures was more resistant to oxidation and durable against coalescence. Additionally, the pH change and HPH together were highly detrimental to microorganisms and guaranteed a small number of microbes in hemp milk while it was refrigerated (Wang et al. 2018). When soymilk enriched with calcium was processed with HHP, a comparable result was noted (Manassero et al. 2016). Numerous bacteria can benefit from the abundance of nutrients included in PBBs, which may affect the safety and quality of the product while it is being stored. The application of UHPH as a promising technique to extend the shelf life of PBBs is supported by numerous studies. The primary benefit is that the microbial load can be partially or completely inactivated, increasing the shelf life of PBBs. For example, the microbial load in tiger nut milk was decreased by UHPH (200 and 300 MPa, 40°C), especially Enterobacteriaceae, Lactobacillus, molds, and yeasts (Codina‐Torrella et al. 2018).
+
+Innovative thermal treatments distinguish themselves from traditional pasteurization techniques, particularly in terms of their capacity to disperse heat throughout the systems. By applying energy in a volumetric fashion, innovative thermal treatments lessen the impacts of thermal deterioration on the thermolabile chemicals in products. Otherwise, the challenges of designing these kinds of equipment and the initial investment expenses must be considered when assessing the use of emerging technologies in large‐scale industrial processes. Despite these challenges, developing technologies are linked to great energy efficiency because they enable quick, low‐energy operations. Every new technology has its own cost–benefit analysis for various tools and pasteurization processes (Chiozzi et al. 2022). In PEF, Long‐term operational difficulties include corrosion of electrodes and maintenance problems, which call for regular replacements and cleaning to preserve processing effectiveness (Pataro and Ferrari 2020). Due to scaling issues, ultrasonication's industrial application is still restricted, despite its promising results at the laboratory and pilot stages. For large‐scale application, high‐power ultrasound equipment that can effectively process huge amounts of food must be developed (Akhi et al. 2025; Tufail et al. 2025a, 2025b). Obtaining regulatory approval and implementing cold plasma in the plant‐based food industry are difficult tasks. A substantial amount of testing with large apparatus is necessary for the approval procedure, which comes with high installation expenses (Yepez et al. 2022). In industrial processes, maintaining uniformity and reproducibility continues to be crucial. In order to improve these techniques and encourage their broad application, interdisciplinary cooperation between food scientists, researchers, and business executives will be essential going forward. The advancement of economical processing methods, the incorporation of real‐time monitoring systems, and the combination of several non‐thermal procedures for increased efficiency should be the top priorities for research. Additionally, commercial acceptability will be facilitated by resolving regulatory issues and educating customers about the advantages and safety of these technologies.
+
+Health Concerns of PBBs
+
+The raw ingredients used in the production of PBBs pose a number of safety risks. Antinutrients, microbes, mycotoxins, and the possible allergic effects of specific ingredients are some of these risks.
+
+Antinutritional Profile
+
+Antinutrients found in plant raw materials, such as phytates and oxalates in seeds and nuts, are able to enter plant‐based beverages and cause several adverse impacts, such as decreased absorption of certain nutrients. Furthermore, certain production processes, such as soaking and thermal processing, can reduce or minimize the quantity of antinutrients in beverages and lessen their antinutritional qualities (Hidalgo‐Fuentes et al. 2024). Significant levels of oxalates are found in almonds, cashew nuts, and other nuts; these compounds absorb into drinks and prevent the absorption of calcium. Additionally, they have the ability to combine with calcium to produce a complex that can lead to kidney stones (Chalupa‐Krebzdak et al. 2018). Saponins, which are glucosides found in legumes and pseudo‐cereals, might be regarded as antinutrients, as they obstruct the absorption of proteins, particularly soy proteins, by forming insoluble saponin–protein complexes that are difficult to break down. They may also show signs of hemolysis (Manzoor et al. 2021). Lectins, which are frequently present in soy and other grains, are another type of antinutrient present in plant‐based beverages. They have an impact on how food is used for energy and significantly slow down the intestinal absorption of glucose (Santiago et al. 1993). Proteins or glycoproteins called lectins and hemagglutinins include at least one noncatalytic domain, which allows them to bind reversibly to monosaccharides or oligosaccharides in particular. Additionally, they can cause erythrocyte agglutination by binding carbohydrate residues on the surface of erythrocytes (Manzoor et al. 2021). Plants frequently include protease inhibitors, which are becoming more and more significant in study because they significantly lower enzyme activity through protein–protein interactions. Protease inhibitors (trypsin and chymotrypsin) are usually present in legumes. Protein digestion is inhibited as a result of their interference with the intestinal trypsin and chymotrypsin enzymes. Plant serpins, a family of important protease inhibitors, are mostly found in cereal seeds. Serpins are strong trypsin and chymotrypsin inhibitors (Rachtan‐Janicka et al. 2025).
+
+Microbiological and Mycotoxin Contamination
+
+PBBs that are sold commercially undergo heat treatment until they are considered microbe‐free. Still, there is a chance that the final product will be contaminated (Gützkow et al. 2024). It was demonstrated that pathogens including Listeria monocytogenes and Salmonella spp. may thrive and proliferate in PBBs under experimental conditions at temperatures (4°C, 8°C, and 20°C) despite the application of heat procedures (Bartula et al. 2023). PBB may encourage the growth of bacteria from a microbiological perspective. They comprise free sugars like fructose and glucose, which are digested by various kinds of bacteria and can cause a significant rise in the microbial population linked to sensory loss or, in some cases, foodborne illness (Gützkow et al. 2024). It is very challenging to eradicate spore‐forming bacteria from food materials or in food production plants, such as Bacillus and Clostridium. A botulism case linked to almond beverage intake demonstrates the need for a deeper understanding of potential risks C. botulinum poses to food safety (Rachtan‐Janicka et al. 2025).
+
+Filamentous fungi can infect raw agricultural items like grains, legumes, and nuts, increasing the possibility of mycotoxins in processed meals like PBBs. When ingested in large quantities or continuously, they are detrimental to health (Pavlenko et al. 2024). Beverages made from nuts and oats, especially those manufactured from almonds, had the greatest mycotoxin contents. Tentoxin, ENNB, and ENNB1 concentrations in almond‐based beverages varied from 15 to 98 μg/L, 10 to 109 μg/L, and 6 to 60 μg/L, respectively. On the other hand, tentoxin, ENNs, ZEA, and HT‐2 toxin showed the highest quantities in oat beverages (Juan et al. 2022; Miró‐Abella et al. 2017). There is currently inadequate data on this kind of exposure from consumption of PBB. (Pavlenko et al. 2024) computed the probable daily intake (PDI) values based on the supposition that PBMS are most frequently added to tea and coffee. The PDI values ranged from 0.01 to 7.62 ng/kg and 0.01 to 4.29 ng/kg body weight per day (bw/day) across all age groups of males (19 and 39) and females (19–34) who had been exposed to nivalenol had the highest levels of mycotoxin exposure. Based on typical levels of contamination in nut‐based beverages, aflatoxin B1 was shown to have the lowest value. Based on simulations of PDI values for individuals in Northern Europe, the average PDI concentrations for zearalenone (0.00149 μg/kg), deoxynivalenol (0.48282 μg/kg), and ochratoxin A (0.6764 μg/kg) bw/day were calculated. Therefore, in comparison with these simulated values, it may be stated that the presence of mycotoxin contamination in PBBs is extremely small. Overall, Pavlenko et al. (2024) reported that all of the PBBs evaluated were safe for consumption by consumers based on the maximum contamination levels.
+
+Allergens
+
+Serving PBBs to people who may be allergic to the proteins in nuts, cereals, and legumes should be handled with precaution. In a vegan diet, legumes are a vital source of protein. They have also been known to trigger allergic responses. The frequency of legume protein allergies is influenced by a number of variables, such as dietary practices and geographic location. For instance, allergies to chickpea proteins are more prevalent in India and to lentil proteins in Mediterranean nations (Sharma et al. 2022). Soy allergies are mostly caused by storage proteins (11S glycine and ß‐conglycinin), which are associated with serious allergic responses (Kern et al. 2019). A protein called PR‐10 for those who are allergic to birch pollen, Gly m 4 can result in oral allergy condition, which can include severe anaphylactic reactions when cofactors are present or after ingesting soy beverages. This is responsible for both the high prevalence of PR‐10 hypersensitivity and increased consumption of soy beverage in place of cow's milk (Präger et al. 2023).
+
+The WHO/IUIS Subcommittee on Allergen Nomenclature's allergen database lists 18 peanut allergens (WHO/IUIS Allergen Nomenclature Subcommittee n.d.). The storage proteins in peanuts (Ara h 1, Ara h 2, and Ara h 3) appear to be responsible for the most severe allergies.
+
+People who are allergic to peanuts, other legumes, and tree nuts frequently experience cross‐reactions since allergens from these three groups have been found to be important allergens in other legumes and tree nuts.
+
+The primary protein that causes almond allergies is amandine. (Devnani et al. 2020; Dhakal et al. 2014) reported reduced quantities of protein, including amandine, in almond beverages processed under high pressure and heat. On the other hand, studies have revealed the existence of heat‐stable allergens that might cause allergy symptoms (Mandalari and Mackie 2018); as a result, people who are allergic to almonds should avoid eating anything manufactured from or containing almonds. Furthermore, cooking has no effect on allergenicity since the primary allergenic components in pea proteins are heat tolerant. There are seven known allergies in peas: Agglutinin, albumin, Bet v1 homolog (Pis s 6), storage protein (Pis s 1 and Pis s 2), lipid transfer protein (Pis s 3), and profilin (Pis s 5). There have been reports of cross‐reactivity with chickpeas, lentils, and peanuts (Präger et al. 2023).
+
+Labeling of PBBs
+
+PBBs are classified as nonalcoholic beverages under Part E of Annex II to Regulation (EC) No 1333/2008 (European Parliament and Council of the European Union 2008). Today, consumers are informed about the features of a food product through food labeling and advertising in compliance with EU Regulation 1169/2011 (European Parliament, and Council of the European Union 2011), particularly through the nutrition and health claims found in the product (European Parliament and Council of the European Union 2006). These details are not required to appear on food labels; if they are included, then any claims should be precise, understandable, and supported by scientific data. Customers often assume that products featuring claims on their labels are healthier than those without such claims, and they frequently ascribe greater functional or nutritional advantages to these products than the claims themselves (Tønnesen et al. 2022). The term “milks” was formerly used to describe PBBs that were consumed in place of milk. According to the (European Parliament and Council of the European Union 2013), this word has been deemed inaccurate and deceptive to consumers in Europe. Nonetheless, an order issued by the European Union Commission (Court of Justice of the European Union 2017) permits certain PBBs that are customarily referred to as “almond milk” (Spain) or “coconut milk” (Portugal) to be exempt from the term “milk.” Due to market demand from the dairy sector to differentiate products, the name “mylk,” which is derived from “milk,” is used for PBBs in other nations (Silva and Smetana 2022). The Court of Justice of the EU ruled on June 14, 2017, confirming the definition notwithstanding the protests against this exclusive classification of milk (Council of the European Union 2007).
+
+It is recommended to include allergen information on food labels, including those for PBBs should be considered (European Parliament, and Council of the European Union 2011). Annex II to Reg. 1169/2011 (European Parliament, and Council of the European Union 2011) contains a list of substances, products, and their derivatives that can trigger food allergy reactions. Allergens found in PBBs include soy‐based products, tree nuts and peanuts, and gluten‐containing cereals like wheat, barley, and oats. Information regarding the ingredient that causes allergies or intolerance reactions must be listed on the label by the manufacturer. The name of the ingredient must be emphasized in a typeface that distinguishes it from the list of other substances in the finished product, such as by design, size, or background color.
+
+The consumer must have easy access to, clear visibility of, and readable information about allergies (Rachtan‐Janicka et al. 2025). The fact that the labeling complied with EU Regulation 1169/2011 regarding nutritional information was one of the inclusion criteria. This means that all of the required information (energy value, fat, saturated fatty acids, carbohydrates, sugars, proteins, and salt) should be included in the same visual chart and expressed per 100 g or 100 mL. Mono and polyunsaturated fatty acids, polyols, starch, fiber, vitamins, and/or minerals are optional additions to this required information (but only if the products provide more than a significant amount, such as 7.5% of Nutrient Reference Values, as defined in EU Regulations) (Pérez‐Rodríguez et al. 2023).
+
+Sensory Studied of PBBs
+
+Human sensory perception is crucial to the manufacturing of PBBs since sensory qualities influence consumer acceptance of the product (Zandona 2021). In general, the sensory analysis of PBBs has shown that this type of product lacks taste and odor/flavor. In this context, (Cardello et al. 2022) divided into four groups of 345 New Zealand consumers according to whether they preferred samples of plant‐based or cow's milk. The findings demonstrated that among various customer segments, sensory characteristics, particularly flavor, were more powerful determinants of liking (Jaeger et al. 2023; Moss et al. 2023; Pramudya et al. 2019).
+
+Numerous researches outlined the sensory qualities of legume‐based milk and emphasized how their grassy and beany aromas and scents are influenced by n‐hexanal and n‐hexanol from lipid oxidation in plants (Tangyu et al. 2019). Lawrence et al. (2016) investigated the sensory aspects that influence 235 US customers' preference for 12 commercial unflavored soymilks. The findings indicated that the taste and flavor of the soymilk samples had the biggest impact on the overall preference. Acquiring a similar approach, Vaikma et al. (2021) assessed 90 PBBs and created a sensory map of them. Cereal and pseudo cereal beverages featured cereal odor and flavor, with oats exhibiting a stronger aftertaste, whereas legume‐based beverages (soy) demonstrated a stronger legume odor and flavor. Seed‐based milk (hemp beverage) smelled like hay, whereas nut‐based milk substitutes had a nutty flavor. Nut and seed‐based beverages have unpleasant off tastes (Vaikma et al. 2021). Pramudya et al. (2019) assessed the rice‐based milk substitutes, discovering 23 sensory characteristics and figuring out which have an impact on the products' customer acceptability. Particularly, higher scorings for sweetness, astringency, nutty, and grainy flavors are linked to better overall liking, while higher ratings for dark color, yeasty/fermented, starchy scents, and woody odors, bitter and sour sensations were connected with lower overall liking. Most intriguing were the vanillin characteristics: samples' overall liking appeared positively impacted by the flavor (retro‐nasal smells), while the aroma (orthonasal odors) was negatively correlated. The authors noted that retronasal odors may enhance sweetness, while orthonasal odors may be an unfamiliar and unexpected feature (Proserpio et al. 2021).
+
+PBBs have been described as having bitter off‐tastes, sour tastes, and metallic or astringent sensations when it comes to taste and tactile sensations. These sensations are associated with the presence of chemicals like phenols, terpenes, etc. (Tangyu et al. 2019). When two studies (Gorman et al. 2021; Chung et al. 2022) sought to determine the sensory factors that influence consumers' preferences for plant‐based milk coffees. The findings indicated that the more comparable a plant‐based milk coffee was to dairy milk coffee; the more favorable sensory experiences were thought to be. The coffee samples' acceptability was undermined by strong, grassy, rancid oil, earthy, and beany aromas and sensations like sour, oily, and astringent. To solve the sensory problems, thermal processing on the PBBs could be utilized to get rid of the bad flavors and tastes (Reyes‐Jurado et al. 2023). Additionally, PBBs may be flavored (Moss et al. 2022) or sweetened with sugars to promote consumer acceptance (Aydar et al. 2020; Reyes‐Jurado et al. 2023). In the research suggested by (Moss et al. 2022), the general acceptance of PBBs that were flavored (vanilla and chocolate) and unflavored (almond and oat) was assessed. The addition of the chocolate and vanilla taste considerably raised the customer's like scores.
+
+PBBs can also have problems with texture or mouthfeel; the presence of large particle aggregates may cause a chalky, grainy, or gritty sensation (Tangyu et al. 2019). Waterier textures are typically found in cereal and pseudocereal beverages (Pramudya et al. 2019), whereas beverages made with nuts could have a thicker, lumpier texture (Vaikma et al. 2021). Blending various PBBs is another method for overcoming off‐flavors. In a research done in Ghana by Oduro et al. (2021), using a mapping method, advancements in three‐blend plant‐based milk formulations manufactured from raw plant materials (melon seeds, peanuts, coconuts, and tiger nuts) were discovered. Furthermore, sweetened UHT milk and commercial soymilk were also added. As anticipated, consumers preferred the sweetened UHT milk and soymilk over the modified PBBs. However, it was shown that the products made using melon seed milk were the least appealing. However, the products containing melon seed milk were found to have the lowest acceptability, while two blended samples: Sample 1, containing Tiger nuts, Coconuts, and Peanuts in proportions of 37.5%, 25%, and 37.5%; and Sample 2, with Tiger nuts, Coconuts, and Peanuts at 25%, 50%, and 25% respectively have been demonstrated to have a good possibility of being accepted by customers. More research is required because there is a dearth of latest scientific literature on blending of different PBBs or because it raises serious problems with the experimental approach.
+
+Sustainability of PBBs
+
+There is increasing evidence that present world systems of agriculture and patterns of consumption are not appropriate for human health (Willett et al. 2019). If consumers do not implement significant changes in eating habits, it seems doubtful that agricultural industries will be able to fulfill the world's environmental goals. Nevertheless, numerous opportunities throughout the food system might bring about significant change. There is a global trend to switch to sustainable diets that are high in plant‐derived and whole foods and low in animal‐derived food in order to promote simultaneously individual well‐being and environmental sustainability (Alae‐Carew et al. 2022). PBBs may have an advantage over traditional dairy products because of their marketing, which usually highlights sustainability, a commitment to environmental safety, eliminating unnatural foods, or the humane treatment of animals (Schiano et al. 2020). McCarthy et al. (2017) conducted a means‐end‐chain interview with consumers who purchase dairy and nondairy goods as part of a conjoint study. They found that among nondairy customers, the plant based characteristic elicited ethical judgments according to environmental consequences and animal care, creating a value ladder. However, Pua et al. (2022) draw attention to examining a wider range of PBBs to provide better‐tasting and more nutritious products. As reported by Pelletier et al. (2013), younger people who emphasis the safe production of food often ate better. This implies a possible connection between sustainability concepts and a balanced diet. This research suggests that there may be a positive correlation between perceptions of good health and sustainability, a phenomenon known as the halo effect. Consumer values of conservation of resources, well‐being, and transparency meet when it comes to natural goods (Aschemann‐Witzel 2015). Studied has demonstrated that substituting animal products with plant‐based foods will greatly reduce the negative effects on the environment as well as the prevalence and mortality rate of non‐communicable diseases (Alae‐Carew et al. 2022). PBBs are frequently promoted as a sustainable substitute for dairy milk that (Präger et al. 2023) has lessen the environmental effect of consumers' purchases. PBBs under the Silk brand, for instance, claim that their beverages are less carbon footprint than traditional dairy milk in the US (Berardy et al. 2022). The search for more sustainable food production chains is sparked by severe concerns about climate change and the world's expanding population (Parmesan et al. 2022). The so‐called “protein transition,” in which plant based proteins take the place of animal‐based proteins, is one example. One measure of sustainability improvement is greenhouse gas emissions (GHGs), or CO2‐eq per kilogram of product. Alternatives derived from plants typically have less environmental impact. Dairy substitutes including soy, oat, and almond beverages, for instance, are said to have a substantially smaller environmental impact than milk (Clune et al. 2017). It should be mentioned that this study compares (nonfortified) milk, fortified PBBs, and PBBs solely on the basis of their primary plant‐based ingredients, such as soy and oats, to assess the carbon footprint of these products (de Jong et al. 2024).
+
+Researchers are using life cycle assessment (LCA) to evaluate the environmental impact of food systems, especially milk, because of the need for environmentally sustainable food production. LCA is a highly versatile method to evaluate the environmental effect of any product or service and suggest areas for improvement (Goucher et al. 2017; Yadav et al. 2023). The significant benefits of LCA are its extensive coverage of environmental consequences, and it helps to grasp the full issue to find a set of optimal approaches (Baldini et al. 2017). Previous studied reported that PBBs generates less Global warming potential (GWP) than animal milk. Among animal milks, cow milk has the lowest mean GWP (1.29 kg CO2 eq. per kg) than other mammalians milk. Among all milk varieties, coconut milk has the lowest mean GWP (0.257 kg CO2 eq), followed by oat, soy, pea, and almond. The process of producing PBBs is comparatively greener. According to the analysis, all PBBs have GWP values < one, while animal milk has GWP greater than 1 kg CO2 eq (Khanpit et al. 2024). Another key impact measure is the water footprint, showing the quantity of water consumed during cultivation for animal feed and PBBs raw material. Animal milk, on the other hand, uses relatively less water. It was found that in the first 2 years, almond trees flourishes without any crop output, and the production increases progressively until Year 7, when it attains a steady yield (Winans et al. 2020). The water footprint of California almonds is 10,240 L/kg of kernel (Fulton et al. 2019). Khanpit et al. (2024) demonstrate that the spectrum of water footprint is varied. One potential reason is the choosing of water footprint effect indicator. Henderson and Unnasch (2017) used blue, green, and gray water, and the water scarcity factor (WSF) produced a water footprint of roughly 33,153 L per FU, whereas Winans et al. (2020) used fresh water usage, or 175–183 L of water per FU. If WSF is taken into account, the water footprint of almond, pea, and oats are much higher than animal milk. Incorporating WSF overstates actual water use; consequently, it is appropriate to remove WSF in computing water footprint, which is what we did. The average water footprint (PBBs and milk) is as follows, in ascending order, based on a comparison of buffalo > oat > pea > almond > cow> coconut (Khanpit et al. 2024). Another important but largely unstudied midway indicator in milk systems is land use. The agricultural area needed to grow crops for animal feed is the primary source of land use impact for the animal milk system. The land usage (m2/kg milk) for sheep, goat, camel, almond, and coconut milk was not examined in any of the analyzed studies; this is a possible subject for future research (Khanpit et al. 2024). PBBs are more sustainable than mammalian milk in terms of GWP and land use, while mammalian milk is more energy efficient and has a lower water footprint than PBBs. When water shortage is taken into account, PBBs have a significantly higher water footprint than mammalian milk.
+
+Conclusion and Future Research
+
+Society's problems with climate change and its effects on food security are mostly related to the food system. These are clear indications that the food sector needs to change quickly to adopt sustainable methods of producing food. PBBs growing market demand catalyzes more product development. PBBs play an important part in human health for consumers who are influenced by factors like allergies, and consumers who select this particular kind of product out of conviction. Research is focused on retaining the bioavailability of nutrients during storage and fortifying PBBs with a suitable kind of fortifier using adequate technology to make it possible to use it as a nutritionally equivalent alternative for bovine milk. Evaluating the safety and shelf life of PBBs substitutes and testing for allergies to guarantee the safety of novel and new ingredients. Future research would be conducted on the possible long‐term health effects of switching from dairy to PBBs and nanotechnology fortification, flavor‐masking, clean‐label trends, circular economy, and digital consumer engagement. The assessment of the sustainability of milk and PBBs that incorporate nutrients, as well as their bioactivity, has demonstrated the need for an in‐depth investigation of this matter.
+
+Author Contributions
+
+Nabeel Ashraf: writing original draft and data curation. Zunaira Arshad: writing original draft and data curation.Ahmad Din: supervision. Huma Bader Ul Ain: methodology. Esther Ugo Alum: conceptualization. Tabussam Tufail: writing, reviewing, and editing and supervision.
+
+Funding
+
+This study was supported by the “Pioneer” and “Leading Goose” R&D Program of Zhejiang (No. 2023C03038) and the National Natural Science Foundation of China (No. 82374017).
+
+Ethics Statement
+
+The authors have nothing to report.
+
+Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+Data Availability Statement
+
+The authors have nothing to report.
+
+References
+
+Abdel Hamid, S. , K. Y. Farroh , S. M. Wagdy , and E. M. Akl . 2020. “Rice Milk Fortification Using Calcium Hydroxyl Phosphate Nanoparticles and Hydrolyzed Peanut Protein Fractions.” Egyptian Journal of Chemistry 63, no. 6: 2301–2318. 10.21608/ejchem.2019.17039.2043.
+
+Rice Milk Fortification Using Calcium Hydroxyl Phosphate Nanoparticles and Hydrolyzed Peanut Protein Fractions
+
+Abou‐Dobara, M. I. , M. M. Ismail , and N. M. Refaat . 2016. “Chemical Composition, Sensory Evaluation and Starter Activity in Cow, Soy, Peanut and Rice Milk.” Journal of Nutritional Health & Food Engineering 5, no. 3: 1–8.
+
+Chemical Composition, Sensory Evaluation and Starter Activity in Cow, Soy, Peanut and Rice Milk
+
+Afaneh, I. , K. Abu‐Alruz , J. Quasem , et al. 2011. “Effect of Critical Processing Variables on Sesame Milk Quality.” American Journal of Agricultural and Biological Sciences 6: 517–520. 10.3844/ajabssp.2011.517.520.
+
+Effect of Critical Processing Variables on Sesame Milk Quality
+
+Ahmad, I. , J. M. Lopez‐Martinez , and M. B. Sadiq . 2025. “Impact of High‐Pressure Processing on Rheological, Dispersive, and Sensorial Quality Attributes of Oat Milk.” Journal of Food Science and Technology 62, no. 3: 508–518. 10.1007/s13197-024-06040-x.39917350 PMC11794928
+
+Impact of High‐Pressure Processing on Rheological, Dispersive, and Sensorial Quality Attributes of Oat Milk
+
+Ahmadian‐Kouchaksaraei, Z. , M. Varidi , M. J. Varidi , and H. Pourazarang . 2014. “Influence of Processing Conditions on the Physicochemical and Sensory Properties of Sesame Milk: A Novel Nutritional Beverage.” LWT ‐ Food Science and Technology 57, no. 1: 299–305. 10.1016/j.lwt.2013.12.028.
+
+Influence of Processing Conditions on the Physicochemical and Sensory Properties of Sesame Milk: A Novel Nutritional Beverage
+
+Akhi, A. , M. R. Rana , N. Islam , and T. Ahmed . 2025. “Nonthermal Technologies in Plant‐Based Alternative Processing: Applications, Challenges, and Future Perspectives.” Journal of Food Processing and Preservation 2025, no. 1: 4986605.
+
+Nonthermal Technologies in Plant‐Based Alternative Processing: Applications, Challenges, and Future Perspectives
+
+Alae‐Carew, C. , R. Green , C. Stewart , B. Cook , A. D. Dangour , and P. F. D. Scheelbeek . 2022. “The Role of Plant‐Based Alternative Foods in Sustainable and Healthy Food Systems: Consumption Trends in the UK.” Science of the Total Environment 807: 151041. 10.1016/j.scitotenv.2021.151041.34673070 PMC8724617
+
+The Role of Plant‐Based Alternative Foods in Sustainable and Healthy Food Systems: Consumption Trends in the UK
+
+Alehosseini, E. , P. L. Mcsweeney , and S. Miao . 2025. “Recent Updates on Plant Protein‐Based Dairy Cheese Alternatives: Outlook and Challenges.” Critical Reviews in Food Science and Nutrition 65: 1–15.39819182 10.1080/10408398.2025.2452356
+
+Recent Updates on Plant Protein‐Based Dairy Cheese Alternatives: Outlook and Challenges
+
+Allied Market Research . 2023. “Plant‐Based Milk Market Size, Share & Trends Analysis Report, 2022–2032.” https://www.alliedmarketresearch.com.
+
+“Plant‐Based Milk Market Size, Share & Trends Analysis Report, 2022–2032.”
+
+Alozie, Y. , A. Yetunde , and E. Udofia . 2015. “Nutritional and Sensory Properties of Almond (Prunus amygdalu Var. Dulcis) Seed Milk.” 10.5829/idosi.wjdfs.2015.10.2.9622.
+
+“Nutritional and Sensory Properties of Almond (Prunus amygdalu Var. Dulcis) Seed Milk.”
+
+Antunes, I. C. , C. Roseiro , R. Bexiga , et al. 2025. “Carbohydrate Composition of Cow Milk and Plant‐Based Milk Alternatives.” Journal of Dairy Science 108, no. 1: 164–172. 10.3168/jds.2024-25393.39369888
+
+Carbohydrate Composition of Cow Milk and Plant‐Based Milk Alternatives
+
+Arya, S. S. , A. R. Salve , and S. Chauhan . 2016. “Peanuts as Functional Food: A Review.” Journal of Food Science and Technology 53: 31–41.26787930 10.1007/s13197-015-2007-9PMC4711439
+
+Peanuts as Functional Food: A Review
+
+Aschemann‐Witzel, J. 2015. “Consumer Perception and Trends About Health and Sustainability: Trade‐Offs and Synergies of Two Pivotal Issues.” Current Opinion in Food Science 3: 6–10. 10.1016/j.cofs.2014.08.002.
+
+Consumer Perception and Trends About Health and Sustainability: Trade‐Offs and Synergies of Two Pivotal Issues
+
+Aydar, E. F. , S. Tutuncu , and B. Ozcelik . 2020. “Plant‐Based Milk Substitutes: Bioactive Compounds, Conventional and Novel Processes, Bioavailability Studies, and Health Effects.” Journal of Functional Foods 70: 103975. 10.1016/j.jff.2020.103975.
+
+Plant‐Based Milk Substitutes: Bioactive Compounds, Conventional and Novel Processes, Bioavailability Studies, and Health Effects
+
+Babolani Mogadam, N. , H. Gandomi , A. Akhondzadeh Basti , and M. Taherzadeh . 2022. “Nutritional, Functional, and Sensorial Properties of Oat Milk Produced by Single and Combined Acid, Alkaline, α‐Amylase, and Sprouting Treatments.” Food Science & Nutrition 11: 2288–2297. 10.1002/fsn3.3171.37181303 PMC10171527
+
+Nutritional, Functional, and Sensorial Properties of Oat Milk Produced by Single and Combined Acid, Alkaline, α‐Amylase, and Sprouting Treatments
+
+Balasubramaniam, V. , S. I. Martinez‐Monteagudo , and R. Gupta . 2015. “Principles and Application of High Pressure–Based Technologies in the Food Industry.” Annual Review of Food Science and Technology 6, no. 1: 435–462.10.1146/annurev-food-022814-01553925747234
+
+Principles and Application of High Pressure–Based Technologies in the Food Industry
+
+Baldini, C. , D. Gardoni , and M. Guarino . 2017. “A Critical Review of the Recent Evolution of Life Cycle Assessment Applied to Milk Production.” Journal of Cleaner Production 140: 421–435. 10.1016/j.jclepro.2016.06.078.
+
+A Critical Review of the Recent Evolution of Life Cycle Assessment Applied to Milk Production
+
+Bansal, S. , M. Mangal , S. K. Sharma , D. N. Yadav , and R. K. Gupta . 2016. “Optimization of Process Conditions for Developing Yoghurt Like Probiotic Product From Peanut.” LWT—Food Science and Technolog 73: 6–12.
+
+Optimization of Process Conditions for Developing Yoghurt Like Probiotic Product From Peanut
+
+Barba, F. J. , J. M. Carbonell‐Capella , M. J. Esteve , and A. Frígola . 2013. “Automating a 96‐Well Microtiter Plate Assay for Quick Analysis of Chemically Available Lysine in Foods.” Food Analytical Methods 6: 1258–1264.
+
+Automating a 96‐Well Microtiter Plate Assay for Quick Analysis of Chemically Available Lysine in Foods
+
+Bartula, K. , M. Begley , N. Latour , and M. Callanan . 2023. “Growth of Food‐Borne Pathogens Listeria and Salmonella and Spore‐Forming Paenibacillus and Bacillus in Commercial Plant‐Based Milk Alternatives.” Food Microbiology 109: 104143.36309444 10.1016/j.fm.2022.104143
+
+Growth of Food‐Borne Pathogens Listeria and Salmonella and Spore‐Forming Paenibacillus and Bacillus in Commercial Plant‐Based Milk Alternatives
+
+Basharat, D. , A. Ijaz , T. Tufail , et al. 2020. “Nutritional and Physicochemical Characterization of Soymilk.” International Journal of Biosciences 16: 256–264. 10.12692/ijb/16.5.256-264.
+
+Nutritional and Physicochemical Characterization of Soymilk
+
+Bayless, T. M. , E. Brown , and D. M. Paige . 2017. “Lactase Non‐Persistence and Lactose Intolerance.” Current Gastroenterology Reports 19, no. 5: 23. 10.1007/s11894-017-0558-9.28421381
+
+Lactase Non‐Persistence and Lactose Intolerance
+
+Benmeziane, F. , and I. Belleili . 2023. “An Innovative Approach: Formulation and Evaluation of Fermented Oat Milk Using Native Yoghurt Cultures.” Measurement: Food 12: 100113.
+
+An Innovative Approach: Formulation and Evaluation of Fermented Oat Milk Using Native Yoghurt Cultures
+
+Bensmira, M. , and B. Jiang . 2012. “Rheological Characteristics and Nutritional Aspects of Novel Peanut‐Based Kefir Beverages and Whole Milk Kefir.” International Food Research Journal 19, no. 2: 647.
+
+Rheological Characteristics and Nutritional Aspects of Novel Peanut‐Based Kefir Beverages and Whole Milk Kefir
+
+Berardy, A. J. , M. Rubín‐García , and J. Sabaté . 2022. “A Scoping Review of the Environmental Impacts and Nutrient Composition of Plant‐Based Milks.” Advances in Nutrition 13, no. 6: 2559–2572.36083996 10.1093/advances/nmac098PMC9930689
+
+A Scoping Review of the Environmental Impacts and Nutrient Composition of Plant‐Based Milks
+
+Bernat, N. , M. Chafer , J. Rodríguez‐García , A. Chiralt , and C. González‐Martínez . 2015. “Effect of High Pressure Homogenisation and Heat Treatment on Physical Properties and Stability of Almond and Hazelnut Milks.” LWT—Food Science and Technology 62, no. 1: 488–496.
+
+Effect of High Pressure Homogenisation and Heat Treatment on Physical Properties and Stability of Almond and Hazelnut Milks
+
+Cakebread, J. , O. A. Wallace , H. Henderson , R. Jauregui , W. Young , and A. Hodgkinson . 2022. “The Impacts of Bovine Milk, Soy Beverage, or Almond Beverage on the Growing Rat Microbiome.” PeerJ 10: e13415.35573176 10.7717/peerj.13415PMC9104089
+
+The Impacts of Bovine Milk, Soy Beverage, or Almond Beverage on the Growing Rat Microbiome
+
+Cardello, A. V. , F. Llobell , D. Giacalone , C. M. Roigard , and S. R. Jaeger . 2022. “Plant‐Based Alternatives vs Dairy Milk: Consumer Segments and Their Sensory, Emotional, Cognitive and Situational Use Responses to Tasted Products.” Food Quality and Preference 100: 104599.
+
+Plant‐Based Alternatives vs Dairy Milk: Consumer Segments and Their Sensory, Emotional, Cognitive and Situational Use Responses to Tasted Products
+
+Chalupa‐Krebzdak, S. , C. J. Long , and B. M. Bohrer . 2018. “Nutrient Density and Nutritional Value of Milk and Plant‐Based Milk Alternatives.” International Dairy Journal 87: 84–92.
+
+Nutrient Density and Nutritional Value of Milk and Plant‐Based Milk Alternatives
+
+Chen, L. , D. Wu , J. Schlundt , and P. L. Conway . 2020. “Development of a Dairy‐Free Fermented Oat‐Based Beverage With Enhanced Probiotic and Bioactive Properties.” Frontiers in Microbiology 11: 609734.33343554 10.3389/fmicb.2020.609734PMC7744343
+
+Development of a Dairy‐Free Fermented Oat‐Based Beverage With Enhanced Probiotic and Bioactive Properties
+
+Chinsembu, K. , A. Cheikhyoussef , D. Mumbengegwi , M. Kandawa‐Schulz , C. Kasanda , and L. Kazembe . 2015. Indigenous Knowledge of Namibia. University of Namibia Press.
+
+Chiozzi, V. , S. Agriopoulou , and T. Varzakas . 2022. “Advances, Applications, and Comparison of Thermal (Pasteurization, Sterilization, and Aseptic Packaging) Against Non‐Thermal (Ultrasounds, UV Radiation, Ozonation, High Hydrostatic Pressure) Technologies in Food Processing.” Applied Sciences 12, no. 4: 2202.
+
+Advances, Applications, and Comparison of Thermal (Pasteurization, Sterilization, and Aseptic Packaging) Against Non‐Thermal (Ultrasounds, UV Radiation, Ozonation, High Hydrostatic Pressure) Technologies in Food Processing
+
+Chung, Y. L. , W. Y. Kuo , B. K. Liou , et al. 2022. “Identifying Sensory Drivers of Liking for Plant‐Based Milk Coffees: Implications for Product Development and Application.” Journal of Food Science 87, no. 12: 5418–5429.36377629 10.1111/1750-3841.16373
+
+Identifying Sensory Drivers of Liking for Plant‐Based Milk Coffees: Implications for Product Development and Application
+
+Clay, N. , A. E. Sexton , T. Garnett , and J. Lorimer . 2022. “Palatable Disruption: The Politics of Plant Milk.” In Social Innovation and Sustainability Transition, 11–28. Springer.
+
+Clune, S. , E. Crossin , and K. Verghese . 2017. “Systematic Review of Greenhouse Gas Emissions for Different Fresh Food Categories.” Journal of Cleaner Production 140: 766–783.
+
+Systematic Review of Greenhouse Gas Emissions for Different Fresh Food Categories
+
+Codina‐Torrella, I. , B. Guamis , A. Zamora , J. M. Quevedo , and A. J. Trujillo . 2018. “Microbiological Stabilization of Tiger Nuts' Milk Beverage Using Ultra‐High Pressure Homogenization. A Preliminary Study on Microbial Shelf‐Life Extension.” Food Microbiology 69: 143–150. 10.1016/j.fm.2017.08.002.28941895
+
+Microbiological Stabilization of Tiger Nuts' Milk Beverage Using Ultra‐High Pressure Homogenization. A Preliminary Study on Microbial Shelf‐Life Extension
+
+Costa, G. , M. Paula , G. Costa , et al. 2020. “Preferred Attribute Elicitation Methodology Compared to Conventional Descriptive Analysis: A Study Using Probiotic Yogurt Sweetened With Xylitol and Added With Prebiotic Components.” Journal of Sensory Studies 35: e12602. 10.1111/joss.12602.
+
+Preferred Attribute Elicitation Methodology Compared to Conventional Descriptive Analysis: A Study Using Probiotic Yogurt Sweetened With Xylitol and Added With Prebiotic Components
+
+Costa, K. K. F. D. , M. S. S. Júnior , S. I. R. Rosa , M. Caliari , and T. C. Pimentel . 2017. “Changes of Probiotic Fermented Drink Obtained From Soy and Rice Byproducts During Cold Storage.” LWT—Food Science and Technology 78: 23–30.
+
+Changes of Probiotic Fermented Drink Obtained From Soy and Rice Byproducts During Cold Storage
+
+Council of the European Union . 2007. “Council Regulation (EC) no 1234/2007 Establishing a Common Organisation of Agricultural Markets and on Specific Provisions for Certain Agricultural Products (Single CMO Regulation).” http://data.europa.eu/eli/reg/2007/1234/oj.
+
+“Council Regulation (EC) no 1234/2007 Establishing a Common Organisation of Agricultural Markets and on Specific Provisions for Certain Agricultural Products (Single CMO Regulation).”
+
+Court of Justice of the European Union . 2017. “Judgment of the Court (Seventh Chamber) of 14 June 2017, Verband Sozialer Wettbewerb eV v TofuTown.com GmbH, Case C‐422/16.” https://eur‐lex.europa.eu/legal‐content/EN/TXT/?uri=celex:62016CJ0422.
+
+“Judgment of the Court (Seventh Chamber) of 14 June 2017, Verband Sozialer Wettbewerb eV v TofuTown.com GmbH, Case C‐422/16.”
+
+De, B. , A. Shrivastav , T. Das , and T. K. Goswami . 2022. “Physicochemical and Nutritional Assessment of Soy Milk and Soymilk Products and Comparative Evaluation of Their Effects on Blood Gluco‐Lipid Profile.” Applied Food Research 2, no. 2: 100146. 10.1016/j.afres.2022.100146.
+
+Physicochemical and Nutritional Assessment of Soy Milk and Soymilk Products and Comparative Evaluation of Their Effects on Blood Gluco‐Lipid Profile
+
+de Jong, P. , F. Woudstra , and A. N. van Wijk . 2024. “Sustainability Evaluation of Plant‐Based Beverages and Semi‐Skimmed Milk Incorporating Nutrients, Market Prices, and Environmental Costs.” Sustainability 16, no. 5: 1919.
+
+Sustainability Evaluation of Plant‐Based Beverages and Semi‐Skimmed Milk Incorporating Nutrients, Market Prices, and Environmental Costs
+
+de la Morales‐ Peña, M. , O. Martín‐Belloso , and J. Welti‐Chanes . 2018. “High‐Power Ultrasound as Pre‐Treatment in Different Stages of Soymilk Manufacturing Process to Increase the Isoflavone Content.” Ultrasonics Sonochemistry 49: 154–160.30077475 10.1016/j.ultsonch.2018.07.044
+
+High‐Power Ultrasound as Pre‐Treatment in Different Stages of Soymilk Manufacturing Process to Increase the Isoflavone Content
+
+de la Morales‐ Peña, M. , J. Welti‐Chanes , and O. Martín‐Belloso . 2022. “Impact of Pulsed Electric Field Pre‐Treatment on the Isoflavone Profile of Soymilk.” Beverages 8, no. 2: 19.
+
+Impact of Pulsed Electric Field Pre‐Treatment on the Isoflavone Profile of Soymilk
+
+Devnani, B. , L. Ong , S. Kentish , and S. Gras . 2020. “Heat Induced Denaturation, Aggregation and Gelation of Almond Proteins in Skim and Full Fat Almond Milk.” Food Chemistry 325: 126901.32387956 10.1016/j.foodchem.2020.126901
+
+Heat Induced Denaturation, Aggregation and Gelation of Almond Proteins in Skim and Full Fat Almond Milk
+
+Dhakal, S. , C. Liu , Y. Zhang , K. H. Roux , S. K. Sathe , and V. Balasubramaniam . 2014. “Effect of High Pressure Processing on the Immunoreactivity of Almond Milk.” Food Research International 62: 215–222.
+
+Effect of High Pressure Processing on the Immunoreactivity of Almond Milk
+
+Dharini, M. , R. Anbarasan , S. Jaspin , and R. Mahendran . 2023. “Cold Plasma Processing of Sesame Milk: Changes on Physicochemical Properties, Nutrition, Anti‐Nutritional Factors, Protein Structure and Allergenicity.” Applied Food Research 3, no. 2: 100352. 10.1016/j.afres.2023.100352.
+
+Cold Plasma Processing of Sesame Milk: Changes on Physicochemical Properties, Nutrition, Anti‐Nutritional Factors, Protein Structure and Allergenicity
+
+Dubey, M. R. , and V. P. Patel . 2018. “Probiotics: A Promising Tool for Calcium Absorption.” Open Nutrition Journal 12, no. 1: 59–69.
+
+Probiotics: A Promising Tool for Calcium Absorption
+
+Elsamani, M. 2016. “Probiotics,Organoleptic and Physicochemical Properties of Vegetable Milk Based Bio‐Ice Cream Supplemented With Skimmed Milk Powder Mohamed Omer Elsamani.” International Journal of Nutrition and FoodSciences 5: 361–366. 10.11648/j.ijnfs.20160505.17.
+
+Probiotics,Organoleptic and Physicochemical Properties of Vegetable Milk Based Bio‐Ice Cream Supplemented With Skimmed Milk Powder Mohamed Omer Elsamani
+
+European Parliament, & Council of the European Union . 2006. “Regulation (EC) No 1924/2006 on Nutrition and Health Claims Made on Foods.” https://eur‐lex.europa.eu/eli/reg/2006/1924/oj/eng.
+
+“Regulation (EC) No 1924/2006 on Nutrition and Health Claims Made on Foods.”
+
+European Parliament, & Council of the European Union . 2008. “Regulation (EC) No 1333/2008 on Food Additives.” http://data.europa.eu/eli/reg/2008/1333/oj.
+
+“Regulation (EC) No 1333/2008 on Food Additives.”
+
+European Parliament, & Council of the European Union . 2011. “Regulation (EU) No 1169/2011 on the Provision of Food Information to Consumers, Amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006, and Repealing Various Directives.” https://eur‐lex.europa.eu/eli/reg/2011/1169/oj/eng.
+
+“Regulation (EU) No 1169/2011 on the Provision of Food Information to Consumers, Amending Regulations (EC) No 1924/2006 and (EC) No 1925/2006, and Repealing Various Directives.”
+
+European Parliament, & Council of the European Union . 2013. “Regulation (EU) No 1308/2013 Establishing a Common Organisation of the Markets in Agricultural Products and Repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007.” https://eur‐lex.europa.eu/eli/reg/2013/1308/oj/eng.
+
+“Regulation (EU) No 1308/2013 Establishing a Common Organisation of the Markets in Agricultural Products and Repealing Council Regulations (EEC) No 922/72, (EEC) No 234/79, (EC) No 1037/2001 and (EC) No 1234/2007.”
+
+Fabiano, G. A. , R. P. S. Oliveira , S. Rodrigues , B. N. Santos , K. Venema , and A. E. C. Antunes . 2025. “Evidence of Synbiotic Potential of Oat Beverage Enriched With Inulin and Fermented by L. rhamnosus LR B in a Dynamic In Vitro Model of Human Colon.” Food Research International 211: 116489. 10.1016/j.foodres.2025.116489.40356187
+
+Evidence of Synbiotic Potential of Oat Beverage Enriched With Inulin and Fermented by L. rhamnosus LR B in a Dynamic In Vitro Model of Human Colon
+
+Fawzi, N. , D. Abdelghani , M. Abdel‐Azim , et al. 2022. “The Ability of Probiotic Lactic Acid Bacteria to Ferment Egyptian Broken Rice Milk and Produce Rice‐Based Yoghurt‐NC‐ND License (http://creativecommons.org/licenses/by‐nc‐nd/4.0/).” Annals of Agricultural Science 67: 107–118. 10.1016/j.aoas.2022.06.004.
+
+The Ability of Probiotic Lactic Acid Bacteria to Ferment Egyptian Broken Rice Milk and Produce Rice‐Based Yoghurt‐NC‐ND License (http://creativecommons.org/licenses/by‐nc‐nd/4.0/)
+
+Freire, A. L. , C. L. Ramos , P. N. da Costa Souza , M. G. B. Cardoso , and R. F. Schwan . 2017. “Nondairy Beverage Produced by Controlled Fermentation With Potential Probiotic Starter Cultures of Lactic Acid Bacteria and Yeast.” International Journal of Food Microbiology 248: 39–46.28242421 10.1016/j.ijfoodmicro.2017.02.011
+
+Nondairy Beverage Produced by Controlled Fermentation With Potential Probiotic Starter Cultures of Lactic Acid Bacteria and Yeast
+
+Fujisawa, T. , Y. Ohashi , R. Shin , A. Narai‐Kanayama , and T. Nakagaki . 2017. “The Effect of Soymilk Intake on the Fecal Microbiota, Particularly Bifidobacterium Species, and Intestinal Environment of Healthy Adults: A Pilot Study.” Bioscience of Microbiota, Food and Health 36, no. 1: 33–37.28243549 10.12938/bmfh.16-017PMC5301055
+
+The Effect of Soymilk Intake on the Fecal Microbiota, Particularly Bifidobacterium Species, and Intestinal Environment of Healthy Adults: A Pilot Study
+
+Fulton, J. , M. Norton , and F. Shilling . 2019. “Water‐Indexed Benefits and Impacts of California Almonds.” Ecological Indicators 96: 711–717. 10.1016/j.ecolind.2017.12.063.
+
+Water‐Indexed Benefits and Impacts of California Almonds
+
+Gallo, V. , A. Arienzo , F. Tomassetti , and G. Antonini . 2024. “Milk Bioactive Compounds and Gut Microbiota Modulation: The Role of Whey Proteins and Milk Oligosaccharides.” Food 13, no. 6: 907.10.3390/foods13060907PMC1096959438540897
+
+Milk Bioactive Compounds and Gut Microbiota Modulation: The Role of Whey Proteins and Milk Oligosaccharides
+
+Gamli, Ö. , and A. Atasoy . 2018. “Physico‐Chemical and Sensorial Properties of Groundnut Milk and It's Yoghurt.” Journal of Food Measurement and Characterization 12: 1997–2004. 10.1007/s11694-018-9814-4.
+
+Physico‐Chemical and Sensorial Properties of Groundnut Milk and It's Yoghurt
+
+Gobbetti, M. , M. De Angelis , R. Di Cagno , A. Polo , and C. G. Rizzello . 2020. “The Sourdough Fermentation Is the Powerful Process to Exploit the Potential of Legumes, Pseudo‐Cereals and Milling By‐Products in Baking Industry.” Critical Reviews in Food Science and Nutrition 60, no. 13: 2158–2173. 10.1080/10408398.2019.1631753.31257912
+
+The Sourdough Fermentation Is the Powerful Process to Exploit the Potential of Legumes, Pseudo‐Cereals and Milling By‐Products in Baking Industry
+
+Gorman, M. , S. Knowles , A. Falkeisen , S. Barker , R. Moss , and M. B. McSweeney . 2021. “Consumer Perception of Milk and Plant‐Based Alternatives Added to Coffee.” Beverages 7, no. 4: 80.
+
+Consumer Perception of Milk and Plant‐Based Alternatives Added to Coffee
+
+Goucher, L. , R. Bruce , D. D. Cameron , S. C. Lenny Koh , and P. Horton . 2017. “The Environmental Impact of Fertilizer Embodied in a Wheat‐To‐Bread Supply Chain.” Nature Plants 3, no. 3: 17012. 10.1038/nplants.2017.12.28248299
+
+The Environmental Impact of Fertilizer Embodied in a Wheat‐To‐Bread Supply Chain
+
+Grom, L. C. , R. S. Rocha , C. F. Balthazar , et al. 2020. “Postprandial Glycemia in Healthy Subjects: Which Probiotic Dairy Food Is More Adequate?” Journal of Dairy Science 103, no. 2: 1110–1119. 10.3168/jds.2019-17401.31785881
+
+Postprandial Glycemia in Healthy Subjects: Which Probiotic Dairy Food Is More Adequate?
+
+Gul, O. , I. Atalar , M. Mortas , F. T. Saricaoglu , and F. Yazıcı . 2018. “Application of TOPSIS Methodology to Determine Optimum Hazelnut Cake Concentration and High Pressure Homogenization Condition for Hazelnut Milk Production Based on Physicochemical, Structural and Sensory Properties.” Journal of Food Measurement and Characterization 12, no. 4: 2404–2415. 10.1007/s11694-018-9857-6.
+
+Application of TOPSIS Methodology to Determine Optimum Hazelnut Cake Concentration and High Pressure Homogenization Condition for Hazelnut Milk Production Based on Physicochemical, Structural and Sensory Properties
+
+Gurung, M. , F. Rosa , B. Yelvington , et al. 2023. “Evaluation of a Plant‐Based Infant Formula Containing Almonds and Buckwheat on Gut Microbiota Composition, Intestine Morphology, Metabolic and Immune Markers in a Neonatal Piglet Model.” Nutrients 15, no. 2: 383.36678256 10.3390/nu15020383PMC9861483
+
+Evaluation of a Plant‐Based Infant Formula Containing Almonds and Buckwheat on Gut Microbiota Composition, Intestine Morphology, Metabolic and Immune Markers in a Neonatal Piglet Model
+
+Gützkow, K. , A. Lencioni , C. Schwake‐Anduschus , et al. 2024. “Comprehensive Investigation of Undesired Substances and Microbial Contamination in Plant‐Based Drinks.” Food Control 166: 110599.
+
+Comprehensive Investigation of Undesired Substances and Microbial Contamination in Plant‐Based Drinks
+
+Henderson, A. , and S. Unnasch . 2017. “Life Cycle Assessment of Ripple Non‐Dairy Milk.” Report LCA, 6121.
+
+“Life Cycle Assessment of Ripple Non‐Dairy Milk.”
+
+Hidalgo‐Fuentes, B. , E. de Jesús‐José , A. d. J. Cabrera‐Hidalgo , et al. 2024. “Plant‐Based Fermented Beverages: Nutritional Composition, Sensory Properties, and Health Benefits.” Food 13, no. 6: 844.10.3390/foods13060844PMC1096956838540834
+
+Plant‐Based Fermented Beverages: Nutritional Composition, Sensory Properties, and Health Benefits
+
+Horlacher, N. , I. Oey , and S. Y. Leong . 2024. “Effect of Pulsed Electric Field Processing on Microbial and Enzyme Inactivation in Blended Plant‐Based Milk Alternatives: A Case Study on a Microbial Challenge Test for a Non‐Presterilized Oat‐Based Beverage Enriched With Pea Protein.” Innovative Food Science & Emerging Technologies 94: 103699. 10.1016/j.ifset.2024.103699.
+
+Effect of Pulsed Electric Field Processing on Microbial and Enzyme Inactivation in Blended Plant‐Based Milk Alternatives: A Case Study on a Microbial Challenge Test for a Non‐Presterilized Oat‐Based Beverage Enriched With Pea Protein
+
+Inoguchi, S. , Y. Ohashi , A. Narai‐Kanayama , K. Aso , T. Nakagaki , and T. Fujisawa . 2012. “Effects of Non‐Fermented and Fermented Soybean Milk Intake on Faecal Microbiota and Faecal Metabolites in Humans.” International Journal of Food Sciences and Nutrition 63, no. 4: 402–410.22040525 10.3109/09637486.2011.630992
+
+Effects of Non‐Fermented and Fermented Soybean Milk Intake on Faecal Microbiota and Faecal Metabolites in Humans
+
+Jaeger, S. R. , D. Giacalone , D. Jin , G. S. Ryan , and A. V. Cardello . 2023. “Information About Health and Environmental Benefits Has Minimal Impact on Consumer Responses to Commercial Plant‐Based Yoghurts.” Food Quality and Preference 106: 104820.
+
+Information About Health and Environmental Benefits Has Minimal Impact on Consumer Responses to Commercial Plant‐Based Yoghurts
+
+Jain, P. , D. N. Yadav , H. Rajput , and D. K. Bhatt . 2013. “Effect of Pressure Blanching on Sensory and Proximate Composition of Peanut Milk.” Journal of Food Science and Technology 50, no. 3: 605–608. 10.1007/s13197-011-0373-5.24425961 PMC3602551
+
+Effect of Pressure Blanching on Sensory and Proximate Composition of Peanut Milk
+
+Jayachandran, M. , and B. Xu . 2019. “An Insight Into the Health Benefits of Fermented Soy Products.” Food Chemistry 271: 362–371. 10.1016/j.foodchem.2018.07.158.30236688
+
+An Insight Into the Health Benefits of Fermented Soy Products
+
+Jeske, S. , E. Zannini , and E. K. Arendt . 2018. “Past, Present and Future: The Strength of Plant‐Based Dairy Substitutes Based on Gluten‐Free Raw Materials.” Food Research International 110: 42–51. 10.1016/j.foodres.2017.03.045.30029705
+
+Past, Present and Future: The Strength of Plant‐Based Dairy Substitutes Based on Gluten‐Free Raw Materials
+
+Juan, C. , J. Mañes , A. Juan‐García , and J. C. Moltó . 2022. “Multimycotoxin Analysis in Oat, Rice, Almond and Soy Beverages by Liquid Chromatography‐Tandem Mass Spectrometry.” Applied Sciences 12, no. 8: 3942.
+
+Multimycotoxin Analysis in Oat, Rice, Almond and Soy Beverages by Liquid Chromatography‐Tandem Mass Spectrometry
+
+Katunzi‐Kilewela, A. , L. D. Kaale , O. Kibazohi , and L. M. Rweyemamu . 2021. “Nutritional, Health Benefits and Usage of Chia Seeds (Salvia hispanica): A Review.” African Journal of Food Science 15, no. 2: 48–59.
+
+Nutritional, Health Benefits and Usage of Chia Seeds (Salvia hispanica): A Review
+
+Kaur, H. , K. Kaur , and D. Arora . 2026. “Advancing Plant‐Based Milk Alternatives: Challenges, Opportunities, and the Role of Innovative Processing Technologies.” Food Control 180: 111671. 10.1016/j.foodcont.2025.111671.
+
+Advancing Plant‐Based Milk Alternatives: Challenges, Opportunities, and the Role of Innovative Processing Technologies
+
+Kehinde, B. A. , A. Panghal , M. Garg , P. Sharma , and N. Chhikara . 2020. “Vegetable Milk as Probiotic and Prebiotic Foods.” Advances in Food and Nutrition Research 94: 115–160.32892832 10.1016/bs.afnr.2020.06.003
+
+Vegetable Milk as Probiotic and Prebiotic Foods
+
+Kern, K. , H. Havenith , N. Delaroque , et al. 2019. “The Immunome of Soy Bean Allergy: Comprehensive Identification and Characterization of Epitopes.” Clinical & Experimental Allergy 49, no. 2: 239–251.30267550 10.1111/cea.13285
+
+The Immunome of Soy Bean Allergy: Comprehensive Identification and Characterization of Epitopes
+
+Ketnawa, S. , and Y. Ogawa . 2019. “Evaluation of Protein Digestibility of Fermented Soybeans and Changes in Biochemical Characteristics of Digested Fractions.” Journal of Functional Foods 52: 640–647.
+
+Evaluation of Protein Digestibility of Fermented Soybeans and Changes in Biochemical Characteristics of Digested Fractions
+
+Khanpit, V. , S. Viswanathan , and O. Hinrichsen . 2024. “Environmental Impact of Animal Milk vs Plant‐Based Milk: Critical Review.” Journal of Cleaner Production 449: 141703. 10.1016/j.jclepro.2024.141703.
+
+Environmental Impact of Animal Milk vs Plant‐Based Milk: Critical Review
+
+Kim, B. , and D. Park . 2012. “Nutritional and Functional Evaluation of Soy Yogurt Supplemented With Glasswort (Salicornia herbacea L.).” BioTechnology: An Indian Journal 6: 6.
+
+Nutritional and Functional Evaluation of Soy Yogurt Supplemented With Glasswort (Salicornia herbacea L.)
+
+Kongkachad, P. , and T. Puttongsiri . 2017. “Effect of Roasting on Chemical Composition and Sensory Acceptance of White and Black Sesame Milk.” The 19th Food Innovation Asia Conference 2017At.
+
+“Effect of Roasting on Chemical Composition and Sensory Acceptance of White and Black Sesame Milk.”
+
+Lawrence, S. , K. Lopetcharat , and M. Drake . 2016. “Preference Mapping of Soymilk With Different US Consumers.” Journal of Food Science 81, no. 2: S463–S476.26677062 10.1111/1750-3841.13182
+
+Preference Mapping of Soymilk With Different US Consumers
+
+Le, M. S. , H. Christian , and Q. V. Vuong . 2025. “Oat Milk By‐Product: A Review of Nutrition, Processing and Applications of Oat Pulp.” Food Reviews International 41, no. 1: 1–38. 10.1080/87559129.2025.2450263.
+
+Oat Milk By‐Product: A Review of Nutrition, Processing and Applications of Oat Pulp
+
+Lee, M. , and K. G. Lee . 2023. “Effect of Ultrasound and Microwave Treatment on the Level of Volatile Compounds, Total Polyphenols, Total Flavonoids, and Isoflavones in Soymilk Processed With Black Soybean ( Glycine max (L.) Merr.).” Ultrasonics Sonochemistry 99: 106579. 10.1016/j.ultsonch.2023.106579.37683416 PMC10495658
+
+Effect of Ultrasound and Microwave Treatment on the Level of Volatile Compounds, Total Polyphenols, Total Flavonoids, and Isoflavones in Soymilk Processed With Black Soybean ( Glycine max (L.) Merr.)
+
+Lee, S.‐M. , H. W. Han , and S. Y. Yim . 2015. “Beneficial Effects of Soy Milk and Fiber on High Cholesterol Diet‐Induced Alteration of Gut Microbiota and Inflammatory Gene Expression in Rats.” Food & Function 6, no. 2: 492–500.25477035 10.1039/c4fo00731j
+
+Beneficial Effects of Soy Milk and Fiber on High Cholesterol Diet‐Induced Alteration of Gut Microbiota and Inflammatory Gene Expression in Rats
+
+Li, H. , and C. Lu . 2015. “ Sesamum indicum L. 黑芝麻 (Heizhima, Black Sesame).” In Dietary Chinese Herbs: Chemistry, Pharmacology and Clinical Evidence, 525–533. Springer.
+
+Łopusiewicz, Ł. 2023. “Comparison of Homemade and Commercial Plant‐Based Drinks (Almond, Oat, Soy) Fermented With Yogurt Starter Culture for Fresh Consumption.” Fermentation 10, no. 1: 35.
+
+Comparison of Homemade and Commercial Plant‐Based Drinks (Almond, Oat, Soy) Fermented With Yogurt Starter Culture for Fresh Consumption
+
+Mäkinen, O. E. , V. Wanhalinna , E. Zannini , and E. K. Arendt . 2016. “Foods for Special Dietary Needs: Non‐Dairy Plant‐Based Milk Substitutes and Fermented Dairy‐Type Products.” Critical Reviews in Food Science and Nutrition 56, no. 3: 339–349. 10.1080/10408398.2012.761950.25575046
+
+Foods for Special Dietary Needs: Non‐Dairy Plant‐Based Milk Substitutes and Fermented Dairy‐Type Products
+
+Manassero, C. A. , S. R. Vaudagna , A. M. Sancho , M. C. Añón , and F. Speroni . 2016. “Combined High Hydrostatic Pressure and Thermal Treatments Fully Inactivate Trypsin Inhibitors and Lipoxygenase and Improve Protein Solubility and Physical Stability of Calcium‐Added Soymilk.” Innovative Food Science & Emerging Technologies 35: 86–95. 10.1016/j.ifset.2016.04.005.
+
+Combined High Hydrostatic Pressure and Thermal Treatments Fully Inactivate Trypsin Inhibitors and Lipoxygenase and Improve Protein Solubility and Physical Stability of Calcium‐Added Soymilk
+
+Mandalari, G. , and A. R. Mackie . 2018. “Almond Allergy: An Overview on Prevalence, Thresholds, Regulations and Allergen Detection.” Nutrients 10, no. 11: 1706.30412996 10.3390/nu10111706PMC6266711
+
+Almond Allergy: An Overview on Prevalence, Thresholds, Regulations and Allergen Detection
+
+Manzoor, M. 2017a. “Effect of Cooking Temperature on Some Quality Characteristic of Almond Milk.” Animal 3: 131–135. 10.22573/spg.ijals.017.s12200077.
+
+Effect of Cooking Temperature on Some Quality Characteristic of Almond Milk
+
+Manzoor, M. 2017b. “Nutritional and Sensory Properties of Cashew Seed (Anacardium occidentale) Milk.” Modern Concepts & Developments in Agronomy 1: 1–4. 10.31031/MCDA.2017.01.000501.
+
+Nutritional and Sensory Properties of Cashew Seed (Anacardium occidentale) Milk
+
+Manzoor, M. , D. Singh , G. K. Aseri , J. S. Sohal , S. Vij , and D. Sharma . 2021. “Role of Lacto‐Fermentation in Reduction of Antinutrients in Plant‐Based Foods.” Journal of Applied Biology & Biotechnology 9: 7–16.
+
+Role of Lacto‐Fermentation in Reduction of Antinutrients in Plant‐Based Foods
+
+Manzoor, M. F. , N. Ahmad , R. M. Aadil , et al. 2019. “Impact of Pulsed Electric Field on Rheological, Structural, and Physicochemical Properties of Almond Milk.” Journal of Food Process Engineering 42, no. 8: e13299. 10.1111/jfpe.13299.
+
+Impact of Pulsed Electric Field on Rheological, Structural, and Physicochemical Properties of Almond Milk
+
+Maria, M. F. , and A. T. Victoria . 2018. “Influence of Processing Treatments on Quality of Vegetable Milk From Almond (Terminalia catappa) Kernels.” Acta Scientiarum Nutritio et Valetudo 2, no. 6: 37–42.
+
+Influence of Processing Treatments on Quality of Vegetable Milk From Almond (Terminalia catappa) Kernels
+
+Matejic, V. , M. Petrovic , V. Kurćubić , M. Petkovic , N. Miletic , and I. Đurović . 2023. “Comparison of Cow's Milk With Plant‐Based Milk Alternatives: Selected Chemical and Physical Analysis.” 10.46793/SBT28.517M.
+
+“Comparison of Cow's Milk With Plant‐Based Milk Alternatives: Selected Chemical and Physical Analysis.”
+
+Mauro, C. S. I. , and S. Garcia . 2019. “Coconut Milk Beverage Fermented by Lactobacillus reuteri: Optimization Process and Stability During Refrigerated Storage.” Journal of Food Science and Technology 56, no. 2: 854–864.30906043 10.1007/s13197-018-3545-8PMC6400744
+
+Coconut Milk Beverage Fermented by Lactobacillus reuteri: Optimization Process and Stability During Refrigerated Storage
+
+Mazumder, M. A. R. , and A. A. Begum . 2016. “Soy Milk as Source of Nutrient for Malnourished Population of Developing Country: A Review.” International Journal of Advanced Scientific and Technical Research 5, no. 6: 192–203.
+
+Soy Milk as Source of Nutrient for Malnourished Population of Developing Country: A Review
+
+McCarron, R. , L. Methven , S. Grahl , R. Elliott , and S. Lignou . 2024. “Fortification of Pea and Potato Protein Isolates in Oat‐Based Milk Alternatives; Effects on the Sensory and Volatile Profile.” Food 13, no. 13: 2075. 10.3390/foods13132075.PMC1124115838998581
+
+Fortification of Pea and Potato Protein Isolates in Oat‐Based Milk Alternatives; Effects on the Sensory and Volatile Profile
+
+McCarthy, K. S. , M. Parker , A. Ameerally , S. L. Drake , and M. A. Drake . 2017. “Drivers of Choice for Fluid Milk Versus Plant‐Based Alternatives: What Are Consumer Perceptions of Fluid Milk?” Journal of Dairy Science 100, no. 8: 6125–6138. 10.3168/jds.2016-12519.28551193
+
+Drivers of Choice for Fluid Milk Versus Plant‐Based Alternatives: What Are Consumer Perceptions of Fluid Milk?
+
+McClements, D. J. 2020a. “Development of Next‐Generation Nutritionally Fortified Plant‐Based Milk Substitutes: Structural Design Principles.” Food 9: 421.10.3390/foods9040421PMC723129532260061
+
+Development of Next‐Generation Nutritionally Fortified Plant‐Based Milk Substitutes: Structural Design Principles
+
+McClements, D. J. 2020b. “Nano‐Enabled Personalized Nutrition: Developing Multicomponent‐Bioactive Colloidal Delivery Systems.” Advances in Colloid and Interface Science 282: 102211.32721626 10.1016/j.cis.2020.102211
+
+Nano‐Enabled Personalized Nutrition: Developing Multicomponent‐Bioactive Colloidal Delivery Systems
+
+Miró‐Abella, E. , P. Herrero , N. Canela , et al. 2017. “Determination of Mycotoxins in Plant‐Based Beverages Using QuEChERS and Liquid Chromatography–Tandem Mass Spectrometry.” Food Chemistry 229: 366–372.28372187 10.1016/j.foodchem.2017.02.078
+
+Determination of Mycotoxins in Plant‐Based Beverages Using QuEChERS and Liquid Chromatography–Tandem Mass Spectrometry
+
+Montemurro, M. , E. Pontonio , R. Coda , and C. G. Rizzello . 2021. “Plant‐Based Alternatives to Yogurt: State‐Of‐The‐Art and Perspectives of New Biotechnological Challenges.” Food 10, no. 2: 316.10.3390/foods10020316PMC791355833546307
+
+Plant‐Based Alternatives to Yogurt: State‐Of‐The‐Art and Perspectives of New Biotechnological Challenges
+
+Mori, F. , D. Serranti , S. Barni , et al. 2015. “A Kwashiorkor Case due to the Use of an Exclusive Rice Milk Diet to Treat Atopic Dermatitis.” Nutrition Journal 14: 83. 10.1186/s12937-015-0071-7.26293684 PMC4545991
+
+A Kwashiorkor Case due to the Use of an Exclusive Rice Milk Diet to Treat Atopic Dermatitis
+
+Moshtaghian, H. , E. Hallström , M. Bianchi , and S. Bryngelsson . 2024. “Nutritional Profile of Plant‐Based Dairy Alternatives in the Swedish Market.” Current Research in Food Science 8: 100712. 10.1016/j.crfs.2024.100712.38623274 PMC11016899
+
+Nutritional Profile of Plant‐Based Dairy Alternatives in the Swedish Market
+
+Moss, R. , S. Barker , A. Falkeisen , M. Gorman , S. Knowles , and M. B. McSweeney . 2022. “An Investigation Into Consumer Perception and Attitudes Towards Plant‐Based Alternatives to Milk.” Food Research International 159: 111648.35940773 10.1016/j.foodres.2022.111648
+
+An Investigation Into Consumer Perception and Attitudes Towards Plant‐Based Alternatives to Milk
+
+Moss, R. , J. LeBlanc , M. Gorman , C. Ritchie , L. Duizer , and M. B. McSweeney . 2023. “A Prospective Review of the Sensory Properties of Plant‐Based Dairy and Meat Alternatives With a Focus on Texture.” Food 12, no. 8: 1709.10.3390/foods12081709PMC1013757137107504
+
+A Prospective Review of the Sensory Properties of Plant‐Based Dairy and Meat Alternatives With a Focus on Texture
+
+Munekata, P. E. , J. Á. Pérez‐Álvarez , M. Pateiro , M. Viuda‐Matos , J. Fernández‐López , and J. M. Lorenzo . 2021. “Satiety From Healthier and Functional Foods.” Trends in Food Science & Technology 113: 397–410.
+
+Satiety From Healthier and Functional Foods
+
+Nikiforidis, C. V. 2019. “Structure and Functions of Oleosomes (Oil Bodies).” Advances in Colloid and Interface Science 274: 102039. 10.1016/j.cis.2019.102039.31683192
+
+Structure and Functions of Oleosomes (Oil Bodies)
+
+Oduro, A. F. , F. K. Saalia , and M. Y. B. Adjei . 2021. “Using Relative Preference Mapping (RPM) to Identify Innovative Flavours for 3‐Blend Plant‐Based Milk Alternatives in Different Test Locations.” Food Quality and Preference 93: 104271.
+
+Using Relative Preference Mapping (RPM) to Identify Innovative Flavours for 3‐Blend Plant‐Based Milk Alternatives in Different Test Locations
+
+Pallavi, D. , J. Hiremath , and M. Nm . 2022. “Production Process and Chemical Analysis of Oat Milk.” Pharma Innovation Journal 11, no. 9: 3048–3050.
+
+Production Process and Chemical Analysis of Oat Milk
+
+Pandey, A. , F. Kamran , M. Choudhury , L. Li , M. S. Rahman , and M. A. Hussain . 2025. “Omega‐3 Fatty Acid Fortification of Plant‐Based Beverages to Enhance Their Nutritional Profile.” Food 14, no. 9: 1602.10.3390/foods14091602PMC1207127040361683
+
+Omega‐3 Fatty Acid Fortification of Plant‐Based Beverages to Enhance Their Nutritional Profile
+
+Parmesan, C. , M. D. Morecroft , and Y. Trisurat . 2022. “Climate Change 2022: Impacts, Adaptation and Vulnerability.” GIEC.
+
+“Climate Change 2022: Impacts, Adaptation and Vulnerability.”
+
+Pataro, G. , and G. Ferrari . 2020. “Limitations of Pulsed Electric Field Utilization in Food Industry.” In Pulsed Electric Fields to Obtain Healthier and Sustainable Food for Tomorrow, 283–310. Elsevier.
+
+Pavlenko, R. , Z. Berzina , I. Reinholds , E. Bartkiene , and V. Bartkevics . 2024. “An Occurrence Study of Mycotoxins in Plant‐Based Beverages Using Liquid Chromatography–Mass Spectrometry.” Toxins 16, no. 1: 53.38251269 10.3390/toxins16010053PMC10821093
+
+An Occurrence Study of Mycotoxins in Plant‐Based Beverages Using Liquid Chromatography–Mass Spectrometry
+
+Pelletier, J. E. , M. N. Laska , D. Neumark‐Sztainer , and M. Story . 2013. “Positive Attitudes Toward Organic, Local, and Sustainable Foods Are Associated With Higher Dietary Quality Among Young Adults.” Journal of the Academy of Nutrition and Dietetics 113, no. 1: 127–132. 10.1016/j.jand.2012.08.021.23260729 PMC3547614
+
+Positive Attitudes Toward Organic, Local, and Sustainable Foods Are Associated With Higher Dietary Quality Among Young Adults
+
+Pérez‐Rodríguez, M. L. , A. Serrano‐Carretero , P. García‐Herrera , M. Cámara‐Hurtado , and M. C. Sánchez‐Mata . 2023. “Plant‐Based Beverages as Milk Alternatives? Nutritional and Functional Approach Through Food Labelling.” Food Research International 173: 113244. 10.1016/j.foodres.2023.113244.37803557
+
+Plant‐Based Beverages as Milk Alternatives? Nutritional and Functional Approach Through Food Labelling
+
+Pistollato, F. , R. C. Iglesias , R. Ruiz , et al. 2018. “Nutritional Patterns Associated With the Maintenance of Neurocognitive Functions and the Risk of Dementia and Alzheimer's Disease: A Focus on Human Studies.” Pharmacological Research 131: 32–43.29555333 10.1016/j.phrs.2018.03.012
+
+Nutritional Patterns Associated With the Maintenance of Neurocognitive Functions and the Risk of Dementia and Alzheimer's Disease: A Focus on Human Studies
+
+Poliseli‐Scopel, F. H. , J.‐J. Gallardo‐Chacón , B. Juan , B. Guamis , and V. Ferragut . 2013. “Characterisation of Volatile Profile in Soymilk Treated by Ultra High Pressure Homogenisation.” Food Chemistry 141, no. 3: 2541–2548.23870993 10.1016/j.foodchem.2013.05.067
+
+Characterisation of Volatile Profile in Soymilk Treated by Ultra High Pressure Homogenisation
+
+Popova, A. , and D. Mihaylova . 2019. “Antinutrients in Plant‐Based Foods: A Review.” Open Biotechnology Journal 13, no. 1: 68–76.
+
+Antinutrients in Plant‐Based Foods: A Review
+
+Possas, A. , A. Valero , R. M. Garcia‐Gimeno , F. Pérez‐Rodríguez , and P. de Mens Souza . 2018. “Influence of Temperature on the Inactivation Kinetics of Salmonella enteritidis by the Application of UV‐C Technology in Soymilk.” Food Control 94: 132–139. 10.1016/j.foodcont.2018.06.033.
+
+Influence of Temperature on the Inactivation Kinetics of Salmonella enteritidis by the Application of UV‐C Technology in Soymilk
+
+Präger, L. , J. C. Simon , and R. Treudler . 2023. “Food Allergy‐New Risks Through Vegan Diet? Overview of New Allergen Sources and Current Data on the Potential Risk of Anaphylaxis.” Journal Der Deutschen Dermatologischen Gesellschaft 21, no. 11: 1308–1313.10.1111/ddg.1515737723909
+
+Food Allergy‐New Risks Through Vegan Diet? Overview of New Allergen Sources and Current Data on the Potential Risk of Anaphylaxis
+
+Pramudya, R. C. , J. Lee , M. J. Chapko , et al. 2019. “Variations in US Consumers' Acceptability of Commercially‐Available Rice‐Based Milk Alternatives With Respect to Sensory Attributes and Food Neophobia Traits.” Journal of Sensory Studies 34, no. 3: e12496.
+
+Variations in US Consumers' Acceptability of Commercially‐Available Rice‐Based Milk Alternatives With Respect to Sensory Attributes and Food Neophobia Traits
+
+Proserpio, C. , E. Verduci , G. Zuccotti , and E. Pagliarini . 2021. “Odor–Taste–Texture Interactions as a Promising Strategy to Tackle Adolescent Overweight.” Nutrients 13, no. 10: 3653.34684654 10.3390/nu13103653PMC8538051
+
+Odor–Taste–Texture Interactions as a Promising Strategy to Tackle Adolescent Overweight
+
+Pua, A. , V. C. Tang , R. M. Goh , J. Sun , B. Lassabliere , and S. Q. Liu . 2022. “Ingredients, Processing, and Fermentation: Addressing the Organoleptic Boundaries of Plant‐Based Dairy Analogues.” Food 11, no. 6: 875. 10.3390/foods11060875.PMC895288335327297
+
+Ingredients, Processing, and Fermentation: Addressing the Organoleptic Boundaries of Plant‐Based Dairy Analogues
+
+Qin, Y. , X. Tong , W.‐J. Mei , et al. 2024. “Consistent Signatures in the Human Gut Microbiome of Old‐ and Young‐Onset Colorectal cancer.” Nature Communications 15, no. 1: 3396.10.1038/s41467-024-47523-xPMC1103563038649355
+
+Consistent Signatures in the Human Gut Microbiome of Old‐ and Young‐Onset Colorectal cancer
+
+Quasem, J. , A. Mazahreh , and K. Abu‐Alruz . 2009. “Development of Vegetable Based Milk From Decorticated Sesame (Sesamum indicum).” American Journal of Applied Sciences 6: 888–896. 10.3844/ajas.2009.888.896.
+
+Development of Vegetable Based Milk From Decorticated Sesame (Sesamum indicum)
+
+Rachtan‐Janicka, J. , D. Gajewska , H. Szajewska , et al. 2025. “The Role of Plant‐Based Beverages in Nutrition: An Expert Opinion.” Nutrients 17, no. 9: 1562.40362871 10.3390/nu17091562PMC12073234
+
+The Role of Plant‐Based Beverages in Nutrition: An Expert Opinion
+
+Ramsing, R. , and R. Santo . 2023. “Dairy and Plant‐Based Milks: Implications for Nutrition and Planetary Health.” Current Environmental Health Reports 10, no. 3: 291–302. 10.1007/s40572-023-00400-z.37300651 PMC10504201
+
+Dairy and Plant‐Based Milks: Implications for Nutrition and Planetary Health
+
+Rana, A. , N. K. Taneja , A. Raposo , et al. 2024. “Exploring Prebiotic Properties and Its Probiotic Potential of New Formulations of Soy Milk‐Derived Beverages.” Frontiers in Microbiology 15: 1404907.39050628 10.3389/fmicb.2024.1404907PMC11266073
+
+Exploring Prebiotic Properties and Its Probiotic Potential of New Formulations of Soy Milk‐Derived Beverages
+
+Rasane, P. , A. Jha , L. Sabikhi , A. Kumar , and V. Unnikrishnan . 2015. “Nutritional Advantages of Oats and Opportunities for Its Processing as Value Added Foods—A Review.” Journal of Food Science and Technology 52: 662–675.25694675 10.1007/s13197-013-1072-1PMC4325078
+
+Nutritional Advantages of Oats and Opportunities for Its Processing as Value Added Foods—A Review
+
+Rasika, D. M. , J. K. Vidanarachchi , R. S. Rocha , et al. 2021. “Plant‐Based Milk Substitutes as Emerging Probiotic Carriers.” Current Opinion in Food Science 38: 8–20.
+
+Plant‐Based Milk Substitutes as Emerging Probiotic Carriers
+
+Reyes‐Jurado, F. , N. Soto‐Reyes , M. Dávila‐Rodríguez , et al. 2023. “Plant‐Based Milk Alternatives: Types, Processes, Benefits, and Characteristics.” Food Reviews International 39, no. 4: 2320–2351.
+
+Plant‐Based Milk Alternatives: Types, Processes, Benefits, and Characteristics
+
+Rincon, L. , R. Braz Assunção Botelho , and E. R. de Alencar . 2020. “Development of Novel Plant‐Based Milk Based on Chickpea and Coconut.” LWT—Food Science and Technology 128: 109479. 10.1016/j.lwt.2020.109479.
+
+Development of Novel Plant‐Based Milk Based on Chickpea and Coconut
+
+Romulo, A. 2022a. “Food Processing Technologies Aspects on Plant‐Based Milk Manufacturing.” Paper Presented at the IOP Conference Series: Earth and Environmental Science.
+
+“Food Processing Technologies Aspects on Plant‐Based Milk Manufacturing.”
+
+Romulo, A. 2022b. “Nutritional Contents and Processing of Plant‐Based Milk: A Review.” IOP Conference Series: Earth and Environmental Science 998, no. 1: e012054. 10.1088/1755-1315/998/1/012054.
+
+Nutritional Contents and Processing of Plant‐Based Milk: A Review
+
+Sadeghi, O. , A. Milajerdi , S. D. Siadat , et al. 2020. “Effects of Soy Milk Consumption on Gut Microbiota, Inflammatory Markers, and Disease Severity in Patients With Ulcerative Colitis: A Study Protocol for a Randomized Clinical Trial.” Trials 21, no. 1: 565.32576228 10.1186/s13063-020-04523-8PMC7310397
+
+Effects of Soy Milk Consumption on Gut Microbiota, Inflammatory Markers, and Disease Severity in Patients With Ulcerative Colitis: A Study Protocol for a Randomized Clinical Trial
+
+Salwa, S. G. 2019. “Production and Evaluation of Vegetarian Milk From Quinoa Seeds (Chenopodium quinoa Willd.).” Egyptian Journal of Nutrition 34, no. 1: 72–99. 10.21608/enj.1970.143676.
+
+Production and Evaluation of Vegetarian Milk From Quinoa Seeds (Chenopodium quinoa Willd.)
+
+Santiago, J. , A. Levy‐Benshimol , and A. Carmona . 1993. “Effect of Phaseolus vulgaris Lectins on Glucose Absorption, Transport, and Metabolism in Rat Everted Intestinal Sacs.” Journal of Nutritional Biochemistry 4, no. 7: 426–430.
+
+Effect of Phaseolus vulgaris Lectins on Glucose Absorption, Transport, and Metabolism in Rat Everted Intestinal Sacs
+
+Schiano, A. , W. Harwood , P. Gerard , and M. Drake . 2020. “Consumer Perception of the Sustainability of Dairy Products and Plant‐Based Dairy Alternatives.” Journal of Dairy Science 103, no. 12: 11228–11243.33069414 10.3168/jds.2020-18406
+
+Consumer Perception of the Sustainability of Dairy Products and Plant‐Based Dairy Alternatives
+
+Sebastiani, G. , A. Herranz Barbero , C. Borrás‐Novell , et al. 2019. “The Effects of Vegetarian and Vegan Diet During Pregnancy on the Health of Mothers and Offspring.” Nutrients 11, no. 3: 557. 10.3390/nu11030557.30845641 PMC6470702
+
+The Effects of Vegetarian and Vegan Diet During Pregnancy on the Health of Mothers and Offspring
+
+Seifu, Y. , T. Birhanu , B. Abera , and R. Duraisamy . 2025. “Peanut, Oat, and Chickpea Composite Plant‐Based Milk Alternatives: Formulation, Optimization, and Evaluation of Nutritional, Microbial, and Shelf‐Life Characteristics.” Applied Food Research 5, no. 1: 101035. 10.1016/j.afres.2025.101035.
+
+Peanut, Oat, and Chickpea Composite Plant‐Based Milk Alternatives: Formulation, Optimization, and Evaluation of Nutritional, Microbial, and Shelf‐Life Characteristics
+
+Sethi, S. , S. K. Tyagi , and R. K. Anurag . 2016. “Plant‐Based Milk Alternatives an Emerging Segment of Functional Beverages: A Review.” Journal of Food Science and Technology 53, no. 9: 3408–3423.27777447 10.1007/s13197-016-2328-3PMC5069255
+
+Plant‐Based Milk Alternatives an Emerging Segment of Functional Beverages: A Review
+
+Shalabi, O. M. A. K. 2023. “Utilizing Tiger Nut Milk to Make a Novel, Healthy, Functional Ice Milk.” Annals of Agricultural Science 68, no. 2: 118–125. 10.1016/j.aoas.2023.11.003.
+
+Utilizing Tiger Nut Milk to Make a Novel, Healthy, Functional Ice Milk
+
+Sharma, A. , S. Vashisht , R. Mishra , et al. 2022. “Molecular and Immunological Characterization of Cysteine Protease From Phaseolus Vulgaris and Evolutionary Cross‐Reactivity.” Journal of Food Biochemistry 46, no. 9: e14232.35592951 10.1111/jfbc.14232
+
+Molecular and Immunological Characterization of Cysteine Protease From Phaseolus Vulgaris and Evolutionary Cross‐Reactivity
+
+Shori, A. B. , and A. J. Al Zahrani . 2021. “Non‐Dairy Plant‐Based Milk Products as Alternatives to Conventional Dairy Products for Delivering Probiotics.” Food Science and Technology 42: e101321.
+
+Non‐Dairy Plant‐Based Milk Products as Alternatives to Conventional Dairy Products for Delivering Probiotics
+
+Silva, A. R. , M. M. Silva , and B. D. Ribeiro . 2020. “Health Issues and Technological Aspects of Plant‐Based Alternative Milk.” Food Research International 131: 108972.32247441 10.1016/j.foodres.2019.108972
+
+Health Issues and Technological Aspects of Plant‐Based Alternative Milk
+
+Silva, A. R. A. d. , R. E. Santelli , B. F. Braz , et al. 2024. “A Comparative Study of Dairy and Non‐Dairy Milk Types: Development and Characterization of Customized Plant‐Based Milk Options.” Food 13, no. 14: 2169.10.3390/foods13142169PMC1127610439063253
+
+A Comparative Study of Dairy and Non‐Dairy Milk Types: Development and Characterization of Customized Plant‐Based Milk Options
+
+Silva, B. Q. , and S. Smetana . 2022. “Review on Milk Substitutes From an Environmental and Nutritional Point of View.” Applied Food Research 2, no. 1: 100105.
+
+Review on Milk Substitutes From an Environmental and Nutritional Point of View
+
+Singh, B. P. , B. Bhushan , and S. Vij . 2020. “Antioxidative, ACE Inhibitory and Antibacterial Activities of Soy Milk Fermented by Indigenous Strains of Lactobacilli.” Legume Science 2, no. 4: e54.
+
+Antioxidative, ACE Inhibitory and Antibacterial Activities of Soy Milk Fermented by Indigenous Strains of Lactobacilli
+
+Sterna, V. , S. Zute , and L. Brunava . 2016. “Oat Grain Composition and Its Nutrition Benefice.” Agriculture and Agricultural Science Procedia 8: 252–256.
+
+Oat Grain Composition and Its Nutrition Benefice
+
+Sterup Moore, S. , A. Costa , M. Pozza , C. M. Weaver , and M. De Marchi . 2024. “Nutritional Scores of Milk and Plant‐Based Alternatives and Their Difference in Contribution to Human Nutrition.” LWT 191: 115688. 10.1016/j.lwt.2023.115688.
+
+Nutritional Scores of Milk and Plant‐Based Alternatives and Their Difference in Contribution to Human Nutrition
+
+Sunidhi, G. S. , R. Vij , and S. Katoch . 2021. “Comparison of Dairy Milk With Vegan Milk of Different Types Available in India.” Pharma Innovation Journal 10, no. Suppl. 11: 24–29.
+
+Comparison of Dairy Milk With Vegan Milk of Different Types Available in India
+
+Syed, S. , K. Gadhe , and R. Shaikh . 2020. “Studies on Quality Evaluation of OAT Milk.” Journal of Pharmacognosy and Phytochemistry 9, no. 1: 2275–2277.
+
+Studies on Quality Evaluation of OAT Milk
+
+Taha, H. , N. F. M. Agamy , T. N. Soliman , N. M. Younes , H. A. El‐Enshasy , and A. M. G. Darwish . 2024. “Preparation and Characterization of Vitamin E/Calcium/Soy Protein Isolate Nanoparticles for Soybean Milk Beverage Fortification.” PeerJ 12: e17007. 10.7717/peerj.17007.38584941 PMC10998632
+
+Preparation and Characterization of Vitamin E/Calcium/Soy Protein Isolate Nanoparticles for Soybean Milk Beverage Fortification
+
+Tangyu, M. , J. Muller , C. J. Bolten , and C. Wittmann . 2019. “Fermentation of Plant‐Based Milk Alternatives for Improved Flavour and Nutritional Value.” Applied Microbiology and Biotechnology 103, no. 23: 9263–9275.31686143 10.1007/s00253-019-10175-9PMC6867983
+
+Fermentation of Plant‐Based Milk Alternatives for Improved Flavour and Nutritional Value
+
+Thakur, A. , S. Morya , T. Alsulami , C. Brennan , and G. A. Nayik . 2024. “Optimization of Hemp Seed Milk Production Using Response Surface Methodology: Enhancing Nutritional Quality and Reducing Antinutrients.” Journal of Food Processing and Preservation 2024, no. 1: 6015666. 10.1155/jfpp/6015666.
+
+Optimization of Hemp Seed Milk Production Using Response Surface Methodology: Enhancing Nutritional Quality and Reducing Antinutrients
+
+Thuy, N. , A. Banyavongsa , and N. Tai . 2020. “The Effect of Homogenization and Sterilization on the Stability and Nutritional Evaluation of Vietnamese Purple Rice Milk Supplemented With Sesame, Soybean and Water Caltrop.” Food Research 4, no. 6: 2289–2295.
+
+The Effect of Homogenization and Sterilization on the Stability and Nutritional Evaluation of Vietnamese Purple Rice Milk Supplemented With Sesame, Soybean and Water Caltrop
+
+Tian, B. , J.‐H. Yao , X. Lin , et al. 2022. “Metagenomic Study of the Gut Microbiota Associated With Cow Milk Consumption in Chinese Peri−/Postmenopausal Women.” Frontiers in Microbiology 13: 957885.36051762 10.3389/fmicb.2022.957885PMC9425034
+
+Metagenomic Study of the Gut Microbiota Associated With Cow Milk Consumption in Chinese Peri−/Postmenopausal Women
+
+Tønnesen, M. T. , S. Hansen , A. V. Laasholdt , and L. Lähteenmäki . 2022. “The Impact of Positive and Reduction Health Claims on Consumers' Food Choices.” Food Quality and Preference 98: 104526.
+
+The Impact of Positive and Reduction Health Claims on Consumers' Food Choices
+
+Tripathi, M. , S. Mangaraj , M. K. Manoj Kumar , L. Sinha , S. Giri , and N. Ali . 2015. “Effect of Processing Condition on the Quality and Beany Flavour of Soymilk.” Current Science. 10.18520/CS/V109/I6/1164-1171.
+
+Effect of Processing Condition on the Quality and Beany Flavour of Soymilk
+
+Tufail, T. , H. B. Ul Ain , J. Ashraf , et al. 2025a. “Effect of Triple‐Frequency Sono‐Germination and Soaking Treatments on Techno‐Functional Characteristics of Barley.” Ultrasonics Sonochemistry 113: 107231.39826486 10.1016/j.ultsonch.2025.107231PMC11786113
+
+Effect of Triple‐Frequency Sono‐Germination and Soaking Treatments on Techno‐Functional Characteristics of Barley
+
+Tufail, T. , H. B. Ul Ain , J. Ashraf , et al. 2025b. “Bioactive Compounds in Seafood: Implications for Health and Nutrition.” Food Science & Nutrition 13, no. 4: e70181.40260061 10.1002/fsn3.70181PMC12009756
+
+Bioactive Compounds in Seafood: Implications for Health and Nutrition
+
+Tulashie, S. K. , J. Amenakpor , S. Atisey , R. Odai , and E. E. A. Akpari . 2022. “Production of Coconut Milk: A Sustainable Alternative Plant‐Based Milk.” Case Studies in Chemical and Environmental Engineering 6: 100206. 10.1016/j.cscee.2022.100206.
+
+Production of Coconut Milk: A Sustainable Alternative Plant‐Based Milk
+
+U.S. National Library of Medicine . 2020. “Lactose Intolerance Genetics Home Reference.” https://ghr.nlm.nih.gov/condition/lactose‐intolerance.
+
+“Lactose Intolerance Genetics Home Reference.”
+
+Ustun‐Argon, Z. 2019. “Phenolic Compounds, Antioxidant Activity and Fatty Acid Compositions of Commercial Cold‐Pressed Hemp Seed (Cannabis sativa L.) Oils From Turkey.” International Journal of Scientific and Engineering Research 10: 166–173.
+
+Phenolic Compounds, Antioxidant Activity and Fatty Acid Compositions of Commercial Cold‐Pressed Hemp Seed (Cannabis sativa L.) Oils From Turkey
+
+Vahini, R. V. , and N. Mary . 2021. “Formulation and Quality Evaluation of Sesame Seed Based Non‐Dairy Milk Alternative.” Indian Journal of Nutrition and Dietetics 58: 90–99. 10.21048/IJND.2021.58.S3.28424.
+
+Formulation and Quality Evaluation of Sesame Seed Based Non‐Dairy Milk Alternative
+
+Vaikma, H. , A. Kaleda , J. Rosend , and S. Rosenvald . 2021. “Market Mapping of Plant‐Based Milk Alternatives by Using Sensory (RATA) and GC Analysis.” Future Foods 4: 100049.
+
+Market Mapping of Plant‐Based Milk Alternatives by Using Sensory (RATA) and GC Analysis
+
+Valencia‐Flores, D. C. , M. Hernández‐Herrero , B. Guamis , and V. Ferragut . 2013. “Comparing the Effects of Ultra‐High‐Pressure Homogenization and Conventional Thermal Treatments on the Microbiological, Physical, and Chemical Quality of Almond Beverages.” Journal of Food Science 78, no. 2: E199–E205.23363294 10.1111/1750-3841.12029
+
+Comparing the Effects of Ultra‐High‐Pressure Homogenization and Conventional Thermal Treatments on the Microbiological, Physical, and Chemical Quality of Almond Beverages
+
+Vanga, S. K. , and V. Raghavan . 2018. “How Well Do Plant Based Alternatives Fare Nutritionally Compared to Cow's Milk?” Journal of Food Science and Technology 55, no. 1: 10–20. 10.1007/s13197-017-2915-y.29358791 PMC5756203
+
+How Well Do Plant Based Alternatives Fare Nutritionally Compared to Cow's Milk?
+
+Vitheejongjaroen, P. , P. Phettakhu , W. Arsayot , M. Taweechotipatr , and U. Pachekrepapol . 2024. “The Ability of Lacticaseibacillus paracasei MSMC 36‐9 Strain With Probiotic Potential to Ferment Coconut Milk and Produce a Yogurt‐Type Beverage.” Beverages 10, no. 2: 30.
+
+The Ability of Lacticaseibacillus paracasei MSMC 36‐9 Strain With Probiotic Potential to Ferment Coconut Milk and Produce a Yogurt‐Type Beverage
+
+Wang, Q. , J. Jiang , and Y. L. Xiong . 2018. “High Pressure Homogenization Combined With pH Shift Treatment: A Process to Produce Physically and Oxidatively Stable Hemp Milk.” Food Research International 106: 487–494. 10.1016/j.foodres.2018.01.021.29579952
+
+High Pressure Homogenization Combined With pH Shift Treatment: A Process to Produce Physically and Oxidatively Stable Hemp Milk
+
+Wang, W. , C. Cui , Q. Wang , C. Sun , L. Jiang , and J. Hou . 2019. “Effect of pH on Physicochemical Properties of Oil Bodies From Different Oil Crops.” Journal of Food Science and Technology 56, no. 1: 49–58. 10.1007/s13197-018-3453-y.30728546 PMC6342817
+
+Effect of pH on Physicochemical Properties of Oil Bodies From Different Oil Crops
+
+Wang, Z. , Y. Bao , Y. Zhang , et al. 2013. “Effect of Soymilk Fermented With Lactobacillus plantarum P‐8 on Lipid Metabolism and Fecal Microbiota in Experimental Hyperlipidemic Rats.” Food Biophysics 8, no. 1: 43–49.
+
+Effect of Soymilk Fermented With Lactobacillus plantarum P‐8 on Lipid Metabolism and Fecal Microbiota in Experimental Hyperlipidemic Rats
+
+Wansutha, S. , L. Yuenyaow , K. Jantama , and S. S. Jantama . 2018. “Antioxidant Activities of Almond Milk Fermented With Lactic Acid Bacteria.” Thai Journal of Pharmaceutical Science 42: 115–119.
+
+Antioxidant Activities of Almond Milk Fermented With Lactic Acid Bacteria
+
+Weisse, K. , C. Brandsch , B. Zernsdorf , et al. 2010. “Lupin Protein Compared to Casein Lowers the LDL Cholesterol:HDL Cholesterol‐Ratio of Hypercholesterolemic Adults.” European Journal of Nutrition 49, no. 2: 65–71. 10.1007/s00394-009-0049-3.19680704
+
+Lupin Protein Compared to Casein Lowers the LDL Cholesterol:HDL Cholesterol‐Ratio of Hypercholesterolemic Adults
+
+WHO/IUIS Allergen Nomenclature Subcommittee . n.d. “Allergen Database: Peanut.” https://allergen.org/search.php?TaxOrder=&TaxSource=&allergenname=&allergensource=peanut&bioname=&foodallerg=all.
+
+“Allergen Database: Peanut.”
+
+Willett, W. , J. Rockström , B. Loken , et al. 2019. “Food in the Anthropocene: The EAT–Lancet Commission on Healthy Diets From Sustainable Food Systems.” Lancet 393, no. 10170: 447–492.30660336 10.1016/S0140-6736(18)31788-4
+
+Food in the Anthropocene: The EAT–Lancet Commission on Healthy Diets From Sustainable Food Systems
+
+Winans, K. S. , I. Macadam‐Somer , A. Kendall , R. Geyer , and E. Marvinney . 2020. “Life Cycle Assessment of California Unsweetened Almond Milk.” International Journal of Life Cycle Assessment 25, no. 3: 577–587. 10.1007/s11367-019-01716-5.
+
+Life Cycle Assessment of California Unsweetened Almond Milk
+
+Yadav, P. B. , L. Edukondalu , S. Patel , and D. B. Rao . 2018. “Proximate Composition of Peanut Milk Prepared by Different Methods.” International Journal of Current Microbiology and Applied Sciences 7, no. 10: 2388–2391.
+
+Proximate Composition of Peanut Milk Prepared by Different Methods
+
+Yadav, R. D. , V. V. Khanpit , P. B. Dhamole , and S. A. Mandavgane . 2023. “Integrated Ultrasound‐Surfactant Assisted Extraction of Lycopene From Tomato Peels.” Chemical Engineering and Processing ‐ Process Intensification 191: 109474. 10.1016/j.cep.2023.109474.
+
+Integrated Ultrasound‐Surfactant Assisted Extraction of Lycopene From Tomato Peels
+
+Yepez, X. , A. E. Illera , H. Baykara , and K. Keener . 2022. “Recent Advances and Potential Applications of Atmospheric Pressure Cold Plasma Technology for Sustainable Food Processing.” Food 11, no. 13: 1833.10.3390/foods11131833PMC926575135804648
+
+Recent Advances and Potential Applications of Atmospheric Pressure Cold Plasma Technology for Sustainable Food Processing
+
+Yu, Y. , X. Li , J. Zhang , X. Li , J. Wang , and B. Sun . 2023. “Oat Milk Analogue Versus Traditional Milk: Comprehensive Evaluation of Scientific Evidence for Processing Techniques and Health Effects.” Food Chemistry: X 19: 100859. 10.1016/j.fochx.2023.100859.37780279 PMC10534225
+
+Oat Milk Analogue Versus Traditional Milk: Comprehensive Evaluation of Scientific Evidence for Processing Techniques and Health Effects
+
+Zaaboul, F. , H. Raza , C. Cao , and L. Yuanfa . 2019. “The Impact of Roasting, High Pressure Homogenization and Sterilization on Peanut Milk and Its Oil Bodies.” Food Chemistry 280: 270–277. 10.1016/j.foodchem.2018.12.047.30642497
+
+The Impact of Roasting, High Pressure Homogenization and Sterilization on Peanut Milk and Its Oil Bodies
+
+Zafar, R. , S. Chandra , L. Shinde , and M. Baig . 2018. “Nutritional and Economic Aspects of Quinoa (Chenopodium quinoa).” International Journal of Universal Science and Technology 3: 293–300.
+
+Nutritional and Economic Aspects of Quinoa (Chenopodium quinoa)
+
+Zahrani, A. J. A. , and A. B. Shori . 2023. “Improve the Antioxidant Activity and Viability of B. longum and B. animalis Subsp Lactis in Fermented Soy and Almond Milk.” Food Science and Technology 43: e118122.
+
+Improve the Antioxidant Activity and Viability of B. longum and B. animalis Subsp Lactis in Fermented Soy and Almond Milk
+
+Zandona, L. 2021. “Plant‐Based Milk Substitutes: Factors to Lead to Its Use and Benefits to Human Health.” In Milk Substitutes: Selected Aspects, intechopen.
+
+Zhang, X. , S. Liu , B. Xie , and Z. Sun . 2022. “An Approach to Processing More Bioavailable Chickpea Milk by Combining Enzymolysis and Probiotics Fermentation.” Journal of Food Quality 2022, no. 1: 1665524. 10.1155/2022/1665524.
+
+An Approach to Processing More Bioavailable Chickpea Milk by Combining Enzymolysis and Probiotics Fermentation
+
+Zheng, B. , H. Zhou , and D. J. McClements . 2021. “Nutraceutical‐Fortified Plant‐Based Milk Analogs: Bioaccessibility of Curcumin‐Loaded Almond, Cashew, Coconut, and Oat Milks.” LWT–Food Science and Technology 147: 111517.
+
+Nutraceutical‐Fortified Plant‐Based Milk Analogs: Bioaccessibility of Curcumin‐Loaded Almond, Cashew, Coconut, and Oat Milks
+
+Zhou, H. , B. Zheng , Z. Zhang , R. Zhang , L. He , and D. J. McClements . 2021. “Fortification of Plant‐Based Milk With Calcium May Reduce Vitamin D Bioaccessibility: An In Vitro Digestion Study.” Journal of Agricultural and Food Chemistry 69, no. 14: 4223–4233. 10.1021/acs.jafc.1c01525.33787251
+
+Fortification of Plant‐Based Milk With Calcium May Reduce Vitamin D Bioaccessibility: An In Vitro Digestion Study
+
+Ziarno, M. , D. Zaręba , M. Maciejak , and A. L. Veber . 2019. “The Impact of Dairy Starter Cultures on Selected Qualitative Properties of Functional Fermented Beverage Prepared From Germinated White Kidney Beans.” Journal of Food & Nutrition Research 58, no. 2: 167–176.
+
+The Impact of Dairy Starter Cultures on Selected Qualitative Properties of Functional Fermented Beverage Prepared From Germinated White Kidney Beans
+
+Zujko, M. E. , and A. M. Witkowska . 2014. “Antioxidant Potential and Polyphenol Content of Beverages, Chocolates, Nuts, and Seeds.” International Journal of Food Properties 17, no. 1: 86–92.
+
+Antioxidant Potential and Polyphenol Content of Beverages, Chocolates, Nuts, and Seeds

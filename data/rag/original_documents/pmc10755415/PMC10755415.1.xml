@@ -1,0 +1,631 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Public Health Nutr</journal-id><journal-id journal-id-type="iso-abbrev">Public Health Nutr</journal-id><journal-id journal-id-type="pmc-domain-id">4297</journal-id><journal-id journal-id-type="pmc-domain">pubhealthnut</journal-id><journal-id journal-id-type="nlm-id">9808463</journal-id><journal-id journal-id-type="publisher-id">PHN</journal-id><journal-title-group><journal-title>Public Health Nutrition</journal-title></journal-title-group><issn pub-type="ppub">1368-9800</issn><issn pub-type="epub">1475-2727</issn><publisher><publisher-name>Cambridge University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10755415</article-id><article-id pub-id-type="pmcid-ver">PMC10755415.1</article-id><article-id pub-id-type="pmcaid">10755415</article-id><article-id pub-id-type="pmcaiid">10755415</article-id><article-id pub-id-type="pmid">37781767</article-id><article-id pub-id-type="doi">10.1017/S1368980023002112</article-id><article-id pub-id-type="pii">S1368980023002112</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research Paper</subject></subj-group><subj-group subj-group-type="section"><subject>Behavioural Nutrition</subject></subj-group></article-categories><title-group><article-title>Intake of ultra-processed food, dietary diversity and the risk of nutritional inadequacy among adults in India</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Mediratta</surname><given-names initials="S">Srishti</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ghosh</surname><given-names initials="S">Santu</given-names></name><xref rid="a2" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5064-9276</contrib-id><name name-style="western"><surname>Mathur</surname><given-names initials="P">Pulkit</given-names></name><xref rid="a3" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="cor1" ref-type="corresp">*</xref></contrib></contrib-group><aff id="a1"><label>1</label>Department of Food and Nutrition and Food Technology, Lady Irwin College, <institution>University of Delhi</institution>, <city>New Delhi</city>, <country>India</country></aff><aff id="a2"><label>2</label>Department of Biostatistics, <institution>St John’s Medical College</institution>, <city>Bangalore</city>, <country>India</country></aff><aff id="a3"><label>3</label>Department of Food and Nutrition and Food Technology, Lady Irwin College, <institution>University of Delhi</institution>, Sikandra Road, Mandi House, <city>New Delhi</city>, <postal-code>110001</postal-code>, <country>India</country></aff><author-notes><corresp id="cor1"><label>*</label><italic toggle="yes">Corresponding author</italic>: Email <email>pulkit.mathur@lic.du.ac.in</email></corresp></author-notes><pub-date date-type="pub" publication-format="print" iso-8601-date="2023-12"><month>12</month><year>2023</year></pub-date><pub-date date-type="pub" publication-format="electronic" iso-8601-date="2023-10-02"><day>02</day><month>10</month><year>2023</year></pub-date><volume>26</volume><issue seq="22">12</issue><issue-id pub-id-type="pmc-issue-id">451871</issue-id><fpage>2849</fpage><lpage>2858</lpage><history><date date-type="received"><day>07</day><month>1</month><year>2023</year></date><date date-type="rev-recd"><day>22</day><month>8</month><year>2023</year></date><date date-type="accepted"><day>18</day><month>9</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>12</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>30</day><month>12</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-08-30 03:25:16.143"><day>30</day><month>08</month><year>2025</year></date></event></pub-history><permissions><copyright-statement>© The Authors 2023</copyright-statement><copyright-year>2023</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</uri>), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="S1368980023002112a.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:title="pdf" xlink:href="S1368980023002112a.pdf"/><abstract><sec id="as1"><title>Objective:</title><p>This study assessed diet diversity and consumption of ultra-processed foods and explored its impact on macronutrient intake and risk of micronutrient inadequacy.</p></sec><sec id="as2"><title>Design:</title><p>Cross-sectional, non-probability snowball sampling.</p></sec><sec id="as3"><title>Setting:</title><p>Nutrient intake was assessed using 24-h dietary recall method and diet diversity through FAO-diet diversity score (DDS). Mann–Whitney <italic toggle="yes">U</italic> test was used to assess differences in risk of inadequacy across gender. Spearman’s rank correlation assessed associations between energy contributed by ultra-processed food and risk of nutrient inadequacy.</p></sec><sec id="as4"><title>Participants:</title><p>A total of 589 adults (20–40 years) belonging to upper-middle and high-income groups.</p></sec><sec id="as5"><title>Results:</title><p>The average individual DDS was 4·4 ± 0·6. Most of the participants (&gt;80 %) had intakes less than national recommendations of pulses/eggs/flesh foods, milk/milk products, fruits, vegetables and nuts. Ultra-processed foods contributed to 17 % of total energy intake, 12 % of protein, 17 % of carbohydrate, 29 % of added sugar, 20 % of total fat and 33 % of Na intake. The average risk of nutrient inadequacies for Zn (98 % <italic toggle="yes">v</italic>. 75 %), folate (67 % <italic toggle="yes">v</italic>. 22 %) and niacin (83 % <italic toggle="yes">v</italic>. 44 %) was higher among males than females (<italic toggle="yes">P</italic> &lt; 0·001). The average risk of nutrient inadequacies for Fe (58 % <italic toggle="yes">v</italic>. 7 %), vitamin B<sub>6</sub> (95 % <italic toggle="yes">v</italic>. 90 %) and vitamin A (68 % <italic toggle="yes">v</italic>. 44 %) was higher among females than males (<italic toggle="yes">P</italic> &lt; 0·001). There was a positive correlation between energy contributed by ultra-processed food and risk of niacin (<italic toggle="yes">ρ</italic> = 0·136, <italic toggle="yes">P</italic> = 0·001) and folate (<italic toggle="yes">ρ</italic> = 0·089, <italic toggle="yes">P</italic> = 0·049) inadequacy.</p></sec><sec id="as6"><title>Conclusion:</title><p>Reformulating ultra-processed food to reduce fat, sugar and salt and increase micronutrients and behaviour change communication strategies that promote dietary diversity will improve micronutrient adequacy and diet quality.</p></sec></abstract><kwd-group><title>Keywords</title><kwd>Diet quality</kwd><kwd>Adequacy</kwd><kwd>Micronutrient</kwd><kwd>Risk assessment</kwd></kwd-group><counts><table-count count="7"/><ref-count count="50"/><page-count count="10"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>In India, the prevalence of obesity and diet-related non-communicable diseases such as diabetes and hypertension has risen in the past 5 years<sup>(<xref rid="ref1" ref-type="bibr">1</xref>)</sup>. Overconsumption of energy-dense and nutrient-poor diets is one of the major factors that increase the risk of development of such diseases<sup>(<xref rid="ref2" ref-type="bibr">2</xref>)</sup>. Many adults prefer ultra-processed foods that are energy dense, high in fat, sugar and salt and low in nutrient content<sup>(<xref rid="ref3" ref-type="bibr">3</xref>)</sup>.</p><p>The NOVA food classification system groups foods into unprocessed or minimally processed foods (such as fresh fruits and vegetables, grains, milk, eggs), processed foods that are made by adding processed culinary ingredients like salt, oil, butter or sugar to foods (such as canned vegetables and legumes, freshly made unpackaged breads and cheeses) and ultra-processed foods that are made by industrial processes using preservatives, additives, synthetic flavour enhancers in order to enhance the taste, texture, shelf life and convenience (such as ready to consume packaged products like carbonated soft drinks, snacks, chocolate, confectionary, ice cream, breads, spreads, biscuits, cakes, breakfast cereals, fruit drinks, pre-prepared ready to heat foods, instant soups, noodles and desserts)<sup>(<xref rid="ref4" ref-type="bibr">4</xref>)</sup>. An increased consumption of ultra-processed foods can cause many health challenges such as abdominal obesity, dyslipidaemias, high blood pressure and hyperglycaemia to the population if diets are not modified<sup>(<xref rid="ref5" ref-type="bibr">5</xref>)</sup>. A study conducted in India showed that the consumption of ultra-processed food has reached all socio-economic segments of the society<sup>(<xref rid="ref6" ref-type="bibr">6</xref>)</sup>. The main drivers towards the consumption of packaged ultra-processed food among adults are busy schedule, lack of time to prepare cooked meals, irregular work hours and lack of willpower to resist tasty food and adopt healthy eating practices<sup>(<xref rid="ref7" ref-type="bibr">7</xref>)</sup>.</p><p>India is in a state of ‘triple burden of malnutrition’ with rise in diet-related non-communicable diseases and micronutrient deficiencies along with undernutrition<sup>(<xref rid="ref8" ref-type="bibr">8</xref>)</sup>. Studies have shown that micronutrient deficiencies arise due to inadequate intake of foods and nutrients in the diet. The universally standardised FAO-diet diversity score (FAO-DDS) is a tool often used to assess diet quality using categories of food groups<sup>(<xref rid="ref9" ref-type="bibr">9</xref>)</sup>. In India, a majority of the population have dietary intake of vegetables (83 %) and fruits (71 %) lower than the MyPlate Indian Council of Medical Research – National Institute of Nutrition (ICMR-NIN) recommendations<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup>. A study showed that adults in India had greater than 80 % risk of deficiencies of Ca, vitamin A and folate in the diet<sup>(<xref rid="ref11" ref-type="bibr">11</xref>)</sup>. The national survey also showed that the average nutrient intake of protein, Ca, Fe, thiamine, riboflavin, niacin and vitamin A was below the recommendations among urban adult population<sup>(<xref rid="ref12" ref-type="bibr">12</xref>)</sup>. Assessing the present dietary situation is a step towards addressing nutrient deficiencies to improve the public health<sup>(<xref rid="ref13" ref-type="bibr">13</xref>)</sup>. This study aims to assess the contribution of ultra-processed foods to macronutrient intake and the risk of micronutrient inadequacy in the diet.</p><sec sec-type="methods" id="s1"><title>Methods</title><sec sec-type="other" id="s1-1"><title>Study design</title><p>The study had a cross-sectional survey design with non-probability purposive sampling. A multistage non-probability sampling was used, whereby residential areas were selected from each of the four geographical zones of the city by purposive sampling and participants in each selected residential area were selected by snowball sampling. The city of Delhi was geographically divided into four zones: north, south, east and west. A total of twenty-three residential areas from four geographical zones of the city, north (6), south (6), east (5) and west (6), were purposively selected depending on the ease of accessibility and permission from resident welfare associations. Residential areas representing the upper-middle and high-income groups were included based on the categorisation given by the city’s municipal corporation<sup>(<xref rid="ref14" ref-type="bibr">14</xref>)</sup>. A total of 589 adults in the age group 20–40 years belonging to upper-middle-income group and high-income group were selected, who engaged in the purchase of packaged and ultra-processed food items. We purposively looked at those in the higher income groups because we wanted to explore dietary consumption when there are no financial constraints. Resident welfare associations of residential areas were contacted, and key informants were identified, who helped to identify households where further sample size of the study could be completed. One participant was selected from the identified household and thereafter snowball sampling was applied. Selection of participants depended on the family income also and not solely on the location of the house. The Modified Kuppuswamy’s Socio-economic Scale<sup>(<xref rid="ref15" ref-type="bibr">15</xref>)</sup> was applied to categorise participants into, that is, upper-middle-income and high-income groups.</p><p>This study was part of a wider research work where the sample size was calculated on the basis of proportion of adults with a low fruit and vegetable consumption, because it is one of the main indicators of diet quality. According to the WHO guidelines, a low fruit and vegetable consumption is defined as consuming less than five servings of fruits and/or vegetables per day<sup>(<xref rid="ref16" ref-type="bibr">16</xref>)</sup>. A study reported the proportion of adults with low fruits and vegetable consumption to be 74·4 % among males and 74 % among females<sup>(<xref rid="ref17" ref-type="bibr">17</xref>)</sup> in India. The sample size for males and females was calculated separately with a CI of 95 % and confidence limits set at 5 %. Assuming a dropout rate of around 10 %, around 684 participants were enrolled in the study; after an attrition of about 14 %, data collection was stopped when 589 participants were enrolled from the four geographical zones of the city based on the inclusion criteria. The sample size estimation is provided in supplemental file (Table <xref rid="tbl1" ref-type="table">1</xref>).</p><p>
+<table-wrap position="float" id="tbl1" orientation="portrait"><label>Table 1</label><caption><p>Proportion of individuals consuming different food groups (<italic toggle="yes">n</italic> 589)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Food groups</th><th colspan="2" rowspan="1">Total</th><th colspan="2" rowspan="1">Male</th><th colspan="2" rowspan="1">Female</th></tr><tr><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="1" rowspan="1">%</th><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="1" rowspan="1">%</th><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="1" rowspan="1">%</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Starchy staples</td><td colspan="1" rowspan="1">589</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">293</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">296</td><td colspan="1" rowspan="1">100</td></tr><tr><td colspan="1" rowspan="1">Dark green leafy vegetables</td><td colspan="1" rowspan="1">69</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">42</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">27</td><td colspan="1" rowspan="1">9</td></tr><tr><td colspan="1" rowspan="1">Other vitamin A-rich fruits and vegetables</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">2·5</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">2</td></tr><tr><td colspan="1" rowspan="1">Other fruits and vegetables</td><td colspan="1" rowspan="1">589</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">293</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">296</td><td colspan="1" rowspan="1">100</td></tr><tr><td colspan="1" rowspan="1">Organ meat</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">1</td></tr><tr><td colspan="1" rowspan="1">Meat and fish</td><td colspan="1" rowspan="1">131</td><td colspan="1" rowspan="1">22</td><td colspan="1" rowspan="1">69</td><td colspan="1" rowspan="1">24</td><td colspan="1" rowspan="1">62</td><td colspan="1" rowspan="1">21</td></tr><tr><td colspan="1" rowspan="1">Eggs</td><td colspan="1" rowspan="1">91</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">46</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">45</td><td colspan="1" rowspan="1">15</td></tr><tr><td colspan="1" rowspan="1">Legumes, nuts and seeds</td><td colspan="1" rowspan="1">589</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">293</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">296</td><td colspan="1" rowspan="1">100</td></tr><tr><td colspan="1" rowspan="1">Milk and milk products</td><td colspan="1" rowspan="1">564</td><td colspan="1" rowspan="1">95</td><td colspan="1" rowspan="1">287</td><td colspan="1" rowspan="1">98</td><td colspan="1" rowspan="1">277</td><td colspan="1" rowspan="1">94</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab1.jpg"/></alternatives><table-wrap-foot><p>Note: All responses are presented as number (percentage) of participants.</p></table-wrap-foot></table-wrap>
+</p></sec><sec sec-type="other" id="s1-2"><title>Data collection</title><p>The dietary and nutrient intakes were assessed using the 24-h dietary recall method repeated on two non-consecutive days (one working and one non-working). Participants were asked to recall all the food items consumed starting from morning till night over the past 24 h. They were probed on the method of food preparation such as consistency like thin/thick, greasiness of food item and ingredients used in preparation. The amount of food items consumed was recorded by using two- and three-dimensional food models of standardised spoons, ladles, bowls, plates and glass. A calibrated electronic digital weighing scale was used for standardising the amounts of food stuffs consumed by respondents as reported in the 24-h recalls. In the case of ultra-processed packaged food products, nutrient content was taken from the respective food labels and, in the case of composite food dishes, standardised recipes were used for recording ingredients to capture the nutrient contents of dishes<sup>(<xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref19" ref-type="bibr">19</xref>)</sup>.</p><sec sec-type="other" id="s1-2-1"><title>Assessing dietary diversity and food group adequacy</title><p>The FAO-individual dietary diversity score (DDS), which has a standardised questionnaire for universal application, was used to assess dietary diversity in the diets of participants. For the purpose of scoring, the foods are classified into nine food groups, such as starchy staples, dark green leafy vegetables, other vitamin A-rich fruits and vegetables, other fruits and vegetables, organ meat, meat and fish, eggs, legumes nuts and seeds, milk and milk products. A score of 1 is given for each food group consumed over the past 24 h. The scores were then added to arrive at a final score. There are no established cut-off points, in terms of number of food groups to indicate adequate dietary diversity in the DDS. However, it is recommended to use the mean scores or distribution of scores. Hence, the scores were divided based on tertiles as less than or equal to 4, 5–6 and above 6<sup>(<xref rid="ref9" ref-type="bibr">9</xref>)</sup>. Food group intake adequacy was assessed on the basis of the ICMR-NIN MyPlate recommendations<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup>. ‘There were no significant differences in the DDS and adequacy of food groups based on income group of the participants’.</p></sec><sec sec-type="other" id="s1-2-2"><title>Measuring risk of nutrient inadequacy</title><p>First, the individual risk of inadequate intake was estimated based on the probability that the requirement is greater than the intake. The population distribution of the requirement of each nutrient was derived from reported estimated average requirement (EAR), RDA and type of distribution by ICMR. In case of symmetric requirement distribution, normal probability distribution with mean at <italic toggle="yes">µ</italic> = EAR and <sc>sd</sc> at <italic toggle="yes">σ</italic> = (RDA-EAR)/1·96 was assumed. For a positively skewed distribution, lognormal probability distribution with scale and shape parameters as <italic toggle="yes">µ</italic> = log (EAR) and <italic toggle="yes">σ</italic> = {log (RDA)-log (EAR)}/1·96 was assumed, respectively. Therefore, the individual risk of inadequate intake of a given intake <italic toggle="yes">x</italic> was derived as in the case of normal distribution as:<disp-formula>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_eqn1.jpg"/>
+</disp-formula>
+<disp-formula>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_eqn2.jpg"/>
+</disp-formula>where <inline-formula>
+<inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="S1368980023002112_inline1.jpg"/>
+</inline-formula> is the cumulative distribution function of standard normal distribution.</p></sec></sec><sec sec-type="other" id="s1-5"><title>Statistical analysis</title><p>The period of data collection was from March 2019 to February 2020. The 24-h dietary intakes were entered in ‘DietCal’ software version 9.0 (Profound Tech Solutions, 2014), and the nutrient intakes were analysed. The software utilises the nutritive values of food items from the Indian Food Composition Tables<sup>(<xref rid="ref20" ref-type="bibr">20</xref>)</sup>. The contribution of ultra-processed foods to the daily macronutrient intakes was expressed as percentage. Statistical software R version 4.2.1 (R core Team, 2022) was used to analyse the risk of nutrient inadequacies in the diet (see online Supplemental file, Table <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S1368980023002112">2</uri>). The average risk of inadequate intakes with 95 % confidence intervals was reported for each nutrient. Mann–Whitney <italic toggle="yes">U</italic> test was used to assess the difference in probability of nutrient inadequacy (average risk) across gender. The association between energy contributed by ultra-processed food and risk of micronutrient inadequacy was calculated by Spearman’s rank correlation. Statistical significance was assumed at 5 % level (<italic toggle="yes">P</italic> &lt; 0·05).</p><p>
+<table-wrap position="float" id="tbl2" orientation="portrait"><label>Table 2</label><caption><p>Diet diversity scores (DDS) among participants (<italic toggle="yes">n</italic> 589)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1">Variables</th><th colspan="2" rowspan="1">DDS</th><th colspan="1" rowspan="1">Mann–Whitney <italic toggle="yes">U</italic> test</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Total (<italic toggle="yes">n</italic> 589)</td><td colspan="1" rowspan="1">4</td><td align="center" colspan="1" rowspan="1">4,5</td><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1"/><td align="center" colspan="1" rowspan="1">Median</td><td align="center" colspan="1" rowspan="1">IQR</td><td align="center" colspan="1" rowspan="1">
+<italic toggle="yes">P</italic> value</td></tr><tr><td colspan="4" rowspan="1">Gender</td></tr><tr><td colspan="1" rowspan="1"> Male (<italic toggle="yes">n</italic> 293)</td><td colspan="1" rowspan="1">5·3</td><td colspan="1" rowspan="1">4·4–6·2</td><td rowspan="2" colspan="1">
+<bold>0·008</bold>
+<xref rid="t2fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1"> Female (<italic toggle="yes">n</italic> 296)</td><td colspan="1" rowspan="1">4·8</td><td colspan="1" rowspan="1">4·3–5·7</td></tr><tr><td colspan="4" rowspan="1">Age</td></tr><tr><td colspan="1" rowspan="1"> 20–30 years (<italic toggle="yes">n</italic> 452)</td><td colspan="1" rowspan="1">4·5</td><td colspan="1" rowspan="1">3·5–4·6</td><td rowspan="2" colspan="1">0·88</td></tr><tr><td colspan="1" rowspan="1"> 30–40 years (<italic toggle="yes">n</italic> 137)</td><td colspan="1" rowspan="1">4·6</td><td colspan="1" rowspan="1">3·7–4·5</td></tr><tr><td colspan="4" rowspan="1">Marital status</td></tr><tr><td colspan="1" rowspan="1"> Married (<italic toggle="yes">n</italic> 129)</td><td colspan="1" rowspan="1">4·6</td><td colspan="1" rowspan="1">3·1–4·8</td><td rowspan="2" colspan="1">0·77</td></tr><tr><td colspan="1" rowspan="1"> Unmarried (<italic toggle="yes">n</italic> 460)</td><td colspan="1" rowspan="1">4·4</td><td colspan="1" rowspan="1">3·5–4·6</td></tr><tr><td colspan="4" rowspan="1">Eating habit</td></tr><tr><td colspan="1" rowspan="1"> Vegetarians (<italic toggle="yes">n</italic> 382)</td><td colspan="1" rowspan="1">4·5</td><td colspan="1" rowspan="1">4·1–4·8</td><td rowspan="2" colspan="1">&lt;<bold>0·001</bold>
+<xref rid="t2fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1"> Non-vegetarians (<italic toggle="yes">n</italic> 207)</td><td colspan="1" rowspan="1">5·4</td><td colspan="1" rowspan="1">4·3–6·4</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab2.jpg"/></alternatives><table-wrap-foot><fn id="t2fn2" fn-type="other"><label>**</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·01.</p></fn></table-wrap-foot></table-wrap>
+</p></sec></sec><sec sec-type="results" id="s2"><title>Results</title><p>The sample (<italic toggle="yes">n</italic> 589) comprised of equal proportion of males (50 %) and females (50 %). Participants were divided into upper-middle-income group (<italic toggle="yes">n</italic> 118) and high-income group (<italic toggle="yes">n</italic> 471).</p><sec sec-type="other" id="s2-1"><title>Diet diversity scores</title><p>Table <xref rid="tbl1" ref-type="table">1</xref> shows that all participants consumed starchy staples, other fruits and vegetables and legumes, nuts and seeds. Milk and milk products were consumed by most (95 %) of the participants. Few participants consumed meat and fish (22 %), eggs (15 %) and dark green leafy vegetables (12 %). Very few of the participants consumed foods from the other vitamin A-rich fruits and vegetables (2·5 %) and organ meats (1 %). A higher percentage of male participants consumed dark green leafy vegetables (14 % <italic toggle="yes">v</italic>. 9 %), meat and fish (24 % <italic toggle="yes">v</italic>. 21 %) and milk and milk products (98 % <italic toggle="yes">v</italic>. 94 %) compared with females. The average individual DDS among participants was 4·4 ± 0·6, and the range was (3–6) out of a total possible score of 9. Most of the (58 %) participants had DDS in the first tertile consuming only four food groups, 33 % of the participants had scores in the second tertile consuming five food groups and only 9 % had scores in the highest tertile consuming more than six food groups out of the nine food groups. Table <xref rid="tbl2" ref-type="table">2</xref> shows that the differences in the individual DDS across socio-demographic variables were significant for gender (<italic toggle="yes">P</italic> = 0·008) and eating habits (<italic toggle="yes">P</italic> &lt; 0·001). Males and non-vegetarians had a higher dietary diversity score compared with females and vegetarians, respectively.</p></sec><sec sec-type="other" id="s2-2"><title>Food group adequacy</title><p>Table <xref rid="tbl3" ref-type="table">3</xref> shows the intake of food groups by participants in comparison with the ICMR-NIN MyPlate recommendations. A majority of participants had dietary intake of cereals (71 %), total fat (83 %) and other foods such as chips, chocolate and packaged foods (86 %) more than the MyPlate recommendations. The intake of most of the participants was less than the MyPlate recommendations for food groups like pulses/eggs/flesh foods (98 %), milk and milk products (90 %), fruits (93 %), vegetables (80 %) and nuts (92 %). The intake of cereals (37 % <italic toggle="yes">v</italic>. 21 %, <italic toggle="yes">P</italic> &lt; 0·001) and other foods (18 % <italic toggle="yes">v</italic>. 10 %, <italic toggle="yes">P</italic> = 0·005) was within the recommended intakes of a higher proportion of females. A higher percentage of males consumed pulses/eggs/flesh foods (<italic toggle="yes">P</italic> = 0·03) within the recommended range. A higher percentage of participants belonging to high-income group consumed milk and milk products, vegetables and fruits above the recommendations compared with those belonging to upper middle income. A higher percentage of participants belonging to upper-middle-income group consumed food from other groups within the recommended range compared with those belonging to high income.</p><p>
+<table-wrap position="float" id="tbl3" orientation="portrait"><label>Table 3</label><caption><p>Percentage adequacy of dietary intake among participants (<italic toggle="yes">n</italic> 589) based on ICMR-NIN MyPlate recommendations</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="3" colspan="1">Food groups</th><th colspan="1" rowspan="1"/><th colspan="1" rowspan="1"/><th colspan="4" rowspan="1">Gender</th><th align="left" rowspan="3" colspan="1">Chi-square test</th></tr><tr><th colspan="2" rowspan="1">Total (<italic toggle="yes">n</italic> 589)</th><th colspan="2" rowspan="1">Male (<italic toggle="yes">n</italic> 293)</th><th colspan="2" rowspan="1">Female (<italic toggle="yes">n</italic> 296)</th></tr><tr><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic> consuming recommended intakes</th><th colspan="1" rowspan="1">%</th><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic> consuming recommended intakes</th><th colspan="1" rowspan="1">%</th><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="1" rowspan="1">%</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Cereals (≤40 % E)</td><td colspan="1" rowspan="1">173</td><td colspan="1" rowspan="1">29</td><td colspan="1" rowspan="1">63</td><td colspan="1" rowspan="1">21</td><td colspan="1" rowspan="1">110</td><td colspan="1" rowspan="1">37</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 17·408, <italic toggle="yes">P</italic>
+<bold> &lt; 0·001</bold>
+<xref rid="t3fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Pulses/eggs/flesh foods (≥17 % E)</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">45</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">39</td><td colspan="1" rowspan="1">13</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 4·467, <italic toggle="yes">P</italic> = <bold>0·03</bold>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Total fat (20–30 % E)</td><td colspan="1" rowspan="1">98</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">57</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">41</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 3·332, <italic toggle="yes">P</italic> = 0·06</td></tr><tr><td colspan="1" rowspan="1">Milk and milk products (≥300 ml/g)</td><td colspan="1" rowspan="1">61</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">26</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">35</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 1·525, <italic toggle="yes">P</italic> = 0·21</td></tr><tr><td colspan="1" rowspan="1">Vegetables (≥300 g)</td><td colspan="1" rowspan="1">115</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">62</td><td colspan="1" rowspan="1">21</td><td colspan="1" rowspan="1">53</td><td colspan="1" rowspan="1">18</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 0·993, <italic toggle="yes">P</italic> = 0·31</td></tr><tr><td colspan="1" rowspan="1">Fruits (≥75 g)</td><td colspan="1" rowspan="1">41</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">27</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 3·065, <italic toggle="yes">P </italic>= 0·08</td></tr><tr><td colspan="1" rowspan="1">Nuts (≥30 g)</td><td colspan="1" rowspan="1">49</td><td colspan="1" rowspan="1">8</td><td colspan="1" rowspan="1">48</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">41</td><td colspan="1" rowspan="1">14</td><td align="center" colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 0, <italic toggle="yes">P</italic>-value = 0·98</td></tr><tr><td colspan="1" rowspan="1">Others (&lt;10 % of E)</td><td colspan="1" rowspan="1">80</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">28</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">52</td><td colspan="1" rowspan="1">18</td><td colspan="1" rowspan="1">
+<italic toggle="yes">χ</italic><sup>2</sup> = 8·051, <italic toggle="yes">P</italic> = <bold>0·005</bold>
+<xref rid="t3fn1" ref-type="table-fn">*</xref>
+</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab3.jpg"/></alternatives><table-wrap-foot><fn id="t3fn1" fn-type="other"><label>*</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·05,</p></fn><fn id="t3fn2" fn-type="other"><label>**</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·01.</p></fn><p>Other foods include chips, chocolate and packaged foods.</p><p>Eggs/Flesh foods are consumed as alternatives to pulses in Indian diets.</p></table-wrap-foot></table-wrap>
+</p></sec><sec sec-type="other" id="s2-3"><title>Contribution of ultra-processed food to nutrient intake</title><p>According to the NOVA classification, the ultra-processed food items were categorised into the following categories that are packaged and mass produced, that is, beverages (carbonated, milk based, fruit based), savoury snacks (namkeen, chips), confectioneries, chocolate, ice cream, breads, biscuit/cookies, cake/pastries, breakfast cereals, noodles, pasta, processed meat products (ham, sausage, seekh), ready to eat dishes (Indian gravies and pulses), ready to cook (instant soup, frozen vegetarian snacks, frozen non-vegetarian snacks) and spreads/dressings.</p><p>Macronutrient contribution to daily energy intake by fat, protein and carbohydrate was 33 %, 9·5 % and 56 %, respectively. The amount of the ultra-processed foods consumed are presented in Table <xref rid="tbl4" ref-type="table">4</xref>. Based on the consumption as recorded during the 24-h recall, 47 % of the participants consumed biscuits, 20 % namkeens (savoury snack), 19 % spreads and dressings, 19 % chips and 14 % breads. Rest of the foods were consumed by less than 10 % of the participants. Table <xref rid="tbl5" ref-type="table">5</xref> shows that ultra-processed foods contributed to 17 % of total energy intake, 12 % of protein, 17 % of carbohydrate, 29 % of added sugar, 20 % of total fat and 33 % of Na intake in the diet. Male participants had a significantly higher energy (<italic toggle="yes">P</italic> &lt; 0·001), protein (<italic toggle="yes">P</italic> = 0·014), total fat (<italic toggle="yes">P</italic> &lt; 0·001), carbohydrate (<italic toggle="yes">P</italic> &lt; 0·001) and free sugar (<italic toggle="yes">P</italic> &lt; 0·001) intake from ultra-processed foods in the diet compared with females.</p><p>
+<table-wrap position="float" id="tbl4" orientation="portrait"><label>Table 4</label><caption><p>Consumption of ultra-processed food items (g/ml) among participants (<italic toggle="yes">n</italic> 589)/d</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1">Food categories</th><th colspan="1" rowspan="1">
+<italic toggle="yes">n</italic>
+</th><th colspan="1" rowspan="1">%</th><th colspan="1" rowspan="1">Mean (g/ml)</th><th colspan="1" rowspan="1">SD</th><th colspan="1" rowspan="1">Range (min–max)</th><th colspan="1" rowspan="1">Median</th><th colspan="1" rowspan="1">IQR</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Spreads and dressing</td><td colspan="1" rowspan="1">111</td><td colspan="1" rowspan="1">19</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">5–20</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">10–15</td></tr><tr><td colspan="1" rowspan="1">Breads</td><td colspan="1" rowspan="1">85</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">61</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">30–90</td><td colspan="1" rowspan="1">60</td><td colspan="1" rowspan="1">60–70</td></tr><tr><td colspan="1" rowspan="1">Namkeen (savoury snack)</td><td colspan="1" rowspan="1">119</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">37</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">10–80</td><td colspan="1" rowspan="1">40</td><td colspan="1" rowspan="1">30–45</td></tr><tr><td colspan="1" rowspan="1">Biscuits</td><td colspan="1" rowspan="1">274</td><td colspan="1" rowspan="1">47</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">10–70</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">20–20</td></tr><tr><td colspan="1" rowspan="1">Chips</td><td colspan="1" rowspan="1">113</td><td colspan="1" rowspan="1">19</td><td colspan="1" rowspan="1">43</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">20–90</td><td colspan="1" rowspan="1">40</td><td colspan="1" rowspan="1">40–50</td></tr><tr><td colspan="1" rowspan="1">Breakfast cereal</td><td colspan="1" rowspan="1">23</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">47</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">20–80</td><td colspan="1" rowspan="1">40</td><td colspan="1" rowspan="1">40–50</td></tr><tr><td colspan="1" rowspan="1">Ice creams</td><td colspan="1" rowspan="1">56</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">49</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">10–90</td><td colspan="1" rowspan="1">50</td><td colspan="1" rowspan="1">40–60</td></tr><tr><td colspan="1" rowspan="1">Chocolates</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">10–20</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">10–20</td></tr><tr><td colspan="1" rowspan="1">Cakes</td><td colspan="1" rowspan="1">54</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">28</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">10–90</td><td colspan="1" rowspan="1">30</td><td colspan="1" rowspan="1">20–30</td></tr><tr><td colspan="1" rowspan="1">Carbonated beverage</td><td colspan="1" rowspan="1">52</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">280</td><td colspan="1" rowspan="1">93</td><td colspan="1" rowspan="1">100–500</td><td colspan="1" rowspan="1">300</td><td colspan="1" rowspan="1">200–350</td></tr><tr><td colspan="1" rowspan="1">Milk-based beverage</td><td colspan="1" rowspan="1">40</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">215</td><td colspan="1" rowspan="1">57</td><td colspan="1" rowspan="1">80–400</td><td colspan="1" rowspan="1">200</td><td colspan="1" rowspan="1">200–200</td></tr><tr><td colspan="1" rowspan="1">Fruit juice</td><td colspan="1" rowspan="1">22</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">232</td><td colspan="1" rowspan="1">41</td><td colspan="1" rowspan="1">160–360</td><td colspan="1" rowspan="1">220</td><td colspan="1" rowspan="1">220–240</td></tr><tr><td colspan="1" rowspan="1">Noodles</td><td colspan="1" rowspan="1">48</td><td colspan="1" rowspan="1">8</td><td colspan="1" rowspan="1">59</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">30–80</td><td colspan="1" rowspan="1">60</td><td colspan="1" rowspan="1">50–60</td></tr><tr><td colspan="1" rowspan="1">Pasta</td><td colspan="1" rowspan="1">35</td><td colspan="1" rowspan="1">6</td><td colspan="1" rowspan="1">70</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">50–90</td><td colspan="1" rowspan="1">60</td><td colspan="1" rowspan="1">60–90</td></tr><tr><td colspan="1" rowspan="1">Processed meat products</td><td colspan="1" rowspan="1">31</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">33</td><td colspan="1" rowspan="1">13</td><td colspan="1" rowspan="1">15–70</td><td colspan="1" rowspan="1">30</td><td colspan="1" rowspan="1">25–40</td></tr><tr><td colspan="1" rowspan="1">Ready to eat</td><td colspan="1" rowspan="1">25</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">90</td><td colspan="1" rowspan="1">41</td><td colspan="1" rowspan="1">40–160</td><td colspan="1" rowspan="1">80</td><td colspan="1" rowspan="1">48–120</td></tr><tr><td colspan="1" rowspan="1">Instant soup</td><td colspan="1" rowspan="1">26</td><td colspan="1" rowspan="1">4</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">2–23</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">3–10</td></tr><tr><td colspan="1" rowspan="1">Frozen vegetarian snacks</td><td colspan="1" rowspan="1">52</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">37</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">15–60</td><td colspan="1" rowspan="1">32</td><td colspan="1" rowspan="1">32–40</td></tr><tr><td colspan="1" rowspan="1">Frozen non-vegetarian snacks</td><td colspan="1" rowspan="1">58</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">49</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">5–20</td><td colspan="1" rowspan="1">45</td><td colspan="1" rowspan="1">45–60</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab4.jpg"/></alternatives><table-wrap-foot><p>Note: These foods were packaged, and the list of ingredients was checked to classify them as ultra-processed. All responses are presented as number (percentage) of participants.</p></table-wrap-foot></table-wrap>
+</p><p>
+<table-wrap position="float" id="tbl5" orientation="portrait"><label>Table 5</label><caption><p>Dietary intake and contribution of ultra-processed foods to the diet</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Macronutrient</th><th colspan="4" rowspan="1">Total (<italic toggle="yes">n</italic> 589)</th><th colspan="2" rowspan="1">Male (<italic toggle="yes">n</italic> 293)</th><th colspan="2" rowspan="1">Female (<italic toggle="yes">n</italic> 296)</th><th rowspan="2" colspan="1">Mann–Whitney <italic toggle="yes">U</italic> test <italic toggle="yes">P</italic> value</th><th colspan="3" rowspan="1">% nutrient contribution</th></tr><tr><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Median</th><th colspan="1" rowspan="1">IQR</th><th colspan="1" rowspan="1">Median</th><th colspan="1" rowspan="1">IQR</th><th colspan="1" rowspan="1">Median</th><th colspan="1" rowspan="1">IQR</th><th colspan="1" rowspan="1">Total (<italic toggle="yes">n</italic> 589)</th><th colspan="1" rowspan="1">Male (<italic toggle="yes">n</italic> 293)</th><th colspan="1" rowspan="1">Female (<italic toggle="yes">n</italic> 296)</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Energy, kcal</td><td colspan="1" rowspan="1">383</td><td colspan="1" rowspan="1">146</td><td colspan="1" rowspan="1">374</td><td colspan="1" rowspan="1">272–465</td><td colspan="1" rowspan="1">413</td><td colspan="1" rowspan="1">337–487</td><td colspan="1" rowspan="1">316</td><td colspan="1" rowspan="1">240–422</td><td colspan="1" rowspan="1">
+<bold>&lt;0·01</bold>
+<xref rid="t5fn2" ref-type="table-fn">**</xref>
+</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">18</td><td colspan="1" rowspan="1">17</td></tr><tr><td colspan="1" rowspan="1">Total fat, g</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">7</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">10–23</td><td colspan="1" rowspan="1">18</td><td colspan="1" rowspan="1">12–23</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">10–20</td><td colspan="1" rowspan="1">
+<bold>&lt;0·01</bold>
+<xref rid="t5fn2" ref-type="table-fn">**</xref>
+</td><td colspan="1" rowspan="1">20</td><td colspan="1" rowspan="1">22</td><td colspan="1" rowspan="1">20</td></tr><tr><td colspan="1" rowspan="1">Carbohydrate, g</td><td colspan="1" rowspan="1">52</td><td colspan="1" rowspan="1">23</td><td colspan="1" rowspan="1">50</td><td colspan="1" rowspan="1">36–65</td><td colspan="1" rowspan="1">52</td><td colspan="1" rowspan="1">40–67</td><td colspan="1" rowspan="1">45</td><td colspan="1" rowspan="1">30–60</td><td colspan="1" rowspan="1">
+<bold>&lt;0·01</bold>
+<xref rid="t5fn2" ref-type="table-fn">**</xref>
+</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">17</td></tr><tr><td colspan="1" rowspan="1">Protein, g</td><td colspan="1" rowspan="1">6·4</td><td colspan="1" rowspan="1">3·3</td><td colspan="1" rowspan="1">6</td><td colspan="1" rowspan="1">4–8</td><td colspan="1" rowspan="1">6</td><td colspan="1" rowspan="1">4·5–7·9</td><td colspan="1" rowspan="1">5·4</td><td colspan="1" rowspan="1">3·1–8·3</td><td colspan="1" rowspan="1">
+<bold>0·014</bold>
+<xref rid="t5fn1" ref-type="table-fn">*</xref>
+</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">13</td></tr><tr><td colspan="1" rowspan="1">Free sugar, g</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">13</td><td colspan="1" rowspan="1">9–19</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">10–21</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">8–16</td><td colspan="1" rowspan="1">
+<bold>&lt;0·01</bold>
+<xref rid="t5fn2" ref-type="table-fn">**</xref>
+</td><td colspan="1" rowspan="1">29</td><td colspan="1" rowspan="1">32</td><td colspan="1" rowspan="1">24</td></tr><tr><td colspan="1" rowspan="1">Na, mg</td><td colspan="1" rowspan="1">266</td><td colspan="1" rowspan="1">50</td><td colspan="1" rowspan="1">123</td><td colspan="1" rowspan="1">51–343</td><td colspan="1" rowspan="1">126</td><td colspan="1" rowspan="1">51–350</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">51–331</td><td colspan="1" rowspan="1">0·85</td><td colspan="1" rowspan="1">33</td><td colspan="1" rowspan="1">26</td><td colspan="1" rowspan="1">29</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab5.jpg"/></alternatives><table-wrap-foot><fn id="t5fn1" fn-type="other"><label>*</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·05,</p></fn><fn id="t5fn2" fn-type="other"><label>**</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·01.</p></fn><p>Note: Percent (%) contribution = nutrient intake from ultra-processed foods/total nutrient intake.</p><p>IQR: interquartile range, that is, P<sub>25</sub>–P<sub>75</sub>.</p></table-wrap-foot></table-wrap>
+</p></sec><sec sec-type="other" id="s2-4"><title>Risk of nutrient inadequacies</title><p>Nutrient adequacy was analysed by applying the EAR cut point method and by the probability approach (Table <xref rid="tbl6" ref-type="table">6</xref>). Most of the participants had nutrient intakes of Ca (97 %), Zn (98 %), riboflavin (100 %), niacin (68 %), vitamin B<sub>6</sub> (96 %), folate (43 %) and vitamin A (60 %) lower than the EAR. The nutrient requirements of Fe, folate and vitamin A are not normally distributed and log values were taken in these cases. The average risk of inadequate intake was considered as the estimate of probability of inadequate intake of the population<sup>(<xref rid="ref21" ref-type="bibr">21</xref>)</sup>. The nutrient intake was considered adequate if the probability of nutrient inadequacy was less than or equal to 50 %<sup>(<xref rid="ref22" ref-type="bibr">22</xref>)</sup>.</p><p>
+<table-wrap position="float" id="tbl6" orientation="portrait"><label>Table 6</label><caption><p>Average risk of nutrient inadequacy among adults (<italic toggle="yes">n</italic> 589)</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="4" colspan="1">Nutrients</th><th colspan="1" rowspan="1"/><th colspan="1" rowspan="1"/><th colspan="4" rowspan="1">Intake</th><th colspan="4" rowspan="1">Requirements</th><th colspan="4" rowspan="1">Risk of inadequacy</th><th rowspan="4" colspan="1">
+<italic toggle="yes">P</italic> value</th></tr><tr><th colspan="2" rowspan="1">Total (<italic toggle="yes">n</italic> 589)</th><th colspan="2" rowspan="1">Male</th><th colspan="2" rowspan="1">Female</th><th colspan="2" rowspan="1">Male</th><th colspan="2" rowspan="1">Female</th><th colspan="4" rowspan="1"/></tr><tr><th colspan="2" rowspan="1">&lt;EAR</th><th rowspan="2" colspan="1">Mean</th><th rowspan="2" colspan="1">
+<sc>sd</sc>
+</th><th rowspan="2" colspan="1">Mean</th><th rowspan="2" colspan="1">
+<sc>sd</sc>
+</th><th rowspan="2" colspan="1">EAR</th><th rowspan="2" colspan="1">RDA</th><th rowspan="2" colspan="1">EAR</th><th rowspan="2" colspan="1">RDA</th><th colspan="2" rowspan="1">Males (<italic toggle="yes">n</italic> 293)</th><th colspan="2" rowspan="1">Females (<italic toggle="yes">n</italic> 296)</th></tr><tr><th colspan="2" rowspan="1"/><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th><th colspan="1" rowspan="1">Mean</th><th colspan="1" rowspan="1">95 % CI</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Ca (mg)</td><td colspan="1" rowspan="1">572</td><td colspan="1" rowspan="1">97</td><td colspan="1" rowspan="1">425</td><td colspan="1" rowspan="1">137</td><td colspan="1" rowspan="1">423</td><td colspan="1" rowspan="1">164</td><td colspan="1" rowspan="1">800</td><td colspan="1" rowspan="1">1000</td><td colspan="1" rowspan="1">800</td><td colspan="1" rowspan="1">1000</td><td colspan="1" rowspan="1">0·9575</td><td colspan="1" rowspan="1">0·94, 0·97</td><td colspan="1" rowspan="1">0·977</td><td colspan="1" rowspan="1">0·96, 0·98</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold><xref rid="t6fn2" ref-type="table-fn">**</xref></td></tr><tr><td colspan="1" rowspan="1">Mg (mg)</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">463</td><td colspan="1" rowspan="1">68</td><td colspan="1" rowspan="1">411</td><td colspan="1" rowspan="1">64</td><td colspan="1" rowspan="1">320</td><td colspan="1" rowspan="1">385</td><td colspan="1" rowspan="1">270</td><td colspan="1" rowspan="1">325</td><td colspan="1" rowspan="1">0·029</td><td colspan="1" rowspan="1">0,1</td><td colspan="1" rowspan="1">0·021</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Fe (mg)</td><td colspan="1" rowspan="1">218</td><td colspan="1" rowspan="1">37</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">3</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">19</td><td colspan="1" rowspan="1">15</td><td colspan="1" rowspan="1">29</td><td colspan="1" rowspan="1">0·065</td><td colspan="1" rowspan="1">0, 0·28</td><td colspan="1" rowspan="1">0·5887</td><td colspan="1" rowspan="1">0·2, 0·9</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Zn (mg)</td><td colspan="1" rowspan="1">581</td><td colspan="1" rowspan="1">98</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">1</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">17</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">13·2</td><td colspan="1" rowspan="1">0·980</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">0·7543</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Thiamine B<sub>1</sub> mg)</td><td colspan="1" rowspan="1">93</td><td colspan="1" rowspan="1">16</td><td colspan="1" rowspan="1">1·4</td><td colspan="1" rowspan="1">0·2</td><td colspan="1" rowspan="1">1·2</td><td colspan="1" rowspan="1">0·1</td><td colspan="1" rowspan="1">1·2</td><td colspan="1" rowspan="1">1·4</td><td colspan="1" rowspan="1">1·1</td><td colspan="1" rowspan="1">1·4</td><td colspan="1" rowspan="1">0·156</td><td colspan="1" rowspan="1">0, 0·6</td><td colspan="1" rowspan="1">0·2468</td><td colspan="1" rowspan="1">0, 0·9</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Riboflavin B<sub>2</sub> (mg)</td><td colspan="1" rowspan="1">589</td><td colspan="1" rowspan="1">100</td><td colspan="1" rowspan="1">0·5</td><td colspan="1" rowspan="1">0·1</td><td colspan="1" rowspan="1">0·5</td><td colspan="1" rowspan="1">0·1</td><td colspan="1" rowspan="1">1·6</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">1·6</td><td colspan="1" rowspan="1">1·9</td><td colspan="1" rowspan="1">0·999</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">0·9999</td><td colspan="1" rowspan="1">0·9, 1</td><td colspan="1" rowspan="1">0·91</td></tr><tr><td colspan="1" rowspan="1">Niacin B<sub>3</sub> (mg)</td><td colspan="1" rowspan="1">403</td><td colspan="1" rowspan="1">68</td><td colspan="1" rowspan="1">10</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">2</td><td colspan="1" rowspan="1">12</td><td colspan="1" rowspan="1">14</td><td colspan="1" rowspan="1">9</td><td colspan="1" rowspan="1">11</td><td colspan="1" rowspan="1">0·831</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">0·4459</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Vitamin B<sub>6</sub> (mg)</td><td colspan="1" rowspan="1">570</td><td colspan="1" rowspan="1">96</td><td colspan="1" rowspan="1">1·2</td><td colspan="1" rowspan="1">0·1</td><td colspan="1" rowspan="1">1·1</td><td colspan="1" rowspan="1">0·1</td><td colspan="1" rowspan="1">1·6</td><td colspan="1" rowspan="1">1·9</td><td colspan="1" rowspan="1">1·6</td><td colspan="1" rowspan="1">1·9</td><td colspan="1" rowspan="1">0·906</td><td colspan="1" rowspan="1">0·55, 1</td><td colspan="1" rowspan="1">0·9531</td><td colspan="1" rowspan="1">0·7, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Folate B<sub>9</sub> (µg)</td><td colspan="1" rowspan="1">255</td><td colspan="1" rowspan="1">43</td><td colspan="1" rowspan="1">231</td><td colspan="1" rowspan="1">40</td><td colspan="1" rowspan="1">220</td><td colspan="1" rowspan="1">50</td><td colspan="1" rowspan="1">250</td><td colspan="1" rowspan="1">300</td><td colspan="1" rowspan="1">180</td><td colspan="1" rowspan="1">220</td><td colspan="1" rowspan="1">0·675</td><td colspan="1" rowspan="1">0,1</td><td colspan="1" rowspan="1">0·2203</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Vitamin C (mg)</td><td colspan="1" rowspan="1">27</td><td colspan="1" rowspan="1">5</td><td colspan="1" rowspan="1">92</td><td colspan="1" rowspan="1">23</td><td colspan="1" rowspan="1">90</td><td colspan="1" rowspan="1">25</td><td colspan="1" rowspan="1">65</td><td colspan="1" rowspan="1">80</td><td colspan="1" rowspan="1">55</td><td colspan="1" rowspan="1">65</td><td colspan="1" rowspan="1">0·117</td><td colspan="1" rowspan="1">0, 0·7</td><td colspan="1" rowspan="1">0·0522</td><td colspan="1" rowspan="1">0, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Vitamin A (µg)</td><td colspan="1" rowspan="1">353</td><td colspan="1" rowspan="1">60</td><td colspan="1" rowspan="1">503</td><td colspan="1" rowspan="1">110</td><td colspan="1" rowspan="1">330</td><td colspan="1" rowspan="1">191</td><td colspan="1" rowspan="1">460</td><td colspan="1" rowspan="1">1000</td><td colspan="1" rowspan="1">390</td><td colspan="1" rowspan="1">840</td><td colspan="1" rowspan="1">0·437</td><td colspan="1" rowspan="1">0·1, 0·77</td><td colspan="1" rowspan="1">0·680</td><td colspan="1" rowspan="1">0·1, 1</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t6fn2" ref-type="table-fn">**</xref>
+</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab6.jpg"/></alternatives><table-wrap-foot><fn id="t6fn2" fn-type="other"><label>**</label><p>Significant at <italic toggle="yes">P</italic> &lt; 0·01.</p></fn></table-wrap-foot></table-wrap>
+</p><p>The average risk of nutrient inadequacies for Zn, niacin and folate was higher among males than females (<italic toggle="yes">P</italic> &lt; 0·001). The average intake of niacin was (10 ± 2) mg/d in males and (9 ± 2) mg/d in females, while the EAR is 12 mg/d for males and 9 mg/d for females and the average risk of niacin inadequacy among males was 83 % and 44 % among females, so the dietary niacin was inadequate for males and not for females (<italic toggle="yes">P</italic> &lt; 0·001). The average intake of folate was (231 ± 40) µg/d in males and (220 ± 50) µg/d in females, while the EAR is 250 µg/d for males and 180 µg/d for females and the average risk of folate inadequacy among males was 67 % and 22 % among females so the dietary folate was inadequate for males and not for females (<italic toggle="yes">P</italic> &lt; 0·001).</p><p>The average risk of nutrient inadequacies for Ca (97 % <italic toggle="yes">v</italic>. 95 %), Fe (58 % <italic toggle="yes">v</italic>. 7 %), vitamin B<sub>6</sub> (95 % <italic toggle="yes">v</italic>. 90 %) and vitamin A (68 % <italic toggle="yes">v</italic>. 44 %) was higher among females than males (<italic toggle="yes">P</italic> &lt; 0·001). The average intake of vitamin A was (503 ± 110) µg/d in males and (330 ± 191) µg/d in females, while the EAR is 460 µg/d for males and 390 µg/d for females and the average risk of vitamin A inadequacy among males was 44 % and 68 % among females so the dietary vitamin A was inadequate for females and not for males (<italic toggle="yes">P</italic> &lt; 0·001).</p><p>The average risk of nutrient inadequacies for Mg, thiamine B<sub>1</sub> and vitamin C was below 50 % for both genders, so the diets were more than adequate for these nutrients. The average risk of nutrient inadequacy for riboflavin among participants was 99 % and their diets were highly inadequate in these nutrients. There were significant associations (<italic toggle="yes">P</italic> &lt; 0·05) between the risk of nutrient inadequacy and the percentage energy contributed by ultra-processed food (Table <xref rid="tbl7" ref-type="table">7</xref>). There was weak negative correlation between the percentage energy contributed by ultra-processed food and the risk of Fe (<italic toggle="yes">ρ</italic> = −0·08, <italic toggle="yes">P</italic> &lt; 0·05), vitamin A (<italic toggle="yes">ρ</italic> = −0·084, <italic toggle="yes">P</italic> = 0·041) and riboflavin (<italic toggle="yes">ρ</italic> = −0·152, <italic toggle="yes">P</italic> &lt; 0·001) inadequacy. There was a positive correlation between energy contributed by ultra-processed food and the risk of niacin (<italic toggle="yes">ρ</italic> = 0·136, <italic toggle="yes">P</italic> = 0·001) and folate (<italic toggle="yes">ρ</italic> = 0·089, <italic toggle="yes">P</italic> = 0·049) inadequacy.</p><p>
+<table-wrap position="float" id="tbl7" orientation="portrait"><label>Table 7</label><caption><p>Association between percentage energy contributed by ultra-processed food and the individual risk of nutrient inadequacy</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th colspan="1" rowspan="1">Nutrients</th><th colspan="1" rowspan="1">Spearman’s rho (<italic toggle="yes">ρ</italic>)</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic> value</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Ca (mg)</td><td colspan="1" rowspan="1">0·044</td><td colspan="1" rowspan="1">0·29</td></tr><tr><td colspan="1" rowspan="1">Mg (mg)</td><td colspan="1" rowspan="1">0·019</td><td colspan="1" rowspan="1">0·64</td></tr><tr><td colspan="1" rowspan="1">Fe (mg)</td><td colspan="1" rowspan="1">−0·088</td><td colspan="1" rowspan="1">
+<bold>0·03</bold>
+<xref rid="t7fn1" ref-type="table-fn">*</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Zn (mg)</td><td colspan="1" rowspan="1">0·007</td><td colspan="1" rowspan="1">0·86</td></tr><tr><td colspan="1" rowspan="1">Thiamine B<sub>1</sub> mg)</td><td colspan="1" rowspan="1">−0·078</td><td colspan="1" rowspan="1">0·05</td></tr><tr><td colspan="1" rowspan="1">Riboflavin B<sub>2</sub> (mg)</td><td colspan="1" rowspan="1">−0·152</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t7fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Niacin B<sub>3</sub> (mg)</td><td colspan="1" rowspan="1">0·136</td><td colspan="1" rowspan="1">
+<bold>&lt;0·001</bold>
+<xref rid="t7fn2" ref-type="table-fn">**</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Vitamin B<sub>6</sub> (mg)</td><td colspan="1" rowspan="1">−0·062</td><td colspan="1" rowspan="1">0·13</td></tr><tr><td colspan="1" rowspan="1">Folate B<sub>9</sub> (µg)</td><td colspan="1" rowspan="1">0·081</td><td colspan="1" rowspan="1">
+<bold>0·049</bold>
+<xref rid="t7fn1" ref-type="table-fn">*</xref>
+</td></tr><tr><td colspan="1" rowspan="1">Vitamin C (mg)</td><td colspan="1" rowspan="1">−0·036</td><td colspan="1" rowspan="1">0·38</td></tr><tr><td colspan="1" rowspan="1">Vitamin A (µg)</td><td colspan="1" rowspan="1">−0·084</td><td colspan="1" rowspan="1">
+<bold>0·04</bold>
+<xref rid="t7fn1" ref-type="table-fn">*</xref>
+</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S1368980023002112_tab7.jpg"/></alternatives><table-wrap-foot><title>Note:</title><fn id="t7fn1" fn-type="other"><label>*</label><p>significant at <italic toggle="yes">P</italic> &lt; 0·05,</p></fn><fn id="t7fn2" fn-type="other"><label>**</label><p>significant at <italic toggle="yes">P</italic> &lt; 0·01.</p></fn></table-wrap-foot></table-wrap>
+</p></sec></sec><sec sec-type="discussion" id="s3"><title>Discussion</title><p>In the present study, the mean dietary diversity score could only reach half of the total possible score. The major food groups missing from diets included meat and fish, eggs, vitamin A-rich fruits and vegetables and dark green leafy vegetables. However, it was heartening to see that all respondents were consuming legumes, nuts and seeds that are rich sources of protein, good fats, fibre and several vitamins and minerals. Legumes have been associated with several health benefits such as improved gut functioning, lowered risk of diabetes, heart diseases, hypertension and overweight<sup>(<xref rid="ref23" ref-type="bibr">23</xref>)</sup>. Compared with the ICMR-NIN MyPlate recommendations, the majority of the participants (&gt;80 %) had dietary intake of pulses/eggs/flesh foods, milk and milk products, fruits, vegetables and nuts below the recommendations. These protective food groups are hence not being consumed in adequate quantities to derive their health benefits. Milk and milk products are the most bioavailable form of Ca, which is important for bone health. Fruits and vegetables are a store house of vitamins and minerals and also fibre, which protects against several diet-related non-communicable diseases. Similar to our results, a study conducted in Kolkata, India showed that less than half of the respondents consumed dark green leafy vegetables (45 %), vitamin A-rich fruits and vegetables (38 %), organ meats (35 %) and eggs (12 %) even in urban, high-income areas<sup>(<xref rid="ref24" ref-type="bibr">24</xref>)</sup>. In another study conducted in China, the mean DDS score was 5·2 ± 1·1, but the intake of vegetables, fruits and eggs was lower as per the recommendations<sup>(<xref rid="ref25" ref-type="bibr">25</xref>)</sup>. Most (82 %) of the participants had total fat intake more than 30 % of total energy per day and 18 % had total fat intake between 20 % and 30 % of total energy per day. None of the respondents had total fat intake less than 20 % of the total energy per day, while some (20 %) participants consumed more than 35 energy %. Most (65·5 %) of the participants consumed more than 10 % of total energy per day from added sugars.</p><p>The ‘MyPlate for the Day’ developed by the ICMR-NIN has been designed on the basis of RDA, which typically illustrates proportion of foods from different food groups to be sourced for a 2000 kcal Indian diet. In the present research, male participants and those who had non-vegetarian eating habit had a higher DDS. In comparison with the ICMR-NIN MyPlate recommendations, a higher percentage of males had dietary intake from pulses/eggs/flesh foods (<italic toggle="yes">P</italic> = 0·03) within the recommended intakes compared with females. A study conducted among adults showed that those with low intake of non-vegetarian foods have lower DDS with higher nutrient inadequacies<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>. Generally, women opt for vegetarian foods due to the personal beliefs, consciousness towards body image and a feeling of aversion towards meat products<sup>(<xref rid="ref27" ref-type="bibr">27</xref>)</sup>. Also, a higher percentage of participants from the high-income group had food group adequacy from pulses/eggs/flesh foods, milk and milk products, vegetables and fruits compared with those belonging to upper-middle income. However, a higher percentage of participants from upper-middle-income group consumed food from others group within the recommended range compared with those belonging to high income. Participants from the income groups studied were not constrained by the price of food products. This shows that belonging to a higher socio-economic income group does not always ensure a healthy diet.</p><p>In a study conducted in Philippines, rise in socio-economic income led to increased intake of beneficial foods such as milk and chicken in the diet. However, it also resulted in an increased consumption of savoury snacks, ice creams, processed meat and sugar-sweetened beverages among adolescents<sup>(<xref rid="ref28" ref-type="bibr">28</xref>)</sup>. A study showed that an improved socio-economic condition could lead to increased access and affordability to food items, but choosing healthier food options requires knowledge and understanding of healthy diet<sup>(<xref rid="ref29" ref-type="bibr">29</xref>)</sup>. A study conducted using dataset from the Indian NFHS 4 survey showed that women in the highest income quintile (OR = 3·24, <italic toggle="yes">P</italic> &lt; 0·001) and those who had high dietary diversity (OR = 1·21, <italic toggle="yes">P</italic> &lt; 0·001) were more likely to be overweight and obese. Increased intakes of ultra-processed foods could be one of the potential causes as they tend to be high in fat, sugar and salt<sup>(<xref rid="ref30" ref-type="bibr">30</xref>)</sup>.</p><p>Results in this study showed that the majority of participants had the risk of micronutrient inadequacies in the diet. The risk of inadequate nutrient intake is defined as the area under the requirement distribution curve that is above the intake, where 50<sup>th</sup> percentile is the EAR and 97·5<sup>th</sup> percentile is the RDA<sup>(<xref rid="ref31" ref-type="bibr">31</xref>)</sup>. Micronutrient inadequacies lead to deficiencies, which cause impaired immune function and poor metabolic and cognitive functions in the human body<sup>(<xref rid="ref32" ref-type="bibr">32</xref>)</sup>. In a study conducted in India, the mean probability of adequacy for nutrients such as thiamine, riboflavin, niacin, Zn, Fe, vitamin A, vitamin C and Ca was only 37 %, which meant that the diet was inadequate<sup>(<xref rid="ref33" ref-type="bibr">33</xref>)</sup>.</p><p>Creating awareness about dietary diversity and increasing intake of the healthier food groups is a cost-effective way of improving diet quality<sup>(<xref rid="ref34" ref-type="bibr">34</xref>)</sup>. Nutrition education is a cost-effective strategy that has shown to increase the dietary diversity by 3 % within the household and 9 % increase in the dietary diversity in women in Africa<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>. In an intervention study in Bangladesh, where interpersonal counselling and community awareness were utilised to improve diets, showed that the purchase of eggs, flesh foods increased in the intervention group (<italic toggle="yes">P</italic> &lt; 0·01) while purchase of packaged juices, carbonated beverages reduced (<italic toggle="yes">P</italic> &lt; 0·01) as compared to the baseline<sup>(<xref rid="ref36" ref-type="bibr">36</xref>)</sup>. Food synergy such as including Fe-rich foods along with vitamin C-rich foods in the diet will help to improve the bioavailability of micronutrients<sup>(<xref rid="ref37" ref-type="bibr">37</xref>)</sup>.</p><p>In the present study, the consumption of ultra-processed foods was majorly from food categories such as beverages, biscuits, pasta and noodles, ice creams and chips. Akin to our results, a study conducted in Sao Paulo using 24-h recall showed that commonly consumed ultra-processed foods were carbonated beverages (31 %), biscuits (20 %), packaged snacks (16 %), processed meat (13 %) and ice cream (10 %) among adults<sup>(<xref rid="ref38" ref-type="bibr">38</xref>)</sup>. Results from the present study showed that the intake of ultra-processed foods contributed to 17 % of total energy intake in the diets, which is lower compared with developed nations. Studies conducted using 24-h dietary recall showed that the intake of ultra-processed foods in developed nations contributed to 25 %, 42 % and 58 % of total energy intake in the diets in Korea, Australia and United States, respectively<sup>(<xref rid="ref39" ref-type="bibr">39</xref>,<xref rid="ref40" ref-type="bibr">40</xref>)</sup>. A study using the Euromonitor database showed that the sale of ultra-processed food in India was projected to rise from 2000 to 2017 with a greater percentage share from carbonated beverages, biscuits, sweet and savoury snacks<sup>(<xref rid="ref41" ref-type="bibr">41</xref>)</sup>. Results showed that although nutrient intakes derived from ultra-processed foods were not in large amounts, for example, the total fat from ultra-processed food was 16 g, carbohydrate was 52 g, protein was 6·4 g, free sugar was 17 g (approximately 3 teaspoons) and Na was 266 mg; still, ultra-processed foods contributed to one-fifth of the total fat intake in the diet and around one-third of the free sugar and Na in the diets of Indian adults. Data from surveys conducted in urban India by the National Nutrition Monitoring Bureau in 2016 showed that ultra-processed foods contributed to 11·1 % of total energy intake, 10·3 % of protein, 10·7 % of carbohydrate and 11·6 % of total fat in the diet<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup>. Over the years, the contribution of ultra-processed foods in the diets of urban Indians has increased, which is evident in the present study as these foods contributed to 17 % of total energy intake, 12 % of protein, 17 % of carbohydrate, 29 % of added sugar, 20 % of total fat and 33 % of Na intake in the diets among adults. Nutrition transition in India is witnessing a huge shift in dietary pattern as seen by an increasing intake of ultra-processed foods that have replaced home-cooked foods. Appropriate interventions at the right time can help to slow down an increase in the consumption pattern trajectory in lower middle-income countries such as India that presently matches with that of developed nations<sup>(<xref rid="ref42" ref-type="bibr">42</xref>)</sup>. Overconsumption of ultra-processed food high in fat, sugar and salt is associated with obesity and the risk of developing many diet-related non-communicable diseases such as diabetes mellitus, CHD and cancers in adults<sup>(<xref rid="ref43" ref-type="bibr">43</xref>)</sup>. Owing to the harmful effects of ultra-processed foods and increased prevalence of diet-related non-communicable diseases in India, efforts should be made to monitor and decrease the daily consumption of ultra-processed foods among Indian adults. In the present study, there were positive significant associations between the percent energy contributed by ultra-processed food and the risk of niacin and folate inadequacies. This means that with an increase in intake of calories from ultra-processed food the risk of nutrient inadequacy also increased among participants. In another study conducted in Mexico, nutrient intakes of vitamin B<sub>6</sub>, Ca, Zn, niacin and folate from ultra-processed food component of the diet were lower (<italic toggle="yes">P</italic> &lt; 0·01) when compared with the non-ultra-processed food intake<sup>(<xref rid="ref44" ref-type="bibr">44</xref>)</sup>. In the present study, some significant but weak negative correlations were observed in the case of Fe, vitamin A and riboflavin. This may be related to the kind of ultra-processed food consumed by participants. Some of the ultra-processed foods may be fortified and not necessarily high in fat, salt and sugar. A study conducted in Australia where fortified breads and breakfast cereals were excluded from the diet showed significant reductions (<italic toggle="yes">P</italic> &lt; 0·05) in carbohydrate, fibre, thiamine, niacin, Fe and Zn intake in the diets of adults. Fulfilling these nutrient deficits may not be realistic from other cooked sources since there are barriers such as lack of time, lack of cooking skills and busy work schedules. Thus, healthfulness of ultra-processed foods should be assessed after considering the beneficial and harmful nutrients<sup>(<xref rid="ref45" ref-type="bibr">45</xref>)</sup>. Some of the ultra-processed foods such as beverages and instant pre-mixes contain added micronutrients and vegetables to enhance the healthfulness of the food product<sup>(<xref rid="ref46" ref-type="bibr">46</xref>)</sup>.</p><p>Advocating for reformulation of ultra-processed packaged foods to reduce the content of fat, sugar and salt in it will ensure healthier intakes among population<sup>(<xref rid="ref47" ref-type="bibr">47</xref>)</sup>. Application of front-of-pack labelling schemes on ultra-processed foods can be effective to help consumers judge the healthfulness of a food product<sup>(<xref rid="ref48" ref-type="bibr">48</xref>)</sup>. Policies such as taxation on ultra-processed food that are high in fat, sugar and salt should be implemented by governments to reduce their consumption<sup>(<xref rid="ref49" ref-type="bibr">49</xref>)</sup>. A study conducted in Chile showed that fiscal policies such as the combined effects of applying an 18 % tax on foods such as sweets and snacks along with subsidies on fruits and vegetables by removing the 19 % value-added tax is a way to improve dietary choices even among those in the highest income quintiles<sup>(<xref rid="ref50" ref-type="bibr">50</xref>)</sup>.</p><p>The strength of the present study is that the results can be used as baseline information before starting an intervention to improve diet quality. This study also measures the risk of nutrient inadequacy using the latest ICMR Nutrient requirements (2020) and links it with the proportion of total energy contributed by ultra-processed food in the diet. The limitation of the present study was that the study was conducted in Delhi on only upper middle-income and high-income group young adults, which limits generalisation of the findings to other regions of the country, income and age categories. In the case of collecting dietary intakes through 24-h dietary recall, a recall bias cannot be ruled out. However, an effort to reduce the bias was made by displaying three dimensional models of spoons and bowls, along with their respective picture cards, which helped by acting as memory cues.</p></sec><sec sec-type="conclusions" id="s4"><title>Conclusion</title><p>Reduced dietary diversity and food group adequacy can still exist irrespective of the income status of an individual. To improve the micronutrient adequacy and dietary diversity, investment in behaviour change communication strategies can be rewarding. It is important to generate knowledge and understand the perceptions of the community regarding healthy eating to address the problem of micronutrient inadequacies in diets. Policymakers should monitor the consumption of ultra-processed foods in India and take appropriate measures to improve dietary habits. It is also important for the industry to reformulate ultra-processed foods to decrease fat, salt and sugar content and offer minimally processed, micronutrient-rich food products to the consumer.</p></sec><sec sec-type="supplementary-material" id="secNaN"><title>Supporting information</title><supplementary-material id="sm01" position="float" content-type="local-data" orientation="portrait"><caption><title>Mediratta et al. supplementary material</title><p>Mediratta et al. supplementary material</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="S1368980023002112sup001.docx" id="d64e2862" position="anchor" orientation="portrait"/></supplementary-material></sec></body><back><ack><title>Acknowledgements</title><p>The first author is grateful to University Grants Commission (India) for the award of Senior Research Fellowship to her.</p></ack><sec sec-type="funding-statement" id="s5"><title>Financial support</title><p>The first author received Junior and Senior Research Fellowship (Student ID: 1509/ NET-DEC. 2015) from the University Grants Commission (India). The University Grants Commission (India) had no role in the design, data collection, analysis or writing of this article.</p></sec><sec sec-type="COI-statement" id="s6"><title>Conflicts of interest</title><p>The authors report no conflict of interest towards production of the article. All authors have approved the final version of the article. The article is an original work of the authors and is not under consideration for publication elsewhere.</p></sec><sec sec-type="other" id="s7"><title>Authorship</title><p>The first author (S.M.) was involved in conducting literature review, conceptualisation, methodology, data curation, collecting resources, formal analysis, visualisation, interpretation and writing – original draft. The second author (S.G.) was involved in conceptualisation, formal analysis, interpretation of data and review of the draft. The third author (P.M.) was involved in providing critical suggestions for designing the study, conceptualisation, visualisation, interpretation, supervision and review of the draft. All authors have approved the final article.</p></sec><sec sec-type="other" id="s8"><title>Ethics of human subject participation</title><p>This study was conducted according to the guidelines laid down in the Declaration of Helsinki, and all procedures involving human subjects were approved by the Institutional Ethics Committee (IEC) of Lady Irwin College, New Delhi, India. Written informed consent was obtained from all subjects and participants were informed about the purpose of the study.</p></sec><sec sec-type="supplementary-material" id="s9"><title>Supplementary material</title><p>For supplementary material accompanying this paper visit <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1017/S1368980023002112">https://doi.org/10.1017/S1368980023002112</uri>
+</p></sec><ref-list id="reflist1" content-type="normal"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="book" id="r1">
+<collab>International Institute for Population Sciences</collab> (<year>2021</year>) <source>National Family Health Survey 5- Union Territory Fact Sheet NCT Delhi.</source>
+<publisher-loc>New Delhi</publisher-loc>: <publisher-name>IIPS, Ministry of Health and Family Welfare, Government of India</publisher-name>.</mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="book" id="r2">
+<collab>World Health Organization</collab> (<year>2020</year>) <source>Countdown to 2023. WHO Report on Global Trans-Fat Elimination 2020</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>WHO</publisher-name>.</mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal" id="r3">
+<string-name name-style="western">
+<surname>Gopalan</surname>
+<given-names>HS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misra</surname>
+<given-names>A</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Jayawardena</surname>
+<given-names>R</given-names>
+</string-name> (<year>2018</year>) <article-title>Nutrition and diabetes in South Asia</article-title>. <source>Eur J Clin Nutr</source>
+<volume>79</volume>, <fpage>1267</fpage>–<lpage>1273</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41430-018-0219-6</pub-id><pub-id pub-id-type="pmid">30185841</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="book" id="r4">
+<string-name name-style="western">
+<surname>Monteiro</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cannon</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lawrence</surname>
+<given-names>M</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2019</year>) <source>Ultra-Processed Foods, Diet Quality, and Health Using the NOVA Classification System</source>. <publisher-loc>Rome</publisher-loc>: <publisher-name>FAO</publisher-name>.</mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal" id="r5">
+<string-name name-style="western">
+<surname>Olatona</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onabanjo</surname>
+<given-names>OO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ugbaja</surname>
+<given-names>RN</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2018</year>) <article-title>Dietary habits and metabolic risk factors for non-communicable diseases in a university undergraduate population</article-title>. <source>J Health Popul Nutr</source>
+<volume>37</volume>, <fpage>1</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">30115131</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s41043-018-0152-2</pub-id><pub-id pub-id-type="pmcid">PMC6097209</pub-id></mixed-citation></ref><ref id="ref6"><label>6.</label><mixed-citation publication-type="journal" id="r6">
+<string-name name-style="western">
+<surname>Jain</surname>
+<given-names>A</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Mathur</surname>
+<given-names>P</given-names>
+</string-name> (<year>2020</year>) <article-title>Intake of ultra-processed foods among adolescents from low-and middle-income families in Delhi</article-title>. <source>Indian Pediatr</source>
+<volume>57</volume>, <fpage>712</fpage>–<lpage>714</lpage>.<pub-id pub-id-type="pmid">32844756</pub-id>
+</mixed-citation></ref><ref id="ref7"><label>7.</label><mixed-citation publication-type="journal" id="r7">
+<string-name name-style="western">
+<surname>Pinho</surname>
+<given-names>MGM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mackenbach</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charreire</surname>
+<given-names>H</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2018</year>) <article-title>Exploring the relationship between perceived barriers to healthy eating and dietary behaviours in European adults</article-title>. <source>Eur J Nutr</source>
+<volume>57</volume>, <fpage>1761</fpage>–<lpage>1770</lpage>.<pub-id pub-id-type="pmid">28447202</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00394-017-1458-3</pub-id><pub-id pub-id-type="pmcid">PMC6060804</pub-id></mixed-citation></ref><ref id="ref8"><label>8.</label><mixed-citation publication-type="journal" id="r8">
+<string-name name-style="western">
+<surname>Shankar</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agrawal</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beaudreault</surname>
+<given-names>AR</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2017</year>) <article-title>Dietary and nutritional change in India: implications for strategies, policies, and interventions</article-title>. <source>Ann N Y Acad Sci</source>
+<volume>1395</volume>, <fpage>49</fpage>–<lpage>59</lpage>.<pub-id pub-id-type="pmid">28306140</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nyas.13324</pub-id></mixed-citation></ref><ref id="ref9"><label>9.</label><mixed-citation publication-type="book" id="r9">
+<string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ballard</surname>
+<given-names>T</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Dop</surname>
+<given-names>MC</given-names>
+</string-name> (<year>2013</year>) <source>Guidelines for Measuring Household and Individual Dietary Diversity</source>. <publisher-loc>Rome</publisher-loc>: <publisher-name>Nutrition and Consumer Protection Division, Food and Agriculture Organization of the United Nations</publisher-name>.</mixed-citation></ref><ref id="ref10"><label>10.</label><mixed-citation publication-type="book" id="r10">
+<collab>Indian Council of Medical Research &amp; National Institute of Nutrition</collab> (<year>2018</year>) <source>What India Eats- A Report of the Expert Group</source>. <publisher-loc>Hyderabad</publisher-loc>: <publisher-name>ICMR-NIN, Ministry of Health and Family Welfare, Government of India</publisher-name>.</mixed-citation></ref><ref id="ref11"><label>11.</label><mixed-citation publication-type="journal" id="r11">
+<string-name name-style="western">
+<surname>Ritchie</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reay</surname>
+<given-names>DS</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Higgins</surname>
+<given-names>P</given-names>
+</string-name> (<year>2018</year>) <article-title>Quantifying, projecting, and addressing India’s hidden hunger</article-title>. <source>Front Sustain Food Syst</source>
+<volume>2</volume>, <fpage>1</fpage>–<lpage>13</lpage>.</mixed-citation></ref><ref id="ref12"><label>12.</label><mixed-citation publication-type="book" id="r12">
+<collab>National Nutrition Monitoring Bureau</collab> (<year>2017</year>) <source>Diet and Nutritional Status of Urban Population in India and Prevalence of Obesity, Hypertension, Diabetes and Hyperlipidemia in Urban Men and Women. NNMB Technical Report no</source>. <publisher-loc>Hyderabad</publisher-loc>: <publisher-name>National Institute of Nutrition</publisher-name>.</mixed-citation></ref><ref id="ref13"><label>13.</label><mixed-citation publication-type="journal" id="r13">
+<string-name name-style="western">
+<surname>Magee</surname>
+<given-names>PJ</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>McCann</surname>
+<given-names>MT</given-names>
+</string-name> (<year>2019</year>) <article-title>Micronutrient deficiencies: current issues</article-title>. <source>Proc Nutr Soc</source>
+<volume>78</volume>, <fpage>147</fpage>–<lpage>149</lpage>.<pub-id pub-id-type="pmid">31041894</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0029665118002677</pub-id></mixed-citation></ref><ref id="ref14"><label>14.</label><mixed-citation publication-type="other" id="r14">
+<collab>Municipal Corporation of Delhi</collab> (<year>2014</year>) Circle Rate Calculator – Delhi Online Registration Information System. Government of National Capital Territory of Delhi. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://eval.delhigovt.nic.in/">https://eval.delhigovt.nic.in/</uri> (accessed March 2019).</mixed-citation></ref><ref id="ref15"><label>15.</label><mixed-citation publication-type="journal" id="r15">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>S</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Nagesh</surname>
+<given-names>S</given-names>
+</string-name> (<year>2017</year>) <article-title>Socio-economic status scales updated for 2017</article-title>. <source>Int J Res Med Sci</source>
+<volume>5</volume>, <fpage>3264</fpage>–<lpage>3267</lpage>.</mixed-citation></ref><ref id="ref16"><label>16.</label><mixed-citation publication-type="other" id="r16">
+<collab>World Health Organization</collab> (<year>2020</year>) Healthy Diet Factsheet. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">https://www.who.int/news-room/fact-sheets/detail/healthy-diet</uri> (accessed January 2021).</mixed-citation></ref><ref id="ref17"><label>17.</label><mixed-citation publication-type="journal" id="r17">
+<string-name name-style="western">
+<surname>Hall</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harper</surname>
+<given-names>SB</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2009</year>) <article-title>Global variability in fruit and vegetable consumption</article-title>. <source>Am J Prev Med</source>
+<volume>36</volume>, <fpage>402</fpage>–<lpage>409</lpage>.<pub-id pub-id-type="pmid">19362694</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.amepre.2009.01.029</pub-id></mixed-citation></ref><ref id="ref18"><label>18.</label><mixed-citation publication-type="book" id="r18">
+<string-name name-style="western">
+<surname>Raina</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kashyap</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narula</surname>
+<given-names>V</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2008</year>) <source>Basic Food Preparation. A Complete Manual</source>, <edition>3rd ed</edition>. <publisher-loc>New Delhi</publisher-loc>: <publisher-name>Orient Blackswan</publisher-name>.</mixed-citation></ref><ref id="ref19"><label>19.</label><mixed-citation publication-type="book" id="r19">
+<string-name name-style="western">
+<surname>Raj</surname>
+<given-names>R</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Kurpad</surname>
+<given-names>A</given-names>
+</string-name> (<year>2015</year>) <source>Nutritive Value of Common Indian Cooked Foods. Nutrition in Obesity and Diabetes</source>, <edition>1st ed</edition>. <publisher-loc>New Delhi</publisher-loc>: <publisher-name>Jaypee Brothers Medical Publishers</publisher-name>.</mixed-citation></ref><ref id="ref20"><label>20.</label><mixed-citation publication-type="book" id="r20">
+<string-name name-style="western">
+<surname>Longvah</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ananthan</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhaskarachary</surname>
+<given-names>K</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2017</year>) <source>Indian Food Composition Tables (IFCT)</source>. <publisher-loc>Hyderabad</publisher-loc>: <publisher-name>Department of Health Research, National Institute of Nutrition, Indian Council of Medical Research</publisher-name>.</mixed-citation></ref><ref id="ref21"><label>21.</label><mixed-citation publication-type="book" id="r21">
+<collab>Indian Council of Medical Research &amp; National Institute of Nutrition</collab> (<year>2020</year>) <source>Recommended Dietary Allowances and Estimated Average Requirements -Nutrient Requirements for Indians. A Report of the Expert Group of the Indian Council of Medical Research- National Institute of Nutrition</source>. <publisher-loc>Hyderabad</publisher-loc>: <publisher-name>ICMR-NIN</publisher-name>.</mixed-citation></ref><ref id="ref22"><label>22.</label><mixed-citation publication-type="journal" id="r22">
+<string-name name-style="western">
+<surname>Kurpad</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghosh</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>T</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2021</year>) <article-title>When the cure might become the malady: the layering of multiple interventions with mandatory micronutrient fortification of foods in India</article-title>. <source>Am J Clin Nutr</source>
+<volume>114</volume>, <fpage>1261</fpage>–<lpage>1266</lpage>.<pub-id pub-id-type="pmid">34320172</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ajcn/nqab245</pub-id></mixed-citation></ref><ref id="ref23"><label>23.</label><mixed-citation publication-type="journal" id="r23">
+<string-name name-style="western">
+<surname>Affrifah</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uebersax</surname>
+<given-names>MA</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Amin</surname>
+<given-names>S</given-names>
+</string-name> (<year>2023</year>) <article-title>Nutritional significance, value-added applications, and consumer perceptions of food legumes: a review</article-title>. <source>Legume Sci</source>
+<volume>192</volume>, <fpage>1</fpage>–<lpage>16</lpage>.</mixed-citation></ref><ref id="ref24"><label>24.</label><mixed-citation publication-type="journal" id="r24">
+<string-name name-style="western">
+<surname>Mukherjee</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paul</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saha</surname>
+<given-names>I</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2018</year>), <article-title>Dietary diversity and its determinants: a community-based study among adult population of Durgapur, West Bengal</article-title>. <source>Med J DY Patil Vidyapeeth</source>
+<volume>11</volume>, <fpage>296</fpage>–<lpage>301</lpage>.</mixed-citation></ref><ref id="ref25"><label>25.</label><mixed-citation publication-type="journal" id="r25">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2017</year>) <article-title>Diet diversity and nutritional status among adults in southwest China</article-title>. <source>PLOS ONE</source>
+<volume>12</volume>, <fpage>1</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0172406</pub-id><pub-id pub-id-type="pmcid">PMC5322886</pub-id><pub-id pub-id-type="pmid">28231308</pub-id></mixed-citation></ref><ref id="ref26"><label>26.</label><mixed-citation publication-type="journal" id="r26">
+<string-name name-style="western">
+<surname>Ganpule-Rao</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhat</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yajnik</surname>
+<given-names>CS</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2021</year>) <article-title>Dietary diversity scores, nutrient intakes and biomarkers vitamin B<sub>12</sub>, folate and Hb in rural youth from the Pune Maternal Nutrition Study</article-title>. <source>Br J Nutr</source>
+<volume>126</volume>, <fpage>236</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="pmid">33046143</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0007114520004018</pub-id></mixed-citation></ref><ref id="ref27"><label>27.</label><mixed-citation publication-type="journal" id="r27">
+<string-name name-style="western">
+<surname>Siegrist</surname>
+<given-names>M</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Hartmann</surname>
+<given-names>C</given-names>
+</string-name> (<year>2019</year>) <article-title>Impact of sustainability perception on consumption of organic meat and meat substitutes</article-title>. <source>Appetite</source>
+<volume>132</volume>, <fpage>196</fpage>–<lpage>202</lpage>.<pub-id pub-id-type="pmid">30322657</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.appet.2018.09.016</pub-id></mixed-citation></ref><ref id="ref28"><label>28.</label><mixed-citation publication-type="journal" id="r28">
+<string-name name-style="western">
+<surname>Angeles</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lenighan</surname>
+<given-names>YM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacquier</surname>
+<given-names>EF</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2019</year>) <article-title>The impact of wealth status on food intake patterns in Filipino school-aged children and adolescents</article-title>. <source>Nutrients</source>
+<volume>11</volume>, <fpage>1</fpage>–<lpage>16</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu11122910</pub-id><pub-id pub-id-type="pmcid">PMC6950240</pub-id><pub-id pub-id-type="pmid">31810210</pub-id></mixed-citation></ref><ref id="ref29"><label>29.</label><mixed-citation publication-type="journal" id="r29">
+<string-name name-style="western">
+<surname>Chae</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ju</surname>
+<given-names>YJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shin</surname>
+<given-names>J</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2018</year>) <article-title>Association between eating behaviour and diet quality: eating alone <italic toggle="yes">v</italic>. eating with others</article-title>. <source>Nutr J</source>
+<volume>17</volume>, <fpage>1</fpage>–<lpage>11</lpage>.<pub-id pub-id-type="pmid">30567552</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12937-018-0424-0</pub-id><pub-id pub-id-type="pmcid">PMC6299993</pub-id></mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal" id="r30">
+<string-name name-style="western">
+<surname>Young</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tran</surname>
+<given-names>LM</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2020</year>) <article-title>A double edged sword? Improvements in economic conditions over a decade in India led to declines in undernutrition as well as increases in overweight among adolescents and women</article-title>. <source>J Nutr</source>
+<volume>150</volume>, <fpage>364</fpage>–<lpage>372</lpage>.<pub-id pub-id-type="pmid">31618429</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jn/nxz251</pub-id></mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal" id="r31">
+<string-name name-style="western">
+<surname>Ghosh</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pullakhandam</surname>
+<given-names>R</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2023</year>) <article-title>A proposed method for defining the required fortification level of micronutrients in foods: an example using iron</article-title>. <source>Eur J Clin Nutr</source>
+<volume>77</volume>, <fpage>436</fpage>–<lpage>446</lpage>.<pub-id pub-id-type="pmid">36076065</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41430-022-01204-4</pub-id></mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal" id="r32">
+<string-name name-style="western">
+<surname>DiBaise</surname>
+<given-names>M</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Tarleton</surname>
+<given-names>SM</given-names>
+</string-name> (<year>2019</year>) <article-title>Hair, nails, and skin: differentiating cutaneous manifestations of micronutrient deficiency</article-title>. <source>Nutr Clin Pract</source>
+<volume>34</volume>, <fpage>490</fpage>–<lpage>503</lpage>.<pub-id pub-id-type="pmid">31144371</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ncp.10321</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="journal" id="r33">
+<string-name name-style="western">
+<surname>Shalini</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sivaprasad</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balakrishna</surname>
+<given-names>N</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2019</year>) <article-title>Micronutrient intakes and status assessed by probability approach among the urban adult population of Hyderabad city in South India</article-title>. <source>Eur J Nutr</source>
+<volume>58</volume>, <fpage>3147</fpage>–<lpage>3159</lpage>.<pub-id pub-id-type="pmid">30511165</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00394-018-1859-y</pub-id></mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="journal" id="r34">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sunder</surname>
+<given-names>N</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Pingali</surname>
+<given-names>PL</given-names>
+</string-name> (<year>2020</year>) <article-title>Market access, production diversity, and diet diversity: evidence from India</article-title>. <source>Food Nutr Bull</source>
+<volume>41</volume>, <fpage>167</fpage>–<lpage>185</lpage>.<pub-id pub-id-type="pmid">32522130</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0379572120920061</pub-id></mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="journal" id="r35">
+<string-name name-style="western">
+<surname>Murendo</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nhau</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazvimavi</surname>
+<given-names>K</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2018</year>) <article-title>Nutrition education, farm production diversity, and commercialization on household and individual dietary diversity in Zimbabwe</article-title>. <source>Food Nutr Res</source>
+<volume>62</volume>, <fpage>1276</fpage>–<lpage>1287</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.29219/fnr.v62.1276</pub-id><pub-id pub-id-type="pmcid">PMC5965157</pub-id><pub-id pub-id-type="pmid">29849533</pub-id></mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal" id="r36">
+<string-name name-style="western">
+<surname>Warren</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frongillo</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>PH</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2020</year>) <article-title>Nutrition intervention using behavioral change communication without additional material inputs increased expenditures on key food groups in Bangladesh</article-title>. <source>J Nutr</source>
+<volume>150</volume>, <fpage>1284</fpage>–<lpage>1290</lpage>.<pub-id pub-id-type="pmid">31943055</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jn/nxz339</pub-id><pub-id pub-id-type="pmcid">PMC7198287</pub-id></mixed-citation></ref><ref id="ref37"><label>37.</label><mixed-citation publication-type="journal" id="r37">
+<string-name name-style="western">
+<surname>Nair</surname>
+<given-names>KM</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Augustine</surname>
+<given-names>LF</given-names>
+</string-name> (<year>2018</year>) <article-title>Food fortification and dietary diversification as effective interventions to improve iron status of Indian population</article-title>. <source>Proc Indian Natn Sci Acad</source>
+<volume>84</volume>, <fpage>891</fpage>–<lpage>897</lpage>.</mixed-citation></ref><ref id="ref38"><label>38.</label><mixed-citation publication-type="journal" id="r38">
+<string-name name-style="western">
+<surname>Costa</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faria</surname>
+<given-names>FR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabe</surname>
+<given-names>KT</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2021</year>) <article-title>Nova score for the consumption of ultra-processed foods: description and performance evaluation in Brazil</article-title>. <source>Rev Saúde Pública</source>
+<volume>55</volume>, <fpage>13</fpage>–<lpage>21</lpage>.<pub-id pub-id-type="pmid">33886951</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.11606/s1518-8787.2021055003588</pub-id><pub-id pub-id-type="pmcid">PMC8023324</pub-id></mixed-citation></ref><ref id="ref39"><label>39.</label><mixed-citation publication-type="journal" id="r39">
+<string-name name-style="western">
+<surname>Machado</surname>
+<given-names>PP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steele</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levy</surname>
+<given-names>RB</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2019</year>) <article-title>Ultra-processed foods and recommended intake levels of nutrients linked to non-communicable diseases in Australia: evidence from a nationally representative cross-sectional study</article-title>. <source>BMJ Open</source>
+<volume>9</volume>, <fpage>1</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjopen-2019-029544</pub-id><pub-id pub-id-type="pmcid">PMC6720475</pub-id><pub-id pub-id-type="pmid">31462476</pub-id></mixed-citation></ref><ref id="ref40"><label>40.</label><mixed-citation publication-type="journal" id="r40">
+<string-name name-style="western">
+<surname>Shim</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shim</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cha</surname>
+<given-names>HJ</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2022</year>) <article-title>Association between ultra-processed food consumption and dietary intake and diet quality in Korean adults</article-title>. <source>J Acad Nutr Diet</source>
+<volume>122</volume>, <fpage>583</fpage>–<lpage>594</lpage>.<pub-id pub-id-type="pmid">34463621</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jand.2021.07.012</pub-id></mixed-citation></ref><ref id="ref41"><label>41.</label><mixed-citation publication-type="journal" id="r41">
+<string-name name-style="western">
+<surname>Baker</surname>
+<given-names>P</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Friel</surname>
+<given-names>S</given-names>
+</string-name> (<year>2016</year>) <article-title>Food systems transformations, ultra-processed food markets and the nutrition transition in Asia</article-title>. <source>Glob Health</source>
+<volume>12</volume>, <fpage>1</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12992-016-0223-3</pub-id><pub-id pub-id-type="pmcid">PMC5135831</pub-id><pub-id pub-id-type="pmid">27912772</pub-id></mixed-citation></ref><ref id="ref42"><label>42.</label><mixed-citation publication-type="journal" id="r42">
+<string-name name-style="western">
+<surname>Popkin</surname>
+<given-names>BM</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>SW</given-names>
+</string-name> (<year>2022</year>) <article-title>The nutrition transition to a stage of high obesity and noncommunicable disease prevalence dominated by ultra-processed foods is not inevitable</article-title>. <source>Obes Rev</source>
+<volume>23</volume>, <fpage>13366</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/obr.13366</pub-id><pub-id pub-id-type="pmcid">PMC8639733</pub-id><pub-id pub-id-type="pmid">34632692</pub-id></mixed-citation></ref><ref id="ref43"><label>43.</label><mixed-citation publication-type="journal" id="r43">
+<string-name name-style="western">
+<surname>Elizabeth</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Machado</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zinöcker</surname>
+<given-names>M</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2020</year>) <article-title>Ultra-processed foods and health outcomes: a narrative review</article-title>. <source>Nutrients</source>
+<volume>12</volume>, <fpage>1955</fpage>.<pub-id pub-id-type="pmid">32630022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu12071955</pub-id><pub-id pub-id-type="pmcid">PMC7399967</pub-id></mixed-citation></ref><ref id="ref44"><label>44.</label><mixed-citation publication-type="journal" id="r44">
+<string-name name-style="western">
+<surname>Marrón-Ponce</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sánchez-Pimienta</surname>
+<given-names>TG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodríguez-Ramírez</surname>
+<given-names>S</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2023</year>) <article-title>Ultra-processed foods consumption reduces dietary diversity and micronutrient intake in the Mexican population</article-title>. <source>J Hum Nutr Diet</source>
+<volume>36</volume>, <fpage>241</fpage>–<lpage>251</lpage>.<pub-id pub-id-type="pmid">35279889</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jhn.13003</pub-id></mixed-citation></ref><ref id="ref45"><label>45.</label><mixed-citation publication-type="journal" id="r45">
+<string-name name-style="western">
+<surname>Estell</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kissock</surname>
+<given-names>KR</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2022</year>) <article-title>Fortification of grain foods and NOVA: the potential for altered nutrient intakes while avoiding ultra-processed foods</article-title>. <source>Eur J Nutr</source>
+<volume>61</volume>, <fpage>935</fpage>–<lpage>945</lpage>.<pub-id pub-id-type="pmid">34668030</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00394-021-02701-1</pub-id></mixed-citation></ref><ref id="ref46"><label>46.</label><mixed-citation publication-type="journal" id="r46">
+<string-name name-style="western">
+<surname>Kroker-Lobos</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazariegos</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guamuch</surname>
+<given-names>M</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2022</year>) <article-title>Ultra processed products as food fortification alternatives: a critical appraisal from Latin America</article-title>. <source>Nutrients</source>
+<volume>14</volume>, <fpage>1413</fpage>.<pub-id pub-id-type="pmid">35406028</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu14071413</pub-id><pub-id pub-id-type="pmcid">PMC9002678</pub-id></mixed-citation></ref><ref id="ref47"><label>47.</label><mixed-citation publication-type="journal" id="r47">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>P</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Sachdev</surname>
+<given-names>HS</given-names>
+</string-name> (<year>2022</year>) <article-title>The escalating health threats from ultra-processed and high fat, salt, and sugar foods: urgent need for tailoring policy</article-title>. <source>Indian Pediatr</source>
+<volume>59</volume>, <fpage>193</fpage>–<lpage>197</lpage>.<pub-id pub-id-type="pmid">35315348</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s13312-022-2463-z</pub-id><pub-id pub-id-type="pmcid">PMC8964373</pub-id></mixed-citation></ref><ref id="ref48"><label>48.</label><mixed-citation publication-type="journal" id="r48">
+<string-name name-style="western">
+<surname>Vargas-Meza</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jáuregui</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pacheco-Miranda</surname>
+<given-names>S</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2019</year>) <article-title>Front-of-pack nutritional labels: understanding by low-and middle-income Mexican consumers</article-title>. <source>PLOS ONE</source>
+<volume>14</volume>, <fpage>0225268</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0225268</pub-id><pub-id pub-id-type="pmcid">PMC6860442</pub-id><pub-id pub-id-type="pmid">31738782</pub-id></mixed-citation></ref><ref id="ref49"><label>49.</label><mixed-citation publication-type="journal" id="r49">
+<string-name name-style="western">
+<surname>Sánchez-Romero</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Canto-Osorio</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>González-Morales</surname>
+<given-names>R</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2020</year>) <article-title>Association between tax on sugar sweetened beverages and soft drink consumption in adults in Mexico: open cohort longitudinal analysis of Health Workers Cohort Study</article-title>. <source>BMJ</source>
+<volume>369</volume>, <fpage>1311</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.m1311</pub-id><pub-id pub-id-type="pmcid">PMC7201935</pub-id><pub-id pub-id-type="pmid">32376605</pub-id></mixed-citation></ref><ref id="ref50"><label>50.</label><mixed-citation publication-type="journal" id="r50">
+<string-name name-style="western">
+<surname>Caro</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valizadeh</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Correa</surname>
+<given-names>A</given-names>
+</string-name>
+<etal>et al.</etal> (<year>2020</year>) <article-title>Combined fiscal policies to promote healthier diets: effects on purchases and consumer welfare</article-title>. <source>PLOS ONE</source>
+<volume>15</volume>, <fpage>0226731</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0226731</pub-id><pub-id pub-id-type="pmcid">PMC6961856</pub-id><pub-id pub-id-type="pmid">31940371</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,19 @@
+{
+ "sources": [
+  {
+   "recipe_source": "original_demonstration",
+   "author": "Original demonstration recipe drafted by Claude Code (AI) for NutriVanta, 2026-12-14",
+   "external_recipes_used": 0
+  }
+ ],
+ "rejected": [
+  {
+   "name": "Katori (rdkcentral/Katori)",
+   "reason": "URL returns 404"
+  },
+  {
+   "name": "getkatori.com namesake",
+   "reason": "No gram quantities in CSV, no licence file in mirror, terms restrict extraction, provenance not verifiable"
+  }
+ ]
+}

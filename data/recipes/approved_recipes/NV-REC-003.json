@@ -1,0 +1,294 @@
+{
+ "recipe_id": "NV-REC-003",
+ "recipe_name": "Aloo gobi",
+ "recipe_source": "original_demonstration",
+ "recipe_source_id": null,
+ "licence": "NutriVanta project content; no third-party recipe copied. Ingredient data: see food records (CoFID OGL v3.0 / USDA CC0).",
+ "recipe_version": "0.1",
+ "ingredients": [
+  "Potato, raw, flesh only",
+  "Cauliflower, raw",
+  "Onion, red, raw",
+  "Tomato, raw",
+  "Ginger root, raw",
+  "Cumin seed",
+  "Turmeric, ground",
+  "Salt, table",
+  "Sunflower oil (linoleic approx. 65%)"
+ ],
+ "ingredient_food_ids": [
+  "NV-FOOD-022",
+  "NV-FOOD-023",
+  "NV-FOOD-020",
+  "NV-FOOD-021",
+  "NV-FOOD-055",
+  "NV-FOOD-051",
+  "NV-FOOD-052",
+  "NV-FOOD-050",
+  "NV-FOOD-047"
+ ],
+ "ingredient_quantities": [
+  250,
+  300,
+  80,
+  80,
+  8,
+  2,
+  2,
+  4,
+  15
+ ],
+ "quantity_units": [
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g"
+ ],
+ "raw_edible_weight": {
+  "total_g": 741,
+  "note": "Authored input weights of the edible part. Excludes water. Not weighed in a kitchen."
+ },
+ "preparation_method": "Fry cumin, onion and ginger in oil. Add potato, cauliflower, tomato, turmeric, salt and water; cover and cook until tender.",
+ "cooking_notes": "Not cooked or tested.",
+ "water_added": {
+  "ml": 60,
+  "measured": false
+ },
+ "oil_added": {
+  "g": 15
+ },
+ "salt_added": {
+  "g": 4
+ },
+ "final_yield_if_measured": null,
+ "serving_definition": "1 of 3 equal shares of the batch (authored; no gram portion or household measure claimed)",
+ "dietary_tags": [
+  "vegetarian",
+  "vegan"
+ ],
+ "allergen_status": {
+  "gluten": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "milk": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "peanut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "tree_nut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "soy": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "sesame": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "mustard": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  }
+ },
+ "missing_data_status": [
+  "cooked yield not measured",
+  "no nutrient retention factors",
+  "cross-contact not assessed",
+  "onion/garlic and other observance rules not assessed"
+ ],
+ "author": "Original demonstration recipe drafted by Claude Code (AI) for NutriVanta, 2026-12-14",
+ "independent_checker": "Independent AI checker agent, 2026-12-14 (not a human or qualified nutrition reviewer)",
+ "review_status": "approved_for_synthetic_demonstration_not_allergy_cleared",
+ "raw_ingredient_totals": {
+  "basis": "sum of raw input ingredients for the whole batch; NOT a cooked-dish or per-portion measurement",
+  "values": {
+   "protein_g": {
+    "total": 14.1,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Protein",
+     "NV-FOOD-023": "Protein",
+     "NV-FOOD-020": "Protein",
+     "NV-FOOD-021": "Protein",
+     "NV-FOOD-055": "Protein",
+     "NV-FOOD-051": "Protein",
+     "NV-FOOD-052": "Protein",
+     "NV-FOOD-050": "Protein",
+     "NV-FOOD-047": "Protein"
+    }
+   },
+   "fat_g": {
+    "total": 17.18,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Fat",
+     "NV-FOOD-023": "Fat",
+     "NV-FOOD-020": "Total lipid (fat)",
+     "NV-FOOD-021": "Fat",
+     "NV-FOOD-055": "Total lipid (fat)",
+     "NV-FOOD-051": "Total lipid (fat)",
+     "NV-FOOD-052": "Total lipid (fat)",
+     "NV-FOOD-050": "Total lipid (fat)",
+     "NV-FOOD-047": "Total lipid (fat)"
+    }
+   },
+   "sodium_mg": {
+    "total": 1583.66,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Sodium",
+     "NV-FOOD-023": "Sodium",
+     "NV-FOOD-020": "Sodium, Na",
+     "NV-FOOD-021": "Sodium",
+     "NV-FOOD-055": "Sodium, Na",
+     "NV-FOOD-051": "Sodium, Na",
+     "NV-FOOD-052": "Sodium, Na",
+     "NV-FOOD-050": "Sodium, Na",
+     "NV-FOOD-047": "Sodium, Na"
+    }
+   },
+   "iron_mg": {
+    "total": 4.93,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Iron",
+     "NV-FOOD-023": "Iron",
+     "NV-FOOD-020": "Iron, Fe",
+     "NV-FOOD-021": "Iron",
+     "NV-FOOD-055": "Iron, Fe",
+     "NV-FOOD-051": "Iron, Fe",
+     "NV-FOOD-052": "Iron, Fe",
+     "NV-FOOD-050": "Iron, Fe",
+     "NV-FOOD-047": "Iron, Fe"
+    }
+   },
+   "calcium_mg": {
+    "total": 112.72,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Calcium",
+     "NV-FOOD-023": "Calcium",
+     "NV-FOOD-020": "Calcium, Ca",
+     "NV-FOOD-021": "Calcium",
+     "NV-FOOD-055": "Calcium, Ca",
+     "NV-FOOD-051": "Calcium, Ca",
+     "NV-FOOD-052": "Calcium, Ca",
+     "NV-FOOD-050": "Calcium, Ca",
+     "NV-FOOD-047": "Calcium, Ca"
+    }
+   },
+   "energy_kcal": {
+    "total": null,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-022": "Energy (kcal)",
+     "NV-FOOD-023": "Energy (kcal)",
+     "NV-FOOD-020": "Energy",
+     "NV-FOOD-021": "Energy (kcal)",
+     "NV-FOOD-055": "Energy",
+     "NV-FOOD-051": "Energy",
+     "NV-FOOD-052": "Energy",
+     "NV-FOOD-050": "Energy",
+     "NV-FOOD-047": "Energy"
+    },
+    "by_dataset": {
+     "CoFID": 306.2,
+     "USDA": 187.94
+    },
+    "not_combined_reason": "CoFID and USDA derive energy differently and no conversion rule has been adopted"
+   }
+  },
+  "not_computed": {
+   "carbohydrate": "CoFID and USDA definitions differ",
+   "fibre": "NSP/AOAC methods differ between datasets",
+   "vitamin_b12": "unreported for several ingredients"
+  },
+  "summation_rule": "Protein, fat, sodium, iron and calcium are added across datasets where units are identical; method differences are accepted and not converted. Energy, carbohydrate and fibre are not combined."
+ },
+ "check_record": {
+  "date": "2026-12-14",
+  "method": "own extraction from raw source files (_scripts/check_*.py)",
+  "verified": [
+   "sha256 and size of all files listed in food/source_registry/sources.json (51 of 51); extracted USDA CSVs identical to the zip members",
+   "licence statements present in the saved official evidence (USDA CC0 on FDC API guide; CoFID OGL v3.0 on GOV.UK publication page and OGL text)",
+   "each ingredient food ID, name and raw-row description",
+   "energy, protein, fat, sodium, iron, calcium values and units per 100 g against the raw CoFID/USDA rows",
+   "batch totals independently recomputed from raw values (agree to 2 decimals); gaps left null",
+   "arithmetic of raw edible weight; quantities labelled authored and not weighed",
+   "diet class vegan/vegetarian from ingredient identities",
+   "allergen status 'unknown' is consistent with the ingredient records"
+  ],
+  "caveats": [
+   "Energy total adds CoFID kcal (available carbohydrate x 3.75, fibre excluded) to USDA Atwater kcal (carbohydrate by difference, fibre included); protein nitrogen factors may also differ. Approximate only; the recipe file does not say this. USDA non-oil share about 55 of 494 kcal.",
+   "Cumin and turmeric give 2.43 of 4.93 mg iron (49%) from high US spice values, not verified for Indian spices; do not present the iron total as reliable.",
+   "CoFID edible proportion is 0.53 for cauliflower and 0.85 for potato: 300 g and 250 g are edible weights, not purchase weights."
+  ],
+  "unknown": [
+   "cooked yield, portion weight, nutrient retention",
+   "quantities never weighed, cooked or tasted",
+   "allergen cross-contact and additives (all 7 listed allergens unknown); allergens outside the list, including legume allergy, not assessed",
+   "match to Indian cultivars and brands (UK/US samples)",
+   "CoFID per-row third-party rights not independently cleared",
+   "originality of the recipe text not verifiable"
+  ]
+ }
+}

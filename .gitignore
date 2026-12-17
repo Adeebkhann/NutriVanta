@@ -1,0 +1,24 @@
+# Secrets & environment
+.env
+.env.*
+
+# Python & Node environments
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build & runtime artifacts
+app/frontend/dist/
+app/backend/var/
+*.sqlite3
+*.log
+
+# Large downloaded/experimental dumps
+experiments/advanced_rag/*.sqlite3
+data/food/staging/forkue-recipe-cards.json
+data/food/staging/indian_kitchen.jsonl
+data/food/staging/open_recipe_corpus*.jsonl
+data/food/staging/unitools-recipes-v1.json

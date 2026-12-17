@@ -1,0 +1,16 @@
+{
+  "ingredients": 211,
+  "exact_matches": 43,
+  "defensible_equivalents": 168,
+  "excluded_proxies": 16,
+  "datasets": [
+    "cofid",
+    "usda_ff",
+    "usda_sr"
+  ],
+  "licences": [
+    "CC0 1.0 (public domain dedication)",
+    "CC0 1.0 Universal (public domain dedication)",
+    "Open Government Licence v3.0 (except where otherwise stated)"
+  ]
+}

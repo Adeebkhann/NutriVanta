@@ -1,0 +1,341 @@
+"""The recipe library: read-only search, filters, alternatives and ingredient food records.
+
+Built by scripts in data/_scripts from the Wikibooks Cookbook. A second file, nutrivanta_recipes/recipes.json, is read
+only if present; the AI-written collection it held was unpublished on 2026-12-16.
+
+No allergy judgements are produced.
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+from .composition import ALIASES, DEFAULTS_STEMMED, LABELS, Composition, stem, tokens
+from .corpus import DATA_DIR, retrieve
+from .ingredients import IngredientDatabase
+from .quality import (ADDED_SUGAR, DEEP_FRIED, KETO, KETO_SHARE, KETO_SOURCE, LOW_CARB_SHARE, MEAL_KINDS, NOT_MEALS, STAPLES,
+                      assess, fits, highlights, keto)
+from .serving import estimate
+
+PAGE_SIZE = 24
+EVIDENCE = ("energy", "protein", "fibre", "iron", "calcium")
+MEASURES = set((
+    "a an of the to plus about approximately optional cup teaspoon tablespoon tsp tbsp tbs g gram kg kilogram ml l "
+    "litre liter oz ounce lb pound pinch dash handful piece pc clove bunch sprig leaf can tin packet large medium small "
+    "big fresh freshly ripe raw chopped finely thinly roughly coarsely sliced diced minced grated crushed peeled cubed "
+    "halved quartered washed whole level heaped half quarter c t"
+).split())
+MEASURE_STEMS = {stem(w) for w in MEASURES}
+NOTE_QUICK = 30
+# The library's diet filter. An empty value is the default: vegetarian, without egg.
+DIETS = {"": ("vegetarian", False), "vegetarian": ("vegetarian", False), "vegan": ("vegan", False),
+         "eggs": ("vegetarian", True), "non-vegetarian": ("non-vegetarian", True)}
+# Words that show a person is asking about animal foods, so that recipe search may include them.
+ASKS_MEAT = re.compile(r"\b(?:chicken|mutton|lamb|beef|pork|meat|bacon|ham|sausages?|turkey|duck|fish|salmon|tuna|prawns?|"
+                       r"shrimps?|crabs?|seafood|non[- ]?veg\w*)\b", re.I)
+ASKS_EGG = re.compile(r"\b(?:eggs?|omelettes?|omelets?)\b", re.I)
+
+
+def everyday_meal(r: dict) -> bool:
+    """A meal built on vegetables, pulses, whole grains, egg, chicken or fish, with no listed sweetener or deep-frying.
+
+    A rule about the recipe's words, not a judgement that it is healthy: oil, salt and portions are not assessed."""
+    meals = set(r["meals"])
+    return bool(meals & MEAL_KINDS and not meals & NOT_MEALS and set(r["ingredient_tags"]) & STAPLES
+                and not r.get("processed_meat") and not r.get("contains_alcohol")
+                and not ADDED_SUGAR.search(" . ".join(r["_lines"]))
+                and not DEEP_FRIED.search(" . ".join([r["title"], *r["steps"]])))
+
+
+# Kinds of waiting, each counted once, at the shortest duration the recipe gives for it.
+WAITS = {
+    "soaking": r"soak\w*", "marinating": r"marinat\w*", "fermenting": r"ferment\w*", "rising": r"(?:rise|rising|prov(?:e|ing)|proof\w*)",
+    "chilling": r"(?:chill(?:ed|ing)?|refrigerat\w*|freez\w*)", "resting": r"(?:rest(?:ing)?(?! of)|set aside|stand(?:ing)?|cool(?:ing)?)",
+}
+DURATION = re.compile(r"(\d+(?:\.\d+)?)(?:\s*(?:-|–|to|or)\s*\d+(?:\.\d+)?)?\s*(days?|hours?|hrs?|h\b|minutes?|mins?)|\b(overnight)\b", re.I)
+STORAGE = re.compile(r"\b(?:keeps?|stor(?:e|ed|age|ing)|will last|shelf|up to \d+ (?:days|weeks|months))\b", re.I)
+
+
+def wait_minutes(recipe: dict) -> tuple[int, list[str]]:
+    """Soaking, marinating, resting and the like that the recipe states, and which of those it mentions."""
+    found: dict[str, int] = {}
+    for text in [recipe.get("time_text") or "", *recipe["steps"]]:
+        for sentence in re.split(r"(?<=[.!?;])\s+", text.replace("½", ".5")):
+            if STORAGE.search(sentence):
+                continue
+            kinds = [k for k, pattern in WAITS.items() if re.search(rf"\b{pattern}\b", sentence, re.I)]
+            if not kinds:
+                continue
+            times = [480 if night else float(n) * (1440 if unit.lower().startswith("d") else 60 if unit.lower().startswith("h") else 1)
+                     for n, unit, night in DURATION.findall(sentence)]
+            if times:
+                found[kinds[0]] = max(found.get(kinds[0], 0), int(min(times)))
+    return sum(found.values()), [k for k, v in found.items() if v]
+
+
+def total_with_waiting(r: dict) -> int | None:
+    return r["total_minutes"] + r["_wait"] if r["total_minutes"] else None
+
+
+def terms(text: str) -> list[set[str]]:
+    """Each word of a search, with its regional-name equivalents."""
+    words = re.findall(r"[a-z]+", text.lower())
+    out = []
+    for word in words:
+        options = {stem(word)}
+        if word in ALIASES:
+            options.add(stem(ALIASES[word].split()[0]))
+        options.update(stem(k) for k, v in ALIASES.items() if " " not in k and stem(v) == stem(word))
+        out.append(options)
+    return out
+
+
+def food_name(line: str) -> str:
+    """The bare food of an ingredient line: amounts, units and preparation words removed."""
+    head = re.sub(r"\([^)]*\)", " ", line.lower())
+    head = re.split(r"[,:;]| or | - | – ", head)[0]
+    words = [w for w in tokens(head) if w not in MEASURE_STEMS]
+    return " ".join(words)
+
+
+class RecipeLibrary:
+    def __init__(self, data_dir: Path = DATA_DIR):
+        self.root = data_dir / "food/recipe_library"
+        self.images = self.root / "images"
+        self.recipes: dict[str, dict] = {}
+        path, own = self.root / "recipes.jsonl", data_dir / "food/nutrivanta_recipes/recipes.json"
+        if path.is_file():
+            loaded = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+            if own.is_file():
+                loaded += json.loads(own.read_text(encoding="utf-8"))
+            for recipe in loaded:
+                lines = [i["text"] for i in recipe["ingredients"] if "text" in i]
+                # Fix word-screen contradictions (e.g. vegan mayonnaise flagged by negated description, or "chicken eggs" tagged as chicken meat).
+                body_text = " ".join([recipe["title"], *lines, *recipe["steps"]])
+                animal = list(recipe.get("animal", []))
+                if "chicken" in animal and not re.search(r"\bchicken\b(?!\s+eggs?\b)", body_text, re.I):
+                    animal = [a for a in animal if a != "chicken"]
+                if "egg" in animal and not re.search(r"\beggs?\b", " ".join([recipe["title"], *lines]), re.I):
+                    animal = [a for a in animal if a != "egg"]
+                if animal != recipe.get("animal", []):
+                    recipe["animal"] = animal
+                    if not animal:
+                        recipe["diet"] = ["Vegetarian", "Vegan"] if "vegan" in recipe["title"].lower() else ["Vegetarian"]
+                        recipe["variant"] = None
+                    elif animal == ["egg"]:
+                        recipe["diet"] = ["Contains egg"]
+                    if recipe.get("variant") and not (set(animal) - set(recipe["variant"]["animal"])):
+                        recipe["variant"] = None
+                recipe["_lines"] = lines
+                recipe["_title"] = set(tokens(recipe["title"]))
+                recipe["_ingredients"] = set(tokens(" ".join(lines)))
+                recipe["_main"] = recipe["_ingredients"] - MEASURE_STEMS - {"salt", "water", "oil", "sugar", "pepper", "powder", "seed"}
+                recipe["_everyday"] = everyday_meal(recipe)
+                recipe["_quality"] = assess(recipe)
+                recipe["_wait"], recipe["_waits"] = wait_minutes(recipe)
+                recipe["_keto"] = None
+                self.recipes[recipe["id"]] = recipe
+        self.estimates: dict[str, dict] = {}
+        self.ingredients_db = IngredientDatabase(data_dir)
+        self.order = sorted(self.recipes, key=lambda i: (self.recipes[i]["photo"] is None, self.recipes[i]["title"].lower()))
+
+    def add_estimates(self, comp: Composition) -> None:
+        """Estimates for every recipe that states enough to work one out."""
+        by_name: dict[str, dict] = {}
+        for food in comp.foods:
+            # USDA entries, plus paneer, which only the UK table has.
+            if food["source"] != "cofid" or food["name"] == "Cheese, Paneer":
+                by_name.setdefault(food["name"], food)
+        self.estimates = {rid: estimate(r, comp, by_name) for rid, r in self.recipes.items()}
+        for rid, r in self.recipes.items():
+            r["_quality"] = assess(r, self.estimates[rid])
+            r["_keto"] = keto(r, self.estimates[rid])
+
+    def highlights(self, rid: str) -> list[str]:
+        return highlights(self.estimates.get(rid))
+
+    def per_serving(self, rid: str) -> dict | None:
+        e = self.estimates.get(rid)
+        if not e or not e["available"]:
+            return None
+        return {"basis": e["basis"], "energy": e["per_serving"][0], "protein": e["per_serving"][1],
+                "carbohydrate": e["carbs"]["total"], "net_carbohydrate": e["carbs"]["net"]}
+
+    # ---- cards and search ---------------------------------------------------
+
+    def card(self, r: dict) -> dict:
+        photo = r["photo"]
+        return {
+            "id": r["id"], "title": r["title"], "per_serving": self.per_serving(r["id"]), "cuisines": r["cuisines"], "meals": r["meals"], "diet": r["diet"],
+            "total_minutes": r["total_minutes"], "time_text": r["time_text"], "allergens": r["allergens"],
+            "quality": r["_quality"]["level"], "highlights": self.highlights(r["id"]), "keto": r["_keto"],
+            "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"],
+            "photo": None if photo is None else {"url": f"/recipe-images/{photo['file']}", "creator": photo["creator"],
+                                                 "licence": photo["licence"], "shows": photo.get("shows")},
+        }
+
+    def options(self, diet: str = "", allowed: set[str] | None = None) -> dict:
+        pattern = DIETS.get(diet, DIETS[""])
+        recipes = {i: r for i, r in self.recipes.items() if fits(r, *pattern) and (allowed is None or i in allowed)}
+
+        def counts(key: str) -> list[dict]:
+            found: dict[str, int] = {}
+            for r in recipes.values():
+                for value in r[key]:
+                    found[value] = found.get(value, 0) + 1
+            return [{"name": k, "count": v} for k, v in sorted(found.items(), key=lambda x: (-x[1], x[0]))]
+        return {"cuisines": counts("cuisines"), "meals": counts("meals"), "tags": counts("ingredient_tags"),
+                "total": len(recipes), "library_total": len(self.recipes),
+                "everyday": sum(r["_everyday"] for r in recipes.values()),
+                "keto": {status: sum(r["_keto"] == status for r in recipes.values()) for status in KETO},
+                "with_nutrition": sum(bool(self.per_serving(i)) for i in recipes),
+                "with_photo": sum(bool(r["photo"]) for r in recipes.values())}
+
+    def search(self, q: str = "", cuisine: str = "", meal: str = "", diet: str = "", tag: str = "",
+               exclude: str = "", photo_only: bool = False, quick: bool = False, page: int = 1,
+               everyday: bool = False, nutrition: bool = False, quality: str = "", highlight: str = "", keto: str = "",
+               allowed: set[str] | None = None) -> dict:
+        wanted = terms(q)
+        # An exclusion is one ingredient per comma; every word of it must appear for a recipe to be removed.
+        excluded = [terms(part) for part in exclude.split(",") if part.strip()]
+        pattern = DIETS.get(diet, DIETS[""])
+        found = []
+        for rid in self.order:
+            if allowed is not None and rid not in allowed:
+                continue
+            r = self.recipes[rid]
+            text = r["_title"] | r["_ingredients"]
+            if wanted and not all(options & text for options in wanted):
+                continue
+            if any(words and all(options & text for options in words) for words in excluded):
+                continue
+            if (cuisine and cuisine not in r["cuisines"]) or (meal and meal not in r["meals"]):
+                continue
+            if not fits(r, *pattern) or (tag and tag not in r["ingredient_tags"]):
+                continue
+            if (quality and r["_quality"]["level"] != quality) or (highlight and highlight not in self.highlights(rid)):
+                continue
+            if keto and r["_keto"] != keto:
+                continue
+            if nutrition and not self.per_serving(rid):
+                continue
+            if everyday and not r["_everyday"]:
+                continue
+            if (photo_only and not r["photo"]) or (quick and not (total_with_waiting(r) and total_with_waiting(r) <= NOTE_QUICK)):
+                continue
+            found.append(r)
+        if wanted:  # dish-name matches first
+            found.sort(key=lambda r: -sum(bool(options & r["_title"]) for options in wanted))
+        start = (max(page, 1) - 1) * PAGE_SIZE
+        return {"total": len(found), "page": max(page, 1), "page_size": PAGE_SIZE,
+                "recipes": [self.card(r) for r in found[start:start + PAGE_SIZE]]}
+
+    # ---- one recipe ---------------------------------------------------------
+
+    def alternatives(self, recipe: dict, limit: int = 6, allowed: set[str] | None = None) -> list[dict]:
+        scored = []
+        for other in self.recipes.values():
+            if allowed is not None and other["id"] not in allowed:
+                continue
+            if other["id"] == recipe["id"] or (recipe["meals"] and not set(recipe["meals"]) & set(other["meals"])):
+                continue
+            # Never offer something less restrictive than the recipe being read.
+            animal = set(recipe.get("animal", []))
+            pattern = ("vegan", False) if "Vegan" in recipe["diet"] else ("vegetarian", False) if not animal else \
+                ("vegetarian", True) if animal == {"egg"} else ("non-vegetarian", "egg" in animal)
+            # An alternative must fit as written, not only once something is left out.
+            if not fits({**other, "variant": None}, *pattern):
+                continue
+            union = recipe["_main"] | other["_main"]
+            overlap = len(recipe["_main"] & other["_main"]) / len(union) if union else 0
+            if overlap < 0.1:
+                continue
+            score = overlap + 0.15 * bool(set(recipe["cuisines"]) & set(other["cuisines"])) + 0.05 * bool(other["photo"])
+            scored.append((-score, other["title"], other))
+        return [self.card(o) for _, _, o in sorted(scored, key=lambda x: x[:2])[:limit]]
+
+    def evidence(self, recipe: dict, comp: Composition) -> dict:
+        """Food-table values for ingredients whose name is exactly a hand-checked one. Nothing else is guessed."""
+        rows, seen = [], set()
+        for line in recipe["_lines"]:
+            name = food_name(line)
+            aliased = next((v for k, v in ALIASES.items() if " ".join(tokens(k)) == name), name)
+            exact = DEFAULTS_STEMMED.get(" ".join(tokens(aliased)))
+            if not exact or name in seen:
+                continue
+            match = comp.best(aliased)
+            if match is None or not match.food["name"].startswith(exact):
+                continue
+            seen.add(name)
+            source = comp.source_note(match.food)
+            prov = self.ingredients_db.provenance_for(match.food.get("food_id"), match.food["name"])
+            if prov:
+                source = {**source, "match_confidence": prov["match_confidence"], "uncertainty_note": prov.get("uncertainty_note"),
+                          "dataset_version": prov["dataset_version"], "licence": prov["licence"]}
+            rows.append({"ingredient": line, "food": match.food["name"],
+                         "values": [comp.value(match.food, n) for n in EVIDENCE], "source": source})
+        return {"columns": [f"{LABELS[n][0]} ({LABELS[n][1]})" for n in EVIDENCE], "rows": rows,
+                "ingredient_count": len(recipe["_lines"])}
+
+    def keto_detail(self, r: dict) -> dict | None:
+        e = self.estimates.get(r["id"])
+        if not e or not e["available"]:
+            return None
+        status = r["_keto"]
+        note = ("Worked out from the stated weights and food records. It describes this recipe, not a diet, and is not a "
+                "recommendation to follow a ketogenic diet." if status == "compatible" else
+                "An estimate from amounts such as cups and spoons, so it cannot be confirmed as keto." if status == "candidate" else
+                "Not classed as keto or low-carb.")
+        return {"status": status, "label": KETO.get(status), "carbs": e["carbs"], "note": note, "source": KETO_SOURCE,
+                "limits": {"keto": KETO_SHARE, "low_carb": LOW_CARB_SHARE}}
+
+    def detail(self, recipe_id: str, comp: Composition, allowed: set[str] | None = None) -> dict | None:
+        r = self.recipes.get(recipe_id)
+        if r is None:
+            return None
+        public = {k: v for k, v in r.items() if not k.startswith("_") and k not in ("photo_file", "weighed")}
+        public["photo"] = None if r["photo"] is None else {**r["photo"], "url": f"/recipe-images/{r['photo']['file']}"}
+        nutrition = self.estimates.get(recipe_id) or {"available": False, "reasons": ["Estimates have not been worked out."]}
+        return {**public, "quality": r["_quality"], "highlights": self.highlights(recipe_id), "nutrition": nutrition, "per_serving": self.per_serving(recipe_id), "evidence": self.evidence(r, comp), "alternatives": self.alternatives(r, allowed=allowed),
+                "keto": self.keto_detail(r), "wait_minutes": r["_wait"], "waits": r["_waits"], "variant": r.get("variant")}
+
+
+TAG_QUERIES = {
+    "Uses pulses or legumes": "pulses legumes lentils chickpeas protein fibre",
+    "Uses whole grains": "whole grains fibre",
+    "Uses leafy greens": "leafy greens spinach vegetables",
+    "Uses vegetables": "vegetables dietary fibre",
+    "Uses tofu, tempeh or paneer": "tofu soy paneer plant protein",
+    "Uses nuts or seeds": "nuts seeds",
+    "Uses fish": "fish omega-3 protein",
+    "Uses eggs": "eggs protein",
+    "Uses chicken": "poultry chicken protein",
+}
+
+
+def rag_notes_for(corpus, detail: dict) -> list[dict]:
+    """Retrieve grounded, citable RAG passages matching the recipe's food groups/highlights."""
+    queries = [(tag, TAG_QUERIES[tag]) for tag in detail.get("ingredient_tags", []) if tag in TAG_QUERIES]
+    if "High fibre" in detail.get("highlights", []):
+        queries.append(("High fibre", "dietary fibre benefits"))
+    if "High protein" in detail.get("highlights", []):
+        queries.append(("High protein", "protein plant-based"))
+    seen_chunks: set[str] = set()
+    notes: list[dict] = []
+    for label, q in queries[:3]:
+        hits = retrieve(corpus, q, limit=2)
+        for chunk in hits:
+            cid = chunk["chunk_id"]
+            if cid in seen_chunks:
+                continue
+            seen_chunks.add(cid)
+            notes.append({
+                "topic": label,
+                "quote": chunk["original_text"],
+                "source": corpus.sources[chunk["source_id"]],
+                "page_number": chunk.get("page_number"),
+                "section_heading": chunk.get("section_heading"),
+            })
+            break
+    return notes[:3]

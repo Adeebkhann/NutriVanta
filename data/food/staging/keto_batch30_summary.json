@@ -1,0 +1,13 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 30: Public-Domain Recipe Mining & Indian Keto Expansion",
+  "date": "2026-12-17",
+  "open_recipe_archive_collections": 31,
+  "indian_collections": [
+    {
+      "slug": "indian-kitchen",
+      "recipe_count": 1359,
+      "licence": "Public Domain"
+    }
+  ],
+  "staged_keto_count": 0
+}

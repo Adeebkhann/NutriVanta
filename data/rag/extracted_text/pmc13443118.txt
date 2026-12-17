@@ -1,0 +1,489 @@
+Germinated Brown Rice: A Natural Source of Bioactive Compounds Boosting Human Health
+
+Germinated brown rice (GBR) has gained considerable attention as a functional food due to both nutritional and bioactive profiles as well as health‐promoting properties. The present narrative review is aimed at summarizing and discussing available research on GBR, focusing on bioactive composition and potential to support human well‐being. Based on available data, the germination process of brown rice enhances the bioavailability of key bioactive compounds, including polyphenols, γ‐aminobutyric acid, γ‐oryzanol, vitamins, and dietary fibers. Additionally, a substantial body of evidence supports the ability of GBR to exert beneficial physiological effects on the host, such as modulation of lipid and glucose metabolism, antioxidant and anti‐inflammatory activities, and positive influences on gut microbiota composition. The use of GBR in formulating functional foods and nutraceutical supplements further highlights its versatility as a promising strategy in supporting human well‐being.
+
+1. Introduction
+
+Rice (Oryza sativa L.) is one of the most widely consumed cereals worldwide, and based on postharvest processing, it is mainly classified into brown rice (BR) and white rice (WR). Depending on rice genotype, growing environment, and geographical origin, BR is generally characterized by higher concentrations of dietary fibers (DFs) and bioactive compounds compared to WR, as the bran and embryo are preserved during milling. These include functional lipids, amino acids, vitamins, phenolic compounds, γ‐aminobutyric acid (GABA), phytosterols, and minerals [1].
+
+Germinated brown rice (GBR) is produced by soaking the BR grain in water and has been investigated as a potential functional food due to the enhanced nutritional profile. Although depending on genotype, germination conditions, and analytical methodology, the germination of BR grains has been associated with increasing content of bioactive compounds, such as polyphenols, vitamins, inositol, GABA, and γ‐oryzanol, whereas for minerals, the primary reported effect is an improvement in bioavailability [2]. GBR also contains fermentable DF, suitable as a substrate for the growth of beneficial gut microorganisms. Accumulating evidence, mainly derived from in vitro studies and animal models, suggests that GBR may be associated with various physiological benefits, including modulation of lipid metabolism, blood pressure regulation, glycemic control, and reduced risk of cardiovascular and metabolic disorders as well as potential antiproliferative effects [2, 3]. GBR has also been used to produce several value‐added foods, including beverages, bread, noodles, fermented products, and probiotic‐enriched foods [4–9].
+
+The aim of the present narrative review is to summarize and critically discuss recent advances in research on GBR, with a focus on bioactive composition, potential health benefits, and current applications, while acknowledging the strengths and the limitations of the available scientific evidence.
+
+2. Review Structure
+
+This article reviewed the scientific literature on GBR, with a particular focus on nutritional composition, profile of bioactive compounds, and potential health benefits, as well as possible applications for the formulation of functional foods and dietary supplements. A comprehensive search of the electronic databases PubMed, Scopus, and Web of Science was conducted, and scientific research published from 2015 to 2025 relevant to the scope of the review was selected. Search terms included “brown rice,” “germinated brown rice,” “sprouted brown rice,” and “pre‐germinated brown rice” in combination with keywords such as “germination,” “bioactive compounds,” “nutritional composition,” “dietary fiber,” “GABA,” “gamma‐oryzanol,” “gut microbiota,” “functional foods,” and “health benefits.”
+
+3. GBR
+
+GBR, also known as sprouted BR, derives from the soaking and sprouting of BR grains in water, a process that significantly enhances the bioavailability of nutrients by neutralizing phytic acid (PA) [2]. GBR is obtained through a biological process initiated by water absorption. As schematized in Figure 1, although the duration of each phase varies depending on rice genotype, water temperature, and soaking conditions, the germination process could be divided into three main phases: (i) imbibition, (ii) activation/lag phase, and (iii) germination [10]. During the imbibition phase, which typically occurs within the first 0–18 h of germination [11], the grain rapidly absorbs water, causing the embryo to swell and brighten. Usually, after 18–32 h during the activation/lag phase, endogenous enzymes, responsible for the metabolic processes, are activated. Among these, the α‐amylase plays a key role in breaking starch, while β‐amylase further degrades it, producing maltose [12]. Other enzymes involved include protease, which hydrolyses storage proteins into amino acids; RNase, which degrades RNA, supporting nucleic acid turnover; phytase, which releases phosphate from phytate, improving mineral availability; and glutamate decarboxylase (GAD), which converts glutamate to GABA [10]. These enzymes primarily facilitate the mobilization of stored nutrients and the synthesis of bioactive compounds. As germination progresses (from 32 to 96 h), the coleoptile begins to emerge from the embryo. The seedling length and moisture content increase steadily during this stage; the radicle breaks the seed coat and starts to emerge, marking the visible completion of germination [1, 13]. Due to the activation of hydrolytic enzymes, germination induces significant changes in biochemical, nutritional, and sensory characteristics, enhancing the bioavailability of nutrients and making the GBR a functional food with a valuable content of health‐promoting molecules [14]. Table 1 summarizes nutrients and bioactive compounds affected by germination. In addition, quantitative changes between BR and GBR, as well as health‐promoting features, are reported. Carbohydrates are substantially affected by germination since the hydrolytic enzymes are the first to be activated in response to germination conditions. Among these, α‐amylase is responsible for the fragmentation of starch stored in grains, converting it to maltose. At the same time, pullulanase is responsible for the production of glucose monomers used in cellular respiration and energy production [15]. According to that, germination is an effective process that increases the digestibility of both fast‐digesting and slow‐digesting starch, suggesting a loosening of the starch–protein and starch–lipid complexes [16]. Concerning proteins, during the first stage of germination, free amino acids may increase due to the hydrolytic activity of proteases, which break down storage proteins into smaller peptides and free amino acids. The observed accumulation largely reflects protein mobilization rather than de novo synthesis [17]. The amount of certain essential amino acids, such as leucine, lysine, and tryptophan, mainly increases during the early stages of germination [18]. For some substances, such as PA, the germination of rice grains is effective in reducing their presence. Germination also acts on the lipidic fraction, as reserved lipids are degraded by the action of lipolytic enzymes and oxidation reactions to generate energy by β‐oxidation and the glyoxylate pathway [19]. By comparing the profile of metabolites in rice grains (white, black, and red) before and after germination, an increase in fatty acid content, mainly α‐linolenic acid, was revealed [20]. This increase has been attributed to the hydrolytic activity of endogenous lipases activated during germination, which degrade stored lipids, releasing free fatty acids [2]. Additionally, among bioactive compounds, GABA shows the most consistent and well‐documented increase following germination, primarily due to the activation of GAD, which catalyzes the decarboxylation of L‐glutamate to GABA [10]. GAD activity is promoted by intracellular acidification and by increased Ca2+/calmodulin signaling during germination [10]. Changes in other compounds, including tocopherols, tocotrienols, and γ‐oryzanol, have also been reported [1, 21, 22].
+
+Germination process of brown rice grains in water.
+
+Macro‐ and micronutrients, as well as bioactive compounds in brown rice (BR) before and after germination (GBR), along with associated key functions in health maintenance.
+
+4. Potential Health Benefits of the Main GBR Compounds
+
+4.1. DF
+
+DF exerts well‐documented health‐promoting effects. In fact, DF cannot be digested and absorbed in the small intestine [60]. However, microorganisms present in the gut microbiota can ferment DF, promoting the growth of beneficial bacteria and the production of metabolites with positive health effects [61]. More broadly, DF intake has been associated with several health benefits, including reduced cardiovascular risk [62], lower incidence of obesity and Type II diabetes [63], and reduction of the glycemic index after meals [64].
+
+The germination of BR leads to changes in both the total amount and the composition of DF, including both the soluble dietary fiber (SDF) and insoluble dietary fiber (IDF) fractions, although the magnitude of these changes varies depending on rice variety and germination conditions [43]. Specifically, α‐amylase activation leads to starch hydrolysis, releasing simple sugars that are redirected toward the biosynthesis of new structural cell wall polymers, including cellulose, hemicellulose, and lignin, directly increasing the DF content [7, 65]. Additionally, starch depletion determines a relative increase in the proportion of nondigestible carbohydrates in the grain dry matter [2].
+
+The potential prebiotic role of GBR‐derived DF has been investigated in a limited number of studies. Ren et al. [66] evaluated the hypolipidemic potential of GBR and germinated black‐pigmented BR in a rat model. The authors revealed that the dietary intervention contributed to the remission of hyperlipidemia by alleviating the dysbiosis of gut microbiota. In particular, a decrease in the Firmicutes/Bacteroidetes ratio was observed. At the genus level, some differential microbial genera relating to lipid metabolism were also determined, such as Lachnospira, Ruminococcus, Phascolarctobacterium, Dorea, Turicibacter, and Escherichia–Shigella. The same author conducted a 3‐month dietary intervention on patients with hyperlipidemia, receiving GBR and polished rice. Analyses of the gut microbiota at the genus level revealed that GBR supplementation determined the increase of Bacteroides, Faecalibacterium, Dialister, Prevotella, and Bifidobacterium, while Escherichia–Shigella, Blautia, Romboutsia, and Turicibacter were decreased [3]. Similarly, Zhao et al. [67] investigated, in high‐fat diet‐fed mice, the effects of BR and GBR supplementation on fecal short‐chain fatty acids (SCFAs), gut microbiota, metabolism, and inflammation. Results revealed a distinct profile of both SCFAs and gut microbiota. Based on these findings, the increases in SCFAs in the feces of treated mice were associated with improvements in gut microbiome and metabolic and inflammatory profiles, contributing to antidiabetic and anti‐inflammatory effects.
+
+4.2. Amino Acids and Derivatives
+
+Compared to non‐GBR, the GBR is characterized by increased levels of amino acids, including lysine, methionine, leucine, isoleucine, threonine, phenylalanine, and valine. Notably, the intake of amino acids is positively correlated with various health benefits, including improvement in metabolic health, maintenance of muscle mass, and a potential role in disease prevention. In particular, branched‐chain amino acids (BCAAs), including valine, leucine, and isoleucine, were reported to directly stimulate the release of insulin. Accordingly, Wan et al. [41] conducted a randomized controlled trial with the aim of addressing the relationship between GBR and BCAA metabolism in Type II diabetes mellitus patients. Results revealed that the consumption of GBR (100 g/day for 3 months) improved fasting blood glucose and insulin resistance. Although requiring further validation, one of the possible mechanisms proposed by the authors involves an increased mRNA expression of two catabolic enzymes related to BCAA catabolism, namely, branched‐chain aminotransferase and branched‐chain keto acid dehydrogenase, which could accelerate BCAA degradation.
+
+Among amino acids, GBR is rich in GABA, a four‐carbon nonprotein amino acid acting as an inhibitory neurotransmitter in the mammalian cortex, whose production and biological functions have been extensively investigated [1]. The effect of GBR on vascular cognitive impairment and glutamate‐induced toxicity was evaluated and compared with that of pure GABA in mice with mild cerebral hypoperfusion [36]. By using a mouse model of modified bilateral common carotid artery occlusion (BCCAo) and glutamate‐induced HT22 cell death, the authors highlighted that the treatment with GBR protected against cell damage in the brain and attenuated cerebral ischemia–induced learning and memory deficits. Moreover, a more pronounced protective capability against glutamate‐mediated neuronal toxicity in HT22 murine hippocampal neuronal cells was associated with GBR than pure GABA [36]. The protective effects of GBR via suppression of glutamate‐induced oxidative stress in hippocampal neuronal HT22 cells may be a promising strategy for use as a nutraceutical for neurodegenerative diseases, both therapeutically and prophylactically. According to that, Promtang et al. [37] demonstrated that GBR (100 μg/mL) can exert neuroprotective and antiapoptotic properties against glutamate toxicity, induced in differentiated HT22 cells, through the GABAA receptor. Interestingly, the GBR exhibited a better neuroprotective effect than a pure commercial GABA compound (0.115 μM). Beyond neuroprotection, GBR is also able to exert systemic antioxidant effects, as evidenced by studies showing reductions in oxidative stress markers and improvements in inflammatory profiles in both in vitro and animal models [58].
+
+4.3. Vitamins
+
+Vitamin E, especially α‐tocopherol, α‐tocotrienol, and β‐tocopherol, exerts antioxidant, antiatherosclerosis, and hepatoprotective effects [42]. It has been demonstrated that, at the cellular level, α‐tocopherol reduces lipid hydroperoxide formation and stabilizes polyunsaturated fatty acids (PUFAs) in biological membranes, thus preserving membrane integrity [68]. Moreover, a randomized clinical trial demonstrated that α‐tocopherol supplementation significantly reduced serum TNF‐α and C‐reactive protein in adults with metabolic syndrome, suggesting that supplementation with vitamin E can attenuate markers of systemic inflammation [69]. Furthermore, studies have shown that vitamin E may improve serum lipid profile by reducing oxidative stress and inflammation [70].
+
+Notably, GBR exhibits a richer vitamin profile compared to non‐GBR or WR [71]. It has been demonstrated that, in GBR, changes in vitamin E content are correlated with rice variety and germination time. A study investigating four BR cultivars (Guanghei1, Guichao2, Guanghong6, and Xiangyaxiangzhan) revealed that the total vitamin E content increased during the germination process in all cultivars. This increase was attributed to the upregulation of MPBQ/MT2, γ‐TMT, and TC genes, which are responsible for the enhanced accumulation of α‐tocopherol, α‐tocotrienol, and β‐tocopherol [44]. However, γ‐tocopherol content decreased significantly across all cultivars, and several isomers, including δ‐tocopherol/tocotrienol and β‐tocotrienol, were below the detectable limit [44]. Among vitamins, GBR shows a significant content in vitamin B, particularly vitamin B2 (riboflavin), which exerts antioxidant activity, stimulates the immune system, and prevents some chronic diseases [72]. In a study by Ukpong et al. [43], the content of vitamin B in BR, milled rice (MR), and GBR was evaluated. The researchers observed that the levels of vitamins B1, B2, B3, and B6 in MR were significantly lower than those in BR. Furthermore, vitamins B2 and B3 were significantly higher in GBR, while vitamins B1 and B6 showed no significant differences between BR and GBR, indicating that germination had no significant impact on these two specific compounds.
+
+4.4. Minerals
+
+Minerals play a crucial role in general health, contributing to tissue maintenance and bone and tooth health, regulating and coordinating body functions, and acting as cofactors for various enzyme systems [45]. The effect of soaking and germination on the mineral content of BR has been investigated in several studies, although the available health‐related evidence is limited. As highlighted in a recent comprehensive review, germination does not result in meaningful changes in mineral levels in BR [58]. Differently, Omohimi et al. [49], evaluating the effect of germination on nutritional composition and technofunctional qualities of three BR varieties (Ofada, FARO 44, and Igbemo), observed the enhancement of all minerals analyzed. Germination can also affect the content of potentially toxic microelements. In this context, a reduction of lithium, aluminum, arsenic, cadmium, lead, and mercury was observed in Longjing 21 BR throughout germination. Additionally, changes in the content of essential microelements (e.g., boron, manganese, iron, cobalt, copper, zinc, and selenium) were associated with germination [46]. The reduction of toxic elements may be partially explained by the release of water‐soluble metals into the soaking medium and their diffusion during repeated washing and water replacement. Although soaking, washing, and cooking can significantly reduce the concentration of potentially toxic microelements (e.g., arsenic, cadmium, and lead), the extent of removal is influenced by several parameters such as soaking time, temperature, water composition, and processing conditions. Furthermore, germination‐induced metabolic and structural changes within the grain may alter metal distribution and extractability, although direct evidence for these mechanisms in GBR is still limited [73–75].
+
+4.5. Phenolic Compounds
+
+Phenolic compounds are a diverse group of phytochemicals naturally found in plant‐based foods. They play a key role in human health due to their antioxidant, anti‐inflammatory, and antimicrobial properties [48]. Bound phenols can have beneficial effects throughout the digestive tract and help protect cells from DNA damage and lipid peroxidation [50]. Phenolic acids are extensively reported across many cereals, although their content can vary considerably among cultivars. The rice bran contains high amounts of phenolic compounds, and the germination of BR induces a significant increase in the content of free phenolic acids and insoluble‐bound phenolic compounds [58]. This increase has been mainly attributed to the activation of hydrolytic enzymes during germination, such as esterases, cellulases, and xylanases, which promote cell wall degradation and the release of phenolic acids previously bound to structural polysaccharides. In addition, germination may stimulate the phenylpropanoid pathway, leading to de novo synthesis of phenolic compounds, while structural modifications of the cell wall can increase the extractability of both free and bound phenolic fractions [76–79]. Particularly, ferulic acid, p‐coumaric acid, and caffeic acid are among the most extensively investigated phenolic acids because of their potential health‐promoting properties in preventing the risk of liver cirrhosis and cancer. Specifically, simple phenols (i.e., ferulic acid and caffeic acid) extracted from light BR were associated with potential chemopreventive effects [79]. Additionally, in animal feeding studies, supplementation with the cell wall–bound fraction of rice bran resulted in the reduction of hypertension, hyperlipidemia, and hyperglycemia [58].
+
+4.6. γ‐Oryzanol
+
+γ‐Oryzanol is a complex mixture of ferulic acid esters of phytosterols and triterpene alcohols predominantly found in rice bran. Recently, γ‐oryzanol has gained increasing attention for its biological activities, including antioxidant, anti‐inflammatory, and lipid‐lowering effects, as well as the ability to modulate cellular metabolic pathways in both in vitro and in vivo models [52]. γ‐Oryzanol is abundant in the bran layer of BR, and although both composition and concentration vary significantly among rice varieties and are influenced by genetic, environmental, and technological factors, its content is preserved or increased in GBR [58]. Clinical observation in obese, prediabetic men revealed that daily intake of BR was associated with attenuation of bodyweight gain, improvement in impaired glucose tolerance and insulin resistance, and reduced preference for fatty foods [80]. Additionally, a study conducted on mice showed that γ‐oryzanol in BR can cross the blood–brain barrier, reducing the preference for high‐fat diets, suggesting that γ‐oryzanol may contribute to ameliorating metabolic dysregulation associated with feeding behavior [80]. Similarly, pre‐GBR containing γ‐oryzanol, GABA, flavonoids, and anthocyanidin inhibits high‐fat diet‐induced metabolic syndrome in mice by reducing body and liver weight gain and improving glucose tolerance and insulin sensitivity [81]. As recently reported, γ‐oryzanol might play a crucial role in managing menopause‐related symptoms and complications. The administration of γ‐oryzanol for 20 days in ovariectomized mice (a model of menopause) attenuated depressive‐like behavior through upregulation of ERβ‐mediated hippocampal neuronal nitric oxide synthase expression and activation of ERK‐CREB‐BDNF signaling pathways. These findings suggest that γ‐oryzanol may mimic some of the neuroprotective actions of estrogen and contribute to attenuating menopausal depression [82].
+
+4.7. Other Secondary Metabolites
+
+Among the secondary metabolites, momilactones can be naturally found in rice (Oryza lineage) and enhanced through germination. As reported in the Koshihikari variety, increasing salinity and prolonging germination for 4 days led to an increase in both Momilactone A (MA) and Momilactone B (MB) [56]. Momilactones are bioactive diterpenoids, and although primarily known for their allelopathic properties, MA and MB have been associated with health‐promoting properties [54]. In this context, Quan et al. [83], by in vitro testing both MA and MB from rice bran, demonstrated inhibitory activities on pancreatic α‐amylase and α‐glucosidase, which were significantly higher than γ‐oryzanol, a well‐known diabetes inhibitor. Another class of secondary metabolites of interest in GBR is PA. PA can bind essential dietary minerals (e.g., iron, zinc, calcium, and magnesium), forming insoluble complexes which are poorly absorbed in the human gastrointestinal tract [84]. Additionally, PA can form stable complexes with proteins, which may result in decreased protein solubility, enzymatic activity, and proteolytic digestibility [58]. Through the germination process, phytase enzymes are activated, which decompose PA, releasing myo‐inositol and inorganic phosphate, improving the bioavailability of minerals and the nutritional profile of GBR. In particular, myo‐inositol has been reported to exert several beneficial effects on humans, such as the modulation of serotonin pathways, reducing symptoms of depression and panic disorder [85–87], and its supplementation can be used in subfertile women with and without polycystic ovary syndrome (PCOS) [88]. However, evidence of beneficial effects of myo‐inositol derived from GBR is currently lacking and warrants further investigation.
+
+5. Use of GBR for the Formulation of Functional Foods
+
+As summarized in Table 2, GBR has been evaluated as a suitable ingredient for the formulation of functional foods, such as beverages, bread, noodles, fermented foods, and snacks. In this context, Jabeen et al. [8] developed a novel GABA‐rich functional beverage using GBR from the Jhelum rice variety with the addition of powdered sugar, chocolate powder, sodium carboxymethyl cellulose, dairy whitener, and essence. Data on the total GABA content revealed a concentration of GABA (42.12 mg/100 g) corresponding to 14% of the recommended daily intake (300 mg/day) according to FAO/WHO guidelines, highlighting the potential contribution of a GABA‐enriched beverage as a functional food. The suitability of GBR to produce probiotic fermented products was investigated by Pino et al. [6]. Four different fermented products were formulated, and microbiological and chemical profiles, presence of bioactive compounds, antioxidant activity, sensory attributes, and shelf life during refrigerated storage were monitored. The authors highlighted that the fermentation process increased the GABA content (359 μg/mL) and oryzanol (96.3 μg/mL) compared to the unfermented beverage (178.7 and 44.80 μg/mL, respectively) [6]. Beyond beverages, GBR has also been applied in the formulation of value‐added cereal products. In the study conducted by Chen et al. [7], the impact of BR germination on cooking, textural, sensory, and nutritional properties of BR noodles was investigated in comparison to ungerminated BR noodles. Overall, data showed that germination improved cooking and textural properties as well as sensory quality. In particular, the content of GABA, free phenolic acid, and bound phenolic acid increased by 53.43%, 21.71%, and 7.14%, respectively, while the content of resistant starch decreased by 21.55% compared to ungerminated BR noodles. This evidence suggests that sprouting is a promising strategy for improving the edible quality and nutritional properties of BR noodles [7]. Recently, a sourdough bread formulated with Latilactobacillus sakei and GBR was developed and characterized. Compared to the control bread, the use of sourdough containing L. sakei resulted in a bread with higher content of phenolic compounds and in vitro antioxidant activity, demonstrating the technological suitability of integrating GBR with lactic acid bacteria in bread making [9]. The versatility of GBR extends further, as recent studies have evaluated the nutritional profile of WR‐ and GBR‐based snacks, revealing a higher content of rapidly digestible starch and a lower content of slowly digestible starch in the two products, respectively [89]. Moreover, the feasibility of producing ice cream using GBR flour (KDML105 variety) as a prebiotic source for the probiotic strain Latilactobacillus acidophilus LA‐5 was also examined. Four different concentrations of GBR and corn flour were used at different ratios. Although physicochemical and microbiological analyses showed that all formulations met legislative requirements and exhibited good sensory acceptability, the formulation with equal percentages of GBR flour and corn flour showed greater viability of the probiotic strain after 30 days of storage at controlled temperatures [4]. Collectively, these studies indicate that GBR represents a versatile and technologically suitable ingredient for the development of value‐added food products. However, clinical or intervention studies directly demonstrating health effects following consumption of these specific products are currently lacking.
+
+Summary of studies on the use of germinated brown rice (GBR) in functional foods, dietary supplements, and other applications.
+
+↑ indicates an increase or improvement; ↓ indicates a decrease or reduction.
+
+6. Use of GBR for the Formulation of Dietary Supplements
+
+Recently, GBR has received increasing scientific interest as a natural ingredient in the formulation of nutraceuticals and dietary supplements (Table 2). However, scientific evidence in this field remains preliminary since most studies are based on in vitro models and data on both efficacy and stability of GBR‐based supplements at a larger scale are still scarce. In this context, Dangmanee [94] investigated the prebiotic properties of different concentrations of germinated Sang Yod BR (1%, 3%, and 5%), reporting that the concentration of 3% was the best in supporting, in vitro, the growth of Lactiplantibacillus pentosus GP6. Dokduang et al. [90] investigated the bioactive compound profile of water extracts from powdered germinated Thai rice and assessed its in vitro antitumor properties on cholangiocarcinoma cell lines. The results revealed inhibition of tumor cell growth, cell cycle arrest, and suppression of cell migration, representing preliminary indications of potential antiproliferative activity. Recently, Bosco et al. [91] developed a synbiotic formulation based on GBR and probiotics, investigating its antioxidant, anti‐inflammatory, glycogen release, and cell proliferation properties as well as the ability of GBR to support the growth and functional features of four selected probiotics. Based on preliminary in vitro evidence, the authors suggested that the synbiotic formulation may represent a promising phytotherapeutic strategy in promoting vaginal health and mitigating menopause‐associated dysbiosis, although clinical validation is needed to support any therapeutic claim.
+
+7. Other Applications and Future Perspectives
+
+Beyond its established relevance in food and nutraceutical applications, the cosmetic sector may represent a promising area of application for GBR. To date, BR is widely used in formulations for skin improvement [95], due to its content in phenolic compounds and antioxidant activity. To our knowledge, GBR suitability for cosmetic applications is still limited to the study of Jarupinthusophon et al. [92], in which the authors developed an innovative cosmetic cream based on liquid crystals containing GBR or biological cosmetic active ingredients (Table 2). The authors studied its efficacy on hydrating and moisturizing effects; identified the active ingredient content, such as GABA and phenolic content; and evaluated the physical properties and stability of the product. The work suggested that liquid crystal creams containing GBR extract may have potential for use in commercial products, although these findings are based on a single early‐stage formulation study.
+
+In parallel with its emerging potential in cosmetics, rice‐based ingredients have also been investigated in animal feed as a promising feed ingredient or dietary supplement due to the high level of amylopectin, crude protein, calcium, and phosphorus, as well as amino acids [96]. Some studies demonstrated that the use of BR does not compromise the growth or meat quality of pigs (Table 2) [93]. Moreover, BR can also be used in aquaculture as an alternative source of carbohydrates to reduce feed costs and improve protein efficiency in fish (Table 2) [79]. However, although the use of BR in animal feed has been widely explored, studies using GBR as a substitute or supplement in animal diets are limited to date.
+
+8. Conclusions and Final Remarks
+
+Cereals or cereal‐derived ingredients, like GBR, have long been staple foods worldwide, and only in recent years has scientific attention shifted toward their health‐promoting potential and the role in disease prevention and well‐being. In particular, the rich nutritional profile of GBR, including DF, polyphenols, minerals, vitamins, inositol, GABA, and γ‐oryzanol, contributes to a wide range of beneficial physiological effects, such as antioxidant and anti‐inflammatory activities, antidiabetic, lipid‐lowering, and neuroprotective properties. Beyond its nutritional value, GBR represents an environmentally friendly alternative, promoting a decrease in potentially harmful substances, such as heavy metals and antinutritional factors. Moreover, the prebiotic substances of GBR, which are indigestible in the human colon, may serve as substrates for beneficial gut microorganisms, including lactic acid bacteria, improving the composition of the intestinal microbiota, whose balance has been associated with general well‐being. Although mainly used in functional food formulations, such as beverages, breads, noodles, snacks, and ice cream, GBR may meet different applications beyond food, including nutraceutical supplements, animal feed, and even emerging use in the cosmetics field. However, well‐designed human intervention trials and in‐depth studies are required to reveal the physiological relevance of GBR bioactive compounds and applicability in innovative nutraceuticals tailored to humans’ well‐being.
+
+Author Contributions
+
+Georgiana Bosco: writing – original draft, investigation, data curation. Valentina Taverniti: writing – review and editing, visualization, validation, supervision. Alessandra Pino: writing – original draft, writing – review and editing, visualization, validation. Cinzia Caggia: writing – review and editing, visualization, validation. Katarzyna Stadnicka: writing – review and editing, visualization, validation. Cinzia L. Randazzo: writing – review and editing, conceptualization, project administration, supervision.
+
+Funding
+
+This research did not receive any specific grant from funding agencies in the public, commercial, or not‐for‐profit sectors. Open access publishing facilitated by Universita degli Studi di Catania, as part of the Wiley ‐ CRUI‐CARE agreement.
+
+Ethics Statement
+
+The authors have nothing to report.
+
+Consent
+
+The authors have nothing to report.
+
+Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+Data Availability Statement
+
+Data sharing is not applicable to this article as no datasets were generated or analyzed during the current study.
+
+Cho D. H. and Lim S. T. , Germinated Brown Rice and Its Bio-Functional Compounds, Food Chemistry. (2016) 196, 259–271, 10.1016/j.foodchem.2015.09.025, 26593491.26593491
+
+Germinated Brown Rice and Its Bio-Functional Compounds
+
+Chinma C. E. , Adedeji O. E. , Jolayemi O. S. , Ezeocha V. C. , Ilowefah M. A. , Rosell C. M. , Adebo O. A. , Wilkin J. D. , and Adebo O. A. , Impact of Germination on the Techno-Functional Properties, Nutritional Composition, and Health-Promoting Compounds of Brown Rice and Its Products: A Review, Journal of Food Science. (2024) 89, no. 1, 8–32, 10.1111/1750-3841.16832, 37997506.37997506
+
+Impact of Germination on the Techno-Functional Properties, Nutritional Composition, and Health-Promoting Compounds of Brown Rice and Its Products: A Review
+
+Ren C. , Hong B. , Zhang S. , Yuan D. , Feng J. , Shan S. , and Lu S. , Autoclaving-Treated Germinated Brown Rice Relieves Hyperlipidemia by Modulating Gut Microbiota in Humans, Frontiers in Nutrition. (2024) 11, no. 2024, 1403200, 10.3389/fnut.2024.1403200, 38826585.38826585 PMC11140153
+
+Autoclaving-Treated Germinated Brown Rice Relieves Hyperlipidemia by Modulating Gut Microbiota in Humans
+
+Thaochalee M. , Amornsin A. , and Itsaranuwat P. , Synbiotic Ice Cream Containing Germinated KDML105 Rice Flour and Lactobacillus acidophilus LA-5: Physicochemical, Probiotic Viability and Sensory Evaluation, International Journal of Agricultural Technology. (2018) 14, 933–948.
+
+Synbiotic Ice Cream Containing Germinated KDML105 Rice Flour and Lactobacillus acidophilus LA-5: Physicochemical, Probiotic Viability and Sensory Evaluation
+
+Beaulieu J. C. , Reed S. S. , Obando-Ulloa J. M. , Boue S. M. , and Cole M. R. , Green Processing, Germinating and Wet Milling Brown Rice (Oryza sativa) for Beverages: Physicochemical Effects, Foods. (2020) 9, no. 8, 10.3390/foods9081016, 32751212.PMC746622532751212
+
+Green Processing, Germinating and Wet Milling Brown Rice (Oryza sativa) for Beverages: Physicochemical Effects
+
+Pino A. , Nicosia F. D. , Agolino G. , Timpanaro N. , Barbagallo I. , Ronsisvalle S. , and Randazzo C. L. , Formulation of Germinated Brown Rice Fermented Products Functionalized by Probiotics, Innovative Food Science and Emerging Technologies. (2022) 80, 103076, 10.1016/j.ifset.2022.103076.
+
+Formulation of Germinated Brown Rice Fermented Products Functionalized by Probiotics
+
+Chen R. , Yan X. , Cai M. , Cai J. , Dai T. , Liu Y. , and Wu J. , Impact of Germination on the Edible Quality and Nutritional Properties of Brown Rice Noodles, Foods. (2024) 13, no. 13, 10.3390/foods13132152, 38998657.PMC1124183538998657
+
+Impact of Germination on the Edible Quality and Nutritional Properties of Brown Rice Noodles
+
+Jabeen R. , Jan N. , Naseer B. , Sarangi P. K. , Sridhar K. , Dikkala P. K. , Bhaswant M. , Hussain S. Z. , and Inbaraj B. S. , Development of Germinated-Brown-Rice-Based Novel Functional Beverage Enriched With γ-Aminobutyric Acid: Nutritional and Bio-Functional Characterization, Foods. (2024) 13, no. 8, 10.3390/foods13081282, 38672954.PMC1104898538672954
+
+Development of Germinated-Brown-Rice-Based Novel Functional Beverage Enriched With γ-Aminobutyric Acid: Nutritional and Bio-Functional Characterization
+
+Sobhanian S. A. , Saremnezhad S. , and Soltani M. , Development of Functional Sourdough Bread Using Lactobacillus sakei and Germinated Brown Rice: Evaluation of Phenolic Compounds, Antioxidant Capacity, Gamma-Amino Butyric Acid (GABA) Content, and Sensory Characteristics, Food Science & Nutrition. (2025) 13, no. 3, e70047, 10.1002/fsn3.70047, 40008235.40008235 PMC11848395
+
+Development of Functional Sourdough Bread Using Lactobacillus sakei and Germinated Brown Rice: Evaluation of Phenolic Compounds, Antioxidant Capacity, Gamma-Amino Butyric Acid (GABA) Content, and Sensory Characteristics
+
+Sajeev N. , Koornneef M. , and Bentsink L. , A Commitment for Life: Decades of Unraveling the Molecular Mechanisms Behind Seed Dormancy and Germination, Plant Cell. (2024) 36, 1358–1376, 10.1093/plcell/koad328.38215009 PMC11062444
+
+A Commitment for Life: Decades of Unraveling the Molecular Mechanisms Behind Seed Dormancy and Germination
+
+Chao S. , Mitchell J. , and Fukai S. , Factors Determining Genotypic Variation in the Speed of Rice Germination, Agronomy. (2021) 11, no. 8, 10.3390/agronomy11081614.
+
+Factors Determining Genotypic Variation in the Speed of Rice Germination
+
+Damaris R. R. , Lin Z. , Yang P. , and He D. , The Rice Alpha-Amylase, Conserved Regulator of Seed Maturation and Germination, International Journal of Molecular Sciences. (2019) 20, no. 2, 10.3390/ijms20020450, 30669630.PMC635916330669630
+
+The Rice Alpha-Amylase, Conserved Regulator of Seed Maturation and Germination
+
+Kim H. , Kim O. , Ahn J. , Kim B. , Oh J. , and Kim H. , Metabolomic Analysis of Germinated Brown Rice at Different Germination Stages, Foods. (2020) 9, no. 8, 10.3390/foods9081130, 32824423.PMC749119632824423
+
+Metabolomic Analysis of Germinated Brown Rice at Different Germination Stages
+
+Lin Y. T. , Pao C. C. , Wu S. T. , and Chang C. Y. , Effect of Different Germination Conditions on Antioxidative Properties and Bioactive Compounds of Germinated Brown Rice, BioMed Research International. (2015) 2015, 608761, 10.1155/2015/608761, 25861637.25861637 PMC4377434
+
+Effect of Different Germination Conditions on Antioxidative Properties and Bioactive Compounds of Germinated Brown Rice
+
+McKie V. A. and McCleary B. V. , A Rapid, Automated Method for Measuring α-Amylase in Pre-Harvest Sprouted (Sprout Damaged) Wheat, Journal of Cereal Science. (2015) 64, 70–75, 10.1016/j.jcs.2015.04.009.
+
+A Rapid, Automated Method for Measuring α-Amylase in Pre-Harvest Sprouted (Sprout Damaged) Wheat
+
+You S. , Oh S. G. , Han H. M. , Jun W. , Hong Y. S. , and Chung H. J. , Impact of Germination on the Structures and In Vitro Digestibility of Starch From Waxy Brown Rice, International Journal of Biological Macromolecules. (2016) 82, 863–870, 10.1016/j.ijbiomac.2015.11.023, 26582341.26582341
+
+Impact of Germination on the Structures and In Vitro Digestibility of Starch From Waxy Brown Rice
+
+Shen S. , Wang Y. , Li M. , Xu F. , Chai L. , and Bao J. , The Effect of Anaerobic Treatment on Polyphenols, Antioxidant Properties, Tocols and Free Amino Acids in White, Red, and Black Germinated Rice (Oryza sativa L.), Journal of Functional Foods. (2015) 19, 641–648, 10.1016/j.jff.2015.09.057.
+
+The Effect of Anaerobic Treatment on Polyphenols, Antioxidant Properties, Tocols and Free Amino Acids in White, Red, and Black Germinated Rice (Oryza sativa L.)
+
+Kamjijam B. , Bednarz H. , Suwannaporn P. , Jom K. N. , and Niehaus K. , Localization of Amino Acids in Germinated Rice Grain: Gamma-Aminobutyric Acid and Essential Amino Acids Production Approach, Journal of Cereal Science. (2020) 93, 102958, 10.1016/j.jcs.2020.102958.
+
+Localization of Amino Acids in Germinated Rice Grain: Gamma-Aminobutyric Acid and Essential Amino Acids Production Approach
+
+Khan F. I. , Lan D. , Durrani R. , Huan W. , Zhao Z. , and Wang Y. , The Lid Domain in Lipases: Structural and Functional Determinant of Enzymatic Properties, Frontiers in Bioengineering and Biotechnology. (2017) 5, 20175, 10.3389/fbioe.2017.00016, 28337436.PMC534302428337436
+
+The Lid Domain in Lipases: Structural and Functional Determinant of Enzymatic Properties
+
+Pramai P. , Hamid N. A. A. , Mediani A. , Maulidiani M. , Abas F. , and Jiamyangyuen S. , Metabolite Profiling, Antioxidant, and α-Glucosidase Inhibitory Activities of Germinated Rice: Nuclear-Magnetic-Resonance-Based Metabolomics Study, Journal of Food and Drug Analysis. (2018) 26, no. 1, 47–57, 10.1016/j.jfda.2016.11.023, 29389588.29389588 PMC9332653
+
+Metabolite Profiling, Antioxidant, and α-Glucosidase Inhibitory Activities of Germinated Rice: Nuclear-Magnetic-Resonance-Based Metabolomics Study
+
+Liang H. L. , Cheng P. W. , Lin H. L. , Hao C. L. , Ke L. Y. , Chou H. Y. , and Shen K. P. , Extract of Pre-Germinated Brown Rice Protects Against Cardiovascular Dysfunction by Reducing Levels of Inflammation and Free Radicals in a Rat Model of Type II Diabetes, Journal of Functional Foods. (2020) 75, 104218, 10.1016/j.jff.2020.104218.
+
+Extract of Pre-Germinated Brown Rice Protects Against Cardiovascular Dysfunction by Reducing Levels of Inflammation and Free Radicals in a Rat Model of Type II Diabetes
+
+Kim M. Y. , Lee S. H. , Jang G. Y. , Li M. , Lee Y. R. , Lee J. , and Jeong H. S. , Changes of Phenolic-Acids and Vitamin E Profiles on Germinated Rough Rice (Oryza sativa L.) Treated by High Hydrostatic Pressure, Food Chemistry. (2017) 217, 106–111, 10.1016/j.foodchem.2016.08.069, 27664614.27664614
+
+Changes of Phenolic-Acids and Vitamin E Profiles on Germinated Rough Rice (Oryza sativa L.) Treated by High Hydrostatic Pressure
+
+Arshad M. , Maqsood S. , Altalhi R. , Shamlan G. , Ahmed I. , Ikram A. , and Abdullahi M. , Role of Dietary Carbohydrates in Cognitive Function: A Review, Food Science & Nutrition. (2025) 13, no. 7, e70516, 10.1002/fsn3.70516, 40599356.40599356 PMC12209867
+
+Role of Dietary Carbohydrates in Cognitive Function: A Review
+
+Clemente-Suárez V. J. , Mielgo-Ayuso J. , Martín-Rodríguez A. , Ramos-Campo D. J. , Redondo-Flórez L. , and Tornero-Aguilera J. F. , The Burden of Carbohydrates in Health and Disease, Nutrients. (2022) 14, no. 18, 10.3390/nu14183809, 36145184.PMC950586336145184
+
+The Burden of Carbohydrates in Health and Disease
+
+Miyamoto J. , Hasegawa S. , Kasubuchi M. , Ichimura A. , Nakajima A. , and Kimura I. , Nutritional Signaling via Free Fatty Acid Receptors, International Journal of Molecular Sciences. (2016) 17, no. 4, 10.3390/ijms17040450, 27023530.PMC484890627023530
+
+Nutritional Signaling via Free Fatty Acid Receptors
+
+Summpunn P. , Deh-ae N. , Panpipat W. , Manurakchinakorn S. , Bhoopong P. , Donlao N. , Rawdkuen S. , Shetty K. , and Chaijan M. , Nutritional Profiles of Yoom Noon Rice From Royal Initiative of Southern Thailand: A Comparison of White Rice, Brown Rice, and Germinated Brown Rice, Foods. (2023) 12, no. 15, 10.3390/foods12152952, 37569220.PMC1041870637569220
+
+Nutritional Profiles of Yoom Noon Rice From Royal Initiative of Southern Thailand: A Comparison of White Rice, Brown Rice, and Germinated Brown Rice
+
+Ukpong E. S. , Onyeka E. U. , Omeire G. , and Ogueke C. , Farro 57 Rice Cultivar: A Comparative Study of the Nutritional Composition of Its Parboiled Milled Rice, Brown Rice and Germinated Brown Rice, Asian Food Science Journal. (2021) 20, 52–60, 10.9734/afsj/2021/v20i330278.
+
+Farro 57 Rice Cultivar: A Comparative Study of the Nutritional Composition of Its Parboiled Milled Rice, Brown Rice and Germinated Brown Rice
+
+Ajomiwe N. , Boland M. , Phongthai S. , Bagiyal M. , Singh J. , and Kaur L. , Protein Nutrition: Understanding Structure, Digestibility, and Bioavailability for Optimal Health, Foods. (2024) 13, no. 11, 10.3390/foods13111771, 38890999.PMC1117174138890999
+
+Protein Nutrition: Understanding Structure, Digestibility, and Bioavailability for Optimal Health
+
+Maleky F. and Ahmadi L. , Adhering to Recommended Dietary Protein Intake for Optimizing Human Health Benefits Versus Exceeding Levels, RSC Advances. (2025) 15, no. 12, 9230–9242, 10.1039/D4RA08221D, 40134674.40134674 PMC11936105
+
+Adhering to Recommended Dietary Protein Intake for Optimizing Human Health Benefits Versus Exceeding Levels
+
+Sood M. , Bandral J. , Gupta N. , Kumar N. , and Salgotra R. , Effect of Germination on Functional and Nutritional Quality Characteristics of Brown Rice, International Journal of Advanced Biochemistry Research. (2024) 8, 555–559, 10.33545/26174693.2024.v8.i6Sg.1376.
+
+Effect of Germination on Functional and Nutritional Quality Characteristics of Brown Rice
+
+Mititelu M. , Lupuliasa D. , Neac?u S. M. , Olteanu G. , Busnatu ?. S. , Mihai A. , Popovici V. , Măru N. , Boroghină S. C. , Mihai S. , Ioni?ă-Mîndrican C.-B. , and Scafa-Udri?te A. , Polyunsaturated Fatty Acids and Human Health: A Key to Modern Nutritional Balance in Association With Polyphenolic Compounds From Food Sources, Foods. (2024) 14, no. 1, 10.3390/foods14010046, 39796335.PMC1171986539796335
+
+Polyunsaturated Fatty Acids and Human Health: A Key to Modern Nutritional Balance in Association With Polyphenolic Compounds From Food Sources
+
+Kapoor B. , Kapoor D. , Gautam S. , Singh R. , and Bhardwaj S. , Dietary Polyunsaturated Fatty Acids (PUFAs): Uses and Potential Health Benefits, Current Nutrition Reports. (2021) 10, no. 3, 232–242, 10.1007/s13668-021-00363-3, 34255301.34255301
+
+Dietary Polyunsaturated Fatty Acids (PUFAs): Uses and Potential Health Benefits
+
+Barber T. M. , Kabisch S. , Pfeiffer A. F. H. , and Weickert M. O. , The Health Benefits of Dietary Fibre, Nutrients. (2020) 12, no. 10, 10.3390/nu12103209, 33096647.PMC758911633096647
+
+The Health Benefits of Dietary Fibre
+
+He Y. , Wang B. , Wen L. , Wang F. , Yu H. , Chen D. , Su X. , and Zhang C. , Effects of Dietary Fiber on Human Health, Food Science and Human Wellness. (2022) 11, no. 1, 1–10, 10.1016/j.fshw.2021.07.001.
+
+Effects of Dietary Fiber on Human Health
+
+He L. , Yang Y. , Ren L. , Bian X. , Liu X. , Chen F. , Tan B. , Fu Y. , Zhang X. , and Zhang N. , Effects of Germination Time on the Structural, Physicochemical and Functional Properties of Brown Rice, International Journal of Food Science and Technology. (2022) 57, no. 4, 1902–1910, 10.1111/ijfs.15118.
+
+Effects of Germination Time on the Structural, Physicochemical and Functional Properties of Brown Rice
+
+Oo E. , Ruamyod K. , Khowawisetsut L. , Turbpaiboon C. , Chaisuksunt V. , Uawithya P. , Pholphana N. , Rangkadilok N. , and Chompoopong S. , Germinated Brown Rice Attenuates Cell Death in Vascular Cognitive Impaired Mice and Glutamate-Induced Toxicity in HT22 Cells, Journal of Agricultural and Food Chemistry. (2020) 68, no. 18, 5093–5106, 10.1021/acs.jafc.9b07957, 32275827.32275827
+
+Germinated Brown Rice Attenuates Cell Death in Vascular Cognitive Impaired Mice and Glutamate-Induced Toxicity in HT22 Cells
+
+Promtang S. , Turbpaiboon C. , Oo E. , Khowawisetsut L. , Uawithya P. , and Chompoopong S. , Germinated Brown Rice Protects Against Glutamate Toxicity in HT22 Hippocampal Neurons Through the JNK-Mediated Apoptotic Pathway via the GABAA Receptor, IBRO Neuroscience Reports. (2023) 14, 38–49, 10.1016/j.ibneur.2022.12.004, 36590249.36590249 PMC9800259
+
+Germinated Brown Rice Protects Against Glutamate Toxicity in HT22 Hippocampal Neurons Through the JNK-Mediated Apoptotic Pathway via the GABAA Receptor
+
+Han D. H. , Kim H. J. , Kim S. H. , Kim I. D. , Adhikari A. , and Kim J. H. , Effect of Illite Pretreatment on Germinated Brown Rice With Special Reference to Amino Acids, Antioxidants, Texture, and Mineral Elements, Heliyon. (2024) 10, no. 8, e28843, 10.1016/j.heliyon.2024.e28843, 38665585.38665585 PMC11043867
+
+Effect of Illite Pretreatment on Germinated Brown Rice With Special Reference to Amino Acids, Antioxidants, Texture, and Mineral Elements
+
+Muscella M. , Felline S. , and Marsigliante S. , Sex-Based Effects of Branched-Chain Amino Acids on Strength Training Performance and Body Composition, Sports. (2024) 12, no. 10, 10.3390/sports12100275, 39453241.PMC1151078239453241
+
+Sex-Based Effects of Branched-Chain Amino Acids on Strength Training Performance and Body Composition
+
+Sunsandee N. , Thimachai P. , Satirapoj B. , and Supasyndh O. , Anti-Sarcopenic Effect of Leucine-Enriched Branched-Chain Amino Acid Supplementation Among Elderly Chronic Kidney Disease Patients: A Double-Blinded Randomized Controlled Trial, International Urology and Nephrology. (2025) 57, no. 11, 3811–3819, 10.1007/s11255-025-04560-9, 40381110.40381110
+
+Anti-Sarcopenic Effect of Leucine-Enriched Branched-Chain Amino Acid Supplementation Among Elderly Chronic Kidney Disease Patients: A Double-Blinded Randomized Controlled Trial
+
+Wan W. , Jiang X. , Zhao R. , Cai F. , Wu F. , Hu Y. , Zhou X. , Liu Z. , and Shan Y. , Branched Chain Amino Acids, New Target of Germinated Brown Rice Against Type 2 Diabetes Mellitus: A Randomized Controlled Trial, Molecular Nutrition & Food Research. (2023) 67, no. 4, e2200481, 10.1002/mnfr.202200481, 36564930.36564930
+
+Branched Chain Amino Acids, New Target of Germinated Brown Rice Against Type 2 Diabetes Mellitus: A Randomized Controlled Trial
+
+Fatima G. , Dzupina A. , Mahdi A. A. , Fedacko J. , Magomedova A. , and Yousif N. G. , Role of Vitamin E as a Vital Nutrient in Health and Diseases, Indian Journal of Clinical Biochemistry. (2026) 41, no. 3, 310–323, 10.1007/s12291-025-01309-0, 42205212.42205212 PMC13201839
+
+Role of Vitamin E as a Vital Nutrient in Health and Diseases
+
+Ukpong E. S. , Okpalanma E. , Attaugwu R. , Oladeji B. , and Onyeukwu C. , Effects of Milling, Germination Temperature and Time on Nutrients, Bioactive Compounds and Pasting Properties of FARO 44 Brown Rice, Journal of Food Chemistry & Nanotechnology. (2023) 9, no. 2, 78–87, 10.17756/jfcn.2023-153.
+
+Effects of Milling, Germination Temperature and Time on Nutrients, Bioactive Compounds and Pasting Properties of FARO 44 Brown Rice
+
+Kong L. , Lin Y. , Liang J. , Hu X. , Ashraf U. , Guo X. , and Bai S. , Dynamic Changes in Vitamin E Biosynthesis During Germination in Brown Rice (Oryza sativa L.), Foods. (2022) 11, no. 20, 10.3390/foods11203200, 37430949.PMC960138637430949
+
+Dynamic Changes in Vitamin E Biosynthesis During Germination in Brown Rice (Oryza sativa L.)
+
+Awuchi C. G. , Igwe V. S. , Amagwula I. O. , and Echeta C. K. , Health Benefits of Micronutrients (Vitamins and Minerals) and Their Associated Deficiency Diseases: A Systematic Review, International Journal of Food Science. (2020) 3, 1–32, 10.47604/ijf.1024.
+
+Health Benefits of Micronutrients (Vitamins and Minerals) and Their Associated Deficiency Diseases: A Systematic Review
+
+Li X. , Chen C. , Bian X. , Fu Y. , Zhang G. , Liu X. , and Zhang N. , Effect of Germination on Mineral Content Changes in Brown Rice (Oryza sativa L.), Biological Trace Element Research. (2025) 203, no. 1, 535–543, 10.1007/s12011-024-04147-y, 38472512.38472512
+
+Effect of Germination on Mineral Content Changes in Brown Rice (Oryza sativa L.)
+
+Boz H. , Ferulic Acid in Cereals — A Review, Czech Journal of Food Sciences. (2015) 33, no. 1, 1–7, 10.17221/401/2014-CJFS.
+
+Ferulic Acid in Cereals — A Review
+
+Bhuyan D. and Basu A. , Phenolic Compounds: Potential Health Benefits and Toxicity, Utilisation of Bioactive Compounds From Agricultural and Food Waste, 2017, Taylor and Francis, 27–34, 10.1201/9781315151540-3.
+
+Omohimi C. I. , Adegoke A. F. , Olowu A. R. , Onabegun R. T. , Ayeni M. , Morenikeji O. E. , Oke K. E. , Adebayo A. O. , and Sanni L. O. , Evaluation of Brown Rice’s Nutritional, Functional and Pasting Qualities in Relation to Variety and Germination Time, Journal of Agriculture, Food and Environment. (2025) 6, 44–52, 10.47440/jafe.2025.6206.
+
+Evaluation of Brown Rice’s Nutritional, Functional and Pasting Qualities in Relation to Variety and Germination Time
+
+Cáceres P. , Peñas E. , Martínez-Villaluenga C. , Amigo L. , and Frías J. , Enhancement of Biologically Active Compounds in Germinated Brown Rice and the Effect of Sun-Drying, Journal of Cereal Science. (2017) 73, 1–9, 10.1016/j.jcs.2016.11.001.
+
+Enhancement of Biologically Active Compounds in Germinated Brown Rice and the Effect of Sun-Drying
+
+Liu J. , Li Y. , Wang J. , Ding H. , Yang J. , and Zhou Y. , Comparison of Chemical and Functional Components of Different Indica Brown and Germinated Rice, Food Science and Technology. (2022) 42, e19122, 10.1590/fst.19122.
+
+Comparison of Chemical and Functional Components of Different Indica Brown and Germinated Rice
+
+Juricic H. , Cuccioloni M. , Bonfili L. , Angeletti M. , Uberti D. , Eleuteri A. M. , and Cecarini V. , Biochemical, Biological, and Clinical Properties of γ-Oryzanol, Antioxidants. (2025) 14, no. 9, 10.3390/antiox14091099, 41009004.PMC1246649541009004
+
+Biochemical, Biological, and Clinical Properties of γ-Oryzanol
+
+Sitanggang A. B. , Joshua M. , Munarko H. , Kusnandar F. , and Budijanto S. , Increased γ-Aminobutyric Acid Content of Germinated Brown Rice Produced in Membrane Reactor, Food Technology and Biotechnology. (2021) 59, no. 3, 295–305, 10.17113/ftb.59.03.21.6846, 34759761.34759761 PMC8542178
+
+Increased γ-Aminobutyric Acid Content of Germinated Brown Rice Produced in Membrane Reactor
+
+Yodpitak S. , Mahatheeranont S. , Boonyawan D. , Sookwong P. , Roytrakul S. , and Norkaew O. , Cold Plasma Treatment to Improve Germination and Enhance the Bioactive Phytochemical Content of Germinated Brown Rice, Food Chemistry. (2019) 289, 328–339, 10.1016/j.foodchem.2019.03.061, 30955620.30955620
+
+Cold Plasma Treatment to Improve Germination and Enhance the Bioactive Phytochemical Content of Germinated Brown Rice
+
+Anh L. H. , Khanh T. D. , and Xuan T. D. , Biological Roles of Momilactones: Achievements, Challenges, and Promising Approaches to Exploit Their Beneficial Properties, Frontiers in Natural Products. (2023) 2, 1245869, 10.3389/fntpr.2023.1245869.
+
+Biological Roles of Momilactones: Achievements, Challenges, and Promising Approaches to Exploit Their Beneficial Properties
+
+Hasan M. , Quan N. V. , Anh L. H. , Khanh T. D. , and Xuan T. D. , Salinity Treatments Promote the Accumulations of Momilactones and Phenolic Compounds in Germinated Brown Rice, Foods. (2023) 12, no. 13, 10.3390/foods12132501, 37444239.PMC1034019937444239
+
+Salinity Treatments Promote the Accumulations of Momilactones and Phenolic Compounds in Germinated Brown Rice
+
+Rayee R. , Anh L. H. , Khanh T. D. , and Xuan T. D. , Potential Momilactones in Rice Stress Tolerance and Health Advantages, Agronomy. (2024) 14, no. 3, 10.3390/agronomy14030405.
+
+Potential Momilactones in Rice Stress Tolerance and Health Advantages
+
+Beaulieu J. C. , Boué S. M. , and Goufo P. , Health-Promoting Germinated Rice and Value-Added Foods: A Comprehensive and Systematic Review of Germination Effects on Brown Rice, Critical Reviews in Food Science and Nutrition. (2023) 63, no. 33, 11570–11603, 10.1080/10408398.2022.2094887, 35816149.35816149
+
+Health-Promoting Germinated Rice and Value-Added Foods: A Comprehensive and Systematic Review of Germination Effects on Brown Rice
+
+Chima J. and Fasuan T. , Symbiotic and Adverse Interplay of Hypogeal Germination Periods on Brown Rice (Oryza sativa): Nutrient and Non-Nutrient Characteristics, Processing and Nutrition. (2021) 3, no. 1, 1–19, 10.1186/s43014-021-00078-6.
+
+Symbiotic and Adverse Interplay of Hypogeal Germination Periods on Brown Rice (Oryza sativa): Nutrient and Non-Nutrient Characteristics
+
+Cai Y. , Folkerts J. , Folkerts G. , Maurer M. , and Braber S. , Microbiota-Dependent and -Independent Effects of Dietary Fibre on Human Health, British Journal of Pharmacology. (2020) 177, no. 6, 1363–1381, 10.1111/bph.14871, 31663129.31663129 PMC7056464
+
+Microbiota-Dependent and -Independent Effects of Dietary Fibre on Human Health
+
+Ma Z. Q. , Zhang N. , Zhai X. T. , and Tan B. , Structural, Physicochemical and Functional Properties of Dietary Fiber From Brown Rice Products Treated by Different Processing Techniques, LWT. (2023) 182, 114789, 10.1016/j.lwt.2023.114789.
+
+Structural, Physicochemical and Functional Properties of Dietary Fiber From Brown Rice Products Treated by Different Processing Techniques
+
+Reynolds A. N. , Akerman A. , Kumar S. , Pham H. T. D. , Coffey S. , and Mann J. , Dietary Fibre in Hypertension and Cardiovascular Disease Management: Systematic Review and Meta-Analyses, BMC Medicine. (2022) 20, no. 1, 10.1186/s12916-022-02328-x, 35449060.PMC902710535449060
+
+Dietary Fibre in Hypertension and Cardiovascular Disease Management: Systematic Review and Meta-Analyses
+
+McRae M. P. , Dietary Fiber Intake and Type 2 Diabetes Mellitus: An Umbrella Review of Meta-Analyses, Journal of Chiropractic Medicine. (2018) 17, no. 1, 44–53, 10.1016/j.jcm.2017.11.002, 29628808.29628808 PMC5883628
+
+Dietary Fiber Intake and Type 2 Diabetes Mellitus: An Umbrella Review of Meta-Analyses
+
+Tsitsou S. , Athanasaki C. , Dimitriadis G. , and Papakonstantinou E. , Acute Effects of Dietary Fiber in Starchy Foods on Glycemic and Insulinemic Responses: A Systematic Review of Randomized Controlled Crossover Trials, Nutrients. (2023) 15, no. 10, 10.3390/nu15102383, 37242267.PMC1022342037242267
+
+Acute Effects of Dietary Fiber in Starchy Foods on Glycemic and Insulinemic Responses: A Systematic Review of Randomized Controlled Crossover Trials
+
+Oliveira M. E. A. S. , Coimbra P. P. S. , Galdeano M. C. , Carvalho C. W. P. , and Takeiti C. Y. , How Does Germinated Rice Impact Starch Structure, Products and Nutrional Evidences? – A Review, Trends in Food Science & Technology. (2022) 122, 13–23, 10.1016/j.tifs.2022.02.015.
+
+How Does Germinated Rice Impact Starch Structure, Products and Nutrional Evidences? – A Review
+
+Ren C. , Zhang S. , Hong B. , Guan L. , Huang W. , Feng J. , Sha D. , Yuan D. , Li B. , Ji N. , Liu W. , and Lu S. , Germinated Brown Rice Relieves Hyperlipidemia by Alleviating Gut Microbiota Dysbiosis, Journal of Integrative Agriculture. (2023) 22, no. 3, 945–957, 10.1016/j.jia.2023.02.015.
+
+Germinated Brown Rice Relieves Hyperlipidemia by Alleviating Gut Microbiota Dysbiosis
+
+Zhao R. , Fajardo J. , and Shen G. X. , Influence of Brown or Germinated Brown Rice Supplementation on Fecal Short-Chain Fatty Acids and Microbiome in Diet-Induced Insulin-Resistant Mice, Microorganisms. (2023) 11, no. 11, 10.3390/microorganisms11112629, 38004641.PMC1067313738004641
+
+Influence of Brown or Germinated Brown Rice Supplementation on Fecal Short-Chain Fatty Acids and Microbiome in Diet-Induced Insulin-Resistant Mice
+
+Zingg J. M. , Vitamin E: Regulatory Role on Signal Transduction, IUBMB Life. (2019) 71, no. 4, 456–478, 10.1002/iub.1986, 30556637.30556637
+
+Vitamin E: Regulatory Role on Signal Transduction
+
+Asbaghi O. , Sadeghian M. , Nazarian B. , Sarreshtedari M. , Mozaffari-Khosravi H. , Maleki V. , Alizadeh M. , Shokri A. , and Sadeghi O. , The Effect of Vitamin E Supplementation on Selected Inflammatory Biomarkers in Adults: A Systematic Review and Meta-Analysis of Randomized Clinical Trials, Scientific Reports. (2020) 10, no. 1, 17234, 10.1038/s41598-020-73741-6, 33057114.33057114 PMC7560744
+
+The Effect of Vitamin E Supplementation on Selected Inflammatory Biomarkers in Adults: A Systematic Review and Meta-Analysis of Randomized Clinical Trials
+
+Karimi M. , Karimi M. A. , Fayedeh F. , Ziyafati Kafi F. , Kazemi K. , Jahangiri S. , and Asbaghi O. , Effects of Vitamin E Administration on Serum Lipid Profile in Diabetic Patients: A Grade-Assessed Systematic Review and Dose–Response Meta-Analysis of RCTs, Diabetology & Metabolic Syndrome. (2025) 17, no. 1, 10.1186/s13098-025-01833-2, 40682150.PMC1227541540682150
+
+Effects of Vitamin E Administration on Serum Lipid Profile in Diabetic Patients: A Grade-Assessed Systematic Review and Dose–Response Meta-Analysis of RCTs
+
+Wu F. , Yang N. , Touré A. , Jin Z. , and Xu X. , Germinated Brown Rice and Its Role in Human Health, Critical Reviews in Food Science and Nutrition. (2013) 53, no. 1, 451–463, 10.1080/10408398.2010.542259, 23391013.23391013
+
+Germinated Brown Rice and Its Role in Human Health
+
+Suwannasom N. , Kao I. , Pruß A. , Georgieva R. , and Bäumler H. , Riboflavin: The Health Benefits of a Forgotten Natural Vitamin, International Journal of Molecular Sciences. (2020) 21, no. 3, 10.3390/ijms21030950, 32023913.PMC703747132023913
+
+Riboflavin: The Health Benefits of a Forgotten Natural Vitamin
+
+Liu K. , Zheng J. , and Chen F. , Effects of Washing, Soaking and Domestic Cooking on Cadmium, Arsenic and Lead Bioaccessibilities in Rice, Journal of the Science of Food and Agriculture. (2018) 98, no. 10, 3829–3835, 10.1002/jsfa.8897, 29363749.29363749
+
+Effects of Washing, Soaking and Domestic Cooking on Cadmium, Arsenic and Lead Bioaccessibilities in Rice
+
+Al-Naimi M. and Al-Ghouti M. A. , Effects of Soaking, Acidity and Temperature on Cadmium and Lead Removal From Rice, Food Chemistry. (2020) 310, 125591, 10.1016/j.foodchem.2019.125591, 31837531.31837531
+
+Effects of Soaking, Acidity and Temperature on Cadmium and Lead Removal From Rice
+
+Sharafi K. , Yunesian M. , Nodehi R. N. , Mahvi A. H. , Pirsaheb M. , and Nazmara S. , The Reduction of Toxic Metals of Various Rice Types by Different Preparation and Cooking Processes: Human Health Risk Assessment in Tehran Households, Iran, Food Chemistry. (2019) 280, 294–302, 10.1016/j.foodchem.2018.12.060, 30642500.30642500
+
+The Reduction of Toxic Metals of Various Rice Types by Different Preparation and Cooking Processes: Human Health Risk Assessment in Tehran Households, Iran
+
+Acosta-Estrada B. A. , Gutiérrez-Uribe J. A. , and Serna-Saldívar S. O. , Bound Phenolics in Foods: A Review, Food Chemistry. (2014) 152, 46–55, 10.1016/j.foodchem.2013.11.093, 24444905.24444905
+
+Bound Phenolics in Foods: A Review
+
+Khatun S. and Mollah M. M. I. , The Development of Value-Added Yogurt Based on Pumpkin Peel Powder as a Bioactive Powder, Journal of Agriculture and Food Research. (2024) 16, 101098, 10.1016/j.jafr.2024.101098.
+
+The Development of Value-Added Yogurt Based on Pumpkin Peel Powder as a Bioactive Powder
+
+Ti H. , Zhang R. , Zhang M. , Li Q. , Wei Z. , Zhang Y. , Tang X. , Deng Y. , Liu L. , and Ma Y. , Dynamic Changes in the Free and Bound Phenolic Compounds and Antioxidant Activity of Brown Rice at Different Germination Stages, Food Chemistry. (2014) 161, 337–344, 10.1016/j.foodchem.2014.04.024, 24837960.24837960
+
+Dynamic Changes in the Free and Bound Phenolic Compounds and Antioxidant Activity of Brown Rice at Different Germination Stages
+
+Kiokias S. and Oreopoulou V. , A Review of the Health Protective Effects of Phenolic Acids Against a Range of Severe Pathologic Conditions (Including Coronavirus-Based Infections), Molecules. (2021) 26, no. 17, 10.3390/molecules26175405, 34500838.PMC843369034500838
+
+A Review of the Health Protective Effects of Phenolic Acids Against a Range of Severe Pathologic Conditions (Including Coronavirus-Based Infections)
+
+Masuzaki H. , Kozuka C. , Okamoto S. , Yonamine M. , Tanaka H. , and Shimabukuro M. , Brown Rice-Specific γ-Oryzanol as a Promising Prophylactic Avenue to Protect Against Diabetes Mellitus and Obesity in Humans, Journal of Diabetes Investigation. (2019) 10, no. 1, 18–25, 10.1111/jdi.12892, 29978570.29978570 PMC6319487
+
+Brown Rice-Specific γ-Oryzanol as a Promising Prophylactic Avenue to Protect Against Diabetes Mellitus and Obesity in Humans
+
+Hao C. L. , Lin H. L. , Ke L. Y. , Yen H. W. , and Shen K. P. , Pre-Germinated Brown Rice Extract Ameliorates High-Fat Diet-Induced Metabolic Syndrome, Journal of Food Biochemistry. (2019) 43, e12769, 10.1111/jfbc.12769.31353547
+
+Pre-Germinated Brown Rice Extract Ameliorates High-Fat Diet-Induced Metabolic Syndrome
+
+Kim M. , Yoon M. , Cho S. , Lee C. , and Um M. Y. , γ-Oryzanol Ameliorates Depressive Behavior in Ovariectomized Mice by Regulating Hippocampal Nitric Oxide Synthase: A Potential Therapy for Menopausal Depression, Molecular Nutrition & Food Research. (2024) 68, no. 3, e2300253, 10.1002/mnfr.202300253, 38054627.38054627
+
+γ-Oryzanol Ameliorates Depressive Behavior in Ovariectomized Mice by Regulating Hippocampal Nitric Oxide Synthase: A Potential Therapy for Menopausal Depression
+
+Quan N. V. , Xuan T. D. , Tran H.-D. , Ahmad A. , Khanh T. D. , and Dat T. D. , Contribution of Momilactones A and B to Diabetes Inhibitory Potential of Rice Bran: Evidence From In Vitro Assays, Saudi Pharmaceutical Journal. (2019) 27, no. 5, 643–649, 10.1016/j.jsps.2019.03.006, 31297018.31297018 PMC6598221
+
+Contribution of Momilactones A and B to Diabetes Inhibitory Potential of Rice Bran: Evidence From In Vitro Assays
+
+Chen W. and Xu D. , Phytic Acid and Its Interactions in Food Components, Health Benefits, and Applications: A Comprehensive Review, Trends in Food Science & Technology. (2023) 141, 104201, 10.1016/j.tifs.2023.104201.
+
+Phytic Acid and Its Interactions in Food Components, Health Benefits, and Applications: A Comprehensive Review
+
+Dinicola S. , Unfer V. , Facchinetti F. , Soulage C. O. , Greene N. D. , Bizzarri M. , Laganà A. S. , Chan S. Y. , Bevilacqua A. , Pkhaladze L. , Benvenga S. , Stringaro A. , Barbaro D. , Appetecchia M. , Aragona C. , Espinola M. S. B. , Cantelmi T. , Cavalli P. , Chiu T. T. , Copp A. J. , D′Anna R. , Dewailly D. , Di Lorenzo C. , Diamanti-Kandarakis E. , Marín I. H. , Hod M. , Kamenov Z. , Kandaraki E. , Monastra G. , Oliva M. M. , Nestler J. E. , Nordio M. , Ozay A. C. , Papalou O. , Porcaro G. , Prapas N. , Roseff S. , Vazquez-Levin M. , Vucenik I. , and Wdowiak A. , Inositols: From Established Knowledge to Novel Approaches, International Journal of Molecular Sciences. (2021) 22, no. 19, 10575, 10.3390/ijms221910575, 34638926.34638926 PMC8508595
+
+Inositols: From Established Knowledge to Novel Approaches
+
+Baldassarre M. P. A. , Di Tomo P. , Centorame G. , Pandolfi A. , Di Pietro N. , Consoli A. , and Formoso G. , Myoinositol Reduces Inflammation and Oxidative Stress in Human Endothelial Cells Exposed In Vivo to Chronic Hyperglycemia, Nutrients. (2021) 13, no. 7, 10.3390/nu13072210, 34199095.PMC830827034199095
+
+Myoinositol Reduces Inflammation and Oxidative Stress in Human Endothelial Cells Exposed In Vivo to Chronic Hyperglycemia
+
+Fijałek P. , Karczmarz J. , Paprocka A. , Gutowska M. , Kosińska A. , Świrk U. , and Orzechowska J. , Inositol–Multidimensional Support for Metabolic and Mental Health, Medical Sciences. (2025) 29, e23ms3530, 10.54905/disssi.v29i156.e23ms3530.
+
+Inositol–Multidimensional Support for Metabolic and Mental Health
+
+Greff D. , Juhász A. E. , Váncsa S. , Váradi A. , Sipos Z. , Szinte J. , and Horváth E. M. , Inositol Is an Effective and Safe Treatment in Polycystic Ovary Syndrome: A Systematic Review and Meta-Analysis of Randomized Controlled Trials, Reproductive Biology and Endocrinology. (2023) 21, no. 1, 10.1186/s12958-023-01055-z, 36703143.PMC987896536703143
+
+Inositol Is an Effective and Safe Treatment in Polycystic Ovary Syndrome: A Systematic Review and Meta-Analysis of Randomized Controlled Trials
+
+Adedeji O. , Nathan B. , and Sunday G. , Production of a Functional Snack From Germinated Brown Rice Fermented With Baobab Pulp (Adansonia digitata L.) as a Starter, Cereal Chemistry. (2024) 101, no. 6, 1238–1245, 10.1002/cche.10822.
+
+Production of a Functional Snack From Germinated Brown Rice Fermented With Baobab Pulp (Adansonia digitata L.) as a Starter
+
+Dokduang H. , Katenak A. , Kittirat Y. , Tomacha J. , Promraksa B. , Taing L. , Nakorn S. , Klanrit P. , Namwat N. , Titapun A. , and Loilome W. , Chemical Composition and Anticancer Potential of Water Extracts Derived From Ground Powder of Thai Germinated Brown Rice (Oryza sativa L.), Natural Product Research. (2026) 40, no. 8, 2152–2159, 10.1080/14786419.2025.2457017, 39862045.39862045
+
+Chemical Composition and Anticancer Potential of Water Extracts Derived From Ground Powder of Thai Germinated Brown Rice (Oryza sativa L.)
+
+Bosco G. , Consoli V. , Pino A. , Vaccalluzzo A. , Caggia C. , Sorrenti V. , and Randazzo C. L. , Development of a Synbiotic Formulation Based on Germinated Brown Rice and Probiotics Suitable to Support Women’s Well-Being, Food Bioscience. (2025) 74, 108006, 10.1016/j.fbio.2025.108006.
+
+Development of a Synbiotic Formulation Based on Germinated Brown Rice and Probiotics Suitable to Support Women’s Well-Being
+
+Jarupinthusophon S. , Preechataninrat P. , and Anurukvorakun O. , Development of Liquid Crystal Cream Containing Germinated Brown Rice, Applied Sciences. (2022) 12, no. 21, 11113, 10.3390/app122111113.
+
+Development of Liquid Crystal Cream Containing Germinated Brown Rice
+
+He B. , Shi J. , Liu K. , Cheng J. , Wang W. , Wang Y. , and Li A. , Evaluation of the Available Energy Value and Amino Acid Digestibility of Brown Rice Stored for 6 Years and Its Application in Pig Diets, Animals. (2023) 13, no. 21, 10.3390/ani13213381, 37958136.PMC1064941337958136
+
+Evaluation of the Available Energy Value and Amino Acid Digestibility of Brown Rice Stored for 6 Years and Its Application in Pig Diets
+
+Dangmanee N. , Germinated Sang Yod Brown Rice as a Novel Prebiotic for Synbiotic Dietary Supplement Development, ASEAN Journal of Scientific and Technological Reports. (2023) 27, no. 1, 37–43, 10.55164/ajstr.v27i1.249850.
+
+Germinated Sang Yod Brown Rice as a Novel Prebiotic for Synbiotic Dietary Supplement Development
+
+Zakaria N. N. A. , Desa N. N. M. , Mohamad A. Z. , Jamal K. , Haris N. W. , Jaafar N. I. N. , and Daud M. F. , Antioxidant and Phytochemical Content of Commercial Brown Rice (Ecobrown) and White Rice (Jasmine, Jati Super Special and Manggo Thai) for Potential Cosmetic Rice Powder Raw Materials, Journal of Tropical Resources and Sustainable Science. (2020) 8, no. 2, 114–118, 10.47253/jtrss.v8i2.632.
+
+Antioxidant and Phytochemical Content of Commercial Brown Rice (Ecobrown) and White Rice (Jasmine, Jati Super Special and Manggo Thai) for Potential Cosmetic Rice Powder Raw Materials
+
+Chai X. , Sun X. , Qi X. , Shan A. , and Feng X. , Food Security: Nutritional Characteristics, Feed Utilization Status and Limiting Factors of Aged Brown Rice, Agriculture. (2024) 14, no. 6, 10.3390/agriculture14060858.
+
+Food Security: Nutritional Characteristics, Feed Utilization Status and Limiting Factors of Aged Brown Rice

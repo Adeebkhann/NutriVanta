@@ -1,0 +1,13 @@
+{
+  "total_base": 3013,
+  "joined_en": 1561,
+  "mismatches": 0,
+  "independently_calculated": 27,
+  "by_keto_class": {
+    "keto_compatible": 0,
+    "portion_dependent": 0,
+    "usually_unsuitable": 27,
+    "insufficient_data": 1534
+  },
+  "staged_count": 0
+}

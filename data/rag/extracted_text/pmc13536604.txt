@@ -1,0 +1,891 @@
+Exploring finger millet as an underutilised African indigenous grain crop for functional food development, sustainable nutrition, and health
+
+Introduction
+
+Food insecurity and malnutrition remain major challenges in Sub-Saharan Africa, driven by climate change and agricultural systems that rely heavily on a few staple crops, including maize, rice, and wheat. The prioritisation of these crops during the Green Revolution has contributed to the neglect of nutrient-rich indigenous grains. Finger millet (Eleusine coracana), an indigenous African cereal, has attracted increasing attention because of its exceptional nutritional composition, climate resilience, and potential for functional food development. This review evaluated the role of finger millet in promoting sustainable nutrition, health, and food security.
+
+Methods
+
+A semi-systematic narrative review was conducted following Snyder’s review framework and guided by PRISMA principles for literature identification and screening. Literature published between March 2025 and April 2026 was retrieved from Google Scholar, PubMed, ScienceDirect, Scopus, JSTOR, and ResearchGate using predefined search terms related to finger millet, indigenous grains, nutrition, food security, and functional foods amongst others. An initial 245 articles were identified; after removing 86 duplicates and excluding 12 studies during screening, 147 peer-reviewed articles met the inclusion criteria and were qualitatively synthesised.
+
+Results
+
+The reviewed evidence demonstrates that finger millet is rich in calcium, iron, magnesium, zinc, dietary fibre, and bioactive phytochemicals with antioxidant properties. The crop exhibits excellent drought tolerance and adapts well to marginal environments, making it suitable for climate-resilient agriculture. Finger millet is widely utilised in traditional foods, weaning products, fermented beverages, livestock feed, and value-added products including flour, bakery products, and noodles. However, its wider adoption is constrained by labour-intensive production and post-harvest processing, lower yields than major cereals, pest and weed infestations, limited mechanisation, weak market integration, and inadequate research investment.
+
+Discussion
+
+Finger millet represents a promising underutilised indigenous grain for functional food development, sustainable nutrition, and climate-resilient food systems. Addressing production constraints through improved breeding, mechanisation, research investment, and value-chain development could substantially enhance its contribution to dietary diversification, improved public health, and sustainable food and nutrition security.
+
+Introduction
+
+The definition of food security has evolved over the past five decades into four interrelated pillars: availability, accessibility, utilisation, and stability. Food security is therefore defined as the availability, accessibility, utilisation, and stability of sufficient, safe, and nutritious food at all times (1). This requires food to be available in adequate quantities, physically and economically accessible, effectively utilised and assimilated by the body, and consistently available to support a healthy and active life (2). In contrast, nutrition security refers to the availability, accessibility, and utilisation of foods that provide all essential nutrients in sufficient quantities to meet daily dietary requirements, thereby supporting growth, physiological functions, immunity, and disease prevention (2).
+
+Food and nutrition insecurity remain major global challenges, with the greatest burden occurring in sub-Saharan Africa (3). The number of hungry people in Africa increased from an estimated 17 million in 2021 to more than 226 million (4), with approximately one in four people experiencing chronic hunger (4). Chronic hunger results from prolonged inadequate dietary energy intake, generally below 1800 kcal per day, the minimum required to sustain a healthy and active life (5).
+
+Historically, food security assessments focused primarily on food availability, often overlooking nutritional quality and contributing to hidden hunger (6). Hidden hunger occurs when sufficient food is available but fails to provide adequate micronutrients. From the 1950s to the early 2000s, agricultural efforts largely prioritised increasing food production rather than improving nutritional quality (7). Consequently, ensuring access to adequate and nutritious food remains a fundamental human right and an urgent global priority.
+
+Children under 5 years of age, women of reproductive age, and older adults are disproportionately affected by food and nutrition insecurity (8). These challenges are further exacerbated by climate variability, economic instability, political factors, and pandemics such as COVID-19, all of which threaten progress towards Sustainable Development Goal 2 (SDG 2), which aims to end hunger by 2030 (3, 9). Although sub-Saharan Africa possesses approximately 60% of the world’s arable land, it contributes only about 10% of global food production (10). This disparity has contributed to a steady rise in undernourishment over the past two decades (11), underscoring the need for interventions that improve food availability, accessibility, and nutritional quality.
+
+The underutilisation of Africa’s agricultural potential highlights the need to integrate indigenous knowledge systems (IKS), including underutilised indigenous grains, into food and nutrition security strategies. These crops offer considerable potential to alleviate food shortages, reduce micronutrient deficiencies, and enhance agricultural diversity (12). Despite their abundance across Africa, indigenous grains remain largely neglected. Compared with major cereals such as maize, rice, and wheat, many indigenous grains exhibit greater tolerance to drought, diseases, and poor soils (13). This review therefore examines the potential contribution of African underutilised indigenous grains to food and nutrition security, with particular emphasis on finger millet (Eleusine coracana).
+
+Several recent reviews have comprehensively examined the nutritional composition, bioactive compounds, and processing characteristics of finger millet (14–17). However, two important gaps remain. First, most reviews present finger millet’s nutritional and health benefits as broadly applicable without adequately considering the African historical and food systems context. Although finger millet originated in Africa (18), it was marginalised, together with other indigenous grain crops, during the Green Revolution. This review places finger millet within that historical context, linking its continued underutilisation to agricultural research priorities and crop investment patterns rather than treating its neglect as incidental.
+
+Second, previous reviews often synthesise evidence from in vitro, animal, and human studies without distinguishing the relative strength of evidence. This review explicitly differentiates mechanistic findings from clinical evidence, highlighting where promising laboratory results, such as enzyme inhibition assays, have yet to be confirmed by adequately powered human studies. It also critically evaluates the quality of available production statistics, demonstrating that FAO data aggregates all millet species, thereby obscuring finger millet-specific production trends and the identity of the leading producer. Finally, this review presents an integrated conceptual framework linking climate change, sustainable agriculture, finger millet production, nutritional benefits, functional food development, and health outcomes as interconnected components of a single system. Collectively, these perspectives address not only current knowledge on finger millet but also the evidentiary, statistical, and contextual gaps that remain insufficiently addressed in the existing literature.
+
+Literature search methodology
+
+Review design
+
+This review follows a semi-systematic (narrative) methodology using the approach outlined by Snyder (19), rather than a fully systematic or meta-analysis review. This method was selected because the literature on finger millet as a functional food and nutritional source is methodologically heterogenous, spanning agronomy, food science, nutrition, and human health and therefore it is not well suited for the narrow, homogeneous outcome pooling required by the PRISMA style systematic or meta-analysis review. A semi systematic or narrative review allows for a transparent, reproducible search and selection process whilst maintaining the flexibility to synthesise qualitative and quantitative evidence across disciplinary boundaries.
+
+Search strategy
+
+A thorough literature search was conducted between March 2025 and April 2026 using search engines such as Google scholar, PubMed, Science Direct, Scopus, JSTOR, and Research following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines gate to gather documented information on finger millet. The PRISMA guidelines were adopted to ensure rigorous and transparent information gathering. The focus was on finger millet phytochemistry, biological activities, as well as cultivation practises and its potential contribution to mitigating food insecurity and malnutrition, as well as its health benefits. The search terms included “food insecurity,” “Green Revolution,” “malnutrition,” “undernourishment,” “indigenous grains,” “underutilised grains,” “millets,” “finger millet,” and “Eleusine coracana.”
+
+Eligibility criteria: inclusion and exclusion criteria
+
+The screening process was conducted in a structured and transparent manner to ensure that only relevant and methodological studies were included in the review (19). Initially, all retrieved articles were screened by reading their titles and abstracts. Studies that were clearly unrelated to indigenous African grains, millets, finger millet, Eleusine coracana, food security, food insecurity, nutrition, malnutrition, or indigenous knowledge systems were excluded at this stage. Duplicate records identified across databases were removed prior to further screening.
+
+Following the initial screening, full-text articles were assessed for eligibility. Studies were excluded if they did not directly address the research objectives, lacked sufficient methodological detail, or presented inadequate sample sizes. Non-peer-reviewed publications, opinion pieces, thesis, and editorial articles were also excluded to maintain scientific rigour. The reviewer workflow involved a systematic and consistent evaluation of each study against predefined inclusion and exclusion criteria. Only studies focusing on African indigenous and underutilised grain species were considered, with particular emphasis on nutritional compositions, bioactive compounds, and their role in addressing food insecurity and malnutrition. Studies investigating cultivation practises, processing methods, and utilisation of finger millet and related grains were also included. The selection process was conducted as follows: the initial search resulted in 245 articles. After deleting 86 duplicates, 159 articles were screened using the title and abstract and 12 articles were removed because they did not meet fit the inclusion requirements. A total of 147 articles were evaluated and included in the review. Figure 1 simplifies this data by presenting a complete diagram of the entire selection process.
+
+Illustrates the literature search and data search compilation detailing the number of screened, excluded and included reports for the review.
+
+Review framework and scope
+
+To ensure conceptual clarity and alignment of the included evidence, this review was driven by a modified Population Intervention Comparator Outcomes Study design (PICOS) framework. Since the review synthesised several study designs, no explicit comparison was needed. Adoption of this paradigm gave topic synthesis and literature selection an organised foundation. Conclusions about nutritional and functional benefits are solely based on peer-reviewed experimental results and traditional practises are presented to provide cultural and historical context.
+
+Climate change, food insecurity, and the need for resilient indigenous crops
+
+Climate change is one of the leading drivers of food and nutrition insecurity in Africa. Its impacts, including prolonged droughts, rising temperatures, and increasingly variable rainfall patterns, have significantly reduced agricultural productivity (20). This is particularly evident in southern Africa, where agriculture is predominantly rainfed (21). Global warming is projected to increase undernourishment in sub-Saharan Africa by 25–90% by 2050 (22, 23). For example, a study conducted in Niger reported an association between maternal and neonatal mortality, with poor nutrition identified as a contributing factor (24). These findings highlight the need for policies that strengthen nutrition under changing climatic conditions. At the same time, continued population growth will increase the demand for food (25). Together, climate change, population growth, and economic instability underscore the urgent need to develop sustainable food systems that harness local resources and indigenous knowledge to increase the production of nutritious foods.
+
+In southern Africa, drought and rising temperatures have substantially reduced agricultural production. Approximately 95% of farming in the region is rainfed, making it highly vulnerable to climate variability and exacerbating food insecurity (21). Declining agricultural productivity, coupled with socio-economic challenges such as unemployment, perpetuates poverty and limits the capacity of smallholder farmers to adapt to changing climatic conditions (26, 27). Women and children are particularly vulnerable because they already experience disproportionately high rates of undernutrition and micronutrient deficiencies (28). Consequently, climate change reduces food availability, increases malnutrition, worsens health outcomes, lowers labour productivity, and weakens household and national economies (29). Although climate-smart agriculture, including practises such as intercropping, offers promising adaptation strategies, implementation remains limited. These challenges highlight the need to complement existing interventions by promoting African underutilised indigenous grains as climate-resilient crops capable of strengthening food and nutrition security.
+
+Understanding this vulnerability requires examining the agricultural policies that shaped crop production in Africa. Agriculture aims to provide sufficient, safe, and nutritious food that meets dietary needs and preferences for a healthy and active life, yet this objective remains elusive across much of the continent (30). Since the Green Revolution began in the 1940s, global food production has consistently outpaced population growth (31). The Green Revolution was characterised by the widespread adoption of high-yielding crop varieties, mechanisation, and chemical fertilisers, resulting in increased crop yields and shorter production cycles (31). However, these gains were driven primarily by investments in rice, wheat, and maize and were far less evident in Africa.
+
+Although approximately 30,000 edible crop species exist, only about five currently provide most of the world’s food supply, including the major cereals prioritised during the Green Revolution (18, 147). These staple crops contribute approximately 40–60% of global dietary energy intake (156). Rice (Oryza sativa L.) was domesticated in China about 9,000 years ago (32) and, although its introduction into Africa remains debated, Kehinde (33) suggests it was brought to West Africa by the Portuguese around 1,500 AD. Wheat (Triticum aestivum L.) originated in southwestern Asia around 10,000 BC (34) and was introduced into Africa approximately 90 years ago (18). Maize (Zea mays L.), domesticated about 9,000 years ago in southwestern Mexico (35), reached Africa approximately 500 years ago during the Columbian Exchange (18).
+
+According to Pingali (36), these crops received substantial research investment and institutional support in Japan, the United States, and Europe, driving remarkable production increases of 108, 208, and 157% for rice, wheat, and maize, respectively. However, these gains largely excluded Africa. This disparity may partly reflect limited investment in indigenous African crops, whilst research and development focused predominantly on species originating outside the continent. Consequently, indigenous grains were progressively neglected, and their cultivation declined (18), despite having been domesticated in Africa long before the Green Revolution (Table 1).
+
+An overview of millets.
+
+Because human diets depend largely on available crops, the emphasis on a few staple cereals reduced agricultural diversity and dietary diversity (37). Although the Green Revolution substantially improved food availability, reliance on a limited number of staple crops has been associated with micronutrient deficiencies, malnutrition, and an increasing prevalence of non-communicable diseases (38). Diversifying crop production has been shown to improve dietary diversity and micronutrient intake, thereby enhancing nutritional adequacy (39, 40).
+
+The intensive use of chemical fertilisers to sustain high crop yields has also negatively affected soil health by reducing microbial diversity, altering soil pH, decreasing soil porosity, and contributing to water contamination (41). Likewise, monoculture-based farming systems, another defining feature of the Green Revolution, lack the genetic diversity needed to adapt to changing environmental conditions, making them increasingly vulnerable to climate change (42). These limitations emphasise the need to integrate locally available, nutrient-rich crops into mainstream agriculture. Underutilised indigenous grains offer considerable potential to complement conventional cereals whilst enhancing dietary quality, increasing agricultural biodiversity, improving soil health, strengthening ecosystem resilience, and promoting more climate-resilient farming systems.
+
+Africa possesses a rich diversity of indigenous grain crops with considerable potential to strengthen food and nutrition security. Underutilised crops are species that were once widely cultivated within their native communities but have gradually declined in use despite their nutritional value, adaptability, and health benefits (43, 44). Often referred to as orphan, neglected, or lost crops, many have experienced a steady decline in cultivation since the Green Revolution (45). Their prolonged neglect has resulted in many being regarded as wild species, weeds, or “poor man’s foods” (46). However, growing concerns over food and nutrition insecurity have renewed interest in these crops because of their potential to alleviate hunger, improve dietary quality, and enhance agricultural resilience (47). Today, they continue to be cultivated primarily by smallholder farmers in resource-poor communities (48).
+
+Millets: diversity, domestication, and nutritional composition
+
+Millet species, including finger millet (Eleusine coracana (L.) Gaertn.), proso millet (Panicum miliaceum L.), foxtail millet (Setaria italica (L.) P. Beauv.), kodo millet (Paspalum scrobiculatum L.), and pearl millet (Pennisetum glaucum (L.) R. Br.), represent a diverse group of ancient crops with origins spanning across Africa and Asia (49). As shown in Table 1, the domestication of these grains started millennia ago in various parts of the world and are currently cultivated across various parts of the world. Their cultivation is more prevalent in semi-arid and marginal environments (49). However, despite their wide global distribution across different regions, their global production remains extremely low when compared with conventional crops such as rice and maize (18).
+
+As shown in Table 1, millets are multifunctional crops that, in addition to supporting human nutrition, are used in the production of traditional fermented alcoholic beverages, the production of animal feed, and can be used as cover crops to improve soil health and promote environmental sustainability (50). All these applications further emphasise the significance of millets in human livelihoods. Due to their adaptability to harsh climatic conditions, tolerance of poor soils, and high nutritional value, these grains have considerable potential to improve food and nutrition security. However, comprehensive research on individual millet species is needed to better understand their roles in sustainable agricultural systems, their contributions to future food and nutrition security strategies, and their associated broader health benefits. According to Singh et al. (49), millets are a group of small-seeded cereal crops belonging to the Poaceae family, characterised by their distinctive inflorescences and unique morphological, physiological, and nutritional attributes. They were domesticated independently in several regions of the world, including East Asia, South Asia, West Africa, and East Africa, with proso millet and foxtail millet recognised as the earliest domesticated millets in China approximately 10,000 years ago (18). Archaeological evidence also indicates that several millet species were domesticated in Africa, where they have been cultivated since approximately 4,500 to 5,000 and have long served as important food crops (51, 52) (151).
+
+Today, millets are widely cultivated in countries such as India, Niger, Sudan, Nigeria, and Chad, occupying approximately 32.2 million hectares globally (53). In southern Africa, they are predominantly produced by smallholder farmers in countries including South Africa, Zambia, and Zimbabwe, where they remain an important component of traditional farming systems (18). These indigenous and underutilised cereals play a significant role in supporting the livelihoods and food security of rural and marginalised communities, many of whom depend on them as a major source of dietary energy and essential nutrients (48). In regions where millets are staple foods, they constitute a substantial proportion of daily dietary intake. Amongst the various millet species, finger millet is particularly noteworthy because of its exceptional tolerance to drought, poor soils, and other environmental stresses, together with its distinctive nutritional constituents and functional properties (18). These attributes make it one of the most promising climate-resilient crops for enhancing sustainable agriculture. In addition, millets are excellent sources of minerals and vitamins (Table 2) as well as proximate constituents (Table 3), making them valuable for addressing malnutrition and micronutrient deficiencies (43).
+
+Comparative mineral and vitamin content of different types of millets and maize.
+
+Proximate compositions of different millets and maize.
+
+Finger millet: origin, taxonomy, morphology, ecology, and agronomy
+
+Despite its long history of cultivation, the importance of finger millet has declined over time because of the global dominance of the major staple cereals (18). Nevertheless, its exceptional adaptability to marginal environments and high nutritional value have renewed interest in the crop as a sustainable solution to food and nutrition insecurity.
+
+Non-the-less, this crop belongs to the family Poaceae and is taxonomically distinct from most cultivated millets, as it is classified within the subfamily Chloridoideae and tribe Chlorideae, whereas most other millets belong to the subfamily Panicoideae (54). It is the fourth most important millet globally after sorghum, pearl millet, and foxtail millet (55). The crop is predominantly self-pollinating, with only about 1% natural cross-pollination occurring through wind. It is a tetraploid species (2n = 4x = 36) believed to have evolved from its wild progenitor, Eleusine africana (54).
+
+Finger millet is a fast-growing C₄ annual grass that matures within 3–6 months and typically reaches 30–150 cm in height, although plants may grow up to 170 cm under favourable conditions (56). It produces long, narrow leaves, and its relatively small leaf area contributes to reduced water loss and improved adaptation to high-temperature environments. The crop performs well at elevations between 1,000 and 2,000 m above sea level in eastern and southern Africa (57). It grows optimally at approximately 23 °C but tolerates temperatures ranging from 11 to 35 °C and performs best under seasonal rainfall of 500–1,000 mm. Although widely recognised for its drought tolerance, prolonged intermittent or terminal drought can still significantly reduce grain yield (58).
+
+The ability of finger millet to produce relatively stable yields under marginal environmental conditions, combined with its exceptional nutritional value, makes it a promising crop for climate-resilient and sustainable agriculture. Fully exploiting this potential, however, requires a comprehensive understanding of its cultivation requirements and agronomic management practises that maximise productivity across diverse agroecological conditions (Figure 2).
+
+Finger millet plant at different maturity stages from a green healthy growing plant to a mature brown plant. The common name “finger millet” is derived from its distinctive digitate inflorescence, in which the spikes resemble the fingers of a hand (129). As illustrated in Figure 1, exhibits six distinct developmental stages of finger millet: (a) the vegetative stage, marked by tillering and leaf development at the base of the plant, progressing through (b) stem elongation and booting, during which the panicle begins to develop within the leaf sheaths. (c) This is followed by the panicle emergence and inflorescence development where the characteristic finger-like spikes forms and expand whilst still green. (d) The grain filling stage is characterised by a fully emerged green panicle head with developed grains. (e) The final stages of grain development and ripening as the fingers fill with grain and shift from green to a reddish-brown hue during grain-filling resulting in (f) full physiological maturity, when the panicle and surrounding foliage dry out and turn straw-coloured, signalling readiness for harvest. Finger millet is also known by numerous local names, reflecting its wide geographical distribution and cultural importance. These include African millet (England), ragi/mandua (India), korakan (France), bulo (Uganda), dagusa/tokuso (Ethiopia), wimbi (East Africa – Swahili), telebun (Sudan), uphoko/rapoko/zviyo/njera/rukweza (Zimbabwe) or telebun in the Sudan (60, 130).
+
+Cultivation and agronomic practises
+
+The productivity and resilience of finger millet are influenced by several agronomic factors, including site selection, planting time, nutrient management, weed control, and harvesting practises. Table 4 summarises the recommended cultivation and agronomic practises for finger millet, adapted from Praveen et al. (59).
+
+Finger millet cultivation and agronomic practises.
+
+Adapted from Praveen et al. (59).
+
+Constraints to production, commercialisation, and value chains
+
+The successful cultivation of finger millet is often constrained by a combination of biotic, abiotic, agronomic, and socio-economic factors.
+
+Socio-economic constraints
+
+Finger millet production remains low in Africa despite its value as a staple crop in some regions. For instance, farm yields in Uganda are less than 1,000 kg/ha compared to potential yields of up to 5,000 kg/ha under research conditions (60). This large gap yield is mostly determined or influenced by socio economic constraints such as low yielding unimproved varieties, poor agronomic practises, and inadequate post-harvest handling of the grains (60). Smallholder farmers often exchange seed varieties informally without prior improvement or evaluation, primarily for sharing purposes. This results in continued use of traditional seeds which are often associated with losses (61). Consequently, limited research is conducted on the crops they cultivate, as production practises rely on traditional knowledge passed down across generations, despite changing environmental conditions. Finger millet is a labour-intensive crop, however its production lacks machinery as it is mostly cultivated by small holder farmers (62). This hinders the expansion of small holder farmers who cultivate it. Also, finger millet is categorised as an underutilised crop since it has been receiving little attention and research when compared to other grains such as maize, thereby limiting improvement on its cultivation area. However, finger millet possesses high adaptability characteristics to harsh environmental conditions suggesting that addressing these socio-economic constraints could significantly enhance productivity and contribute to food security (63).
+
+Finger millet value-chain, market, and institutional constraints to African production and commercialisation
+
+The finger millet market is often concentrated to certain regions and population groups such as parts of Kenya’s Eastern and Nyanza regions, Tanzania’s central and northern zones, Uganda’s eastern and northern areas and is not broadly commercialised like rice and maize which can be found almost in all parts of a country. In Zimbabwe, it is sparsely distributed throughout the Matabeleland and Midlands provinces, and parts of Mashonaland provinces. However, in South Africa, production is concentrated in the Venda speaking regions of the Limpopo province and virtually forgotten in the remaining regions. A study focussing on the consumption of finger millet in these countries revealed that the crop is mostly consumed in rural areas when compared to urban areas (18). Additionally, with an increase in income, there is also an increase in finger millet consumption, however per capita consumption of finger millet remains lower than that of wheat and maize (64). As a result, the relatively limited market demand reinforces existing value-chain constraints, reducing incentives for producers, processors and other stakeholders to invest in long-term commercial relationships.
+
+A survey of 53 sorghum and finger millet processing firms in Kenya, Tanzania, and Uganda, three of Africa’s leading producers, found that processing is dominated by small- and medium-scale enterprises with limited capacity to absorb price fluctuations or invest in improved equipment and machinery (65). Most firms employed between eight and ten workers and had an annual grain demand of less than 50 tonnes, with Kenya being the exception, where annual demand exceeded 600 tonnes (65). The study also revealed weak linkages between producers and processors. Whilst approximately two-thirds of processors in Kenya and one-third in Tanzania and Uganda sourced grain directly from farmers, challenges related to contract enforcement and transport often forced them to rely on traders instead (65).
+
+These value-chain challenges are compounded by weaknesses in seed systems, farmer organisation, and access to production resources. Formal finger millet seed systems remain poorly developed compared with those of major staple crops, leaving most farmers dependent on informal seed networks. A study involving 1,001 rural households in Kenya, Tanzania, and Uganda found significant gender disparities in access to extension services, farmer groups, and farmer-to-farmer seed exchange networks amongst producers of beans, finger millet, and sorghum (66). Women had fewer links to formal extension services and input suppliers than men, despite playing a central role in finger millet production and processing. These institutional inequalities limit access to improved seed, technical knowledge, and production inputs, ultimately constraining crop productivity.
+
+Weak farmer-processor linkages, underdeveloped seed systems, and limited collective marketing infrastructure constitute the major constraints to finger millet commercialisation. These challenges are closely interconnected. Poor seed systems and inadequate institutional support reduce productivity and grain quality, resulting in inconsistent supplies that weaken relationships between farmers and processors. Consequently, processors increasingly depend on intermediaries, whilst limited marketing channels contribute to unstable markets and high grain prices. Addressing these constraints therefore requires integrated interventions that simultaneously strengthen seed systems, farmer organisations, market linkages, and value-chain infrastructure. An additional challenge is the geographic concentration of finger millet production within relatively few regions, which has contributed to limited research investment and hindered its integration into mainstream food systems.
+
+Biotic and abiotic constraints
+
+In addition to socioeconomic constraints, production of finger millet is also negatively affected by biotic and abiotic factors. These significantly affect crop production by determining plant health, growth rates, and overall yield (67). Biotic factors include diseases, weeds, and insects whilst abiotic factors include drought.
+
+Biotic stressors
+
+Blast disease
+
+Blast disease, caused by the fungus Pyricularia grisea (teleomorph: Magnaporthe grisea), is the most economically important biotic constraint to finger millet production. The disease causes yield losses of 50–90% in Uganda and approximately 16% in western Ethiopia. It also infects other cereal crops, including wheat, rice, pearl millet, and foxtail millet, resulting in substantial yield losses across Africa and Asia (60). The pathogen attacks all above-ground parts of the plant throughout its growth cycle. Leaf symptoms are characterised by grey, elliptical or diamond-shaped lesions that reduce photosynthetic capacity, impair physiological development, and ultimately decrease grain yield. The fungus damages the parenchymatous, sclerenchymatous, and vascular tissues, restricting the translocation of nutrients to developing grains, thereby reducing grain formation. Seed infection further lowers germination, compromising subsequent crop establishment (68).
+
+Management of blast disease includes cultural practises such as early planting, effective weed control, and crop rotation, although these measures alone rarely provide adequate control. Fungicides, including pyroquilon, tricyclazole, mancozeb, and carbofuran, have proven effective; however, their high-cost limits adoption by resource-poor smallholder farmers, and their widespread use raises environmental concerns. Consequently, the development and cultivation of blast-resistant finger millet varieties, such as NAROMIL 1–5 and SEREMI 2, combined with appropriate agronomic practises, have been proposed as a more sustainable and economically viable management strategy (60).
+
+Weeds
+
+Weeds are amongst the major constraints affecting finger millet production, with grass weeds posing the greatest challenge because of their morphological similarity to finger millet. This problem is particularly prevalent in broadcast cultivation systems, where distinguishing between the crop and weeds during early growth stages is difficult (69). In addition, parasitic weeds belonging to the genus Striga (family Orobanchaceae) are highly destructive, attaching to finger millet roots and remaining difficult to detect until significant damage has occurred (70). Striga hermonthica (Del.) Benth. is one of the most damaging species affecting finger millet, causing substantial yield reductions and increasing labour requirements for control measures (71). Because Striga species establish underground on host roots, infestations can remain undetected and spread across multiple farms before effective management is implemented (72). In Ethiopia, Striga accounts for approximately 55% of the production constraints experienced by finger millet farmers (60, 73). Therefore, promoting access to improved resistant varieties, such as the Striga-resistant Baruda variety developed in Ethiopia, is essential for reducing losses amongst smallholder farmers (60).
+
+Pests and bugs
+
+Several insect pests affect finger millet production, with stem borers and ragi aphids amongst the most destructive. Stem borers, particularly the pink stem borer (Sesamia inferens), cause damage from the seedling stage through to grain maturity (74). The larvae enter the leaf whorl and feed on soft tissues, producing characteristic pinhole damage that becomes visible when affected leaves unfold. As larvae tunnel into the stems, they disrupt vascular tissues, resulting in drying of the central shoot during the vegetative growth stage and ultimately reducing crop productivity (74).
+
+The ragi aphid (Tetraneura nigriabdominalis) is another important pest belonging to the family Aphididae. It colonises finger millet roots near the collar region (Figure 3) and is frequently associated with ants (75). This association results from a mutualistic relationship in which aphids provide ants with honeydew, whilst ants offer protection, feeding assistance, and transportation to aphids (76). Ragi aphids are typically globular or oval-shaped and vary in colour from green to yellow or brown (Figure 2). Following infestation, they reach maturity within 7–9 days, with adults having a lifespan of approximately 5–11 days and exhibiting both sexual and asexual reproductive capacity (76). Their ability to produce 10–35 offspring per reproductive cycle contributes to rapid population increase once established (75). By sucking plant sap, aphids weaken plants, causing stunted growth, wilting, and eventual drying of the crop (77).
+
+Finger millet plants cultivated under glasshouse conditions infested with aphids (a) early infestation during the vegetative growth phase with minimal visible folia damage, and (b) advanced sustained infestation at the reproductive stage showing dense aphid colonies around the peduncle and leaf sheath with premature leaf yellowing.
+
+Abiotic stressors
+
+Drought
+
+Finger millet is predominantly cultivated under semi-arid and arid conditions; however, drought and inadequate soil moisture remain major abiotic constraints limiting its productivity. These stresses negatively affect crop growth, development, and yield potential. Stress tolerance varies amongst finger millet varieties, with brown finger millet demonstrating greater drought tolerance than black finger millet (78). The crop is particularly vulnerable to terminal drought, which occurs when water becomes limited towards the end of the growing season during grain filling and maturity stages (79, 154). This poses a significant challenge for smallholder farmers who largely depend on rainfall for crop production.
+
+Drought stress reduces plant growth by limiting cell expansion and elongation, resulting in reduced biomass accumulation and grain yield. It also decreases seed weight, chlorophyll content, and leaf area, thereby affecting photosynthetic capacity and overall crop performance (60). These effects significantly constrain productivity, particularly amongst subsistence farmers operating under rainfed conditions.
+
+Socio-economic constraints, biotic stresses, and abiotic stresses collectively limit finger millet production and commercialisation despite the crop’s nutritional and agronomic value. Although various management strategies, including traditional practises and chemical interventions, have been developed to address these challenges, traditional approaches are often labour intensive, whilst chemical inputs are costly for resource-limited farmers and may negatively affect soil health when overused. Therefore, the development and promotion of improved finger millet varieties with enhanced resistance to major production constraints are essential for achieving sustainable production, improving farmer livelihoods, and strengthening food and nutrition security.
+
+Production status and economic importance
+
+The widespread cultivation of finger millet in parts of Africa, particularly East Africa, contributes significantly to household food security and income generation. The crop serves as both a staple food and a cash crop, with surplus grain after household consumption commonly sold through local markets and community networks (80). Finger millet grains also have excellent storage characteristics, remaining viable for 1–2 years, particularly under low-humidity conditions and temperatures below 20 °C. Its natural resistance to pests and reduced post-harvest losses enhance its economic value by minimising food spoilage and reducing risks associated with market fluctuations (52).
+
+The nutritional and health-promoting properties of finger millet have increased interest in expanding its cultivation and integrating its products into mainstream food systems, particularly in countries such as Uganda and Kenya (81). The growing demand for value-added finger millet products presents opportunities for commercialisation and market expansion. Increased commercial production could generate substantial socio-economic benefits in producing regions through employment creation across the value chain, particularly in labour-intensive activities such as harvesting, threshing, and dehulling. Furthermore, improved market linkages and value addition could increase the availability and accessibility of nutrient-rich finger millet products, thereby contributing to food and nutrition security amongst both rural and urban populations.
+
+The lack of recent country-level production data for individual millet species, in contrast to well-documented staple crops such as maize and rice, represents a significant research and knowledge gap. For instance, Figure 4 indicates that Nigeria has the highest overall millet production amongst the selected countries; however, these aggregated statistics obscure species-specific production trends (82). This is particularly evident for finger millet, where Ethiopia is the leading producer in Africa. The absence of updated detailed reporting on individual millet species reflects their marginalisation within formal agricultural monitoring systems and highlights the need for improved data collection, classification, and reporting frameworks. Consequently, this limitation affects accurate evaluation of production trends, economic contributions, and the development of targeted policies to support these underutilised crops, despite their importance in food security and climate resilience.
+
+Millet production trends in selected sub-Saharan African countries over a four-year period (adapted from (81)). NB: Although the production statistics are more than a decade old, they are included to illustrate historical production patterns, particularly because recent country-level data on millet production trends in Africa remain limited.
+
+Globally, finger millet production remains difficult to quantify because FAO statistics aggregate all millet species into a single category, limiting the availability of species-specific production estimates. However, available country-level data indicate that India is the leading producer of finger millet, with an annual production of approximately 1.8 million tonnes, followed by Ethiopia (1.2 million tonnes), Nepal (0.31 million tonnes), Uganda (0.20 million tonnes), and Tanzania (0.10 million tonnes) (155). These disparities in reporting further emphasise the need for improved documentation of individual millet species to better understand their contribution to global food systems.
+
+Nutritional significance and phytochemical profile
+
+Finger millet possesses a rich mineral and micronutrient profile, highlighting its potential contribution to addressing food and nutrition insecurity in Africa compared with many conventional cereal crops (153). It is particularly recognised for its exceptionally high calcium content, ranging from 240 to 344 mg/100 g (Table 1) (83). This high calcium concentration is important for bone development and may help reduce the risk of osteoporosis (149), particularly in resource-limited communities where micronutrient deficiencies are prevalent (84). In addition, finger millet contains substantial amounts of magnesium (130–188.83 mg/100 g) and potassium (350–500 mg/100 g), minerals that contribute to metabolic regulation and cardiovascular health (84).
+
+Millets are rich in complex carbohydrates that provide sustained energy through gradual digestion and absorption (18). Compared with commonly consumed cereals such as rice and maize, finger millet generally contains higher concentrations of several micronutrients, making it a valuable source of dietary energy and essential nutrients. Although its protein content is lower than that of some other millets, including foxtail and pearl millet (Table 2), its nutritional quality can be improved through traditional processing methods such as fermentation, malting, and sprouting, which enhance nutrient availability and digestibility (85). Furthermore, its high dietary fibre content (3.6–11.5%) supports digestive health, improves bowel function, and may reduce the risk of metabolic disorders. These nutritional benefits highlight the importance of promoting finger millet consumption through the development of diverse, acceptable, and value-added food products (Figure 5).
+
+Conceptual framework that illustrates the integrative role of finger millet in sustainable food systems.
+
+Beyond its nutritional attributes, finger millet’s ability to tolerate harsh environmental conditions, including drought and poor soils, whilst producing stable yields with minimal external inputs, enhances its suitability for smallholder farmers in marginal environments. Combined with its nutritional value and economic potential, these characteristics position finger millet as a promising crop for current and future food and nutrition security interventions (Table 5).
+
+Some finger millet phenolic compound compositions and their associated bioactivity.
+
+In addition to its role as a human food source, finger millet has several household applications that contribute to its multifunctionality. The grain is used as livestock feed, whilst milling produces bran that can be incorporated into diets for poultry and pigs (86). After grain harvesting, dried leaves and straw are utilised as feed resources for livestock, including cattle, sheep, and goats (86). Furthermore, finger millet is traditionally processed into fermented alcoholic and non-alcoholic beverages in various African communities, contributing to cultural practises and local food systems (81).
+
+Bioactive compound profile and biological activities
+
+Finger millet’s nutritional and health-promoting potential is largely attributed to its dense and diverse phytochemical profile, which is more complex than that of many major cereal crops. Phytochemicals are biologically active compounds that contribute to physiological functions and provide various health benefits (87). Metabolomic profiling of finger millet cultivated in Jammu and Kashmir identified 53 phenolic compounds, with coumarin and eugenol being amongst the major constituents, and demonstrated that phenolic compounds contribute significantly to the crop’s antioxidant capacity (88). Processing techniques such as germination and fermentation further enhance antioxidant activity by increasing phenolic content, although the extent of bioactivity is influenced by processing methods (89). Germination activates antioxidant defence mechanisms, resulting in increased production of phenolic compounds, flavonoids, tannins, and vitamins C and E, whilst promoting the synthesis of bioactive peptides with free radical scavenging and lipid oxidation-inhibiting properties (90).
+
+Polyphenolic compounds are predominantly concentrated in the outer layers of finger millet grains, particularly the seed coat. Extraction and characterisation of seed coat polyphenols using acidified methanol revealed the presence of benzoic acid derivatives, cinnamic acid derivatives, and the flavonoid quercetin (91). A study of four finger millet varieties from northern Malawi reported free phenolic contents ranging from 114.43 to 179.19 mg ferulic acid equivalents (FAE)/100 g and bound phenolic contents ranging from 58.27 to 123.23 mg FAE/100 g. Twenty phenolic compounds were identified in the free fraction and seventeen in the bound fraction, with ferulic acid being the predominant bound phenolic compound (81). Phenolic concentration also varies amongst finger millet varieties, with coloured varieties generally exhibiting higher levels than non-coloured varieties (92). This association between seed pigmentation and polyphenolic abundance highlights the potential value of darker-seeded landraces in breeding programmes targeting enhanced phenolic content and health-promoting properties.
+
+Flavonoids represent an important class of phenolic compounds in finger millet, with LC–MS-based profiling identifying them as major contributors to the seed’s phenolic composition (88). Catechin and epicatechin are amongst the predominant extractable flavonoids, whereas ferulic acid remains the major bound phenolic compound. Beyond genetic variation, flavonoid accumulation can be influenced by agronomic and biotechnological approaches. For example, methyl jasmonate elicitation in finger millet sprouts reduced sprout elongation whilst significantly enhancing flavonoid and phenolic biosynthesis. This response was associated with increased oxidative signalling, including 1.84-fold and 1.70-fold increases in hydrogen peroxide and superoxide anion concentrations, respectively, alongside enhanced catalase and peroxidase activity compared with untreated controls (93). These findings demonstrate that the polyphenolic profile of finger millet is dynamic and can potentially be manipulated through targeted cultivation and processing strategies to develop flavonoid-enriched functional food products.
+
+Anti-nutritional factors, processing, and bioavailability
+
+Identity and distribution of finger millet’s anti-nutritional compounds
+
+Despite its favourable mineral composition, finger millet contains several anti-nutritional factors (ANFs) that may limit the nutritional benefits of its mineral content. The major anti-nutrients reported in millets include phytates, tannins, oxalic acid, enzyme inhibitors, and saponins, which can bind essential minerals such as iron, calcium, zinc, and magnesium, thereby reducing their bioavailability (94). Consequently, although finger millet is a rich source of minerals, the presence of these compounds can interfere with mineral absorption and utilisation by the body (95). In addition to mineral chelation, ANFs can negatively influence nutrient digestion and physiological functions. Phytic acid reduces mineral availability, enzyme inhibitors interfere with protein and carbohydrate digestion, and certain phenolic compounds may reduce protein digestibility. Excessive intake of these compounds has also been associated with gastrointestinal discomfort, impaired enzyme activity, and disruptions in thyroid hormone function (94).
+
+Anti-nutritional factors and nutrients are not evenly distributed throughout the grain but are concentrated in specific anatomical regions. In millets, iron is predominantly located in the aleurone layer, which is often removed during milling (96). Similarly, phenolic compounds are mainly concentrated in the pericarp, hull, aleurone layer, and endosperm (94). This co-localisation of minerals and anti-nutrients within peripheral grain tissues explains why processing methods that remove the seed coat may simultaneously reduce both anti-nutritional compounds and valuable nutrients.
+
+Mechanisms of action: how anti-nutrients impair mineral absorption
+
+Phytic acid (phytate)
+
+Phytic acid is a phosphorus storage compound that readily chelates essential mineral cations, forming complexes known as phytates or phytin, which are primarily responsible for its anti-nutritional effects (150). A study involving women with iron deficiency reported that iron bioavailability from ragi (finger millet) was only 4.6%, compared with 8.3% from white rice and 11.2% from whole wheat atta flour. This reduced bioavailability was attributed to the relatively higher phytic acid and tannin content of finger millet (Reddy et al., 2022). These findings highlight that, despite its high iron content, the nutritional benefit of finger millet may be limited by poor mineral bioavailability, challenging the assumption that its mineral abundance directly translates into superior iron nutrition compared with other cereals.
+
+Tannins
+
+Tannins exert anti-nutritional effects through mechanisms that differ from those of phytates, primarily by reducing protein digestibility and limiting iron bioavailability. The low iron bioavailability observed in brown finger millet varieties has been associated with their higher tannin content (97). In addition, tannins contribute to a bitter taste and reduce the apparent digestibility of proteins, potentially affecting consumer acceptability and nutritional value (97). Although grain colour may serve as a useful preliminary indicator of tannin levels, particularly for low-cost screening in breeding programmes, analytical confirmation remains necessary because colour alone cannot reliably quantify tannin content.
+
+Polyphenols and oxalates
+
+Polyphenols can reduce micronutrient absorption and bioavailability through their metal-chelating properties and may also influence grain storage stability (98). Oxalate, reported at approximately 0.27% in finger millet, can interfere with nutrient utilisation by forming complexes with proteins and reducing calcium and magnesium absorption. It is also associated with kidney stone formation; however, consumption of oxalate-containing foods is generally considered safe for healthy individuals, whilst those with impaired gastrointestinal or renal function may experience greater sensitivity (99).
+
+Anti-nutritional reducing techniques
+
+The most recent verifiable data from Bhuvaneshwari et al. (100) report tannin reduction following a combined soaking–germination treatment; however, the specific contribution of soaking alone, independent of the enzymatic effects associated with germination, remains unclear. Across the major processing methods used for finger millet preparation, including soaking and germination, decortication, fermentation, and cooking, significant knowledge gaps remain regarding their comparative effectiveness in reducing anti-nutritional compounds. Furthermore, variations in reporting units, cultivars, and baseline polyphenol or tannin concentrations limit direct comparisons of processing efficiency across studies.
+
+Health-promoting properties of finger millet
+
+Vegetables, fruits, nuts, and whole grains are recognised as important sources of phytochemicals with significant health benefits (87). Finger millet, although considered a minor millet, contains high concentrations of bioactive compounds, particularly polyphenols and dietary fibre (101). These compounds contribute to the potential role of finger millet in mitigating non-communicable diseases (NCDs), including obesity and diabetes (Table 6). Deep brown finger millet varieties contain polyphenol levels that exceed those of several conventional cereal crops, highlighting their potential functional food value (102). NCDs, also referred to as chronic diseases, account for more than 70% of global deaths and are strongly associated with lifestyle factors, including poor dietary patterns (103, 104).
+
+Finger millet functional foods and their health benefits.
+
+Diabetes/glycaemic control
+
+Finger millet bioactive compounds, particularly seed coat phenolics, have demonstrated potential anti-diabetic properties through inhibition of key carbohydrate-digesting enzymes, including intestinal pancreatic α-amylase and α-glucosidase, which regulate glucose release into the bloodstream (105). However, much of the mechanistic evidence is derived from in vitro enzyme inhibition studies rather than whole-food interventions. Finger millet seed coat phenolics strongly inhibited α-glucosidase and pancreatic α-amylase, with IC50 values of 16.9 and 23.5 μg phenolics, respectively, whilst kinetic analysis indicated a non-competitive mode of inhibition (106). Similarly, finger millet extracts demonstrated lower IC50 values for both enzymes compared with the pharmaceutical drug acarbose (107). Although these findings provide strong biochemical evidence, they represent isolated compound activity under controlled laboratory conditions and do not necessarily translate directly to glucose regulation in humans.
+
+Animal studies provide additional evidence supporting these mechanisms. Finger millet seed coat material containing 11.2% polyphenols reduced fasting blood glucose, serum urea, serum creatinine, serum cholesterol, and HbA1c levels in diabetic rats (106). Human evidence remains limited but emerging. A single-blind randomised controlled crossover trial reported that finger millet muffins reduced peak glycaemic response and insulin response area under the curve in prediabetic participants, although the overall reduction in glycaemic response was not statistically significant (108). Furthermore, a systematic review of six randomised controlled trials found that multigrain formulations containing finger millet, together with other grains such as oats and maize, reduced HbA1c and LDL-cholesterol levels in individuals with type 2 diabetes. However, the authors emphasised the need for better-controlled and multi-ethnic clinical trials (109). Therefore, current evidence supports the potential role of finger millet in glycaemic management, but insufficient evidence exists to conclusively claim that finger millet consumption prevents diabetes.
+
+Wound healing
+
+Individuals with diabetes often experience impaired wound healing due to compromised physiological processes, including reduced nerve growth factor activity and increased oxidative stress. Animal studies suggest that finger millet-derived compounds may improve wound healing by enhancing nerve growth factor production and antioxidant capacity (101). This is supported by observations of increased wound contraction rates comparable to non-diabetic controls in diabetic animal models, indicating potential benefits in tissue repair under metabolic stress (14). However, these findings require validation through clinical studies in diabetic patients.
+
+Obesity/weight management
+
+Finger millet has been proposed as a potential contributor to weight management due to its nutritional composition and bioactive compounds (148). Its tryptophan content has been suggested to influence appetite regulation pathways; however, direct human evidence supporting this effect in relation to finger millet consumption remains limited (110). Current evidence for tryptophan-mediated appetite regulation is derived mainly from animal studies, whilst most in vitro investigations have focused on carbohydrate-digesting enzyme inhibition rather than obesity-specific outcomes (111).
+
+Animal studies provide preliminary evidence supporting the role for finger millet in weight regulation. A 12-week high-fat-diet mouse study demonstrated that finger millet bran supplementation reduced body weight gain, improved lipid profiles and inflammatory status, alleviated oxidative stress, and favourably altered gut microbiota composition (112). Similarly, finger millet flour supplementation reduced body weight gain and improved lipid parameters in rodents compared with a high-carbohydrate diet alone (113). Collectively, the nutritional composition and bioactive compounds of finger millet support its potential as a functional crop for improving dietary quality and contributing to food and nutrition security.
+
+Anaemia
+
+Beyond its role in metabolic health, finger millet’s mineral composition, particularly its iron content, suggests potential applications in addressing micronutrient deficiencies such as anaemia. Anaemia remains a significant public health challenge in Africa, particularly amongst women of reproductive age and children under 5 years (114). During pregnancy, anaemia increases the risk of adverse outcomes, including premature birth and low birth weight, whilst in children it can impair growth, development, and quality of life (115). Iron deficiency, often associated with inadequate dietary intake and broader socio-economic factors, remains a major contributor to anaemia (116). Therefore, incorporation of iron-rich foods such as finger millet into diets may contribute to strategies aimed at reducing iron deficiency; however, the impact is dependent on improving iron bioavailability through appropriate processing methods.
+
+Traditional uses, functional foods, and value-added products
+
+Finger millet can be used in traditional ways or in enhanced ways to add value for household consumption or to generate profit for households. Several traditional processing methods are available and important for proper utilisation of grains, for example, malting, soaking, cooking, fermentation, and popping (15). The different processing methods are essential for significantly reducing antinutrients and their effects in the grains, making them fit for human consumption (117). From the onset of its domestication, finger millet has been used for weaning food for babies from 6 months of age. It is fed to babies in the form of a porridge from sprouted flour (118). Finger millet is an ideal food for babies due to its high content of calcium and proteins (119).
+
+Traditional fermented beverages
+
+Finger millet is widely used in the production of traditional fermented beverages across the African continent where it serves as an important raw ingredient for both alcoholic and non-alcoholic beverages. These beverages are rooted in indigenous food systems and are consumed as staple a staple drink, refreshments, complementary foods and during cultural and ceremonial events (120). The fermentation process improves the sensory properties, digestibility and shelf life of finger millet products whilst enhancing mineral bioavailability through the degradation of antinutritional compounds. Additionally, fermentation promotes the production of beneficial metabolites and micro-organisms that contribute to the functional and health promoting properties of these beverages (121). Table 7 summarises the diverse range of indigenous finger millet based fermented alcoholic and non-alcoholic beverages that are produced across Africa, reflecting the crop’s broad geographical distribution and its continued importance in traditional food systems (120).
+
+Common indigenous finger millet-based fermented beverages.
+
+*Adapted from Ramashia et al. (81).
+
+Functional foods
+
+Growing recognition of the nutritional value of finger millet has stimulated innovations in processing and product development aimed at enhancing consumer acceptability and integration into modern diets (122, 123). Processing approaches such as cooking, germination, fermentation, grinding, and malting (Table 8) improve digestibility, reduce anti-nutritional factors such as tannins, and enhance the bioavailability of essential minerals, including calcium and iron. These methods therefore support the development of diverse, nutritious, and consumer-oriented finger millet products.
+
+Finger millet processing techniques, their mechanism and effect on the antinutrients.
+
+Future research directions and commercial opportunities
+
+Limitations of the current literature on finger millet
+
+A major limitation contributing to the underutilisation of finger millet is the limited availability of robust human clinical evidence supporting its nutritional and health benefits. Existing human studies have largely been conducted in single locations and over short periods, making it difficult to determine whether observed effects remain consistent across Africa’s diverse dietary and agroecological conditions. Multi-location and multi-season trials are therefore needed to establish how genotype, environment, and processing practises influence nutritional outcomes.
+
+Another challenge is the lack of species-specific production data for finger millet. Production statistics are often aggregated with other millet species or cereals, limiting accurate assessment of production trends, economic contributions, and commercial potential. Furthermore, value-chain research in Africa has largely focused on East African countries through a limited number of ICRISAT-led studies, leaving commercialisation potential in other regions poorly understood. Similarly, although bioactive compounds such as ferulic acid-rich arabinoxylans (feraxans), ferulic acid, caffeic acid, and quercetin have been identified in finger millet, the biochemical mechanisms underlying their antioxidant and anti-inflammatory effects remain insufficiently characterised (89). Thus, current knowledge remains largely descriptive, with gaps in production data, commercialisation research, and mechanistic understanding limiting the translation of finger millet’s nutritional and economic potential into practical outcomes.
+
+Priority areas for future research
+
+Future research should focus on integrating crop improvement, sustainable production, nutrition, and value-chain development. Genomics-assisted breeding should build on drought-tolerant accessions such as GBK042094 and GBK043137, which demonstrate improved physiological responses to water stress, including higher relative water content, chlorophyll retention, and proline accumulation (124). Marker-assisted selection and biofortification strategies should combine climate resilience with improved mineral profiles whilst accounting for genotype-related variation in calcium, iron, zinc, and phytate content (82, 125).
+
+Climate-smart cultivation studies should evaluate improved genotypes under smallholder production conditions in regions such as Kenya, Tanzania, Uganda, and Ethiopia, where production is constrained by climate stress, pests, and competition from maize (60, 62, 126). These efforts should be supported by affordable mechanisation technologies to address labour-intensive processing activities such as threshing, dehulling, and milling, particularly amongst small and medium-scale processors constrained by limited capital and equipment availability (65). In addition, product development should expand beyond traditional flour and porridge to include innovative fermented, fortified, and functional food products.
+
+Consumer acceptance studies are also required to understand factors limiting urban adoption of finger millet, as consumption remains largely rural despite increasing demand with income growth (64). Such studies should guide product development, pricing, and marketing strategies whilst maintaining traditional consumer preferences. Larger multi-country nutritional intervention trials are also needed to validate health benefits beyond small-scale studies, such as the three-month Kenyan trial amongst children with cerebral palsy (127).
+
+Finally, strengthening finger millet commercialisation requires addressing weak farmer–processor linkages, dependence on traders, and limited collective marketing structures documented in East Africa (65, 128). Improved farmer aggregation, contract-based sourcing, extension support, and gender-responsive seed systems (66) are essential for ensuring that research advances translate into sustainable production, market integration, and improved food and nutrition security.
+
+Conceptual framework
+
+The diagram explains the relationship in which climate change through rising temperatures, erratic rainfall and soil degradation worsens food and nutrition security. This encourages the adoption of sustainable, climate smart agricultural practises. Moreover, finger millet is drought and heat resistant and requires low fertiliser inputs positioning it as one of the key climate smart crops. Due to these reasons, finger millet is both environmentally and economically friendly more particularly for poor farmers. Its high nutritional content of calcium, iron, polyphenols, dietary fibre and low glycaemic index provides the basis for functional food development through different processing techniques such as decortification, germination and fermentation which collectively reduces antinutritional properties whilst enhancing mineral accessibility and absorption. Produced nutritional foods from finger millet in turn contribute to improved health outcomes including glycaemic control, reduced anaemic risk, improved skeletal development, improved gut health, and antioxidant status. Lastly, improved health outcomes improve food and nutrition security (dashed black lines), whilst sustainable agricultural practises contribute to climate change mitigation and adaptation (dashed black lines), this affirms the bidirectional self-reinforcing nature of finger millet’s contribution to climate resilience, nutrition security and sustainable food systems.
+
+Conclusion and prospects
+
+Finger millet contains a high carbohydrate content, making it an important source of dietary energy. Although its protein content is lower than that of other millets, such as foxtail and pearl millet, traditional processing methods, including fermentation, malting, and sprouting, can enhance its nutritional quality. Its dietary fibre content further contributes to digestive health and may support improved metabolic function. Combined with its ability to withstand drought, poor soil, and low-input production conditions, finger millet is a valuable crop for smallholder farmers in marginal environments. These characteristics position finger millet as a promising component of food and nutrition interventions by linking climate resilience, sustainable production, dietary diversification, and functional food development, as summarised in the conceptual framework below.
+
+Edited by: Oladeji Emmanuel Alamu, Nice-Pak Products LLC, United States
+
+Reviewed by: Dhruvisha Mehta, Bhakta Kavi Narsinh Mehta University, India
+
+Madhulika Esther Prasad, Sardar Bhagwan Singh Post Graduate Institute of Biomedical Sciences and Research, India
+
+Author contributions
+
+MB: Writing – original draft, Writing – review & editing. SL: Writing – review & editing. LB: Writing – review & editing. LK: Writing – review & editing. CB: Writing – review & editing.
+
+Conflict of interest
+
+The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+Generative AI statement
+
+The author(s) declared that Generative AI was not used in the creation of this manuscript.
+
+Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.
+
+Publisher’s note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+References
+
+ClappJ MoseleyWG BurlingameB TermineP. The case for a six-dimensional food security framework. Food Policy. (2022) 106:102164. doi: 10.1016/j.foodpol.2021.102164
+
+The case for a six-dimensional food security framework
+
+SimelaneKS WorthS. Food and nutrition security theory. Food Nutr Bull. (2020) 41:367–79. doi: 10.1177/0379572120925341, 33200627
+
+Food and nutrition security theory
+
+MohajanHK. Food insecurity and malnutrition of Africa: a combined attempt can reduce them. J Econ Dev Environ People. (2022) 11:24–34. doi: 10.26458/jedep.v1i1.716
+
+Food insecurity and malnutrition of Africa: a combined attempt can reduce them
+
+AdeyeyeSAO AshaoluTJ BolajiOT AbegundeTA OmoyajowoAO. Africa and the Nexus of poverty, malnutrition, and diseases. Crit Rev Food Sci Nutr. (2023) 63:641–56. doi: 10.1080/10408398.2021.1952160, 34259104
+
+Africa and the Nexus of poverty, malnutrition, and diseases
+
+GödeckeT SteinAJ QaimM. The global burden of chronic and hidden hunger: trends and determinants. Glob Food Secur. (2018) 17:21–9. doi: 10.1016/j.gfs.2018.03.004
+
+The global burden of chronic and hidden hunger: trends and determinants
+
+LoweNM. The global challenge of hidden hunger: perspectives from the field. Proc Nutr Soc. (2021) 80:283–9. doi: 10.1017/S0029665121000902, 33896431
+
+The global challenge of hidden hunger: perspectives from the field
+
+HarwoodJ. Was the green revolution intended to maximise food production? Int J Agric Sustain. (2019) 17:312–25. doi: 10.1080/14735903.2019.1637236
+
+Was the green revolution intended to maximise food production?
+
+GhoseB TangS YayaS FengZ. Association between food insecurity and anemia among women of reproductive age. PeerJ. (2016) 4:e1945. doi: 10.7717/peerj.1945, 27168968 PMC4860303
+
+Association between food insecurity and anemia among women of reproductive age
+
+VeldhuizenLJ GillerKE OosterveerP BrouwerID JanssenS van ZantenHH . The missing middle: connected action on agriculture and nutrition across global, national and local levels to achieve sustainable development goal 2. Glob Food Secur. (2020) 24:100336. doi: 10.1016/j.gfs.2019.100336
+
+The missing middle: connected action on agriculture and nutrition across global, national and local levels to achieve sustainable development goal 2
+
+PicksonRB BoatengE. Climate change: a friend or foe to food security in Africa? Environ Dev Sustain. (2022) 24:4387–412. doi: 10.1007/s10668-021-01621-8, 34276245 PMC8271301
+
+Climate change: a friend or foe to food security in Africa?
+
+OnyeakaH NwauzomaUM AkinsemoluAA TamasigaP DuanK Al-SharifyZT . The ripple effects of climate change on agricultural sustainability and food security in Africa. Food Energy Secur. (2024) 13:e567. doi: 10.1002/fes3.567
+
+The ripple effects of climate change on agricultural sustainability and food security in Africa
+
+AliA BhattacharjeeB. Nutrition security, constraints, and agro-diversification strategies of neglected and underutilized crops to fight global hidden hunger. Front Nutr. (2023) 10:1144439. doi: 10.3389/fnut.2023.1144439, 37426189 PMC10324569
+
+Nutrition security, constraints, and agro-diversification strategies of neglected and underutilized crops to fight global hidden hunger
+
+HarishMS BhukerA ChauhanBS. Millet production, challenges, and opportunities in the Asia-Pacific region: a comprehensive review. Front Sustain Food Syst. (2024) 8:1386469. doi: 10.3389/fsufs.2024.1386469
+
+Millet production, challenges, and opportunities in the Asia-Pacific region: a comprehensive review
+
+DhanushkodiV HemavathyAT ShenbagavalliS SangeethaS AnithaR UmaMaheshwariT. A review on nutritional properties and health benefits of finger millet. Int J Plant Soil Sci. (2023) 35:753–61. doi: 10.9734/ijpss/2023/v35i183342
+
+A review on nutritional properties and health benefits of finger millet
+
+GaikwadV KaurJ RasaneP KaurS SinghJ KumarA . Nutritional significance of finger millet and its potential for using in functional products. Foods Raw Mater. (2024) 12:110–23. doi: 10.21603/2308-4057-2024-1-593
+
+Nutritional significance of finger millet and its potential for using in functional products
+
+HusainSA ChoudhuryRN HusainM. A comprehensive review on health benefits of finger millet. J Postharvest Technol. (2023) 107:2290–1. doi: 10.1097/TP.0000000000004836, 42348292
+
+A comprehensive review on health benefits of finger millet
+
+KalsiR BhasinJ GoksenG KashyapP. Exploration of nutritional, pharmacological, and the processing trends for valorization of finger millet (Eleusine coracana): a review. Food Sci Nutr. (2023) 11:6802–19. doi: 10.1002/fsn3.3659, 37970380 PMC10630810
+
+Exploration of nutritional, pharmacological, and the processing trends for valorization of finger millet (Eleusine coracana): a review
+
+BvenuraC KambiziL. "Future grain crops". In: Future Foods Cambridge, MA: Academic Press (2022). p. 81–105.
+
+SnyderH. Literature review as a research methodology: an overview and guidelines. J Bus Res. (2019) 104:333–9. doi: 10.1016/j.jbusres.2019.07.039
+
+Literature review as a research methodology: an overview and guidelines
+
+LengG HallJ. Crop yield sensitivity of global major agricultural countries to droughts and the projected changes in the future. Sci Total Environ. (2019) 654:811–21. doi: 10.1016/j.scitotenv.2018.10.434, 30448671 PMC6341212
+
+Crop yield sensitivity of global major agricultural countries to droughts and the projected changes in the future
+
+NhamoL MatchayaG MabhaudhiT NhlengethwaS NhemachenaC MpandeliS. Cereal production trends under climate change: impacts and adaptation strategies in southern Africa. Agriculture. (2019) 9:30. doi: 10.3390/agriculture9020030
+
+Cereal production trends under climate change: impacts and adaptation strategies in southern Africa
+
+LloydSJ KovatsRS ChalabiZ. Climate change, crop yields, and undernutrition: development of a model to quantify the impact of climate scenarios on child undernutrition. Environ Health Perspect. (2011) 119:1817–23. doi: 10.1289/ehp.1003311, 21844000 PMC3261974
+
+Climate change, crop yields, and undernutrition: development of a model to quantify the impact of climate scenarios on child undernutrition
+
+WesselsC MerowC TrisosCH. Climate change risk to southern African wild food plants. Reg Environ Chang. (2021) 21:29. doi: 10.1007/s10113-021-01755-5
+
+Climate change risk to southern African wild food plants
+
+WaltonS JessaniNS Jue-WongH HazelEA AkseerN KanteAM . Climate shocks and nutrition: the role of food security policies and programs in enhancing maternal and neonatal survival in Niger. Matern Child Nutr. (2024) 20:e13566. doi: 10.1111/mcn.13566, 37794716 PMC10750024
+
+Climate shocks and nutrition: the role of food security policies and programs in enhancing maternal and neonatal survival in Niger
+
+GhoshA KumarA BiswasG. "Exponential population growth and global food security: challenges and alternatives". In: Bioremediation of Emerging Contaminants from Soils Amsterdam: Elsevier (2024). p. 1–20.
+
+SharmaKD SharmaB SainiHK. "Processing, value addition and health benefits". In: Millets and Pseudo Cereals Cambridge: Woodhead Publishing (2021). p. 169–84.
+
+SlayiM ZhouL NyamboP JajaIF MuchakuS. Communally established cattle feedlots as a sustainable livelihood option for climate change resilience and food security in sub-Saharan Africa: a systematic review. Front Sustain Food Syst. (2024) 7:1325233. doi: 10.3389/fsufs.2023.1325233
+
+Communally established cattle feedlots as a sustainable livelihood option for climate change resilience and food security in sub-Saharan Africa: a systematic review
+
+KianiAK DhuliK DonatoK AquilantiB VellutiV MateraG . Main nutritional deficiencies. J Prev Med Hyg. (2022) 63:E93–E101. doi: 10.15167/2421-4248/jpmh2022.63.2S3.2752, 36479498 PMC9710417
+
+Main nutritional deficiencies
+
+OforiSA CobbinaSJ ObiriS. Climate change, land, water, and food security: perspectives from sub-Saharan Africa. Front Sustain Food Syst. (2021) 5:680924. doi: 10.3389/fsufs.2021.680924
+
+Climate change, land, water, and food security: perspectives from sub-Saharan Africa
+
+BvenuraC AfolayanAJ. The role of wild vegetables in household food security in South Africa: a review. Food Res Int. (2015) 76:1001–11. doi: 10.1016/j.foodres.2015.06.013
+
+The role of wild vegetables in household food security in South Africa: a review
+
+TahakikRR DeshmukhAG MoharilMP JadhavPV KogadeVT MoreKD . Transitioning from the green revolution to the gene revolution: strengthening nutritional security using climate resilient traditional crops. Bull Natl Res Cent. (2024) 48:123. doi: 10.1186/s42269-024-01281-4
+
+Transitioning from the green revolution to the gene revolution: strengthening nutritional security using climate resilient traditional crops
+
+FornasieroA WingRA RonaldP. Rice domestication. Curr Biol. (2022) 32:R20–4. doi: 10.1016/j.cub.2021.11.025, 35015986
+
+Rice domestication
+
+KehindeBO XieL SongBK ZhengX FanL. African cultivated, wild and weedy rice (Oryza spp.): anticipating further genomic studies. Biology. (2024) 13:697. doi: 10.3390/biology13090697, 39336124 PMC11428565
+
+African cultivated, wild and weedy rice (Oryza spp.): anticipating further genomic studies
+
+VenskeE Dos SantosRS BusanelloC GustafsonP Costa de OliveiraA. Bread wheat: a role model for plant domestication and breeding. Hereditas. (2019) 156:16. doi: 10.1186/s41065-019-0093-9, 31160891 PMC6542105
+
+Bread wheat: a role model for plant domestication and breeding
+
+XuG ZhangX ChenW ZhangR LiZ WenW . Population genomics of Zea species identifies selection signatures during maize domestication and adaptation. BMC Plant Biol. (2022) 22:72. doi: 10.1186/s12870-022-03427-w, 35180846 PMC8855575
+
+Population genomics of Zea species identifies selection signatures during maize domestication and adaptation
+
+PingaliP. "Are the lessons from the green revolution relevant for agricultural growth and food security in the twenty-first century?". In: Agricultural Development in Asia and Africa: Essays in Honor of Keijiro Otsuka. Singapore: Springer Nature Singapore (2022). p. 21–32.
+
+ShembePS NgobeseNZ SiwelaM KolanisiU. The potential repositioning of south African underutilised plants for food and nutrition security: a scoping review. Heliyon. (2023) 9:e17232. doi: 10.1016/j.heliyon.2023.e17232, 37360088 PMC10285247
+
+The potential repositioning of south African underutilised plants for food and nutrition security: a scoping review
+
+ElhassnaouiI Shehata WahbaMA WoldeSG MohamedBD MoumenA. The past, current, and future of the Africa green revolution: the case study of Kenya, Morocco, and Nigeria. World Water Policy. (2023) 9:869–92. doi: 10.1002/wwp2.12135
+
+The past, current, and future of the Africa green revolution: the case study of Kenya, Morocco, and Nigeria
+
+MihreteTB MihretuFB. Crop diversification for ensuring sustainable agriculture, risk management and food security. Global Chall. (2025) 9:2400267. doi: 10.1002/gch2.202400267, 39925666 PMC11802337
+
+Crop diversification for ensuring sustainable agriculture, risk management and food security
+
+TesfayeW. (2021). Crop Diversification Increases Household Diets and Improves Child Growth in Ethiopia. Nairobi, Kenya.
+
+PahalviHN RafiyaL RashidS NisarB KamiliAN. "Chemical fertilizers and their impact on soil health". In: Microbiota and Biofertilizers, Vol. 2: Ecofriendly Tools for Reclamation of Degraded soil Environs. Cham: Springer International Publishing (2021). p. 1–20.
+
+MortensenDA SmithRG. Confronting barriers to cropping system diversification. Front Sustain Food Syst. (2020) 4:564197. doi: 10.3389/fsufs.2020.564197
+
+Confronting barriers to cropping system diversification
+
+NareshRK ChandraMS MahajanNC SinghPK BaliyanA AhlawatP . Neglected and underutilized crop species the key to improving soil nutritional security for fighting poverty, hunger and malnutrition in north-western IGP: a review. Pharma Innov J. (2021) 10:1833–9.
+
+Neglected and underutilized crop species the key to improving soil nutritional security for fighting poverty, hunger and malnutrition in north-western IGP: a review
+
+PadulosiS HodgkinT WilliamsJT HaqN. "Underutilized crops: trends, challenges and opportunities in the 21st century". In: Managing plant genetic Diversity. Proceedings of an International Conference, Kuala Lumpur, Malaysia, 12–16 June 2000. Wallingford UK: CABI Publishing (2002). p. 323–38.
+
+KumarB BhalothiaP. Orphan crops for future food security. J Biosci. (2020) 45:131. doi: 10.1007/s12038-020-00107-5, 33184247
+
+Orphan crops for future food security
+
+KnezM RanicM GurinovicM GlibeticM SavicJ MattasK . Causes and conditions for reduced cultivation and consumption of underutilized crops: is there a solution? Sustainability. (2023) 15:3076. doi: 10.3390/su15043076
+
+Causes and conditions for reduced cultivation and consumption of underutilized crops: is there a solution?
+
+OkoyeJ OniK. Promotion of indigenous food preservation and processing knowledge and the challenge of food security in Africa. J Food Secur. (2017) 5:75–87. doi: 10.12691/jfs-5-3-3
+
+Promotion of indigenous food preservation and processing knowledge and the challenge of food security in Africa
+
+ChivengeP MabhaudhiT ModiAT MafongoyaP. The potential role of neglected and underutilised crop species as future crops under water scarce conditions in sub-Saharan Africa. Int J Environ Res Public Health. (2015) 12:5685–711. doi: 10.3390/ijerph120605685, 26016431 PMC4483666
+
+The potential role of neglected and underutilised crop species as future crops under water scarce conditions in sub-Saharan Africa
+
+SinghB AryaL SinghM MalavPK VenkateshK PandeyCD . "History, origin, botany, and taxonomy of minor millets". In: Minor Millets: Cultivation, Breeding, Genomics and Uses. Singapore: Springer Nature Singapore (2025). p. 1–34.
+
+PatilPB GoudarG PreethiK RaoJS AcharyaR. Millets: empowering the society with nutrient-rich superfoods to achieve sustainable development goals. J Drug Res Ayurvedic Sci. (2023) 8:S100–14. doi: 10.4103/jdras.jdras_207_23
+
+Millets: empowering the society with nutrient-rich superfoods to achieve sustainable development goals
+
+TaylorJR. "Sorghum and millets: taxonomy, history, distribution, and production". In: Sorghum and Millets Duxford, United Kingdom: AACC International Press (2019). p. 1–21.
+
+JoshiJ RaoPS. Predictive modeling of allowable storage time of finger millet grains using artificial neural network and support vector regression approaches. J Food Eng. (2024) 383:112224. doi: 10.1016/j.jfoodeng.2024.112224
+
+Predictive modeling of allowable storage time of finger millet grains using artificial neural network and support vector regression approaches
+
+DeeviKC SwamikannuN PadmanabhanJ. "Global millet trends, outlook, challenges, and opportunities". In: The Pearl Millet Genome Cham, Switzerland: Springer. (2024). p. 1–14.
+
+SoodS JoshiDC ChandraAK KumarA. Phenomics and genomics of finger millet: current status and future prospects. Planta. (2019) 250:731–51. doi: 10.1007/s00425-019-03159-6, 30968267
+
+Phenomics and genomics of finger millet: current status and future prospects
+
+MaharajanT CeasarSA Ajeesh KrishnaTP. Finger millet (Eleusine coracana (L.) Gaertn): nutritional importance and nutrient transporters. Crit Rev Plant Sci. (2022) 41:1–31. doi: 10.1080/07352689.2022.2037834
+
+Finger millet (Eleusine coracana (L.) Gaertn): nutritional importance and nutrient transporters
+
+ThakurS. Blast disease. Indian Farming. (2023) 73:9–12.
+
+Blast disease
+
+TrivediAK VermaSK TyagiRK. Pheno-physiological evaluation of finger millet germplasm of central Himalayan region. J Environ Biol. (2018) 39:31–6. doi: 10.22438/jeb/39/1/MRN-502
+
+Pheno-physiological evaluation of finger millet germplasm of central Himalayan region
+
+DwivediK. Water Balance Studies on Finger Millet (Eleusine Coracana) in Mid Land Situation of Chhattisgarh Plains. Raipur, Chhattisgarh, India (2015).
+
+PraveenB.R. SinghM. BabuR.T.C. KumarB. Finger Millet: Scientific Production Technologies and Its Nutritional Importance. New Delhi, India (2022).
+
+KasuleF KakeetoR TippeDE OkinongD AruC WasswaP . Insights into finger millet production: constraints, opportunities and implications for improving the crop in Uganda. J Plant Breed Crop Sci. (2023) 15:143–64. doi: 10.5897/JPBCS2023.1018
+
+Insights into finger millet production: constraints, opportunities and implications for improving the crop in Uganda
+
+OjiewoCO OmoiguiLO PasupuletiJ LennéJM. Grain legume seed systems for smallholder farmers: perspectives on successful innovations. Outlook Agric. (2020) 49:286–92. doi: 10.1177/0030727020953868, 33239829 PMC7649931
+
+Grain legume seed systems for smallholder farmers: perspectives on successful innovations
+
+GebreyohannesA ShimelisH LaingM MathewI OdenyDA OjulongH. Finger millet production in Ethiopia: opportunities, problem diagnosis, key challenges and recommendations for breeding. Sustainability. (2021) 13:13463. doi: 10.3390/su132313463
+
+Finger millet production in Ethiopia: opportunities, problem diagnosis, key challenges and recommendations for breeding
+
+OnyangoAO. Finger millet: food security crop in the arid and semi-arid lands (ASALs) of Kenya. World Environ. (2016) 6:62–70. doi: 10.5923/j.env.20160602.03
+
+Finger millet: food security crop in the arid and semi-arid lands (ASALs) of Kenya
+
+GierendA. OrrA. (2015) Consumer Demand for Sorghum and Millets in Eastern and Southern Africa: Priorities for the CGIAR Research Programme for Dryland Cereals; Socioeconomics Discussion Paper Series 35. Nairobi, Kenya.
+
+Schipmann-SchwarzeC. OrrA. MulingeW. MafuruJ. (2015). Sorghum and Finger Millet Flour Processing in Tanzania, Kenya, and Uganda, Socioeconomics Discussion Paper Series 32. Nairobi, Kenya.
+
+OtienoG ZebrowskiWM RechaJ ReynoldsTW. Gender and social seed networks for climate change adaptation: evidence from bean, finger millet, and sorghum seed systems in East Africa. Sustainability. (2021) 13:2074. doi: 10.3390/su13042074
+
+Gender and social seed networks for climate change adaptation: evidence from bean, finger millet, and sorghum seed systems in East Africa
+
+VermaA SindhuSR BooraN. Stress biology in agriculture: a comprehensive review of abiotic and biotic challenges. Plant Cell Biotechnol Mol Biol. (2025) 26:128–47. doi: 10.56557/pcbmb/2025/v26i9-109731
+
+Stress biology in agriculture: a comprehensive review of abiotic and biotic challenges
+
+AdmasuS. BeleteT. (2020). Finger Millet (Eleusine coracana (L.) Gaertn) Breeding, Major Production Challenges and Future Prospects.
+
+RaoAN. Weed management in finger millet in India-an overview. Indian J Weed Sci. (2021) 53:324–35. doi: 10.5958/0974-8164.2021.00061.7
+
+Weed management in finger millet in India-an overview
+
+NyongesaSP ChrispusO WamalwaDS AchiengOD PaliwalR LexaM . Morphological Characterisation of Global Finger Millet (Eleusine coracana, L. Gaertn) Germplasm Reaction to Striga in Kenya. London, United Kingdom (2018). p. 1–17.
+
+NyongesaSP. Field and Molecular Screening for Striga Resistance in Selected finger millet (Eleusine coracana, l. gaertn) Germplasm in western Kenya (Doctoral Dissertation). Eldoret, Kenya: University of Eldoret (2017). p. 1–14.
+
+SibhatuB. Review on Striga weed management. Int J Life Sci Scienti Res. (2016) 2:110–20.
+
+Review on Striga weed management
+
+AndargieM AberaM AlemuT BekeleB. Assessing the knowledge of farmers in managing finger millet blast disease for sustainable agriculture and food security. Discov Appl Sci. (2025) 7:883. doi: 10.1007/s42452-025-07533-w
+
+Assessing the knowledge of farmers in managing finger millet blast disease for sustainable agriculture and food security
+
+ReddyKS RanjithaG NagarjunaTN ShaliniKS. Understanding the impact: insect pests of millets and their consequences on yield loss. Ann Res Rev Biol. (2024) 39:1–10. doi: 10.9734/arrb/2024/v39i102134
+
+Understanding the impact: insect pests of millets and their consequences on yield loss
+
+SajwanR RawatL JoshiM KumarP MamgainA KharolaG. Importance, taxonomy, bionomics and damaging symptoms of various insect pests associated with millets. Vigyan Varta. (2022) 3:50–63.
+
+Importance, taxonomy, bionomics and damaging symptoms of various insect pests associated with millets
+
+GuoT XuanJ ZhangJ ZhouJ. The mutually beneficial relationship between ants and aphids discussed from the perspectives of biology and biochemistry. Mol Entomol. (2023) 14, 1–8. doi: 10.5376/me.2023.14.0001
+
+The mutually beneficial relationship between ants and aphids discussed from the perspectives of biology and biochemistry
+
+ChavaNR NebapureSM ThakurS. "Pests and diseases of millets". In: KumarA HasanW VermaB SinghCP, editors. Pest Management Strategies in Pulses and Cereal Crops. Pune: KD Publications (2023). p. 25–38.
+
+BinodhA RajasekaranR SenthilA BoopathiNM FranciaE. Exploring morpho-physiological, biochemical, and molecular strategies of finger millet (Eleusine coracana) for drought stress tolerance: a review. Crop Pasture Sci. (2025) 76:CP25028. doi: 10.1071/CP25028, 38477348
+
+Exploring morpho-physiological, biochemical, and molecular strategies of finger millet (Eleusine coracana) for drought stress tolerance: a review
+
+ThungoZ ShimelisH OdindoA MashiloJ. Assessment of terminal drought tolerance among elite wheat (Triticum aestivum L.) genotypes using selected agronomic and physiological traits. Acta Agric Scand B Soil Plant Sci. (2020) 70:177–94. doi: 10.1080/09064710.2019.1691644
+
+Assessment of terminal drought tolerance among elite wheat (Triticum aestivum L.) genotypes using selected agronomic and physiological traits
+
+SakammaS UmeshKB GirishMR RaviSC SatishkumarM BellundagiV. Finger millet (Eleusine coracana L. Gaertn.) production system: status, potential, constraints and implications for improving small farmer’s welfare. J Agric Sci. (2017) 10:162. doi: 10.5539/jas.v10n1p162
+
+Finger millet (Eleusine coracana L. Gaertn.) production system: status, potential, constraints and implications for improving small farmer’s welfare
+
+RamashiaSE AnyasiTA GwataET Meddows-TaylorS JideaniAIO. Processing, nutritional composition and health benefits of finger millet in sub-Saharan Africa. Food Sci Technol. (2019) 39:253–66. doi: 10.1590/fst.25017
+
+Processing, nutritional composition and health benefits of finger millet in sub-Saharan Africa
+
+TekluD GashuD JoyEJM BaileyEH WilsonL AmedeT . Differences in the nutritional quality of improved finger millet genotypes in Ethiopia. Sci Rep. (2024) 14:460. doi: 10.1038/s41598-023-48749-3, 38172143 PMC10764915
+
+Differences in the nutritional quality of improved finger millet genotypes in Ethiopia
+
+AnithaS BothaR Kane-PotakaJ GivensDI RajendranA TsusakaTW . Can millet consumption help manage hyperlipidemia and obesity? A systematic review and meta-analysis. Front Nutr. (2021) 8:700778. doi: 10.3389/fnut.2021.700778, 34485362 PMC8416111
+
+Can millet consumption help manage hyperlipidemia and obesity? A systematic review and meta-analysis
+
+PuranikS KamJ SahuPP YadavR SrivastavaRK OjulongH . Harnessing finger millet to combat calcium deficiency in humans: challenges and prospects. Front Plant Sci. (2017) 8:1311. doi: 10.3389/fpls.2017.01311, 28798761 PMC5526919
+
+Harnessing finger millet to combat calcium deficiency in humans: challenges and prospects
+
+HeiruM BultosaG BusaN. Effect of grain teff, finger millet and peanut blending ratio and processing condition on weaning food quality. Cogent Food Agric. (2019) 5:1671116. doi: 10.1080/23311932.2019.1671116
+
+Effect of grain teff, finger millet and peanut blending ratio and processing condition on weaning food quality
+
+OhwofasaPA BvenuraC AboyadeOM KaterereDR. "Optimizing food and nutrition security: exploring the nutritional potential of finger millet and insect protein for enhanced growth and sensory benefits in broiler chickens". In: Food Security and Nutrition Boca Raton, Florida: CRC Press (2024). p. 47–56.
+
+PancheAN DiwanAD ChandraSR. Flavonoids: an overview. J Nutrit Sci. (2016) 5:e47. doi: 10.1017/jns.2016.41, 28620474 PMC5465813
+
+Flavonoids: an overview
+
+GuptaV SharmaM GuptaSK JaveriaS AminZ AshrafS . Metabolomic profiling of finger millet: unlocking the secrets of a nutritious staple food. Front Plant Sci. (2025) 16:1570787. doi: 10.3389/fpls.2025.1570787, 41281326 PMC12632812
+
+Metabolomic profiling of finger millet: unlocking the secrets of a nutritious staple food
+
+UdehHO DuoduKG JIdeAnIAIO. Finger millet bioactive compounds, bioaccessibility, and potential health effects – a review. Czech J Food Sci. (2017) 35:7–17. doi: 10.17221/206/2016-CJFS
+
+Finger millet bioactive compounds, bioaccessibility, and potential health effects – a review
+
+RajkumarH MuthuI JamesP BaskaranS LakshmananK VellaichamyM . Enhancing nutritional profile, functional properties, therapeutic attributes of finger millet (Eluesinecoracana) by germination: a comprehensive exploration. Nat Prod Commun. (2024) 19:1934578X241293027. doi: 10.1177/1934578X241293027
+
+Enhancing nutritional profile, functional properties, therapeutic attributes of finger millet (Eluesinecoracana) by germination: a comprehensive exploration
+
+NithiyananthamS KalaiselviP MahomoodallyMF ZenginG AbiramiA SrinivasanG. Nutritional and functional roles of millets—a review. J Food Biochem. (2019) 43:e12859. doi: 10.1111/jfbc.12859, 31353706
+
+Nutritional and functional roles of millets—a review
+
+XiangJ Apea-BahFB NdoloVU KatunduMC BetaT. Profile of phenolic compounds and antioxidant activity of finger millet varieties. Food Chem. (2019) 275:361–8. doi: 10.1016/j.foodchem.2018.09.120, 30724208
+
+Profile of phenolic compounds and antioxidant activity of finger millet varieties
+
+YeZ ZhangJ TianX YangZ ZhuJ YinY. Effects of methyl Jasmonate on flavonoid accumulation and physiological metabolism in finger millet (Eleusine coracana L.) sprouts. Plants. (2025) 14:2201. doi: 10.3390/plants14142201, 40733438 PMC12299189
+
+Effects of methyl Jasmonate on flavonoid accumulation and physiological metabolism in finger millet (Eleusine coracana L.) sprouts
+
+KhanT AzadAA IslamRU. Millets: a comprehensive review of nutritional, antinutritional, health, and processing aspects. J Food Compos Anal. (2025) 141:107364. doi: 10.1016/j.jfca.2025.107364
+
+Millets: a comprehensive review of nutritional, antinutritional, health, and processing aspects
+
+NetravatiH. GeethaK.. Micronutrient and Phytic Acid Variability in Finger Millet (Eleusine coracana L.) Germplasm. Karnataka, India (2016).
+
+Chethan KumarP AmuthaS OberoiHS KanchanaS AzeezS RupaTR. Germination induced changes in bioactive compounds and nutritional components of millets. J Food Sci Technol. (2022) 59:4244–52. doi: 10.1007/s13197-022-05485-2, 36193464 PMC9525461
+
+Germination induced changes in bioactive compounds and nutritional components of millets
+
+AbioyeVF BabarindeGO OgunlakinGO AdejuyitanJA OlatundeSJ AbioyeAO. Varietal and processing influence on nutritional and phytochemical properties of finger millet: a review. Heliyon. (2022) 8:e12310. doi: 10.1016/j.heliyon.2022.e12310, 36590554 PMC9800331
+
+Varietal and processing influence on nutritional and phytochemical properties of finger millet: a review
+
+BodaNR KadriAS RajendranA BanjaraSK GuptaSS SharmaP . Unlocking the potential of finger millet in child nutrition: an overview of nutritional power, processing methods and policy frameworks for strategic interventions. Curr Res Nutr Food Sci J. (2025) 13:1106–26. doi: 10.12944/CRNFSJ.13.3.5
+
+Unlocking the potential of finger millet in child nutrition: an overview of nutritional power, processing methods and policy frameworks for strategic interventions
+
+KarrT GupthaLS BellK ThenellJ. Oxalates: dietary oxalates and kidney inflammation: a literature review. Integr Med Clin J. (2024) 23:36PMC1119340438911445
+
+Oxalates: dietary oxalates and kidney inflammation: a literature review
+
+BhuvaneshwariG NirmalakumariA KalaiselviS. Impact of soaking, sprouting on antioxidant and anti-nutritional factors in millet grains. J Phytology. (2020) 12:62–6. doi: 10.25081/jp.2020.v12.6384
+
+Impact of soaking, sprouting on antioxidant and anti-nutritional factors in millet grains
+
+ChandraD ChandraS SharmaAK. Review of finger millet (Eleusine coracana (L.) Gaertn): a powerhouse of health benefiting nutrients. Food Sci Human Wellness. (2016) 5:149–55. doi: 10.1016/j.fshw.2016.05.004
+
+Review of finger millet (Eleusine coracana (L.) Gaertn): a powerhouse of health benefiting nutrients
+
+KaurS KumariA SeemK KaurG KumarD VermaS . Finger millet (Eleusine coracana L.): from staple to superfood—a comprehensive review on nutritional, bioactive, industrial, and climate resilience potential. Planta. (2024) 260:75. doi: 10.1007/s00425-024-04502-2, 39153062 PMC11330411
+
+Finger millet (Eleusine coracana L.): from staple to superfood—a comprehensive review on nutritional, bioactive, industrial, and climate resilience potential
+
+BudreviciuteA DamiatiS SabirDK OnderK Schuller-GoetzburgP PlakysG . Management and prevention strategies for non-communicable diseases (NCDs) and their risk factors. Front Public Health. (2020) 8:574111. doi: 10.3389/fpubh.2020.574111, 33324597 PMC7726193
+
+Management and prevention strategies for non-communicable diseases (NCDs) and their risk factors
+
+BvenuraC WitbooiH KambiziL. Pigmented potatoes: a potential panacea for food and nutrition security and health? Foods. (2022) 11:175. doi: 10.3390/foods11020175, 35053906 PMC8774573
+
+Pigmented potatoes: a potential panacea for food and nutrition security and health?
+
+BhujleRR NayakN GowdaNN PandiselvamR SunilCK. A comprehensive review on influence of millet processing on carbohydrate-digesting enzyme inhibitors and implications for diabetes management. Crit Rev Biotechnol. (2025) 45:743–65. doi: 10.1080/07388551.2024.2423153, 39610061
+
+A comprehensive review on influence of millet processing on carbohydrate-digesting enzyme inhibitors and implications for diabetes management
+
+ShobanaS SreeramaYN MalleshiNG. Composition and enzyme inhibitory properties of finger millet (Eleusine coracana L.) seed coat phenolics: mode of inhibition of α-glucosidase and pancreatic amylase. Food Chem. (2009) 115:1268–73. doi: 10.1016/j.foodchem.2009.01.042
+
+Composition and enzyme inhibitory properties of finger millet (Eleusine coracana L.) seed coat phenolics: mode of inhibition of α-glucosidase and pancreatic amylase
+
+OfosuFK ElahiF DaliriEBM ChelliahR HamHJ KimJH . Phenolic profile, antioxidant, and antidiabetic potential exerted by millet grain varieties. Antioxidants (Basel). (2020) 9:254. doi: 10.3390/antiox9030254, 32245008 PMC7139927
+
+Phenolic profile, antioxidant, and antidiabetic potential exerted by millet grain varieties
+
+AlmaskiA CoeS LightowlerH CleggME ThondrePS. Finger millet-based muffin decreases insulin response in individuals with prediabetes in a randomised controlled trial. Br J Nutr. (2023) 129:650–9. doi: 10.1017/S0007114522001623, 35603664 PMC9899571
+
+Finger millet-based muffin decreases insulin response in individuals with prediabetes in a randomised controlled trial
+
+NaikNS NadigerN MukhopadhyayA. Effects of millet consumption on metabolic homeostasis (glycemic control and lipid profiles) in adults: a systematic review. Diabetes Metab Syndr Clin Res Rev. (2025) 20:p.103359. doi: 10.1016/j.dsx.2025.103359, 41447873
+
+Effects of millet consumption on metabolic homeostasis (glycemic control and lipid profiles) in adults: a systematic review
+
+Ashik SomarajanK MoryaS. A review on finger millet properties, processing, health benefits, and applications. Pharma Innov J. (2022) 11:3388–95. doi: 10.22271/tpi.2022.v11.i7aq.14538
+
+A review on finger millet properties, processing, health benefits, and applications
+
+PasquettiTJ GormleyAR GuoJ PozzaPC KimSW. Oral tryptophan supplementation to suckling piglets affecting hypothalamic serotonin metabolism, behavior, and growth in the nursery period under social mixing stress. J Anim Sci. (2025) 103:skaf299. doi: 10.1093/jas/skaf299, 40884090 PMC12448680
+
+Oral tryptophan supplementation to suckling piglets affecting hypothalamic serotonin metabolism, behavior, and growth in the nursery period under social mixing stress
+
+MurtazaN BabootaRK JagtapS SinghDP KhareP SarmaSM . Finger millet bran supplementation alleviates obesity-induced oxidative stress, inflammation and gut microbial derangements in high-fat diet-fed mice. Br J Nutr. (2014) 112:1447–58. doi: 10.1017/S0007114514002396, 25234097
+
+Finger millet bran supplementation alleviates obesity-induced oxidative stress, inflammation and gut microbial derangements in high-fat diet-fed mice
+
+IbrahemES SayedRS. Characteristics of finger millet (Eleusine coracana L.) flour and its effect on obese rats: a biological and applied study. Egypt J Food Sci. (2023) 51:113–25. doi: 10.21608/ejfs.2023.208211.1164
+
+Characteristics of finger millet (Eleusine coracana L.) flour and its effect on obese rats: a biological and applied study
+
+NankingaO AgutaD. Determinants of Anemia among women in Uganda: further analysis of the Uganda demographic and health surveys. BMC Public Health. (2019) 19:1757. doi: 10.1186/s12889-019-8114-1, 31888579 PMC6937990
+
+Determinants of Anemia among women in Uganda: further analysis of the Uganda demographic and health surveys
+
+DonaldKA WedderburnCJ BarnettW NhapiRT RehmanAM StadlerJA . Risk and protective factors for child development: an observational south African birth cohort. PLoS Med. (2019) 16:e1002920. doi: 10.1371/journal.pmed.1002920, 31560687 PMC6764658
+
+Risk and protective factors for child development: an observational south African birth cohort
+
+BathlaS AroraS. Prevalence and approaches to manage iron deficiency anemia (IDA). Crit Rev Food Sci Nutr. (2022) 62:8815–28. doi: 10.1080/10408398.2021.1935442, 34096415
+
+Prevalence and approaches to manage iron deficiency anemia (IDA)
+
+GeorgeN MildredN WanzalaE MungaJ OduoriC KinyuruJ . Nutritional composition and anti-nutrient levels in raw and processed varieties of finger millet promoted for nutritional security. Food Nutr Sci. (2023) 14:1183–205. doi: 10.4236/fns.2023.1412074
+
+Nutritional composition and anti-nutrient levels in raw and processed varieties of finger millet promoted for nutritional security
+
+GabazaM ShumoyH LouwagieL MuchuwetiM VandammeP Du LaingG . Traditional fermentation and cooking of finger millet: implications on mineral binders and subsequent bio accessibility. J Food Compos Anal. (2018) 68:87–94. doi: 10.1016/j.jfca.2017.05.011
+
+Traditional fermentation and cooking of finger millet: implications on mineral binders and subsequent bio accessibility
+
+PrasannaMS SowjanyaVS JayaE RajenderG. Development of millet based instant weaning mix. J Pharmacogn Phytochem. (2020) 9:1908–13.
+
+Development of millet based instant weaning mix
+
+RamashiaSE OnipeOO MashauME JideaniAI. Millets in sub-Saharan Africa: a review of the nutritional and bioactive composition, methods of processing and its developed products. Discov Food. (2025) 5:56. doi: 10.1007/s44187-025-00306-9
+
+Millets in sub-Saharan Africa: a review of the nutritional and bioactive composition, methods of processing and its developed products
+
+NkhataSG AyuaE KamauEH ShingiroJB. Fermentation and germination improve nutritional value of cereals and legumes through activation of endogenous enzymes. Food Sci Nutr. (2018) 6:2446–58. doi: 10.1002/fsn3.846, 30510746 PMC6261201
+
+Fermentation and germination improve nutritional value of cereals and legumes through activation of endogenous enzymes
+
+GuptaSM AroraS MirzaN PandeA LataC PuranikS . Finger millet: a “certain” crop for an “uncertain” future and a solution to food insecurity and hidden hunger under stressful environments. Front Plant Sci. (2017) 8:643. doi: 10.3389/fpls.2017.00643, 28487720 PMC5404511
+
+Finger millet: a “certain” crop for an “uncertain” future and a solution to food insecurity and hidden hunger under stressful environments
+
+RathoreT SinghR KambleDB UpadhyayA ThangalakshmiS. Review on finger millet: processing and value addition. Pharma Innov J. (2019) 8:283–91.
+
+Review on finger millet: processing and value addition
+
+MukamiA NgetichA MweuC OduorRO MuthangyaM MbindaWM. Differential characterization of physiological and biochemical responses during drought stress in finger millet varieties. Physiol Mol Biol Plants. (2019) 25:837–46. doi: 10.1007/s12298-019-00679-z, 31402813 PMC6656826
+
+Differential characterization of physiological and biochemical responses during drought stress in finger millet varieties
+
+AnithaS RajendranA BothaR BaruahC MerP SebastianJ . Variation in the nutrient content of different genotypes and varieties of millets, studied globally: a systematic review. Front Sustain Food Syst. (2024) 8:1324046. doi: 10.3389/fsufs.2024.1324046
+
+Variation in the nutrient content of different genotypes and varieties of millets, studied globally: a systematic review
+
+ShibairoSI MadegwaYM OnwongaRN. Finger millet (Eleusine corocona) production in lower eastern, Kenya: status, constraints and opportunities. Br J Appl Sci Technol. (2016) 14:1–10. doi: 10.9734/BJAST/2016/16075
+
+Finger millet (Eleusine corocona) production in lower eastern, Kenya: status, constraints and opportunities
+
+Kajuju MallaJ OcholaS OgadaI MunyakaA. Effect of Moringa oleifera fortified porridge consumption on protein and vitamin a status of children with cerebral palsy in Nairobi, Kenya: a randomized controlled trial. PLoS Global Public Health. (2022) 2:e0001206. doi: 10.1371/journal.pgph.0001206, 36962678 PMC10021702
+
+Effect of Moringa oleifera fortified porridge consumption on protein and vitamin a status of children with cerebral palsy in Nairobi, Kenya: a randomized controlled trial
+
+MagakweN OlorunfemiO. A systematic review of the trends, effects, and deterrents of collective marketing participation among smallholder farmers in sub-Saharan Africa. Sustainability. (2024) 16:9578. doi: 10.3390/su16219578
+
+A systematic review of the trends, effects, and deterrents of collective marketing participation among smallholder farmers in sub-Saharan Africa
+
+FullerDQ. "Finger millet: origins and development". In: Encyclopedia of Global Archaeology. Cham: Springer International Publishing (2020). p. 4229–32.
+
+BvenuraC GwataET DakoraFD. "Back to the future–the prospects of African indigenous crops as future foods". In: Traditional and Indigenous Knowledge for the Modern Era (2019). p. 149–75.
+
+DiaoX JiaG. "Origin and domestication of foxtail millet". In: Genetics and Genomics of Setaria. Cham: Springer International Publishing (2016). p. 61–72.
+
+GoronTL BhosekarVK ShearerCR WattsS RaizadaMN. Whole plant acclimation responses by finger millet to low nitrogen stress. Front Plant Sci. (2015) 6:652. doi: 10.3389/fpls.2015.00652, 26347768 PMC4541148
+
+Whole plant acclimation responses by finger millet to low nitrogen stress
+
+MalikS. Pearl millet-nutritional value and medicinal uses. Int J Adv Res Innov Ideas Educ. (2015) 1:414–8.
+
+Pearl millet-nutritional value and medicinal uses
+
+SharmaN NiranjanK. Foxtail millet: properties, processing, health benefits, and uses. Food Rev Int. (2018) 34:329–63. doi: 10.1080/87559129.2017.1290103
+
+Foxtail millet: properties, processing, health benefits, and uses
+
+RavikesavanR JeevaG JencyJP MuthamilarasanM FrancisN. Kodo millet (Paspalum scorbiculatum L.). In: Neglected and Underutilized Crops. Cambridge, MA, United States: Academic Press (2023). p. 279–304.
+
+DeyS SaxenaA KumarY MaityT TarafdarA. Understanding the antinutritional factors and bioactive compounds of kodo millet (Paspalum scrobiculatum) and little millet (Panicum sumatrense). J Food Qual. (2022) 2022:1–19. doi: 10.1155/2022/1578448
+
+Understanding the antinutritional factors and bioactive compounds of kodo millet (Paspalum scrobiculatum) and little millet (Panicum sumatrense)
+
+MandalS KalakandanSK ThamburajS PalanivelR. Effect of sustainable household cooking techniques on nutritional, textural properties, and quality characteristics of finger millet (Eleusine coracana) flour porridge. Cereal Res Commun. (2025) 53:1611–30. doi: 10.1007/s42976-025-00632-9
+
+Effect of sustainable household cooking techniques on nutritional, textural properties, and quality characteristics of finger millet (Eleusine coracana) flour porridge
+
+MurungweniKT RamashiaSE MashauME. Effect of malting on physicochemical, antioxidant, and microstructural properties of finger millet (Eleusine coracana) flours. Food Sci Nutr. (2024) 12:547–63. doi: 10.1002/fsn3.3790, 38268874 PMC10804109
+
+Effect of malting on physicochemical, antioxidant, and microstructural properties of finger millet (Eleusine coracana) flours
+
+AnalAK SinghR RiceD PongtongK HazarikaU TrivediD . Millets as supergrains: a holistic approach for sustainable and healthy food product development. Sustain Food Technol. (2024) 2:908–25. doi: 10.1039/D4FB00047A
+
+Millets as supergrains: a holistic approach for sustainable and healthy food product development
+
+ShuklaK SrivastavaS. Quality characteristics of finger millet-based baby food preparation as affected by its varieties and processing techniques. J Funct Environ Botany. (2011) 1:77–84. doi: 10.5958/j.2231-1742.1.1.008
+
+Quality characteristics of finger millet-based baby food preparation as affected by its varieties and processing techniques
+
+JadhavarRS JaiswalSG BornareDT. Development of weaning food premixes for infants based on Ragi, green gram and rice. Int J Food Nutr Sci. (2022) 11, 96–104. doi: 10.4103/ijfans_173_22
+
+Development of weaning food premixes for infants based on Ragi, green gram and rice
+
+NavyashreeN BuvaneswaranM SunilCK RawsonA NatarajanV. Development of white finger millet probiotic beverage using Lactocaseibacillus rhamnosus (LGG): process optimization and study of physicochemical and nutritional properties. J Food Process Eng. (2023) 46:p.e14200. doi: 10.1111/jfpe.14200
+
+Development of white finger millet probiotic beverage using Lactocaseibacillus rhamnosus (LGG): process optimization and study of physicochemical and nutritional properties
+
+LubaaleJ DuoduKG. Enhancing the phenolic profile and antioxidant potency of finger millet gruels through lactic acid fermentation and incorporation. J Food Biochem. (2024) 2024:9488604. doi: 10.1155/jfbc/9488604
+
+Enhancing the phenolic profile and antioxidant potency of finger millet gruels through lactic acid fermentation and incorporation
+
+JanS KumarK YadavAN AhmedN ThakurP ChauhanD . Effect of diverse fermentation treatments on nutritional composition, bioactive components, and anti-nutritional factors of finger millet (Eleusine coracana L.). J Appl Biol Biotechnol. (2022) 10:46–52. doi: 10.7324/JABB.2022.10s107
+
+Effect of diverse fermentation treatments on nutritional composition, bioactive components, and anti-nutritional factors of finger millet (Eleusine coracana L.)
+
+ChauhanD GujralHS KalerRSS. Modification of the bioactivity, digestibility and rheological behaviour of different millets by lactic acid fermentation. Int J Food Sci Technol. (2024) 59:4336–47. doi: 10.1111/ijfs.17009
+
+Modification of the bioactivity, digestibility and rheological behaviour of different millets by lactic acid fermentation
+
+SahooSS AnushreeRK. Effect of malting on composition of nutrients and anti-nutrients in finger millet flour. Plant Arch. (2024) 24. doi: 10.51470/PLANTARCHIVES.2024.v24.SP-GABELS.054
+
+Effect of malting on composition of nutrients and anti-nutrients in finger millet flour
+
+BvenuraC SivakumarD. The role of wild fruits and vegetables in delivering a balanced and healthy diet. Food Res Int. (2017) 99:15–30. doi: 10.1016/j.foodres.2017.06.046, 28784471
+
+The role of wild fruits and vegetables in delivering a balanced and healthy diet
+
+KrishnanH KaushikD KumarM OzE BrennanC OzF . Assessing the efficacy of pearl millet and finger millet enriched breakfast cereals to combat obesity. Sci Rep. (2024) 14:27752. doi: 10.1038/s41598-024-78767-8, 39532965 PMC11557941
+
+Assessing the efficacy of pearl millet and finger millet enriched breakfast cereals to combat obesity
+
+RaskhS. The importance and role of calcium on the growth and development of children and its complications. Int J Res Appl Sci Biotechnol. (2020) 7:162–7. doi: 10.31033/ijrasb.7.6.24
+
+The importance and role of calcium on the growth and development of children and its complications
+
+ReddyBHR ThankachanP HatakayamaM HiremathN MorettiD NanjareddyYA . A natural low phytic acid finger millet accession significantly improves iron bioavailability in Indian women. Front Nutr. (2022) 8:791392., 35402470 10.3389/fnut.2021.791392PMC8988890
+
+A natural low phytic acid finger millet accession significantly improves iron bioavailability in Indian women
+
+RamashiaSE MashauME OnipeOO. Millets cereal grains: nutritional composition and utilisation in Sub-Saharan Africa. In Cereal Grains-Volume 1. IntechOpen., 39532965
+
+Millets cereal grains: nutritional composition and utilisation in Sub-Saharan Africa
+
+KumarA SadhPK KambojA YadavB KumarA SivakumarS . Exploring the benefits of nutrition of little millet: Unveiling the effect of processing methods on bioactive properties. J Food Biochem. (2025) 2025:2488816., 39532965
+
+Exploring the benefits of nutrition of little millet: Unveiling the effect of processing methods on bioactive properties
+
+GebreBA. Food and nutrition security potential of finger millet in Ethiopia. Acad Res J Agric Sci Res. (2019) 7:256–65., 39532965
+
+Food and nutrition security potential of finger millet in Ethiopia
+
+MukeshG SairamM MaitraS GaikwadDJ AnuradhaN SahooU . Performance evaluation of different finger millet (Eleusine coracana L. Gaertn.) cultivars for growth, productivity and nutrient quality of grains under hot and subhumid region of Odisha. Int. J. Exp. Res. Rev. (2024) 39:1–4., 39532965
+
+Performance evaluation of different finger millet (Eleusine coracana L. Gaertn.) cultivars for growth, productivity and nutrient quality of grains under hot and subhumid region of Odisha
+
+GebreyohannesA ShimelisH MashiloJ OdenyDA TadesseT OjiewoCO . Finger millet (Eleusine coracana) improvement: challenges and prospects—A review. Plant Breed. (2024) 143:350–374., 39532965
+
+Finger millet (Eleusine coracana) improvement: challenges and prospects—A review
+
+BaiZ MaW ZhaoH GuoM OenemaO SmithP . Food and feed trade has greatly impacted global land and nitrogen use efficiencies over 1961–2017. Nat Food. (2021) 2:780–791., 37117983 10.1038/s43016-021-00351-4
+
+Food and feed trade has greatly impacted global land and nitrogen use efficiencies over 1961–2017

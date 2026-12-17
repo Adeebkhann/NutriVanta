@@ -1,0 +1,471 @@
+Urban Consumer Behaviors in Kochi, India: Food Choice Motivations, Food Label Literacy, and Nutrition Panel Use
+
+As consumer preferences shift, a nutritional revolution marked by increased consumption of energy‐dense processed foods is driving a rise in chronic, noncommunicable diseases. Factors influencing food purchasing behaviors were assessed among the urban population of Kochi, India. A community‐based cross‐sectional survey was conducted among 680 participants aged 18–60 years. Health benefits, convenience, and sensory appeal were found to be the most significant factors considered while purchasing packaged food. Participants who were younger (p = 0.002), female (p = 0.011), and/or had at least one reported comorbidity (p = 0.010) were significantly more concerned with the food′s sensory appeal, while participants from lower socioeconomic backgrounds were significantly more likely to consider price (p = 0.007). Furthermore, consumers who placed importance on the natural content and health‐promoting aspects of food were significantly more likely to have food label literacy (p < 0.05) and/or use nutrition panels (p < 0.05). Participants with higher food label literacy were more likely to use nutrition panels (p = 0.017, adjusted R 2: 0.017). These findings underscore the importance of tailoring public health interventions to demographic‐specific motivations. Community‐based educational interventions shown to improve food label literacy and utilization may help promote individual consideration of natural and health‐promoting aspects of food products while shopping, which is associated with healthier food consumption patterns.
+
+1. Introduction
+
+Noncommunicable diseases (NCDs) are currently responsible for roughly 63% of all fatalities in India [1], with diet‐related NCDs (DR‐NCDs) on the rise [2]. Obesity in particular is becoming more pervasive; India recorded a significant increase in overweight and obese adult populations [3]. Younger age groups have also experienced this trend, with currently 38 million children aged 5 and under being overweight or obese [4].
+
+The growing prevalence of DR‐NCDs has been linked to India′s nutrition transition, which is characterized by a widespread increase in the intake of energy‐dense and processed foods such as refined grains, fried foods, and snacks with high salt or sugar content [5]. This is also reflected in the growing food and beverage sector, which accounts for 3% of India′s GDP and about two‐thirds of its total retail market [6]. One cause of this nutrition transition is India′s expanding class of urban workers, many of whom rely on the convenience of processed foods for their meals [7].
+
+In recent years, the state of Kerala, India, has experienced both a nutritional and epidemiological transition, contributing to a substantial rise in NCDs, placing it among the Indian states with the highest NCD burden [8, 9]. Dietary factors, particularly unhealthy eating habits, have been identified as a key risk factor in the rising prevalence of NCDs in Kerala [10]. One major consequence of these changing dietary patterns is the increasing prevalence of overweight and obesity, which are important precursors to several DR‐NCDs, including diabetes [11]. In urban Kerala, approximately 40.4% of women and 40.1% of men are overweight or obese, which is comparable to other Indian urban centers such as Chandigarh city (43.9% of women and 34.4% of men) and urban Delhi (41.2% of women and 37.9% of men). The prevalence of diabetes, a major DR‐NCD, is high in Kerala with 24.8% women and 27.4% men having blood sugar levels greater than 140 mg/dL. This prevalence is comparable to that observed in other urban areas, such as Andhra Pradesh, where 23.2% of women and 24.9% of men have blood sugar levels exceeding 140 mg/dL [12]. Dietary and lifestyle transitions that increase NCD risk, such as greater consumption of processed and energy‐dense foods as well as reduced physical activity, are well‐documented among several Indian urban populations, including Kerala [13, 7].
+
+Kochi is the largest urban agglomeration in the state of Kerala [14]. As a Tier‐2 city, as designated by the Government of India [15], Kochi is similar to other Tier‐2 Indian cities such as Chandigarh, Faridabad (Delhi), Visakhapatnam(Andhra Pradesh), and Mysuru (Karnataka) in terms of city′s overall quality of life, social development, population size, economic development, infrastructure, educational institutions, and healthcare facilities [15]. These patterns suggest that Kochi′s urban findings may be broadly comparable to other Indian urban centers.
+
+Intervention focusing on dietary intake as a key risk factor for NCDs is a pressing need across the country [16]. One avenue for targeting food consumption patterns, and ultimately diet‐related health outcomes, is to address food purchasing choices [5]. Pre‐existing research has found that purchasing decisions are the result of a complex process with two types of influencing factors: internal or food effects, such as sensory aspects and physiological preferences, and external or nonfood effects, including psychological, social, and cultural factors [17]. Some of these factors are shaped by the information about the nature and characteristics of food provided on food item labels, which can be used by consumers to make informed decisions about their purchases [18]. However, so far, there has been minimal research on the factors influencing food purchasing choices among Indian consumers. Existing studies have only assessed a small subset of potential factors, primarily those relating to perceived healthfulness and sensory appeal [19, 20]. Furthermore, current literature on this topic has relied on qualitative approaches and has yet to employ quantitative collection methods [19, 21] where associations can be examined statistically. Although previous research in India has investigated food choice motivation factors, food label literacy, and nutrition panel use [22–25], these topics have so far been investigated in isolation. Since there is a significant research gap in quantitatively linking these domains, this study is aimed at uniquely examining how nutrition panel use and food label literacy influence specific food choice motivators such as price, convenience, sensory appeal, natural content, weight control, and health within an urban Indian population. By statistically modeling these relationships, the study offers a data‐driven understanding of how informed consumers translate nutritional information utilization into actual purchasing preferences. This quantitative assessment of the relationship between label engagement and food choice adds novel insight into consumer behavior during India′s ongoing nutrition transition and provides evidence‐based direction for targeted public health and behavioral interventions in urban settings.
+
+1.1. Conceptual Framework for Examining Determinants of Food Purchasing
+
+The conceptual framework for the present study (Figure 1) was developed by incorporating elements from a conceptual antecedents–decisions–outcomes framework of consumer behavior toward food and nutrition labels [26] and a framework of cognitive processes underlying the use of food labels [27], both proposed in earlier studies. Food choice motivation is influenced by food label literacy and nutrition panel use which in turn are determined by sociodemographic factors such as age, gender, education, and socioeconomic status.
+
+Food purchasing conceptual framework.
+
+The study is aimed at investigating the following:1.What is the impact of sociodemographic factors on food choice motivation factors, food label literacy, and nutrition panel use?2.What is the level of food label literacy and nutrition panel use among urban Indian consumers, and what is their relationship with each other?3.What is the impact of food label literacy and nutrition panel use on food choice motivation factors?4.What food choice factors (such as price, sensory appeal, and health benefits) motivate urban consumers in India while purchasing packaged foods?
+
+What is the impact of sociodemographic factors on food choice motivation factors, food label literacy, and nutrition panel use?
+
+What is the level of food label literacy and nutrition panel use among urban Indian consumers, and what is their relationship with each other?
+
+What is the impact of food label literacy and nutrition panel use on food choice motivation factors?
+
+What food choice factors (such as price, sensory appeal, and health benefits) motivate urban consumers in India while purchasing packaged foods?
+
+2. Materials and Methods
+
+2.1. Study Population
+
+A community‐based cross‐sectional study was conducted in the Kochi Corporation of Ernakulam District in Kerala, India, from March to July 2021. The study population was made up of Kochi Corporation residents aged 18–60 years. The age range of 15–59 years is generally considered the working‐age group in India [28]; however, in this study, we included participants aged 18–60 years to align with the legal age of adulthood and the upper limit of employment age/retirement age [29, 30]. Similar age ranges have been utilized in recent Indian‐based studies on food label literacy and nutrition panel use, as well as previous research on consumer behavior [19, 31–35].
+
+Additionally, participants must have purchased at least one labeled and packaged food product in the last 6 months. The study excluded households with people who were unable to read, write, and comprehend English because Indian food labels are written in English and reading food labels was an essential part of study participation. Other exclusion criteria included households which were locked, indicating that these families had relocated to other cities, and households where residents were self‐isolating due to being infected with COVID‐19. Only one person per household was recruited for the study.
+
+2.2. Sample Size Estimation
+
+Sample size was calculated based on the research article by Mor and Sethia [22]; the mean and standard deviation, respectively, for the food choice types were found to be 4.90 and 2.32 for price, 5.39 and 2.14 for health, 4.36 and 1.63 for convenience, 6.50 and 0.25 for sensory appeal, 1.93 and 1.26 for natural content, and 3.21 and 2.32 for weight control.
+
+With 95% confidence and 20% allowable error, using the formula n = Z 2/d 2 σ (where Z = 1.96, d = 20% or 0.02, and σ is the standard deviation), the minimum sample size comes to 521 (with price), 440 (with health), 257 (with convenience), 154 (natural content), 522 (with weight control), and 6 (sensory appeal).
+
+The sample size taken for the study is the highest among these which is 521. After multiplying by the design effect of 1.3, the minimum sample size is worked out to be 677. The present study has recruited 680 participants.
+
+2.3. Sampling Technique
+
+To include samples from all parts of Kochi Corporation, cluster sampling was opted for. Given the variation in population size across clusters (divisions), the probability proportional to the sample size method was applied to select clusters and ensure representativeness.
+
+Kochi Corporation has five administrative zones, subdivided into 74 divisions, which were considered clusters. A list of all divisions with their population was prepared, and the total population of each zone was obtained by summing the population of its divisions. The total number of clusters to be taken was calculated by dividing the final sample size by the number of individuals to be taken from each cluster.
+
+The required final sample size was 677, with 20 individuals to be taken from each cluster, giving a total of 34 clusters. The number of clusters selected from each zone was determined by dividing the total zone population by the total population of Kochi Corporation (633,553) and multiplying by 34, the total number of clusters in the sample (Appendix A).
+
+2.3.1. Selection of Clusters From Each Zone
+
+Sampling interval was calculated using the following formula: Sampling interval=total population/number of clusters=6335533418,634,/=.
+
+A random number (≤ 18,634) was chosen using a random number table. The first cluster was the division containing the cumulative population nearest to this random number. Subsequent clusters were identified by adding the sampling interval repeatedly (“random number + sampling interval”), continuing zone by zone until 34 clusters were selected (Appendix B).
+
+The clearance from the institutional ethical committee (Amrita Institute of Medical Sciences, Kochi, Kerala, India) was obtained through ECASM‐AIMS‐2021‐099 dated February 16, 2021. Informed written consent was obtained from each study participant. Each participant was asked to fill out the food choice, food label literacy, and nutrition panel use questionnaires.
+
+2.4. Data Collection
+
+A total of 810 houses were visited, out of which 130 houses could not be enrolled as they did not meet the eligibility criteria. Data were ultimately collected from respondents representing 680 households. A questionnaire was administered to the participants to assess food choice motivations, food label literacy, and nutrition panel use (File S1).
+
+A standardized food choice questionnaire developed by Steptoe et al. was adapted and used to assess food choice motivations [36]. In total, the questionnaire assesses nine domains: price, sensory appeal, weight control, natural content, convenience, health, mood, ethical concern, and familiarity. In the present study, only the first six of these domains were included, as these were found to be the most relevant within Indian contexts, as reported in a 2010 study [37]. The relative importance of each food choice motivation domain was measured on a 5‐point Likert scale, allowing participants to choose from strongly disagree (score = 1) to strongly agree (score = 5). The domain score for price was obtained through an assessment of three questions, sensory appeal through four questions, weight control through three questions, natural content through three questions, convenience through five questions, and health through six questions. Scores were calculated based on multiple questions per domain, with the average score representing the domain′s importance. For example, sensory appeal was assessed through four questions on the degree of importance the consumer places on the smell, appearance, texture, and taste while purchasing food, and the responses were averaged to determine the final mean score of the domain.
+
+Food label literacy and nutrition panel use were assessed by structured questionnaires adapted from previously established literature [31, 34, 38, 39]. Food label literacy was assessed by evaluating the number of correct responses to seven questions. Participants were shown the label of a common Indian food product, Dal Bukhara or black gram lentil curry, as a reference for answering the questionnaire. Dal Bukhara was chosen for this study because it is a culturally familiar and nutritionally relevant food item that is widely available across urban Indian markets. It carries a standard nutrition panel with certification symbols, making it well‐suited for evaluating multiple dimensions of label comprehension. Its widespread availability and moderate ingredient profile allow it to simulate average consumer decision‐making scenarios encountered during routine shopping, and it can be reasonably generalized to other packaged products. Using the Dal Bukhara label, participants were asked to identify the serving size, the amount of protein and fiber in one serving, and if the product was safe for consumption by individuals with hypertension. They were also asked to interpret packaging logos, including certification seals and vegetarian‐friendly symbols. Correct answers were given a score of 1, and incorrect answers were given a score of 0, with a maximum score of 7 indicating the highest level of food label literacy.
+
+Nutrition panel use was calculated by summing the responses to questions that assessed participants′ use of 20 common nutrition panel components, including calories, fat, and sodium. This questionnaire used a Likert scale to assess the frequency with which each nutrition panel component was consulted when purchasing packaged food. The scores were 0 for never, 1 for rarely, 2 for occasionally, 3 for often, and 4 for always. Higher scores indicated a greater use of nutrition panels, with a maximum score of 80 and a minimum score of 0.
+
+2.5. Data Analysis
+
+When tested for scale reliability, the food choice motivation questionnaire showed good reliability for price, very good reliability for natural content, sensory appeal, and convenience, and excellent reliability for weight control and health (Table 1). Furthermore, the food label literacy questionnaire showed fair reliability (Cronbach′s alpha 0.542), and the nutrition panel use questionnaire showed excellent reliability (Cronbach′s alpha 0.984).
+
+Reliability statistics for food choice motivation factors in a standardized survey.
+
+Data was analyzed using SPSS Version 21.0. A frequency analysis was done to examine the general characteristics of households participating in the study. An independent sample t‐test was applied to determine the association between food choice motivations and sociodemographic variables. A chi‐square test was used to identify the association between sociodemographic variables and both food label literacy and nutrition panel use.
+
+To find the correlation between food label literacy and nutrition panel use, a Pearson correlation coefficient was computed, and its statistical significance was tested using linear regression t‐test. Lastly, a binary logistic regression was completed for the factors found to be significant in the chi‐square test. Quantitative variables, including food choice motivation factors, were expressed as mean and standard deviation.
+
+3. Results
+
+3.1. Study Sample
+
+The study recruited 680 participants with a mean age of 38.16 ± 13.74 years. The majority of participants identified as male (59.9%), above the poverty line (86.4%), had at least a graduate degree (79.4%), lived in a household with at least three other people (87%), and/or were without children 18 years or younger (61.3%). The most common employment status was full time (48.8%). The majority (80%) of participants reported that they were not diagnosed with any common comorbidities, which included diabetes, hypertension, heart disease, dyslipidemia, or cancer. Out of the 136 participants who reported having comorbidity, the most common was diabetes (49.2%), followed by hypertension (44.1%), heart disease (15.4%), dyslipidemia (19.11%), and then cancer (2.9%). Almost half (46.5%) of the participants reported that no other family members had comorbidities in their household (Table 2).
+
+Descriptive statistics of urban residents from Kochi, India, who completed food choice, food label literacy, and nutrition panel use questionnaires (n = 680).
+
+3.2. Sociodemographic Impacts on Food Choice Motivational Factors
+
+Multiple linear regression analysis showed statistical significance for the food choice motivational factor price (R 2 = 0.023) and sensory appeal (R 2 = 0.089) on various sociodemographic factors. Participants in the “below poverty line” category placed more importance on the price of the packaged food they purchased (B = 0.748, p = 0.007). Younger participants placed greater importance on the sensory appeal of the food; for each unit decrease in age, the score for sensory appeal increased significantly (B = 1.75, p = 0.002). Compared to males, females were more likely to prioritize sensory appeal as a food choice motivator (B = −1.12, p = 0.011). Additionally, participants who had at least one reported comorbidity placed more importance on sensory appeal compared to those without comorbidities (B = 1.63, p = 0.010) (Table 3).
+
+Independent determinants of the food choice motivation factors.
+
+Note: The significant values are in bold emphasise.
+
+3.3. Food Label Literacy and Nutrition Panel Use
+
+The mean score for food label literacy was 3.96 ± 1.37 with the majority (60.4%) of participants scoring ≤ 4, indicating low food label literacy among the study population. In assessing nutrition panel use, the mean score was 22.79 ± 23.64, with over half (55.9%) of participants scoring ≤ 23, reflecting minimal use of nutrition panels (Table 4). There was a mild positive correlation between food label literacy and nutrition panel use (p = 0.017, r = 0.133, adjusted R 2: 0.017).
+
+Distribution of food label literacy score and nutrition panel use score.
+
+3.4. Sociodemographic Impacts on Food Label Literacy and Nutrition Panel Use
+
+Multivariate regression analysis revealed that food label literacy was almost two times higher among those with more education, specifically those with a graduate degree or higher (aOR = 1.812 [95% CI]). Similarly, female participants were significantly more likely to use nutrition panels compared to males (aOR = 1.541 [95% CI]) (Table 5).
+
+Independent determinants of food label literacy and nutrition panel use.
+
+Note: The bold means that value is statistically significant: p < 0.05.
+
+3.5. Impact of Food Label Literacy and Nutrition Panel Use on Food Choice Motivation Factors
+
+Multiple linear regression analysis showed statistical significance for the relationship between food label literacy and the food choice motivational factors: natural content (R 2 = 0.109), health benefits (R 2 = 0.113), convenience (R 2 = 0.042), and sensory appeal (R 2 = 0.089). Similarly, nutrition panel use showed statistically significant correlations with natural content (R 2 = 0.109), weight control aspects (R 2 = 0.117), and health benefits (R 2 = 0.113). Participants with higher food label literacy considered the natural content (p = 0.003), health benefits (p = 0.019), convenience (p = 0.013), and sensory appeal (p = 0.002) of food items as significantly more important. Additionally, participants who made greater use of nutrition panels while purchasing packaged foods gave significantly higher importance to weight control aspects (p < 0.001), natural content (p < 0.001), and health benefits (p < 0.001) (Table 3).
+
+3.6. Assessment of Food Choice Motivation Factors
+
+Overall, the factors that most commonly motivated consumers while purchasing packaged food were the health benefits (mean score 21.15 ± 6.28), convenience of purchase and preparation (mean score 17.68 ± 4.62), and sensory appeal aspects such as taste, smell, texture, and appearance (mean score 13.87 ± 3.78) (Table 6).
+
+Mean score distribution of food choice motivation factors.
+
+4. Discussion
+
+This is the first quantitative study to assess the relationship between food choice motivators, food label literacy, and nutrition panel use in influencing Indian consumers′ food purchasing decisions. The study identified sensory appeal and price as the only motivational factors significantly linked to sociodemographic characteristics. Younger participants, females, and those with at least one reported comorbidity were more influenced by sensory appeal. Participants from lower socioeconomic backgrounds prioritized price when shopping. Food label literacy was correlated with education, and higher nutrition panel use was more common among females. Both food label literacy and nutrition panel use were associated with several motivational factors. Notably, consumers with higher food label literacy and nutrition panel use placed greater importance on the natural content and health‐promoting aspects of food products. Food label literacy was also correlated with sensory appeal and convenience. Additionally, those with higher nutrition panel use were more concerned about weight control. Health benefits, convenience, and sensory appeal were the most important factors considered by participants when purchasing packaged food items. Furthermore, consumers with higher food label literacy are more likely to use nutrition panels.
+
+These results substantiate the relationships reflected in the present study′s food purchasing conceptual framework. Specifically, sociodemographic factors, including age, gender, and economic status, were found to have a significant effect on consumers′ food choice motivations. Food label literacy and nutrition panel use had a significantly positive influence on each other, and both independently influenced several food choice motivation factors. Food label and nutrition label use therefore appear to have a more intermediary role in determining purchasing decisions.
+
+The high prevalence of female urban residents in Kerala′s workforce with disposable incomes may explain the strong link between identifying as female and prioritizing sensory appeal [40], as their financial independence enables them to appreciate the esthetic and experiential aspects of food. Pre‐existing literature in other parts of India, including a study conducted in Patna, Bihar, has found a similar correlation between food motivation factors and gender [41]. Furthermore, a study from Vellore found that younger individuals were concerned about the taste of packaged foods [42]. As social media has become more commonly utilized among young consumers, visually appealing foods that are more widely featured and promoted on these platforms have gained popularity [7]. As a result, younger individuals may see food as an experience rather than just sustenance, explaining their preference for sensory appeal [43]. Other countries have also reported similar findings; one study revealed that young consumers in Malaysia identified sensory appeal as one of their top factors influencing food choice motives [44].
+
+The use of food labels and nutrition panels among the study population also aligned with previous research. Studies have already highlighted the link between education and understanding food labels [33, 23]. Food label literacy “refers to an individual′s capacity to obtain, comprehend, and utilize information found on nutrition labels” [45]. However, the use of nutrition labels “is an active process that involves searching out information, evaluating its meaning, and making a decision based on that evaluation” [46]. Thus, behavioral and skill‐related barriers appear to influence nutrition panel use more strongly than educational attainment [47]. This may explain why, in the present study, education was a significant determinant for food label literacy but not for nutrition panel use.
+
+The present study also found that females used nutrition panels at higher rates than males. Women in India often handle meal planning and family health [48, 49]; as a result, they may focus on the nutritional value of food by assessing nutrition panels more than other family or household members. Research from other countries has also found significant relationships between women and nutrition panel use, including studies among consumers in London and Egypt [50, 51]. Similar to the present study, a study conducted in New Delhi and Hyderabad observed that consumers concerned about fat and sugar intake, reflecting an interest in weight control and health, made more use of the nutrition facts panel [21]. Studies from Puducherry and South Delhi also found that consumers who frequently used food labels primarily did so to assess health‐related aspects and for weight reduction [35, 52]. These findings are not unique to India; for example, a study in the United States found that individuals who paid more attention to nutrition information on package fronts were more likely to consume a healthy diet [53]. Overall, future research should include an investigation of the limited use of food labels found in the present study, and whether alternative ways, such as front‐of‐package labeling, are needed to convey nutrition information on food items to make it more accessible for consumers [54–56].
+
+Research conducted in different jurisdictions across India has also found health, sensory appeal, and convenience to be some of the most important food choice motivation factors among consumers. However, this study revealed much stronger preferences compared to previous findings [20, 22, 25]. For example, in a study conducted in Mumbai, which also employed the questionnaire developed by Steptoe et al., investigators found health (3.51 ± 0.73), sensory appeal (3.63 ± 0.77), convenience (3.61 ± 0.82), and weight control (3.17 ± 0.84) to be some of the most important factors [25]. Higher mean values for the food choice motivators in the present study may be caused by social, economic, and cultural differences between Kerala and other Indian states. Specifically, Kerala is a relatively high‐income state with a higher average income, the highest Sustainable Development Goal and Human Development Index scores [57]. These facts could explain the stronger preference for motivators that are correlated with more expensive food products, such as convenience and sensory appeal. Furthermore, Kerala is the most literate state in the country [57] and has surpassed the national average in gross enrollment ratio for males and females [58]. The state also has the highest prevalence of chronic diseases in the country [59]. This may mean that Kerala′s residents are more educated and aware of diet‐related health issues, leading to greater concern about the impact of food on health and weight control.
+
+This study′s findings can help guide future interventions for Indian consumers. Since sensory appeal matters to younger individuals and those with comorbidities, promoting healthier food choices in these groups is essential. Schools could include food label education in nutrition curricula to encourage early awareness. Previous studies in India and Brazil were successful in increasing the awareness and use of food labels among students through implementing educational interventions in schools [60, 55]. Similarly, health professionals, nutritionists, and community health workers could also include this knowledge in their nutrition counseling for patients with comorbidities. Multiple studies from various countries, including India, have found positive improvements in consumers′ use of nutrition labels following health education interventions [61, 62]. Furthermore, a study among Latinos in the United States demonstrated that food label use increased significantly after community health workers delivered nutrition education sessions focused on food labels to individuals with Type 2 diabetes [63]. On a more systemic level, it is also important for the food industry to consider improving the sensory aspects of healthy food so that they are more appealing to consumers.
+
+Furthermore, as this study has found that men are less likely to use nutrition panels, measures that target this half of the population are necessary. Future research to assess the feasibility of interventions in different physical and virtual spaces that men tend to congregate is necessary. Several studies have shown how workplace interventions can be successful in promoting food label usage to make healthier decisions [64]. Social media campaigns incorporating imagery and/or messaging directed at men are another potential avenue to be explored, given that the majority of consumers are influenced by food labeling information disseminated through media such as television, newspapers, advertisements, and social media platforms [39, 65]. However, it is worth noting that previous educational interventions that included all genders have still resulted in a positive change in the knowledge of nutrition labeling, attitudes, and behaviors of men, and therefore, interventions specifically for one gender may not be necessary [61].
+
+Leveraging technology can further enhance consumers′ ability to interpret and use nutrition information effectively. International nutrition scanner apps such as Yuka, MyFitnessPal, and FoodSwitch are also available in India, enabling consumers to assess the nutritional quality, additives, and organic status of foods while shopping and to find healthier alternatives [66, 67]. The FoodSwitch app, which was developed by the George Institute for Global Health, provides traffic‐light nutrition ratings to help consumers make quick comparisons between packaged foods. However, its database coverage is still limited to selected product categories in India and may not include all locally available brands, which can restrict its utility for diverse Indian markets [68]. Apps such as TruthIn, Chuki, and FactsScan are developed in India and cover a wider database and include even tackling the problem of misleading information on the labels [69]. These initiatives demonstrate how technology can translate complex nutrition panel data into accessible, actionable information at the point of purchase. Future research could evaluate the effectiveness of such digital tools in improving consumers′ understanding of nutrition labels and influencing healthier food choices.
+
+Public health campaigns that simplify nutrition information can complement educational interventions by making label use more practical and accessible in everyday contexts. The “Label Padhega India” (“India will read labels”) movement was launched in 2024 to help empower consumers and included resources to help consumers understand food labels [70]. “Har Label Kuch Kehta Hai” (every label speaks) campaign launched by FSSAI in 2025 provides guidelines on interpreting labels, including information on FSSAI logos and nutrition panels [71]. These initiatives are aimed at enhancing consumer awareness and encouraging healthier food choices. However, their impact and effectiveness are yet to be evaluated.
+
+Cultural, social, and socioeconomic factors in India play a defining role in shaping how consumers perceive, interpret, and use food labels. India′s food environment is complex, where traditional eating patterns coexist with an expanding market for processed foods driven by urbanization and changing lifestyles [5, 7]. The social structure, in which household food decisions are often made collectively and primarily influenced by women, affects individual engagement with label information [48, 49]. The present study′s finding that female participants were guided by sensory appeal yet had a greater utilization of nutrition panels suggests a dual influence: While taste and appearance remain important drivers, women′s active role in family food provisioning may also heighten their attentiveness to nutritional information and health considerations. Socioeconomic stratification also plays a critical role, as households from higher income groups increasingly prefer convenience‐oriented and sensory‐appealing foods, while lower income consumers remain guided by affordability and price sensitivity [5]. Consistent with this pattern, the present study found that participants from lower socioeconomic backgrounds prioritized price when purchasing foods, highlighting how economic constraints continue to play a dominant role in shaping everyday food choices over sensory or convenience considerations. Furthermore, the predominance of English language labeling presents a barrier in a multilingual country where functional literacy in English remains uneven across regions and socioeconomic groups [72, 73]. Media exposure, marketing of “health” foods, and aspirational consumption patterns among urban middle‐class households in India have also been found to shape perceptions of packaged food quality and healthfulness [7]. Taken together, these findings highlight that food label use in India is not merely an individual behavior but one embedded within cultural, social, and economic contexts. Understanding these contextual influences is crucial for developing interventions that resonate with India′s socially and economically diverse consumer base.
+
+One limitation of the study is that three domains—familiarity, mood, and ethical concern—were not included in the food choice motivator assessment [37]. However, based on previous research, it is unlikely that these are important criteria for this study′s population. Another limitation of this study is that comorbidities were self‐reported and not cross‐checked with evidenced records, although the validity of self‐reported morbidity has been established in previous studies [74]. Furthermore, the eligibility requirement of being able to read English may have introduced selection bias, as individuals with greater English proficiency may differ in their health literacy, dietary habits, and/or purchasing behaviors compared to the general population of Kochi. Future research could explore the experiences of non‐English readers to provide a more comprehensive understanding of food label interpretation across diverse populations, as well as assess how language barriers impact food choices and dietary behaviors. There are inherent limitations related to the sample size. While the number of participants is sufficient to detect general trends and provide reliable insights at the population level, the sample may not be fully representative of all subgroups within the population. As a result, the findings may have limited generalizability, and variations across specific strata such as age groups, gender, socioeconomic status, or educational levels may not be fully captured. Additionally, the study population is limited to urban Kochi, which differs in sociodemographic characteristics, dietary habits, and food purchasing behaviors from other urban areas in India. Therefore, while the findings contribute valuable evidence on nutrition label comprehension and consumer decision‐making, the results should be interpreted with discretion when applying them to other populations or regions.
+
+5. Conclusion
+
+Food choice motivation, food label literacy, and nutrition panel use are closely related to food purchasing decisions among Indian consumers. Food label literacy and nutrition panel use, which include information on the natural content and health benefits of food items, enable consumers to make informed choices about their food shopping. Therefore, promoting both may have significant benefits for consumers′ health and well‐being. Concerted campaigns aimed at promoting food label literacy and nutrition panel use can play a crucial role in educating Indian consumers. Furthermore, future research is necessary to explore the discrepancies in gender, age, and education on food choice motivations, label literacy, and nutrition panel use.
+
+Funding
+
+No funding was received for this manuscript.
+
+Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+Supporting information
+
+Supporting Information Additional supporting information can be found online in the Supporting Information section. File S1: The questionnaire used to interview participants is organized into four sections, from Part A to Part D. Part A: Sociodemographic and general details of the respondents. Part B: Standardized food choice questionnaire to assess food choice motivations—price, sensory appeal, weight control, natural content, convenience, and health. Part C: Structured questionnaire to assess food label literacy among the participants. Part D: Structured questionnaire to assess nutrition panel use among the participants.
+
+Acknowledgments
+
+The authors extend their acknowledgment to the residents of Kochi Corporation for their participation in the study and for sharing valuable insights. Sincere gratitude is extended to Ms. Asha Bhagyanath, Ms. Anusree Bhagyanath and Mr. Vishnu Bhagyanath for their assistance in data collection and their steadfast support in the conduct of the study.
+
+Data Availability Statement
+
+The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.
+
+Nethan S. , Sinha D. , and Mehrotra R. , Non Communicable Disease Risk Factors and Their Trends in India, Asian Pacific Journal of Cancer Prevention. (2017) 18, no. 7, 2005–2010, 28749643.28749643 10.22034/APJCP.2017.18.7.2005PMC5648412
+
+Non Communicable Disease Risk Factors and Their Trends in India
+
+Misra A. , Singhal N. , Sivakumar B. , Bhagat N. , Jaiswal A. , and Khurana L. , Nutrition Transition in India: Secular Trends in Dietary Intake and Their Relationship to Diet-Related Non-Communicable Diseases, Journal of Diabetes. (2011) 3, no. 4, 278–292, 10.1111/j.1753-0407.2011.00139.x, 2-s2.0-80052988506, 21649865.21649865
+
+Nutrition Transition in India: Secular Trends in Dietary Intake and Their Relationship to Diet-Related Non-Communicable Diseases
+
+Verma M. , Esht V. , Alshehri M. M. , Aljahni M. , Chauhan K. , Morsy W. E. , Kapoor N. , and Kalra S. , Factors Contributing to the Change in Overweight/Obesity Prevalence Among Indian Adults: A Multivariate Decomposition Analysis of Data From the National Family Health Surveys, Advances in Therapy. (2023) 40, no. 12, 5222–5242, 10.1007/s12325-023-02670-3, 37755602.37755602 PMC10611613
+
+Factors Contributing to the Change in Overweight/Obesity Prevalence Among Indian Adults: A Multivariate Decomposition Analysis of Data From the National Family Health Surveys
+
+Branca F. , Lartey A. , Oenema S. , Aguayo V. , Stordalen G. A. , Richardson R. , Arvelo M. , and Afshin A. , Transforming the Food System to Fight Non-Communicable Diseases, BMJ. (2019) 364.10.1136/bmj.l296PMC634922130692128
+
+Transforming the Food System to Fight Non-Communicable Diseases
+
+Bailey C. , Garg V. , Kapoor D. , Wasser H. , Dorairaj P. , and Jaacks L. , Food Choice Drivers in the Context of the Nutrition Transition in Delhi, India, Journal of Nutrition Education and Behavior. (2018) 50, no. 7, 675–686.29709444 10.1016/j.jneb.2018.03.013
+
+Food Choice Drivers in the Context of the Nutrition Transition in Delhi, India
+
+Memon S. U. R. , Pawase V. R. , Pavase T. R. , and Soomro M. A. , Investigation of COVID-19 Impact on the Food and Beverages Industry: China and India Perspective, Foods. (2021) 10, no. 5.10.3390/foods10051069PMC815093034066050
+
+Investigation of COVID-19 Impact on the Food and Beverages Industry: China and India Perspective
+
+Kumar G. S. , Kulkarni M. , and Rathi N. , Evolving Food Choices Among the Urban Indian Middle-Class: A Qualitative Study, Frontiers in Nutrition. (2022) 9, Available from: March 2024 https://www.frontiersin.org/articles/10.3389/fnut.2022.844413.10.3389/fnut.2022.844413PMC900191035425799
+
+Evolving Food Choices Among the Urban Indian Middle-Class: A Qualitative Study
+
+Verma V. R. , Kumar P. , and Dash U. , Assessing the Household Economic Burden of Non-Communicable Diseases in India: Evidence From Repeated Cross-Sectional Surveys, BMC Public Health. (2021) 21, no. 1, 10.1186/s12889-021-10828-3, 33962625.PMC810617733962625
+
+Assessing the Household Economic Burden of Non-Communicable Diseases in India: Evidence From Repeated Cross-Sectional Surveys
+
+Sivasankaran S. and Thankappan K. R. , Prevention of Non-Communicable Diseases Requires a Life Course Approach: A Case Study From Kerala, Indian Journal of Medical Research. (2013) 137, no. 5, 874–877, 23760370.23760370 PMC3734676
+
+Prevention of Non-Communicable Diseases Requires a Life Course Approach: A Case Study From Kerala
+
+Soman B. , Dietary Habits and Selected Noncommunicable Disease Risk Factors Among Middle-Aged Adults in Rural Kerala, International Journal of Community Medicine and Public Health. (2023) 10, no. 6, 2234–2239.
+
+Dietary Habits and Selected Noncommunicable Disease Risk Factors Among Middle-Aged Adults in Rural Kerala
+
+Moosaie F. , Ghaemi F. , Mechanick J. I. , Shadnoush M. , Firouzabadi F. D. , Kermanchi J. , Poopak A. , Esteghamati S. , Forouzanfar R. , Fatemi Abhari S. M. , Mansournia M. A. , Khosravi A. , Gholami E. , Nakhjavani M. , and Esteghamati A. , Obesity and Diabetic Complications: A Study From the Nationwide Diabetes Report of the National Program for Prevention and Control of Diabetes (NPPCD-2021) Implications for Action on Multiple Scales, Primary Care Diabetes. (2022) 16, no. 3, 422–429, 10.1016/j.pcd.2022.03.009, 35396199.35396199
+
+Obesity and Diabetic Complications: A Study From the Nationwide Diabetes Report of the National Program for Prevention and Control of Diabetes (NPPCD-2021) Implications for Action on Multiple Scales
+
+National, State and Union Territory, and District Fact Sheets 2019-21 National Family Health Survey NFHS5 (English), Available from: November 2025 https://dhsprogram.com/publications/publication-OF43-Other-Fact-Sheets.cfm.
+
+National, State and Union Territory, and District Fact Sheets 2019-21 National Family Health Survey NFHS5 (English)
+
+Joshi K. J. , Bera O. P. , Jasani K. M. , Gohel D. , and Sheth A. , Urban-Rural Health Transitions in India: A Comprehensive Review of Non-Communicable Disease Trends and Risk Landscapes. Cureus, 2025, Available from: October 2025 https://cureus.com/articles/392251-urban-rural-health-transitions-in-india-a-comprehensive-review-of-non-communicable-disease-trends-and-risk-landscapes.10.7759/cureus.90030PMC1243196140951108
+
+Urban-Rural Health Transitions in India: A Comprehensive Review of Non-Communicable Disease Trends and Risk Landscapes. Cureus
+
+Joy T. M. , George S. , Paul N. , Renjini B. A. , Rakesh P. S. , and Sreedevi A. , Assessment of Vaccine Coverage and Associated Factors Among Children in Urban Agglomerations of Kochi, Kerala, Journal of Family Medicine and Primary. (2019) 8, no. 1, 91–96.10.4103/jfmpc.jfmpc_276_18PMC639661530911486
+
+Assessment of Vaccine Coverage and Associated Factors Among Children in Urban Agglomerations of Kochi, Kerala
+
+Invest Uttar Pradesh & Government of India , Decoding Indian Cities: Classifications in Tier I, II, III, IV, 2023, Available from: January 2026 https://invest.up.gov.in/wp-content/uploads/2023/06/decoding_270623.pdf.
+
+Decoding Indian Cities: Classifications in Tier I, II, III, IV
+
+Budreviciute A. , Damiati S. , Sabir D. K. , Onder K. , Schuller-Goetzburg P. , Plakys G. , Katileviciute A. , Khoja S. , and Kodzius R. , Management and Prevention Strategies for Non-Communicable Diseases (NCDs) and Their Risk Factors, Front Public Health. (2020) 8, 574111.33324597 10.3389/fpubh.2020.574111PMC7726193
+
+Management and Prevention Strategies for Non-Communicable Diseases (NCDs) and Their Risk Factors
+
+Szakály Z. , Kontor E. , Kovács S. , Popp J. , Pető K. , and Polereczki Z. , Adaptation of the Food Choice Questionnaire: The Case of Hungary, British Food Journal. (2018) 120, no. 7, 1474–1488, 10.1108/BFJ-07-2017-0404, 2-s2.0-85050686269, 30166648.30166648 PMC6091656
+
+Adaptation of the Food Choice Questionnaire: The Case of Hungary
+
+Kodali S. and Telaprolu N. , Food Label and Its Influence on Consumer Buying Behavior: A Review of Research Studies, International Journal of Science and Research. (2018) 7, no. 6.
+
+Food Label and Its Influence on Consumer Buying Behavior: A Review of Research Studies
+
+Mediratta S. and Mathur P. , Determinants of Food Choices Among Adults (20–40 Years Old) Residing in Delhi, India, Current Developments in Nutrition. (2023) 7, no. 2, 100029, 10.1016/j.cdnut.2023.100029, 37180083.37180083 PMC10111585
+
+Determinants of Food Choices Among Adults (20–40 Years Old) Residing in Delhi, India
+
+Imtiyaz H. , Soni P. , and Yukongdi V. , Role of Sensory Appeal, Nutritional Quality, Safety, and Health Determinants on Convenience Food Choice in an Academic Environment, Foods. (2021) 10, no. 2.10.3390/foods10020345PMC791603133562836
+
+Role of Sensory Appeal, Nutritional Quality, Safety, and Health Determinants on Convenience Food Choice in an Academic Environment
+
+Vemula S. , Gavaravarapu S. , Mendu V. , Mathur P. , and Avula L. , Use of Food Label Information by Urban Consumers in India - A Study Among Supermarket Shoppers, Public Health Nutrition. (2014) 17, no. 9, 2104–2114, 10.1017/S1368980013002231, 2-s2.0-84905280891, 23965761.23965761 PMC11108719
+
+Use of Food Label Information by Urban Consumers in India - A Study Among Supermarket Shoppers
+
+Mor K. and Sethia S. , Changing Consumption Basket in Rural and Urban Areas–A Journey From Conventional Food to Convenience Food, Pacific Business Review International. (2018) 10, no. 10.
+
+Changing Consumption Basket in Rural and Urban Areas–A Journey From Conventional Food to Convenience Food
+
+Donga G. and Patel N. , A Review of Research Studies on Factors Affecting Consumers′ Use of Nutritional Labels, Nutrition & Food Science International Journal. (2018) 7, no. 3, 1–8.
+
+A Review of Research Studies on Factors Affecting Consumers′ Use of Nutritional Labels
+
+Misra R. , Knowledge, Attitudes, and Label Use Among College Students, Journal of the American Dietetic Association. (2007) 107, no. 12, 2130–2134, 18060900.18060900 10.1016/j.jada.2007.09.001
+
+Knowledge, Attitudes, and Label Use Among College Students
+
+Samanta A. , Factors Influencing Food Choice Among Urban Indian Young Adults, Available from: March 2024 https://www.academia.edu/14529226/Factors_Influencing_Food_Choice_among_urban_indian_young_adults.
+
+Factors Influencing Food Choice Among Urban Indian Young Adults
+
+Priya K. M. and Alur S. , Analyzing Consumer Behaviour Towards Food and Nutrition Labeling: A Comprehensive Review, Heliyon. (2023) 9, no. 9, e19401.37681180 10.1016/j.heliyon.2023.e19401PMC10480642
+
+Analyzing Consumer Behaviour Towards Food and Nutrition Labeling: A Comprehensive Review
+
+Miller L. and Cassady D. , The Effects of Nutrition Knowledge on Food Label Use. A Review of the Literature, Appetite. (2015) 92, 207–216.26025086 10.1016/j.appet.2015.05.029PMC4499482
+
+The Effects of Nutrition Knowledge on Food Label Use. A Review of the Literature
+
+PopulationStatistics22.pdf , Available from: November 2025 https://mospi.gov.in/sites/default/files/publication_reports/women-men22/PopulationStatistics22.pdf.
+
+Mathiharan K. , Law on Consent and Confidentiality in India: A Need for Clarity, National medical journal of India. (2014) 27, no. 1, 39–42, 25403126.25403126
+
+Law on Consent and Confidentiality in India: A Need for Clarity
+
+Mukku S. S. R. , Harbishettar V. , and Sivakumar P. T. , Psychological Morbidity After Job Retirement: A Review, Asian Journal of Psychiatry. (2018) 1, 58–63.10.1016/j.ajp.2018.08.00330130665
+
+Psychological Morbidity After Job Retirement: A Review
+
+Cannoosamy K. , Pugo Gunsam P. , and Jeewon R. , Consumer Knowledge and Attitudes Toward Nutritional Labels, Journal of Nutrition Education and Behavior. (2014) 46, no. 5, 334–340, 10.1016/j.jneb.2014.03.010, 2-s2.0-84944451138, 24933235.24933235
+
+Consumer Knowledge and Attitudes Toward Nutritional Labels
+
+Robert S. D. and Chandran A. , Survey on Consumer Knowledge and Use of Food Labels, International Journal of Health Sciences and Research. (2017) 7, no. 10.
+
+Survey on Consumer Knowledge and Use of Food Labels
+
+Verma S. , Exploring Purchase Intentions of Packaged Food Based on Front of Package Label (FOPL) Among Adult Consumers in Chandigarh: A Cross Sectional Study, 2024, Clinical Nutrition and Hospital Dietetics.
+
+Rao S. V. , Perception of Health Food Labels and Factors Influencing Consumer Perception. University, 2019, Available from: April 2024 https://shodhganga.inflibnet.ac.in:8443/jspui/handle/10603/259964.
+
+Perception of Health Food Labels and Factors Influencing Consumer Perception. University
+
+Kaur S. and Singh D. A. , Assessment of Knowledge, Attitude and Practice (KAP) Vis-a-Vis Food Labels, PUSA Journal of Hospitality and Applied Sciences. (2020) 6, 58–71.
+
+Assessment of Knowledge, Attitude and Practice (KAP) Vis-a-Vis Food Labels
+
+Steptoe A. , Pollard T. M. , and Wardle J. , Development of a Measure of the Motives Underlying the Selection of Food: The Food Choice Questionnaire, Appetite. (1995) 25, no. 3, 267–284, 8746966.8746966 10.1006/appe.1995.0061
+
+Development of a Measure of the Motives Underlying the Selection of Food: The Food Choice Questionnaire
+
+Chaudhury R. , Determinants of Consumer Behavior in Buying RTE Foods, Journal of Business and Retail Management Research. (2010) 5, no. 1, 22–31.
+
+Determinants of Consumer Behavior in Buying RTE Foods
+
+Reynolds J. S. , Treu J. A. , Njike V. , Walker J. , Smith E. , Katz C. S. , and Katz D. , The Validation of a Food Label Literacy Questionnaire for Elementary School Children, Journal of Nutrition Education and Behavior. (2012) 44, no. 3, 262–266, 10.1016/j.jneb.2011.09.006, 2-s2.0-84863414073, 22406011.22406011
+
+The Validation of a Food Label Literacy Questionnaire for Elementary School Children
+
+George T. , Knowledge, attitude and practices study on consumer awareness on food labelling, 2021, Ernakulam: St. Teresa’s College (Autonomous), http://117.239.78.102:8080/jspui/handle/123456789/2151.
+
+Mathew S. S. , Labour Market ‘Inclusion’ in an Era of Economic Growth: A Case of Women Workers in Kerala, India, https://ihdindia.org/sarnet/module1/ShalinaSusanMathewSARNETPaperRevised.pdf.
+
+Labour Market ‘Inclusion’ in an Era of Economic Growth: A Case of Women Workers in Kerala, India
+
+Pandey R. , Purchasing Intentions of Women Toward Processed Food, International Journal of Science and Research Archive. (2023) 8, no. 1, 445–453.
+
+Purchasing Intentions of Women Toward Processed Food
+
+Palaniammal V. and Madan D. , A Study on Consumer Buying Behavior Towards Ready-to-Eat Food Products in Vellore District, International Journal of Engineering Researches and Management Studies. (2017) 4, no. 8, 102–110.
+
+A Study on Consumer Buying Behavior Towards Ready-to-Eat Food Products in Vellore District
+
+Glover D. and Sumberg J. , Youth and Food Systems Transformation, Frontiers in Sustainable Food Systems. (2020) 4, Available from: January 2026 https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.00101/full.
+
+Youth and Food Systems Transformation
+
+Joseph J. and Tan S. T. , Food Label Reading Habits and Their Correlations With Food Choice Motives Among Young Consumers During the Transition to the Endemic Phase of COVID-19, Measurement: Food. (2023) 12, 100115.
+
+Food Label Reading Habits and Their Correlations With Food Choice Motives Among Young Consumers During the Transition to the Endemic Phase of COVID-19
+
+Kamarudin S. , Poh B. K. , Yahya H. M. , Nor N. M. , Sharif R. , and Talib R. A. , Food Label Literacy Among Malaysian School Adolescents: A Prevalence Study, Plos One. (2025) 20, no. 5, e0324142, 10.1371/journal.pone.0324142, 40440613.40440613 PMC12122031
+
+Food Label Literacy Among Malaysian School Adolescents: A Prevalence Study
+
+Nayga R. , Determinants of Consumers′ Use of Nutritional Information on Food Packages, Agricultural and Applied Economics. (1996) 28, no. 2, 303–312.
+
+Determinants of Consumers′ Use of Nutritional Information on Food Packages
+
+Hess R. , Visschers V. H. , and Siegrist M. , The Role of Health-Related, Motivational and Sociodemographic Aspects in Predicting Food Label Use: A Comprehensive Study, Public Health Nutrition. (2012) 15, no. 3, 407–414, 10.1017/S136898001100156X, 2-s2.0-84856323317, 21752310.21752310
+
+The Role of Health-Related, Motivational and Sociodemographic Aspects in Predicting Food Label Use: A Comprehensive Study
+
+Flagg L. A. , Sen B. , Kilgore M. , and Locher J. L. , The Influence of Gender, Age, Education and Household Size on Meal Preparation and Food Shopping Responsibilities, Public Health Nutrition. (2014) 17, no. 9, 2061–2070, 10.1017/S1368980013002267, 2-s2.0-84905247918, 23988018.23988018 PMC3858465
+
+The Influence of Gender, Age, Education and Household Size on Meal Preparation and Food Shopping Responsibilities
+
+Kapur R. , Roles of Women in Promoting Well-Being of Families and Communities, ResearchGate. (2023) https://www.researchgate.net/publication/376046558_Roles_of_Women_in_promoting_Well-being_of_Families_and_Communities.
+
+Roles of Women in Promoting Well-Being of Families and Communities
+
+Pollard T. , Steptoe A. , and Wardle J. , Motives Underlying Healthy Eating: Using the Food Choice Questionnaire to Explain Variation in Dietary Intake, Journal of Biosocial Science. (1998) 30, no. 2, 165–179, 9746823.9746823 10.1017/s0021932098001655
+
+Motives Underlying Healthy Eating: Using the Food Choice Questionnaire to Explain Variation in Dietary Intake
+
+Mehanna A. , Ashour A. , and Tawfik M. D. , Public Awareness, Attitude, and Practice Regarding Food Labeling, Alexandria, Egypt, BMC Nutrition. (2024) 10, no. 1, 10.1186/s40795-023-00770-5, 38243333.PMC1079771838243333
+
+Public Awareness, Attitude, and Practice Regarding Food Labeling, Alexandria, Egypt
+
+Jain S. , Gomathi R. , and Kar S. S. , Consumer Awareness and Status of Food Labeling in Selected Supermarkets of Puducherry: An Exploratory Study, International Journal of Advanced Medical and Health Research. (2018) 5, no. 1, 36–40.
+
+Consumer Awareness and Status of Food Labeling in Selected Supermarkets of Puducherry: An Exploratory Study
+
+Miller L. M. S. , Cassady D. L. , Applegate E. A. , Beckett L. A. , Wilson M. D. , Gibson T. N. , and Ellwood K. , Relationships Among Food Label Use, Motivation, and Dietary Quality, Nutrients. (2015) 7, no. 2, 1068–1080, 10.3390/nu7021068, 2-s2.0-84922489374, 25665157.25665157 PMC4344575
+
+Relationships Among Food Label Use, Motivation, and Dietary Quality
+
+Chen H. J. , Weng S. H. , Cheng Y. Y. , Lord A. Y. Z. , Lin H. H. , and Pan W. H. , The Application of Traffic-Light Food Labelling in a Worksite Canteen Intervention in Taiwan, Public Health. (2017) 150, 17–25, 10.1016/j.puhe.2017.04.005, 2-s2.0-85020377753, 28622567.28622567
+
+The Application of Traffic-Light Food Labelling in a Worksite Canteen Intervention in Taiwan
+
+Castagnoli J. D. L. , Santos E. F. D. , and Novello D. , How Interdisciplinary Interventions Can Improve the Educational Process of Children Regarding the Nutritional Labeling of Foods, Foods. (2023) 12, no. 23.10.3390/foods12234290PMC1070648238231747
+
+How Interdisciplinary Interventions Can Improve the Educational Process of Children Regarding the Nutritional Labeling of Foods
+
+Roberto C. A. , Ng S. W. , Ganderats-Fuentes M. , Hammond D. , Barquera S. , Jauregui A. , and Taillie L. S. , The Influence of Front-of-Package Nutrition Labeling on Consumer Behavior and Product Reformulation, Annual Review of Nutrition. (2021) 41, 529–550, 10.1146/annurev-nutr-111120-094932, 34339293.34339293
+
+The Influence of Front-of-Package Nutrition Labeling on Consumer Behavior and Product Reformulation
+
+John K. T. and Kumar K. S. , Developmental Challenges to Internationalizing the Higher Education Sector: A Critical Inquiry of Business Schools in Kerala, Rajagiri Management Journal. (2023) 17, no. 1, 52–83.
+
+Developmental Challenges to Internationalizing the Higher Education Sector: A Critical Inquiry of Business Schools in Kerala
+
+Tilak J. B. G. , How Is Kerala Doing in Higher Education, Rajagiri Journal of Social Development. (2016) 8, no. 1, 3–18.
+
+How Is Kerala Doing in Higher Education
+
+Jana A. and Chattopadhyay A. , Prevalence and Potential Determinants of Chronic Disease Among Elderly in India: Rural-Urban Perspectives, Plos One. (2022) 17, no. 3, e0264937, 10.1371/journal.pone.0264937, 35275937.35275937 PMC8916671
+
+Prevalence and Potential Determinants of Chronic Disease Among Elderly in India: Rural-Urban Perspectives
+
+Jha C. and Singh D. V. , Effect of School-Based Nutrition Intervention on Food Label Related Knowledge and Practices of Children and Their Parents, Annals of the Romanian Society for Cell Biology. (2021) 25, no. 7.
+
+Effect of School-Based Nutrition Intervention on Food Label Related Knowledge and Practices of Children and Their Parents
+
+Shi Z. , Gao X. , Jin W. , Zang J. , Jia X. , Huang C. , and Wang Z. , Effect Evaluation of Health Education Intervention on Nutrition Label for Community Residents in Shanghai, Journal of Hygiene Research. (2020) 49, no. 5, 744–754, 10.19813/j.cnki.weishengyanjiu.2020.05.008, 33070817.33070817
+
+Effect Evaluation of Health Education Intervention on Nutrition Label for Community Residents in Shanghai
+
+Moore S. G. , Donnelly J. K. , Jones S. , and Cade J. E. , Effect of Educational Interventions on Understanding and Use of Nutrition Labels: A Systematic Review, Nutrients. (2018) 10, no. 10.10.3390/nu10101432PMC621338830287766
+
+Effect of Educational Interventions on Understanding and Use of Nutrition Labels: A Systematic Review
+
+Kollannoor-Samuel G. , Shebl F. M. , Segura-Pérez S. , Chhabra J. , Vega-López S. , and Pérez-Escamilla R. , Effects of Food Label Use on Diet Quality and Glycemic Control Among Latinos With Type 2 Diabetes in a Community Health Worker–Supported Intervention, American Journal of Public Health. (2016) 106, no. 6, 1059–1066, 10.2105/AJPH.2016.303091, 2-s2.0-84968879569, 27077337.27077337 PMC4880245
+
+Effects of Food Label Use on Diet Quality and Glycemic Control Among Latinos With Type 2 Diabetes in a Community Health Worker–Supported Intervention
+
+Naicker A. , Shrestha A. , Joshi C. , Willett W. , and Spiegelman D. , Workplace Cafeteria and Other Multicomponent Interventions to Promote Healthy Eating Among Adults: A Systematic Review, Preventive Medicine Reports. (2021) 22, 101333.33732606 10.1016/j.pmedr.2021.101333PMC7937753
+
+Workplace Cafeteria and Other Multicomponent Interventions to Promote Healthy Eating Among Adults: A Systematic Review
+
+Mansilla N. , Stancu V. , Stickel L. , and Grasso S. , Increasing Food Labelling Awareness Through a Massive Open Online Course (MOOC), Nutrition Bulletin. (2021) 46, no. 4, 443–450.
+
+Increasing Food Labelling Awareness Through a Massive Open Online Course (MOOC)
+
+Sucharitha S. , Harini H. , and Mathangi R. , Smart4Health–Apps as Health Promotion Tool: Awareness of Food (Nutritive Value) Apps and Usage in Purchasing Pre-Packaged Food Products Among Consumers in Urban Chennai, International Journal of Scientific Research. (2017) 6, no. 12, 1–7.
+
+Smart4Health–Apps as Health Promotion Tool: Awareness of Food (Nutritive Value) Apps and Usage in Purchasing Pre-Packaged Food Products Among Consumers in Urban Chennai
+
+Banerjee P. , Mendu V. V. R. , Korrapati D. , and Gavaravarapu S. M. , Calorie Counting Smart Phone Apps: Effectiveness in Nutritional Awareness, Lifestyle Modification and Weight Management Among Young Indian Adults, Health Informatics Journal 2019 Available from: January 2026 https://journals.sagepub.com/doi/full/10.1177/1460458219852531.10.1177/146045821985253131195885
+
+Calorie Counting Smart Phone Apps: Effectiveness in Nutritional Awareness, Lifestyle Modification and Weight Management Among Young Indian Adults
+
+Dunford E. , Trevena H. , Goodsell C. , Ng K. H. , Webster J. , Millis A. , Goldstein S. , Hugueniot O. , and Neal B. , FoodSwitch: A Mobile Phone App to Enable Consumers to Make Healthier Food Choices and Crowdsourcing of National Food Composition Data, JMIR MHealth UHealth. (2014) 2, no. 3, e3230.10.2196/mhealth.3230PMC414770825147135
+
+FoodSwitch: A Mobile Phone App to Enable Consumers to Make Healthier Food Choices and Crowdsourcing of National Food Composition Data
+
+Now You Can Click, Scan to See the Hidden Truth About Packaged Food, Times of India2025 Available from: January 2026 https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/now-you-can-click-scan-to-see-the-hidden-truth-about-packaged-food/articleshow/121773886.cms.
+
+Now You Can Click, Scan to See the Hidden Truth About Packaged Food
+
+SpeakIn , Label Padhega India’ Sparks Nationwide Food Literacy Movement, 2024, Available from: November 2025 https://www.speakin.co/edit/label-padhega-india-sparks-nationwide-food-literacy-movement/.
+
+Label Padhega India’ Sparks Nationwide Food Literacy Movement
+
+Kukreja N. and Patil P. C. , An Overview of Ultra-Processed Food (UPF) Brand Regulations in India, International Journal of Scientific Harmonization of Digital Horizons. (2025) 1.
+
+An Overview of Ultra-Processed Food (UPF) Brand Regulations in India
+
+Pahlani M. , Narendra Talati K. , Lopez-Arana S. , and Narayanan P. , Food Labelling in India: A Scoping Review of Consumer Engagement, Comprehension, and Purchase Behaviour, Global Health Action. (2025) 18, no. 1, 2574132.41216757 10.1080/16549716.2025.2574132PMC12608109
+
+Food Labelling in India: A Scoping Review of Consumer Engagement, Comprehension, and Purchase Behaviour
+
+Kansal S. , Raj A. , Pedapanga N. , Worsley A. , and Rathi N. , Indian Adolescents′ Perceptions of Packaged Food and Food Labels-A Qualitative Inquiry, Appetite. (2023) 180, 106342.36223859 10.1016/j.appet.2022.106342
+
+Indian Adolescents′ Perceptions of Packaged Food and Food Labels-A Qualitative Inquiry
+
+Prinja S. , Jeet G. , and Kumar R. , Validity of Self-Reported Morbidity, Indian Journal of Medical Research. (2012) 136, no. 5, 722–724.23287117 PMC3573591
+
+Validity of Self-Reported Morbidity
+
+Appendix 1
+
+Number of clusters required from each zone.
+
+Appendix 2
+
+Divisions selected for survey using probability proportional to sample size sampling.

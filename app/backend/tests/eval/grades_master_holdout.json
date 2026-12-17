@@ -1,0 +1,6 @@
+{"method": "hand graded against the quoted passage: S supported, P partly supported, U unsupported",
+ "H32": ["S"],
+ "H33": ["S", "S"],
+ "H54": ["S"],
+ "H55": ["P: the passage says refined grains are processed and whole grains contain all three parts; 'excluding these components' is a mild inference"],
+ "totals": {"S": 4, "P": 1, "U": 0}}

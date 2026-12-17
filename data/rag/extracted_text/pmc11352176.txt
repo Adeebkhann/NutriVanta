@@ -1,0 +1,673 @@
+Vitamin C-Dependent Uptake of Non-Heme Iron by Enterocytes, Its Impact on Erythropoiesis and Redox Capacity of Human Erythrocytes
+
+In the small intestine, nutrients from ingested food are absorbed and broken down by enterocytes, which constitute over 95% of the intestinal epithelium. Enterocytes demonstrate diet- and segment-dependent metabolic flexibility, enabling them to take up large amounts of glutamine and glucose to meet their energy needs and transfer these nutrients into the bloodstream. During glycolysis, ATP, lactate, and H+ ions are produced within the enterocytes. Based on extensive but incomplete glutamine oxidation large amounts of alanine or lactate are produced. Lactate, in turn, promotes hypoxia-inducible factor-1α (Hif-1α) activation and Hif-1α-dependent transcription of various proton channels and exchangers, which extrude cytoplasmic H+-ions into the intestinal lumen. In parallel, the vitamin C-dependent and duodenal cytochrome b-mediated conversion of ferric iron into ferrous iron progresses. Finally, the generated electrochemical gradient is utilized by the divalent metal transporter 1 for H+-coupled uptake of non-heme Fe2+-ions. Iron efflux from enterocytes, subsequent binding to the plasma protein transferrin, and systemic distribution supply a wide range of cells with iron, including erythroid precursors essential for erythropoiesis. In this review, we discuss the impact of vitamin C on the redox capacity of human erythrocytes and connect enterocyte function with iron metabolism, highlighting its effects on erythropoiesis.
+
+1. Introduction
+
+A considerable proportion of the cell volume of organelle-free mature human erythrocytes (hRBC) consists of hemoglobin, the molecule responsible for respiratory gas exchange of CO2, O2, and CO. Heme is an iron-containing heterocyclic molecule with an iron ion (Fe2+) at its center. Iron has the ability to reversibly switch between its two most common oxidation states: ferrous (Fe2+) and ferric (Fe3+) forms. Both CO and O2 solely bind to Fe2+, whereas NO binds to both Fe2+ and Fe3+. Methemoglobin (Hb-Fe3+), produced during the auto-oxidation of oxyhemoglobin (HbFe2+-O2), has an essential physiological function. hRBCs as well as diverse cell types in our body (e.g., hepatocytes and astrocytes), produce the anti-inflammatory signaling molecule hydrogen sulfide (H2S) [1,2,3]. hRBCs with their methemoglobin, are significantly involved in the degradation of H2S and thus regulate H2S levels in blood and tissues [4]. A remarkable property of hydrophobic and cell membrane permeable H2S is its carrier- and facilitator-independent transmembrane diffusion [5]. hRBCs are versatile, polyfunctional, and highly complex. They interact with endogenous cells (platelets and lymphocytes) as well as with pathogens (bacteria and viruses). Both complement receptor 1 (CR-1) and glycophorin A (GPA) mediate the attachment of hRBCs to bacteria and viruses [6], respectively, leading to phagocytosis and final elimination of RBCs-bound bacteria and viruses in the liver and spleen [7]. hRBCs also promote the proliferation of activated CD8+ T cells [8] and actively absorb infectious HIV-1 virions [9]. Thus, RBCs considerably relieve our immune system. hRBCs can rapidly and reversibly bind an array of chemokines, including IL-8, a leukocyte chemotaxin [10,11,12]. As a result, excessive stimulation of leukocytes and uncontrolled inflammatory responses are avoided. Hemoglobin α and β chains bind LPS (lipopolysaccharide, an endotoxin of Gram-negative bacteria) and neutralize its activity [13,14]. Functioning hRBCs and their production (erythropoiesis), however, require a functioning gastrointestinal tract that makes the components of the ingested food, such as ions and vitamins, available systemically. In this review, we connect vitamin C-dependent uptake of non-heme iron in enterocytes, highlighting their systemic effects on erythropoiesis (Figure 1).
+
+2. pH-Dependent Solubility and Uptake of Vitamin C and Dietary Non-Heme Iron
+
+The proper uptake, storage, systemic distribution, and utilization of iron are prerequisites for general health and well-being. For hemoproteins formation (e.g., hemoglobin [16] and ascorbic acid-dependent transmembrane ferrireductases of the cytochrome b561 class [17]), various body tissues store iron in the cytosolic protein complex ferritin. Macrophages of the spleen, liver, bone marrow, and skeletal muscle are further prominent storage sites for iron. Regarding one electron transport capacity, iron shows mixed valence states, designated as ferrous (Fe2+) and ferric (Fe3+) forms. Freely available ferrous iron becomes cytotoxic in the presence of the respiratory by-product hydrogen peroxide (H2O2) through highly reactive hydroxyl radical formation via Fenton’s reaction [18]. The environment of the digestive tract, especially of the duodenum is complex and adaptable. Following ingestion and upon entry of food into the duodenum, a dual and coincident stimulation of the external secretory functions of the liver and pancreas occurs, i.e., the flow of bile and pancreatic juice into the duodenum. Enterocytes covering the lumen of the intestinal mucosa can absorb ions, nutrients, vitamins, hormones, and water and transfer them to the blood. These cells non-competitively absorb both forms of dietary iron: heme and non-heme iron. Heme, released by hydrolysis of hemoproteins through intraluminal proteases and maintained in a soluble form by globin breakdown products, is absorbed intact by the enterocytes [19,20]. Afterwards, microsomal heme oxygenase-catalyzed heme degradation releases inorganic iron [21]. The latter is then either stored in ferritin molecules or transported to the basolateral membrane of the enterocytes for subsequent release into the blood.
+
+The following equation shows the mucosal heme-splitting activity:Heme + 3 O2 + 31/2 NADPH + 31/2 H+ + 7 e− → biliverdin + CO + 31/2 NADP+ + 3H2O + Fe2+.
+
+However, iron intake does not directly reflect iron bioavailability. Uptake by enterocytes of dietary non-heme iron, with ferric iron (Fe3+) being the most prevalent, is vitamin C-dependent. Ascorbic acid (AA) pH-dependently exerts both a reducing and a chelating effect on iron salts [22]. Both AA and ferric chloride are totally soluble in the acidic milieu of the stomach. This acidic pH causes the displacement of hydrogen ions from AA to ferric iron, leading to AA-iron chelate formation, which remains in solution over a pH range of 2 to 11. This iron chelate can thus mainly be absorbed at the slightly acidic pH of the duodenum [22,23]. In contrast to iron in heme complex, the uptake of non-heme iron is strongly regulated by dietary constituents.
+
+3. Roles of Copper Ion (Cu+), Regulatory Proteins, and Vitamin C in Non-Heme Iron Absorption across Human Enterocytes
+
+Two carrier systems accomplish heme-bound iron absorption: (1) heme-carrier protein 1 (HCP-1), a primarily H+-coupled folate transporter, and (2) receptor-mediated endocytosis. The apical influx of non-heme iron, especially ferrous iron (Fe2+) into the human enterocytes, its basolateral efflux, and re-oxidation to ferric iron (Fe3+), engages several regulatory and transporter proteins including their coordinated interactions. A sequence of steps is required prior to loading of monomeric plasma protein transferrin with two ferric iron ions. Both transmembrane proteins duodenal cytochrome B (Dcytb) and divalent metal transporter 1A-I (DMT1), with the former being ascorbic acid (AA)-reducible [17,24,25,26], are highly abundant in the brush-border membrane of duodenal enterocytes. The mammalian di-heme-containing [25,27] and iron-regulated ferric reductase Dcytb reduces ferric iron (Fe3+) to ferrous iron (Fe2+) prior to its transport by DMT1 [28]. The secondary active transporter DMT1, displays a pH dependence and, in an acidic environment operates as an H+/Fe2+ cotransporter [29,30,31]. This leads, in the case of enterocytes located at the proximal duodenum (pH 6.0) to rapid intracellular acidification (Figure 2).
+
+4. Intracellular Enterocytes’ Lactate Production by Glutamine and Glucose Metabolism
+
+Enterocytes absorb large amounts of glutamine, glucose, and ketone bodies to cover their energy needs. However, they show substrate preference for oxidative metabolism which can be altered by the availability of other substrates. Both villus and crypt cells have mitochondrial glutaminase activity. Glutamate generated by glutaminase can be transaminated to produce alanine, aspartate, and α-ketoglutarate. The latter an intermediate in the Krebs cycle, contributes to ATP production. The intestinal mucosa consisting of 75% non-lymphoid and 25% lymphoid tissues by mass [32], plays an important role in mucosal immunity [33,34,35,36]. Both cell types—enterocytes and intraepithelial immune cells—residing in this area, utilize glutamine at high and comparable intensity [32,37]. Based on extensive but incomplete glutamine oxidation in the intestinal mucosa, large amounts of glutamine undergo two steps of decarboxylation with the final product being either alanine or lactate depending on the pyruvate pool [38,39]. It is important to mention the gastrointestinal pH profile of healthy subjects. The stomach has a pH of 1.3 to 2. In the small intestine, consisting of three successive sections (duodenum, jejunum, and ileum), the pH values increase. These are about 6.0 in the proximal part of the duodenum, 7.0 at the duodenojejunal junction, and 7.4 in the terminal ileum [40,41]. Figure 3A shows the inverse correlation between DMT1 abundance and pH along the small intestine. Figure 3B illustrates the uptake of glucose in human enterocytes and its utilization by the glycolysis pathway which culminates in the production of two ATP, lactate and H+-ions each. Glycolysis is more intense in enterocytes of the proximal than in the distal intestine. Thus, glutamine and glucose metabolism are mainly involved in intracellular enterocyte lactate production.
+
+5. Lactate-Induced Activation of Hypoxia-Inducible Factor 1-Alpha (Hif-1α) in Enterocytes and Other Cell Types
+
+Glycolysis, which is independent of intact mitochondrial function, represents a positive selective pressure of evolution for obtaining energy (ATP) within the shortest time and is not restricted to enterocytes. Several healthy cells, e.g., human cytotoxic CD8+ T lymphocytes [42] and murine embryonic stem cells [43] temporarily exhibit a significant increase in glycolysis rate during activation and proliferation. This also applies to growing and proliferating tumor cells. However, for the continuation of glycolysis, the extrusion of lactate and H+-ions into the extracellular environment is mandatory [44]. This is performed by H+-linked monocarboxylate transporters (MCTs) [45]. The generated lactate also activates and stabilizes heme-containing hypoxia-inducible factor 1-α (Hif-1α) [46,47,48], a master regulator of glycolysis and oxygen homeostasis [49]. Hif-1α, discovered by Goldberg et al. [50], in turn, activates the transcription of numerous genes encoding MCT1, MCT4, Na+/H+-antiporter 1 (NHE-1) [51], vacuolar-type proton pump ATPase (V-ATPase), inducible nitric oxide synthase (i-NOS), heme oxygenase 1 (HO-1), transferrin (Tf), erythropoietin (EPO), ecto-enzyme carbonic anhydrase IX and glucose transporters 1 and 3 (GLUT-1 & -3), of which some are important contributors to erythropoiesis. For lactate-dependent and Hif-1α-mediated control of pH regulating pathways see the following review: [52].
+
+6. Hif-1α Mediated Control of pH Regulating Pathways and Their Interplay with Divalent Metal Transporter 1 (DMT1) for Non-Heme Iron Transport
+
+Intracellular pH [pH]i homeostasis is vital to the functioning of cells. Several ion transport mechanisms are involved in this process, e.g., exchangers (NHEs), proton (H+) pumps (V-ATPases), and H+-MCTs co-transporters, resulting in an alkaline shift in [pH]i. As described above in Section 3, DMT1 displays pH dependence and, in an acidic environment (for instance, in the duodenum), operates as an H+/Fe2+ cotransporter, leading to rapid intracellular acidification of enterocytes. To counteract this alteration of [pH]i, reciprocal NHE-3/Na+-K+-ATPase interplay (concerning Na+-ions translocation) as well as the contribution of V-ATPase are needed to apically efflux cytoplasmic H+-ions into the intestine lumen. This leads to the generation of an acidic microclimate at the brush border membrane of duodenal enterocytes and the formation of an H+-electrochemical gradient. The latter is subsequently used by enterocytes for a DMT1-dependent and H+-coupled uptake of Fe2+-ions. The most important physiological role of Na+-K+-ATPase is to channel the free energy of ATP-hydrolysis to intracellularly keep K+-ions at high and Na+-ions at low concentrations. On the basolateral site of the enterocyte membrane, MCT-1 regulates the equimolar and electroneutral co-extrusion of lactate and H+-ions into the circulation. For more details see Figure 2.
+
+7. Iron Flux across Enterocytes Membrane, Its Release into the Blood and Distribution by Plasma Transferrin
+
+For iron flux across enterocytes, they require not only apically located influx carriers Dcytb and DMT1 but also basolaterally located transmembrane efflux proteins ferroportin-1 (FPN1) [53] and Cu1+-dependent ferroxidase hephaestin [54,55,56,57,58,59,60,61,62]. Fe2+ exported by FPN1 is rapidly oxidized back to Fe3+ by hephaestin. Subsequently, Fe3+-binding plasma protein transferrin (Tf), responsible for systemic iron circulation—Tf-(Fe3+)2—supplies a wide range of cells with iron, including erythroid precursors essential for erythropoiesis [63,64] and Figure 2.
+
+8. Roles of Folates, Vitamin B12, Ferrous Iron (Fe2+), Erythropoietin, Testosterone and Hepcidin in Erythropoiesis
+
+The progressive differentiation of short-term hematopoietic stem cells in the bone marrow leads, among other things, to the formation of an erythroid lineage from which terminally differentiated hemoglobin-containing hRBCs arise. This dynamic production process of erythrocytes, referred to as erythropoiesis [65,66,67,68], requires an adequate supply of folates, vitamin B12 (cobalamin), and ferrous iron (Fe2+). Deficiency in one or more of these substances results in nutrition-related anemia. Folates are primarily absorbed in the duodenum and jejunum [69,70], whereas intrinsic factor-bound vitamin B12 (vit B12) is mainly absorbed in the terminal ileum [71,72,73]. Stomach acid (which is decreased in subjects with atrophic gastritis), its digestive enzymes (e.g., pepsin), and vit B12-binding glycoproteins haptocorrin and intrinsic factor positively regulate vit B12 absorption [71]. In adults, the kidney serves as the major site (peritubular fibroblasts in the renal cortex) [74,75,76,77], and the liver to a much lesser extent (hepatocytes and perisinusoidal Ito cells) [78,79,80] produces the circulating plasma protein hormone erythropoietin (EPO), the principal regulator of erythropoiesis. For reviews see [81,82,83]. Testosterone suppresses hepcidin [84,85]. The treatment of hypogonadal and especially middle-aged and elderly men with testosterone increases hematocrit levels [86]. This might explain gender-based differences in hematocrit content. The hepatic peptide hormone hepcidin, first discovered by Park et al. 2001 and Pigeon et al. 2001 [87,88], is directly involved in the maintenance of iron homeostasis, and its regulation is tightly controlled at the transcriptional level [89]. Hepcidin synthesis and release from the liver are positively correlated with inflammation and increased plasma and tissue iron levels. Under iron overload, hepcidin binds to its receptor FPN-1, leading to FPN-1 internalization [90,91], ubiquitination, and subsequent lysosomal degradation [91]. Thus, hepcidin-mediated FPN1-downregulation leads to diminished iron efflux, resulting in intracellular iron retention in iron-releasing target cells, e.g., hepatocytes, tissue macrophages, duodenal enterocytes, and placental cells; see also Figure 2. If persistent, this condition impairs iron-dependent erythropoiesis, as systemic iron levels decrease. The following is also of physiological importance: anemia and hypoxia significantly inhibit hepatocellular hepcidin gene expression [92]. Thus, the sophisticated interplay between plasma and tissue iron, testosterone, EPO, hepcidin, anemia, and hypoxia might be understood as a homeostatic loop to maintain the dynamic balance between iron deficiency and overload.
+
+9. Glutathione and NADH-Dependent Vitamin C Reduction, Essential Contributors to Maintaining the Redox Capacity of hRBCs
+
+In mammals, the plasma concentration of the antioxidant glutathione (GSH), a tripeptide with the structure γ-L-glutamyl-L-cysteinylglycine, is about 25 µM, with typical intracellular concentrations between 1 and 5 mM. The low micromolar plasma concentration of ascorbic acid (AA) is slightly higher than that of GSH, i.e., 40–60 µM. Intraerythrocytic concentrations of GSH and AA are considerably high and amount to 1–2 mM each. AA and DHA uptake are carrier-mediated: the former Na+-dependent and the latter Na+-independent, carried out by sodium-dependent vitamin C transporters (SVCTs) [93,94,95,96] and members of the glucose-transporter family (GLUT-1, -3 and -4) [94,97,98,99,100], respectively. The driving force for such substrate movements is the protein carrier-mediated secondary active transport with net accumulation of substrate on the other side of the membrane (here: outside → inside direction). Primarily, the mammalian Na+/K+-ATPase, discovered in 1965 [101], utilizes the glycolytically produced ATP to generate Na+/K+ asymmetry between cells and their surroundings, i.e., low Na+/high K+ content within the cell. This gradient is then used to drive diverse secondary active transports [102]. In contrast to nucleated cells, AA is a poor substrate for hRBCs. GLUT-1 transports DHA into hRBCs [103,104,105]. Once within the cells, GSH-dependent two-electron regeneration of AA occurs (DHA + 2 GSH → AA + GSSG), i.e., without involving the monoascorbyl free radical (AFR) intermediate [106,107,108]. This GSH-dependent reduction in DHA is not solely restricted to hRBCs [109]. GSH and DHA are interconnected and form a functional unit. The rapid entry of DHA inflicts on cells a high need for GSH for its reduction to AA. In this context, DHA stimulates the NADPH-generating pentose phosphate pathway (PPP) [110,111]. Subsequently, glutathione reductase (GR) catalyzes NADPH-dependent glutathione disulfide reduction (GSSG + NADPH + H+ → 2 GSH + NADP+). This self-supporting machinery, as a positive feedback loop, ensures permanent AA regeneration and accumulation within the hRBCs. The subsequent intracellular consumption and extracellular transport of AA (inside → outside direction) and the re-entry of its two-electron oxidized form DHA back into the cells (outside → inside direction) lead to the maintenance of a large intracellular electron pool. This culminates in the vitamin C-dependent high redox capacity of hRBCs; see also Figure 4. NADH generated during glycolysis represents another endogenous source for DHA reduction [112]. The groundbreaking discovery of this group was that a mixture of each mole of AA with 2 moles of ferricyanide instantly resulted in the generation of one mole DHA and two moles of forrocyanide, i.e., without involving the AFR intermediate (AA + 2 ferricyanide → DHA + 2 ferrocyanide) (see Figure 4).
+
+10. Impact of V-ATPase on Endosomal pH and DMT1B-II Mediated Iron (Fe2+) Release into the Cytosol, and Its Relevance for Erythropoiesis
+
+In previous sections, we summarized the apical uptake and basolateral efflux of iron across the cell membrane of enterocytes. Now, we will address its subsequent distribution into the blood and utilization in different target cells using the example of erythroid precursors. With almost 30 trillion eukaryotic cells in our body, RBCs, with ~25 trillion, represent nearly 84% of the total cells [115]. Circulating hRBCs have a lifespan of approximately 120 days [116]. Daily, about 1% (~250 billion) of senescent hRBCs are engulfed and degraded by macrophages and replaced to the same extent through erythropoiesis, i.e., two million RBCs are produced per second. A single intact hRBC contains over 270 million hemoglobin molecules. Hemoglobin (Hb) is an iron-porphyrin protein complex consisting of four polypeptide chains, each having a heme prosthetic group with a ferrous iron (Fe2+) at its center. Thus, a single hRBC possesses 1.1 billion heme groups or 1.1 billion Fe2+ ions. In other words, humans acquire the major part of body iron by catabolizing Hb obtained from senescent RBCs. Dietary iron absorbed in the small intestine and excess iron stored within ferritin in the liver hepatocytes are also available to most body cells. The diferric transferrin—Tf-(Fe3+)2—is the key iron transport machinery for heme biosynthesis in erythroid precursors. It binds to the transferrin receptor (Tf-R), which clusters in specialized areas of the cell surface, called ‘coated pits’. Coated pits, whose assembly is potassium dependent [117], are pooled into the cytosol to rapidly form coated endocytic vesicles. The latter lose the majority of their coat proteins and are then referred to as primary endosomes (Figure 5). Membrane-embedded V-ATPases are ATP-dependent proton (H+)-pumps. They are present in both endomembrane organelles and cell membrane and lead to alkalinization of the cytoplasm associated with acidification of both extracellular milieu (Figure 2) and intracellular compartments, e.g., endosomal and lysosomal lumen [118,119,120] (for details, see Figure 5). In the acidified endosome, ferric iron (Fe3+) readily dissociates from Tf [121,122] and is subsequently reduced to ferrous iron (Fe2+) by NADPH-dependent endosomal ferrireductase Steap3 (six-transmembrane epithelial antigen of the prostate) [123], prior to its transport into the cytosol by H+-coupled endosomal DMT1B-II [124] (see also Figure 5). Cytosolic iron (Fe2+) is the essential substrate for heme biosynthesis in erythroid precursors and erythropoiesis. Heme itself controls the synthesis of globin chains—needed for hemoglobin synthesis—at both transcriptional and translational levels. It is important to note that genetic ablation of Steap3 leads to severe hypochromic [125] and microcytic anemia [126].
+
+11. Disruption of Lysosomal pH by Tricyclic Antidepressant Desipramine, Its Possible Negative Effect on Endosomal pH, Iron Supply and Erythropoiesis: A High-Risk Drug during Pregnancy?
+
+Tricyclic antidepressants (TCAs) influence norepinephrine (NE) and serotonin (SER) transporters [127]. Desipramine, a representative of TCAs, has two primary targets. On one hand, it preferentially interacts with the NE-transporter and increases NE synaptic transmission by inhibiting NE reuptake, thereby relieving depressive symptoms [128,129,130,131]. On the other hand, desipramine has a direct inhibitory effect on lysosomal acid ceramidase [132] and acid sphingomyelinase [133,134]. Both acid ceramidase [135,136,137,138] and acid sphingomyelinase [139,140,141] are aberrantly over-expressed and highly active in patients with dysregulated sphingolipid metabolism. Under acidic conditions, e.g., in lysosomes, endosomes, or in the cytoplasm of glycolytically active cells, TCAs act as cationic amphiphilic drugs (CADs) (TCAs + H+ → CADs), their reactions resembling the formation of ammonium from ammonia and a proton (NH3 + H+ → NH4+). The secondary amine and basic lipophilic drug desipramine follow the same principle: it acts as a proton (H+-ion) acceptor, depleting the free proton and thus increasing the intracellular pH. Elojeimy et al. (2006) showed that in cancer cell lines, desipramine, even at a relatively low dose of 5 µM, neutralizes lysosomal pH [132]. By the same principle, desipramine and other CADs like imipramine, amitriptyline, chlorpromazine, and chloroquine would be able to neutralize the luminal acidification of endosomes in glycolytically active erythroid precursors. Consequently, H+-coupled Fe2+ transport into the cytosol of these cells, and thus the proper heme biosynthesis and heme-dependent erythropoiesis, might be severely affected (see Figure 5).
+
+In addition to this, desipramine inhibits NHE-1 activity [142], a major regulator of intracellular pH. As shown in Figure 2, NHE-3 plays an essential role in H+-coupled Fe2+ transport by DMT1 in enterocytes. To avoid anemia and preserve the naturally increased erythropoietic activity during pregnancy, pregnant women suffering from depression should avoid medications with CAD properties if possible. However, this does not diminish the importance of CAD’s clinical applicability regarding cancer [143,144,145] and anti-viral [146,147] therapies. It is to be noted that the above-mentioned low-dose concentration of desipramine (5 µM) has no significant detectable biological effects on cell organelle-free mature hRBCs [148].
+
+Acknowledgments
+
+We acknowledge support from the Open Access Publication Fund of the University of Tübingen.
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+Author Contributions
+
+M.G. designed this project. M.G. mainly and X.P. partly wrote the manuscript. X.P. and M.G. searched the literature and selected the references. M.G. made Figure 1 and Figure 2. M.K. and M.G. made Figure 3. X.P. and M.G. made Figure 4 and Figure 5. All authors have read and agreed to the published version of the manuscript.
+
+Institutional Review Board Statement
+
+Not applicable.
+
+Informed Consent Statement
+
+Not applicable.
+
+Data Availability Statement
+
+Not applicable.
+
+Conflicts of Interest
+
+The authors declare that no competing financial interests or otherwise exist.
+
+References
+
+StipanukM.H. BeckP.W. Characterization of the enzymic capacity for cysteine desulphhydration in liver and kidney of the ratBiochem. J.198220626727710.1042/bj20602677150244PMC1158582
+
+Characterization of the enzymic capacity for cysteine desulphhydration in liver and kidney of the rat
+
+ShibuyaN. MikamiY. KimuraY. NagaharaN. KimuraH. Vascular endothelium expresses 3-mercaptopyruvate sulfurtransferase and produces hydrogen sulfideJ. Biochem.200914662362610.1093/jb/mvp11119605461
+
+Vascular endothelium expresses 3-mercaptopyruvate sulfurtransferase and produces hydrogen sulfide
+
+TanizawaK. Production of H2S by 3-mercaptopyruvate sulphurtransferaseJ. Biochem.201114935735910.1093/jb/mvr01821324981
+
+Production of H2S by 3-mercaptopyruvate sulphurtransferase
+
+VitvitskyV. YadavP.K. KurthenA. BanerjeeR. Sulfide oxidation by a noncanonical pathway in red blood cells generates thiosulfate and polysulfidesJ. Biol. Chem.20152908310832010.1074/jbc.M115.63983125688092PMC4375485
+
+Sulfide oxidation by a noncanonical pathway in red blood cells generates thiosulfate and polysulfides
+
+MathaiJ.C. MissnerA. KuglerP. SaparovS.M. ZeidelM.L. LeeJ.K. PohlP. No facilitator required for membrane transport of hydrogen sulfideProc. Natl. Acad. Sci. USA2009106166331663810.1073/pnas.090295210619805349PMC2757810
+
+No facilitator required for membrane transport of hydrogen sulfide
+
+AllawayG.P. BurnessA.T. Site of attachment of encephalomyocarditis virus on human erythrocytesJ. Virol.19865976877010.1128/jvi.59.3.768-770.19863016341PMC253260
+
+Site of attachment of encephalomyocarditis virus on human erythrocytes
+
+CraigM.L. BankovichA.J. TaylorR.P. Visualization of the transfer reaction: Tracking immune complexes from erythrocyte complement receptor 1 to macrophagesClin. Immunol.2002105364710.1006/clim.2002.526612483992
+
+Visualization of the transfer reaction: Tracking immune complexes from erythrocyte complement receptor 1 to macrophages
+
+FonsecaA.M. PereiraC.F. PortoG. ArosaF.A. Red blood cells promote survival and cell cycle progression of human peripheral blood T cells independently of CD58/LFA-3 and heme compoundsCell Immunol.2003224172810.1016/S0008-8749(03)00170-914572797
+
+Red blood cells promote survival and cell cycle progression of human peripheral blood T cells independently of CD58/LFA-3 and heme compounds
+
+BeckZ. BrownB.K. WieczorekL. PeachmanK.K. MatyasG.R. PolonisV.R. RaoM. AlvingC.R. Human erythrocytes selectively bind and enrich infectious HIV-1 virionsPLoS ONE20094e829710.1371/journal.pone.000829720011536PMC2788743
+
+Human erythrocytes selectively bind and enrich infectious HIV-1 virions
+
+DarbonneW.C. RiceG.C. MohlerM.A. AppleT. HebertC.A. ValenteA.J. BakerJ.B. Red blood cells are a sink for interleukin 8, a leukocyte chemotaxinJ. Clin. Investig.1991881362136910.1172/JCI1154421918386PMC295607
+
+Red blood cells are a sink for interleukin 8, a leukocyte chemotaxin
+
+HorukR. ColbyT.J. DarbonneW.C. SchallT.J. NeoteK. The human erythrocyte inflammatory peptide (chemokine) receptor. Biochemical characterization, solubilization, and development of a binding assay for the soluble receptorBiochemistry1993325733573810.1021/bi00073a0028389192
+
+The human erythrocyte inflammatory peptide (chemokine) receptor. Biochemical characterization, solubilization, and development of a binding assay for the soluble receptor
+
+de WinterR.J. MantenA. de JongY.P. AdamsR. van DeventerS.J. LieK.I. Interleukin 8 released after acute myocardial infarction is mainly bound to erythrocytesHeart19977859860210.1136/hrt.78.6.5989470879PMC1892341
+
+Interleukin 8 released after acute myocardial infarction is mainly bound to erythrocytes
+
+BahlN. DuR. WinarsihI. HoB. Tucker-KelloggL. TidorB. DingJ.L. Delineation of lipopolysaccharide (LPS)-binding sites on hemoglobin: From in silico predictions to biophysical characterizationJ. Biol. Chem.2011286377933780310.1074/jbc.M111.24547221900232PMC3199521
+
+Delineation of lipopolysaccharide (LPS)-binding sites on hemoglobin: From in silico predictions to biophysical characterization
+
+LiepkeC. BaxmannS. HeineC. BreithauptN. StandkerL. ForssmannW.G. Human hemoglobin-derived peptides exhibit antimicrobial activity: A class of host defense peptidesJ. Chromatogr. B Analyt. Technol. Biomed. Life Sci.200379134535610.1016/S1570-0232(03)00245-912798194
+
+Human hemoglobin-derived peptides exhibit antimicrobial activity: A class of host defense peptides
+
+GhashghaeiniaM. MrowietzU. Human erythrocytes, nuclear factor kappaB (NFkappaB) and hydrogen sulfide (H(2)S)—From non-genomic to genomic researchCell Cycle2021202091210110.1080/15384101.2021.197255734559024PMC8565816
+
+Human erythrocytes, nuclear factor kappaB (NFkappaB) and hydrogen sulfide (H(2)S)—From non-genomic to genomic research
+
+PerutzM.F. Submicroscopic structure of the red cellNature194816120410.1038/161204a018904435
+
+Submicroscopic structure of the red cell
+
+SuD. AsardH. Three mammalian cytochromes b561 are ascorbate-dependent ferrireductasesFEBS J.20062733722373410.1111/j.1742-4658.2006.05381.x16911521
+
+Three mammalian cytochromes b561 are ascorbate-dependent ferrireductases
+
+LloydR.V. HannaP.M. MasonR.P. The origin of the hydroxyl radical oxygen in the Fenton reactionFree Radic. Biol. Med.19972288588810.1016/S0891-5849(96)00432-79119257
+
+The origin of the hydroxyl radical oxygen in the Fenton reaction
+
+TurnbullA. CletonF. FinchC.A. Iron absorption. IV. The absorption of hemoglobin ironJ. Clin. Investig.1962411897190710.1172/JCI10464613994874PMC291114
+
+Iron absorption. IV. The absorption of hemoglobin iron
+
+YoungG.P. RoseI.S. St JohnD.J. Haem in the gut. I. Fate of haemoproteins and the absorption of haemJ. Gastroenterol. Hepatol.1989453754510.1111/j.1440-1746.1989.tb00858.x2491221
+
+Haem in the gut. I. Fate of haemoproteins and the absorption of haem
+
+RaffinS.B. WooC.H. RoostK.T. PriceD.C. SchmidR. Intestinal absorption of hemoglobin iron-heme cleavage by mucosal heme oxygenaseJ. Clin. Investig.1974541344135210.1172/JCI1078814436436PMC301689
+
+Intestinal absorption of hemoglobin iron-heme cleavage by mucosal heme oxygenase
+
+ConradM.E. SchadeS.G. Ascorbic acid chelates in iron absorption: A role for hydrochloric acid and bileGastroenterology196855354510.1016/S0016-5085(19)34096-X5663503
+
+Ascorbic acid chelates in iron absorption: A role for hydrochloric acid and bile
+
+LynchS.R. CookJ.D. Interaction of vitamin C and ironAnn. N. Y. Acad. Sci.1980355324410.1111/j.1749-6632.1980.tb21325.x6940487
+
+Interaction of vitamin C and iron
+
+MayJ.M. QuZ.C. WhitesellR.R. Ascorbate is the major electron donor for a transmembrane oxidoreductase of human erythrocytesBiochim. Biophys. Acta1995123812713610.1016/0005-2736(95)00120-R7548127
+
+Ascorbate is the major electron donor for a transmembrane oxidoreductase of human erythrocytes
+
+OakhillJ.S. MarrittS.J. GaretaE.G. CammackR. McKieA.T. Functional characterization of human duodenal cytochrome b (Cybrd1): Redox properties in relation to iron and ascorbate metabolismBiochim. Biophys. Acta2008177726026810.1016/j.bbabio.2007.12.00118194661
+
+Functional characterization of human duodenal cytochrome b (Cybrd1): Redox properties in relation to iron and ascorbate metabolism
+
+LaneD.J. BaeD.H. MerlotA.M. SahniS. RichardsonD.R. Duodenal cytochrome b (DCYTB) in iron metabolism: An update on function and regulationNutrients201572274229610.3390/nu704227425835049PMC4425144
+
+Duodenal cytochrome b (DCYTB) in iron metabolism: An update on function and regulation
+
+LudwiczekS. RosellF.I. LudwiczekM.L. MaukA.G. Recombinant expression and initial characterization of the putative human enteric ferric reductase DcytbBiochemistry20084775376110.1021/bi701793a18092813
+
+Recombinant expression and initial characterization of the putative human enteric ferric reductase Dcytb
+
+McKieA.T. BarrowD. Latunde-DadaG.O. RolfsA. SagerG. MudalyE. MudalyM. RichardsonC. BarlowD. BomfordA. An iron-regulated ferric reductase associated with the absorption of dietary ironScience20012911755175910.1126/science.105720611230685
+
+An iron-regulated ferric reductase associated with the absorption of dietary iron
+
+GunshinH. MackenzieB. BergerU.V. GunshinY. RomeroM.F. BoronW.F. NussbergerS. GollanJ.L. HedigerM.A. Cloning and characterization of a mammalian proton-coupled metal-ion transporterNature199738848248810.1038/413439242408
+
+Cloning and characterization of a mammalian proton-coupled metal-ion transporter
+
+MackenzieB. UjwalM.L. ChangM.H. RomeroM.F. HedigerM.A. Divalent metal-ion transporter DMT1 mediates both H+ -coupled Fe2+ transport and uncoupled fluxesPflugers Arch.200645154455810.1007/s00424-005-1494-316091957
+
+Divalent metal-ion transporter DMT1 mediates both H+ -coupled Fe2+ transport and uncoupled fluxes
+
+EhrnstorferI.A. ManatschalC. ArnoldF.M. LaederachJ. DutzlerR. Structural and mechanistic basis of proton-coupled metal ion transport in the SLC11/NRAMP familyNat. Commun.201781403310.1038/ncomms1403328059071PMC5230734
+
+Structural and mechanistic basis of proton-coupled metal ion transport in the SLC11/NRAMP family
+
+NewsholmeE.A. CarrieA.L. Quantitative aspects of glucose and glutamine metabolism by intestinal cellsGut199435S13S1710.1136/gut.35.1_Suppl.S138125383PMC1378140
+
+Quantitative aspects of glucose and glutamine metabolism by intestinal cells
+
+TrejdosiewiczL.K. What is the role of human intestinal intraepithelial lymphocytes?Clin. Exp. Immunol.19939439539710.1111/j.1365-2249.1993.tb08207.x7504597PMC1534448
+
+What is the role of human intestinal intraepithelial lymphocytes?
+
+DahanS. Roth-WalterF. ArnaboldiP. AgarwalS. MayerL. Epithelia: Lymphocyte interactions in the gutImmunol. Rev.200721524325310.1111/j.1600-065X.2006.00484.x17291293PMC3864677
+
+Epithelia: Lymphocyte interactions in the gut
+
+LutterL. Hoytema van KonijnenburgD.P. BrandE.C. OldenburgB. van WijkF. The elusive case of human intraepithelial T cells in gut homeostasis and inflammationNat. Rev. Gastroenterol. Hepatol.20181563764910.1038/s41575-018-0039-029973676
+
+The elusive case of human intraepithelial T cells in gut homeostasis and inflammation
+
+MaH. TaoW. ZhuS. T lymphocytes in the intestinal mucosa: Defense and toleranceCell Mol. Immunol.20191621622410.1038/s41423-019-0208-230787416PMC6460495
+
+T lymphocytes in the intestinal mucosa: Defense and tolerance
+
+NewsholmeE.A. CrabtreeB. ArdawiM.S.M. Glutamine metabolism in lymphocytes: Its biochemical, physiological and clinical importanceQ. J. Exp. Physiol. Transl. Integr.19857047348910.1113/expphysiol.1985.sp0029353909197
+
+Glutamine metabolism in lymphocytes: Its biochemical, physiological and clinical importance
+
+DuéeP.-H. Darcy-VrillonB. BlachierF. MorelM.-T. Fuel selection in intestinal cellsProc. Nutr. Soc.199554839410.1079/PNS199500397568267
+
+Fuel selection in intestinal cells
+
+KightC.E. FlemingS.E. Transamination processes promote incomplete glutamine oxidation in small intestine epithelial cellsJ. Nutr. Biochem.19956273710.1016/0955-2863(94)00004-6
+
+Transamination processes promote incomplete glutamine oxidation in small intestine epithelial cells
+
+FallingborgJ. Intraluminal pH of the human gastrointestinal tractDan. Med. Bull.19994618319610421978
+
+Intraluminal pH of the human gastrointestinal tract
+
+FallingborgJ. ChristensenL.A. Ingeman-NielsenM. JacobsenB.A. AbildgaardK. RasmussenH.H. pH-profile and regional transit times of the normal gut measured by a radiotelemetry deviceAliment. Pharmacol. Ther.1989360561310.1111/j.1365-2036.1989.tb00254.x2518873
+
+pH-profile and regional transit times of the normal gut measured by a radiotelemetry device
+
+ChamC.M. GajewskiT.F. Glucose availability regulates IFN-gamma production and p70S6 kinase activation in CD8+ effector T cellsJ. Immunol.20051744670467710.4049/jimmunol.174.8.467015814691
+
+Glucose availability regulates IFN-gamma production and p70S6 kinase activation in CD8+ effector T cells
+
+KondohH. LleonartM.E. NakashimaY. YokodeM. TanakaM. BernardD. GilJ. BeachD. A high glycolytic flux supports the proliferative potential of murine embryonic stem cellsAntioxid. Redox Signal.2007929329910.1089/ars.2006.146717184172
+
+A high glycolytic flux supports the proliferative potential of murine embryonic stem cells
+
+SpencerT.L. LehningerA.L. L-lactate transport in Ehrlich ascites-tumour cellsBiochem. J.197615440541410.1042/bj15404057237PMC1172721
+
+L-lactate transport in Ehrlich ascites-tumour cells
+
+BroerS. RahmanB. PellegriG. PellerinL. MartinJ.L. VerleysdonkS. HamprechtB. MagistrettiP.J. Comparison of lactate transport in astroglial cells and monocarboxylate transporter 1 (MCT 1) expressing Xenopus laevis oocytes. Expression of two different monocarboxylate transporters in astroglial cells and neuronsJ. Biol. Chem.1997272300963010210.1074/jbc.272.48.300969374487
+
+Comparison of lactate transport in astroglial cells and monocarboxylate transporter 1 (MCT 1) expressing Xenopus laevis oocytes. Expression of two different monocarboxylate transporters in astroglial cells and neurons
+
+KozlovA.M. LoneA. BettsD.H. CummingR.C. Lactate preconditioning promotes a HIF-1alpha-mediated metabolic shift from OXPHOS to glycolysis in normal human diploid fibroblastsSci. Rep.202010838810.1038/s41598-020-65193-932433492PMC7239882
+
+Lactate preconditioning promotes a HIF-1alpha-mediated metabolic shift from OXPHOS to glycolysis in normal human diploid fibroblasts
+
+SonveauxP. CopettiT. De SaedeleerC.J. VegranF. VerraxJ. KennedyK.M. MoonE.J. DhupS. DanhierP. FrerartF. Targeting the lactate transporter MCT1 in endothelial cells inhibits lactate-induced HIF-1 activation and tumor angiogenesisPLoS ONE20127e3341810.1371/journal.pone.003341822428047PMC3302812
+
+Targeting the lactate transporter MCT1 in endothelial cells inhibits lactate-induced HIF-1 activation and tumor angiogenesis
+
+WuY. WangM. FengH. PengY. SunJ. QuX. LiC. Lactate induces osteoblast differentiation by stabilization of HIF1alphaMol. Cell Endocrinol.2017452849210.1016/j.mce.2017.05.01728536031
+
+Lactate induces osteoblast differentiation by stabilization of HIF1alpha
+
+SemenzaG.L. Hypoxia-inducible factor 1: Master regulator of O2 homeostasisCurr. Opin. Genet. Dev.1998858859410.1016/S0959-437X(98)80016-69794818
+
+Hypoxia-inducible factor 1: Master regulator of O2 homeostasis
+
+GoldbergM.A. DunningS.P. BunnH.F. Regulation of the erythropoietin gene: Evidence that the oxygen sensor is a heme proteinScience19882421412141510.1126/science.28492062849206
+
+Regulation of the erythropoietin gene: Evidence that the oxygen sensor is a heme protein
+
+ShimodaL.A. FallonM. PisarcikS. WangJ. SemenzaG.L. HIF-1 regulates hypoxic induction of NHE1 expression and alkalinization of intracellular pH in pulmonary arterial myocytesAm. J. Physiol. Lung Cell Mol. Physiol.2006291L941L94910.1152/ajplung.00528.200516766575
+
+HIF-1 regulates hypoxic induction of NHE1 expression and alkalinization of intracellular pH in pulmonary arterial myocytes
+
+GhashghaeiniaM. KoberleM. MrowietzU. BernhardtI. Proliferating tumor cells mimick glucose metabolism of mature human erythrocytesCell Cycle2019181316133410.1080/15384101.2019.161812531154896PMC6592250
+
+Proliferating tumor cells mimick glucose metabolism of mature human erythrocytes
+
+DonovanA. BrownlieA. ZhouY. ShepardJ. PrattS.J. MoynihanJ. PawB.H. DrejerA. BarutB. ZapataA. Positional cloning of zebrafish ferroportin1 identifies a conserved vertebrate iron exporterNature200040377678110.1038/3500159610693807
+
+Positional cloning of zebrafish ferroportin1 identifies a conserved vertebrate iron exporter
+
+FuquaB.K. LuY. DarshanD. FrazerD.M. WilkinsS.J. WolkowN. BellA.G. HsuJ. YuC.C. ChenH. The multicopper ferroxidase hephaestin enhances intestinal iron absorption in micePLoS ONE20149e9879210.1371/journal.pone.009879224896847PMC4045767
+
+The multicopper ferroxidase hephaestin enhances intestinal iron absorption in mice
+
+KuoY.M. SuT. ChenH. AttiehZ. SyedB.A. McKieA.T. AndersonG.J. GitschierJ. VulpeC.D. Mislocalisation of hephaestin, a multicopper ferroxidase involved in basolateral intestinal iron transport, in the sex linked anaemia mouseGut20045320120610.1136/gut.2003.01902614724150PMC1774920
+
+Mislocalisation of hephaestin, a multicopper ferroxidase involved in basolateral intestinal iron transport, in the sex linked anaemia mouse
+
+ReevesP.G. DemarsL.C. JohnsonW.T. LukaskiH.C. Dietary copper deficiency reduces iron absorption and duodenal enterocyte hephaestin protein in male and female ratsJ. Nutr.2005135929810.1093/jn/135.1.9215623839
+
+Dietary copper deficiency reduces iron absorption and duodenal enterocyte hephaestin protein in male and female rats
+
+StearmanR. YuanD.S. Yamaguchi-IwaiY. KlausnerR.D. DancisA. A permease-oxidase complex involved in high-affinity iron uptake in yeastScience19962711552155710.1126/science.271.5255.15528599111
+
+A permease-oxidase complex involved in high-affinity iron uptake in yeast
+
+DoguerC. HaJ.H. CollinsJ.F. Intersection of Iron and Copper Metabolism in the Mammalian Intestine and LiverCompr. Physiol.201881433146110.1002/cphy.c17004530215866PMC6460475
+
+Intersection of Iron and Copper Metabolism in the Mammalian Intestine and Liver
+
+PetrakJ. VyoralD. Hephaestin—A ferroxidase of cellular iron exportInt. J. Biochem. Cell Biol.2005371173117810.1016/j.biocel.2004.12.00715778082
+
+Hephaestin—A ferroxidase of cellular iron export
+
+AndersonG.J. FrazerD.M. McKieA.T. VulpeC.D. The ceruloplasmin homolog hephaestin and the control of intestinal iron absorptionBlood Cells Mol. Dis.20022936737510.1006/bcmd.2002.057612547227
+
+The ceruloplasmin homolog hephaestin and the control of intestinal iron absorption
+
+HelmanS.L. ZhouJ. FuquaB.K. LuY. CollinsJ.F. ChenH. VulpeC.D. AndersonG.J. FrazerD.M. The biology of mammalian multi-copper ferroxidasesBiometals20233626328110.1007/s10534-022-00370-z35167013PMC9376197
+
+The biology of mammalian multi-copper ferroxidases
+
+VashchenkoG. MacGillivrayR.T. Multi-copper oxidases and human iron metabolismNutrients201352289231310.3390/nu507228923807651PMC3738974
+
+Multi-copper oxidases and human iron metabolism
+
+MackenzieB. HedigerM.A. SLC11 family of H+-coupled metal-ion transporters NRAMP1 and DMT1Pflugers Arch.200444757157910.1007/s00424-003-1141-914530973
+
+SLC11 family of H+-coupled metal-ion transporters NRAMP1 and DMT1
+
+GkouvatsosK. PapanikolaouG. PantopoulosK. Regulation of iron transport and the role of transferrinBiochim. Biophys. Acta2012182018820210.1016/j.bbagen.2011.10.01322085723
+
+Regulation of iron transport and the role of transferrin
+
+NandakumarS.K. UlirschJ.C. SankaranV.G. Advances in understanding erythropoiesis: Evolving perspectivesBr. J. Haematol.201617320621810.1111/bjh.1393826846448PMC4833665
+
+Advances in understanding erythropoiesis: Evolving perspectives
+
+PalisJ. Primitive and definitive erythropoiesis in mammalsFront. Physiol.20145310.3389/fphys.2014.0000324478716PMC3904103
+
+Primitive and definitive erythropoiesis in mammals
+
+DzierzakE. PhilipsenS. Erythropoiesis: Development and differentiationCold Spring Harb. Perspect. Med.20133a01160110.1101/cshperspect.a01160123545573PMC3684002
+
+Erythropoiesis: Development and differentiation
+
+KouryM.J. PonkaP. New insights into erythropoiesis: The roles of folate, vitamin B12, and ironAnnu. Rev. Nutr.20042410513110.1146/annurev.nutr.24.012003.13230615189115
+
+New insights into erythropoiesis: The roles of folate, vitamin B12, and iron
+
+VisentinM. Diop-BoveN. ZhaoR. GoldmanI.D. The intestinal absorption of folatesAnnu. Rev. Physiol.20147625127410.1146/annurev-physiol-020911-15325124512081PMC3982215
+
+The intestinal absorption of folates
+
+BakerH. ThomsonA.D. FeingoldS. FrankO. Role of the jejunum in the absorption of folic acid and its polyglutamatesAm. J. Clin. Nutr.19692212413210.1093/ajcn/22.2.1245304668
+
+Role of the jejunum in the absorption of folic acid and its polyglutamates
+
+KozyrakiR. CasesO. Vitamin B12 absorption: Mammalian physiology and acquired and inherited disordersBiochimie2013951002100710.1016/j.biochi.2012.11.00423178706
+
+Vitamin B12 absorption: Mammalian physiology and acquired and inherited disorders
+
+CooperB.A. Complex of intrinsic factor and B12 in human ileum during vitamin B12 absorptionAm. J. Physiol.196821483283510.1152/ajplegacy.1968.214.4.8325642944
+
+Complex of intrinsic factor and B12 in human ileum during vitamin B12 absorption
+
+ValmanH.B. RobertsP.D. Vitamin B12 absorption after resection of ileum in childhoodArch. Dis. Child.19744993293510.1136/adc.49.12.9324217126PMC1649116
+
+Vitamin B12 absorption after resection of ileum in childhood
+
+JacobsonL.O. GoldwasserE. FriedW. PlzakL. Role of the kidney in erythropoiesisNature195717963363410.1038/179633a013418752
+
+Role of the kidney in erythropoiesis
+
+BachmannS. Le HirM. EckardtK.U. Co-localization of erythropoietin mRNA and ecto-5′-nucleotidase immunoreactivity in peritubular cells of rat renal cortex indicates that fibroblasts produce erythropoietinJ. Histochem. Cytochem.19934133534110.1177/41.3.84291978429197
+
+Co-localization of erythropoietin mRNA and ecto-5′-nucleotidase immunoreactivity in peritubular cells of rat renal cortex indicates that fibroblasts produce erythropoietin
+
+KouryS.T. BondurantM.C. KouryM.J. Localization of erythropoietin synthesizing cells in murine kidneys by in situ hybridizationBlood19887152452710.1182/blood.V71.2.524.5243337914
+
+Localization of erythropoietin synthesizing cells in murine kidneys by in situ hybridization
+
+LacombeC. Da SilvaJ.L. BrunevalP. FournierJ.G. WendlingF. CasadevallN. CamilleriJ.P. BarietyJ. VaretB. TambourinP. Peritubular cells are the site of erythropoietin synthesis in the murine hypoxic kidneyJ. Clin. Investig.19888162062310.1172/JCI1133633339134PMC329613
+
+Peritubular cells are the site of erythropoietin synthesis in the murine hypoxic kidney
+
+TojoY. SekineH. HiranoI. PanX. SoumaT. TsujitaT. KawaguchiS. TakedaN. TakedaK. FongG.H. Hypoxia Signaling Cascade for Erythropoietin Production in HepatocytesMol. Cell Biol.2015352658267210.1128/MCB.00161-1526012551PMC4524113
+
+Hypoxia Signaling Cascade for Erythropoietin Production in Hepatocytes
+
+ErslevA.J. CaroJ. KansuE. SilverR. Renal and extrarenal erythropoietin production in anaemic ratsBr. J. Haematol.198045657210.1111/j.1365-2141.1980.tb03811.x7378330
+
+Renal and extrarenal erythropoietin production in anaemic rats
+
+MaxwellP.H. FergusonD.J. OsmondM.K. PughC.W. HeryetA. DoeB.G. JohnsonM.H. RatcliffeP.J. Expression of a homologously recombined erythopoietin-SV40 T antigen fusion gene in mouse liver: Evidence for erythropoietin production by Ito cellsBlood1994841823183010.1182/blood.V84.6.1823.18238080987
+
+Expression of a homologously recombined erythopoietin-SV40 T antigen fusion gene in mouse liver: Evidence for erythropoietin production by Ito cells
+
+SuzukiN. YamamotoM. Roles of renal erythropoietin-producing (REP) cells in the maintenance of systemic oxygen homeostasisPflugers Arch.201646831210.1007/s00424-015-1740-226452589
+
+Roles of renal erythropoietin-producing (REP) cells in the maintenance of systemic oxygen homeostasis
+
+WeidemannA. JohnsonR.S. Nonrenal regulation of EPO synthesisKidney Int.20097568268810.1038/ki.2008.68719165176
+
+Nonrenal regulation of EPO synthesis
+
+MoritzK.M. LimG.B. WintourE.M. Developmental regulation of erythropoietin and erythropoiesisAm. J. Physiol.1997273R1829R184410.1152/ajpregu.1997.273.6.R18299435635
+
+Developmental regulation of erythropoietin and erythropoiesis
+
+LatourC. KautzL. Besson-FournierC. IslandM.L. Canonne-HergauxF. LorealO. GanzT. CoppinH. RothM.P. Testosterone perturbs systemic iron balance through activation of epidermal growth factor receptor signaling in the liver and repression of hepcidinHepatology20145968369410.1002/hep.2664823907767
+
+Testosterone perturbs systemic iron balance through activation of epidermal growth factor receptor signaling in the liver and repression of hepcidin
+
+HennigarS.R. BerrymanC.E. HarrisM.N. KarlJ.P. LiebermanH.R. McClungJ.P. RoodJ.C. PasiakosS.M. Testosterone Administration during Energy Deficit Suppresses Hepcidin and Increases Iron Availability for ErythropoiesisJ. Clin. Endocrinol. Metab.2020105e1316e132110.1210/clinem/dgz31631894236
+
+Testosterone Administration during Energy Deficit Suppresses Hepcidin and Increases Iron Availability for Erythropoiesis
+
+CovielloA.D. KaplanB. LakshmanK.M. ChenT. SinghA.B. BhasinS. Effects of graded doses of testosterone on erythropoiesis in healthy young and older menJ. Clin. Endocrinol. Metab.20089391491910.1210/jc.2007-169218160461PMC2266950
+
+Effects of graded doses of testosterone on erythropoiesis in healthy young and older men
+
+ParkC.H. ValoreE.V. WaringA.J. GanzT. Hepcidin, a urinary antimicrobial peptide synthesized in the liverJ. Biol. Chem.20012767806781010.1074/jbc.M00892220011113131
+
+Hepcidin, a urinary antimicrobial peptide synthesized in the liver
+
+PigeonC. IlyinG. CourselaudB. LeroyerP. TurlinB. BrissotP. LorealO. A new mouse liver-specific gene, encoding a protein homologous to human antimicrobial peptide hepcidin, is overexpressed during iron overloadJ. Biol. Chem.20012767811781910.1074/jbc.M00892320011113132
+
+A new mouse liver-specific gene, encoding a protein homologous to human antimicrobial peptide hepcidin, is overexpressed during iron overload
+
+KatsarouA. PantopoulosK. Hepcidin TherapeuticsPharmaceuticals20181112710.3390/ph1104012730469435PMC6316648
+
+Hepcidin Therapeutics
+
+NemethE. TuttleM.S. PowelsonJ. VaughnM.B. DonovanA. WardD.M. GanzT. KaplanJ. Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalizationScience20043062090209310.1126/science.110474215514116
+
+Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization
+
+De DomenicoI. WardD.M. LangelierC. VaughnM.B. NemethE. SundquistW.I. GanzT. MusciG. KaplanJ. The molecular mechanism of hepcidin-mediated ferroportin down-regulationMol. Biol. Cell2007182569257810.1091/mbc.e07-01-006017475779PMC1924807
+
+The molecular mechanism of hepcidin-mediated ferroportin down-regulation
+
+NicolasG. ChauvetC. ViatteL. DananJ.L. BigardX. DevauxI. BeaumontC. KahnA. VaulontS. The gene encoding the iron regulatory peptide hepcidin is regulated by anemia, hypoxia, and inflammationJ. Clin. Investig.20021101037104410.1172/JCI021568612370282PMC151151
+
+The gene encoding the iron regulatory peptide hepcidin is regulated by anemia, hypoxia, and inflammation
+
+TsukaguchiH. TokuiT. MackenzieB. BergerU.V. ChenX.Z. WangY. BrubakerR.F. HedigerM.A. A family of mammalian Na+-dependent L-ascorbic acid transportersNature1999399707510.1038/1998610331392
+
+A family of mammalian Na+-dependent L-ascorbic acid transporters
+
+UlloaV. Garcia-RoblesM. MartinezF. SalazarK. ReinickeK. PerezF. GodoyD.F. GodoyA.S. NualartF. Human choroid plexus papilloma cells efficiently transport glucose and vitamin CJ. Neurochem.201312740341410.1111/jnc.1229523647458
+
+Human choroid plexus papilloma cells efficiently transport glucose and vitamin C
+
+AmanoA. AigakiT. MaruyamaN. IshigamiA. Ascorbic acid depletion enhances expression of the sodium-dependent vitamin C transporters, SVCT1 and SVCT2, and uptake of ascorbic acid in livers of SMP30/GNL knockout miceArch. Biochem. Biophys.2010496384410.1016/j.abb.2010.01.01220122894
+
+Ascorbic acid depletion enhances expression of the sodium-dependent vitamin C transporters, SVCT1 and SVCT2, and uptake of ascorbic acid in livers of SMP30/GNL knockout mice
+
+KobayashiT.A. ShimadaH. SanoF.K. ItohY. EnokiS. OkadaY. KusakizakoT. NurekiO. Dimeric transport mechanism of human vitamin C transporter SVCT1Nat. Commun.202415556910.1038/s41467-024-49899-238956111PMC11219872
+
+Dimeric transport mechanism of human vitamin C transporter SVCT1
+
+MannG.V. NewtonP. The membrane transport of ascorbic acidAnn. N. Y. Acad. Sci.197525824325210.1111/j.1749-6632.1975.tb29285.x944
+
+The membrane transport of ascorbic acid
+
+IngermannR.L. StankovaL. BigleyR.H. BissonnetteJ.M. Effect of monosaccharide on dehydroascorbic acid uptake by placental membrane vesiclesJ. Clin. Endocrinol. Metab.19886738939410.1210/jcem-67-2-3893392164
+
+Effect of monosaccharide on dehydroascorbic acid uptake by placental membrane vesicles
+
+HornungT.C. BiesalskiH.K. Glut-1 explains the evolutionary advantage of the loss of endogenous vitamin C-synthesis: The electron transfer hypothesisEvol. Med. Public Health2019201922123110.1093/emph/eoz02431857900PMC6915226
+
+Glut-1 explains the evolutionary advantage of the loss of endogenous vitamin C-synthesis: The electron transfer hypothesis
+
+GoldenbergH. SchweinzerE. Transport of vitamin C in animal and human cellsJ. Bioenerg. Biomembr.19942635936710.1007/BF007627767844110
+
+Transport of vitamin C in animal and human cells
+
+SkouJ.C. Enzymatic Basis for Active Transport of Na+ and K+ across Cell MembranePhysiol. Rev.19654559661710.1152/physrev.1965.45.3.59614337569
+
+Enzymatic Basis for Active Transport of Na+ and K+ across Cell Membrane
+
+CereijidoM. ShoshaniL. ContrerasR.G. The polarized distribution of Na+, K+-ATPase and active transport across epitheliaJ. Membr. Biol.200118429930410.1007/s00232-001-0097-y11891555
+
+The polarized distribution of Na+, K+-ATPase and active transport across epithelia
+
+SageJ.M. CarruthersA. Human erythrocytes transport dehydroascorbic acid and sugars using the same transporter complexAm. J. Physiol. Cell Physiol.2014306C910C91710.1152/ajpcell.00044.201424598365PMC4024712
+
+Human erythrocytes transport dehydroascorbic acid and sugars using the same transporter complex
+
+Montel-HagenA. KinetS. ManelN. MongellazC. ProhaskaR. BattiniJ.L. DelaunayJ. SitbonM. TaylorN. Erythrocyte Glut1 triggers dehydroascorbic acid uptake in mammals unable to synthesize vitamin CCell20081321039104810.1016/j.cell.2008.01.04218358815
+
+Erythrocyte Glut1 triggers dehydroascorbic acid uptake in mammals unable to synthesize vitamin C
+
+Montel-HagenA. SitbonM. TaylorN. Erythroid glucose transportersCurr. Opin. Hematol.20091616517210.1097/MOH.0b013e328329905c19346941
+
+Erythroid glucose transporters
+
+MayJ.M. QuZ.C. WhitesellR.R. CobbC.E. Ascorbate recycling in human erythrocytes: Role of GSH in reducing dehydroascorbateFree Radic. Biol. Med.19962054355110.1016/0891-5849(95)02130-28904295
+
+Ascorbate recycling in human erythrocytes: Role of GSH in reducing dehydroascorbate
+
+HughesR.E. Reduction of Dehydroasorbic Acid by Animal TissuesNature19642031068106910.1038/2031068a014223080
+
+Reduction of Dehydroasorbic Acid by Animal Tissues
+
+Dereven’kovI.A. MakarovS.V. Bui ThiT.T. MakarovaA.S. KoifmanO.I. Studies on the reduction of dehydroascorbic acid by glutathione in the presence of aquahydroxocobinamideEur. J. Inorg. Chem.201820182987299210.1002/ejic.201800066
+
+Studies on the reduction of dehydroascorbic acid by glutathione in the presence of aquahydroxocobinamide
+
+SasakiH. GiblinF.J. WinklerB.S. ChakrapaniB. LeverenzV. ShuC.C. A protective role for glutathione-dependent reduction of dehydroascorbic acid in lens epitheliumInvestig. Ophthalmol. Vis. Sci.199536180418177635655
+
+A protective role for glutathione-dependent reduction of dehydroascorbic acid in lens epithelium
+
+CisternasP. Silva-AlvarezC. MartinezF. FernandezE. FerradaL. OyarceK. SalazarK. BolanosJ.P. NualartF. The oxidized form of vitamin C, dehydroascorbic acid, regulates neuronal energy metabolismJ. Neurochem.201412966367110.1111/jnc.1266324460956
+
+The oxidized form of vitamin C, dehydroascorbic acid, regulates neuronal energy metabolism
+
+PuskasF. GergelyP.Jr. BankiK. PerlA. Stimulation of the pentose phosphate pathway and glutathione levels by dehydroascorbate, the oxidized form of vitamin CFASEB J.2000141352136110.1096/fasebj.14.10.135210877828
+
+Stimulation of the pentose phosphate pathway and glutathione levels by dehydroascorbate, the oxidized form of vitamin C
+
+OrringerE.P. RoerM.E. An ascorbate-mediated transmembrane-reducing system of the human erythrocyteJ. Clin. Investig.197963535810.1172/JCI109277216708PMC371917
+
+An ascorbate-mediated transmembrane-reducing system of the human erythrocyte
+
+D’AlessandroA. KeeleG.R. HayA. NemkovT. EarleyE.J. StephensonD. VincentM. DengX. StoneM. DzieciatkowskaM. Ferroptosis regulates hemolysis in stored murine and human red blood cellsbioRxiv202410.1101/2024.06.11.598512PMC1186371339541586
+
+Ferroptosis regulates hemolysis in stored murine and human red blood cells
+
+HowieH.L. HayA.M. de WolskiK. WatermanH. LebedevJ. FuX. Culp-HillR. D’AlessandroA. GorhamJ.D. RansonM.S. Differences in Steap3 expression are a mechanism of genetic variation of RBC storage and oxidative damage in miceBlood Adv.201932272228510.1182/bloodadvances.201900060531350307PMC6693009
+
+Differences in Steap3 expression are a mechanism of genetic variation of RBC storage and oxidative damage in mice
+
+SenderR. FuchsS. MiloR. Revised Estimates for the Number of Human and Bacteria Cells in the BodyPLoS Biol.201614e100253310.1371/journal.pbio.100253327541692PMC4991899
+
+Revised Estimates for the Number of Human and Bacteria Cells in the Body
+
+CallenderS.T. PowellE. WittsL. The life-span of the red cell in manJ. Pathol. Bacteriol.19455712913910.1002/path.1700570116
+
+The life-span of the red cell in man
+
+LarkinJ.M. DonzellW.C. AndersonR.G. Potassium-dependent assembly of coated pits: New coated pits form as planar clathrin latticesJ. Cell Biol.19861032619262710.1083/jcb.103.6.26192878930PMC2114573
+
+Potassium-dependent assembly of coated pits: New coated pits form as planar clathrin lattices
+
+SongQ. MengB. XuH. MaoZ. The emerging roles of vacuolar-type ATPase-dependent Lysosomal acidification in neurodegenerative diseasesTransl. Neurodegener.202091710.1186/s40035-020-00196-032393395PMC7212675
+
+The emerging roles of vacuolar-type ATPase-dependent Lysosomal acidification in neurodegenerative diseases
+
+HarveyW.R. Physiology of V-ATPasesJ. Exp. Biol.199217211710.1242/jeb.172.1.11491219
+
+Physiology of V-ATPases
+
+TouretN. FuruyaW. ForbesJ. GrosP. GrinsteinS. Dynamic traffic through the recycling compartment couples the metal transporter Nramp2 (DMT1) with the transferrin receptorJ. Biol. Chem.2003278255482555710.1074/jbc.M21237420012724326
+
+Dynamic traffic through the recycling compartment couples the metal transporter Nramp2 (DMT1) with the transferrin receptor
+
+EckenrothB.E. SteereA.N. ChasteenN.D. EverseS.J. MasonA.B. How the binding of human transferrin primes the transferrin receptor potentiating iron release at endosomal pHProc. Natl. Acad. Sci. USA2011108130891309410.1073/pnas.110578610821788477PMC3156180
+
+How the binding of human transferrin primes the transferrin receptor potentiating iron release at endosomal pH
+
+Dautry-VarsatA. CiechanoverA. LodishH.F. pH and the recycling of transferrin during receptor-mediated endocytosisProc. Natl. Acad. Sci. USA1983802258226210.1073/pnas.80.8.22586300903PMC393798
+
+pH and the recycling of transferrin during receptor-mediated endocytosis
+
+OhgamiR.S. CampagnaD.R. GreerE.L. AntiochosB. McDonaldA. ChenJ. SharpJ.J. FujiwaraY. BarkerJ.E. FlemingM.D. Identification of a ferrireductase required for efficient transferrin-dependent iron uptake in erythroid cellsNat. Genet.2005371264126910.1038/ng165816227996PMC2156108
+
+Identification of a ferrireductase required for efficient transferrin-dependent iron uptake in erythroid cells
+
+YanatoriI. KishiF. DMT1 and iron transportFree Radic. Biol. Med.2019133556310.1016/j.freeradbiomed.2018.07.02030055235
+
+DMT1 and iron transport
+
+GrandchampB. HetetG. KannengiesserC. OudinC. BeaumontC. Rodrigues-FerreiraS. AmsonR. TelermanA. NielsenP. KohneE. A novel type of congenital hypochromic anemia associated with a nonsense mutation in the STEAP3/TSAP6 geneBlood20111186660666610.1182/blood-2011-01-32901122031863
+
+A novel type of congenital hypochromic anemia associated with a nonsense mutation in the STEAP3/TSAP6 gene
+
+BlancL. PapoinJ. DebnathG. VidalM. AmsonR. TelermanA. AnX. MohandasN. Abnormal erythroid maturation leads to microcytic anemia in the TSAP6/Steap3 null mouse modelAm. J. Hematol.20159023524110.1002/ajh.2392025515317PMC4333063
+
+Abnormal erythroid maturation leads to microcytic anemia in the TSAP6/Steap3 null mouse model
+
+ZhouZ. ZhenJ. KarpowichN.K. GoetzR.M. LawC.J. ReithM.E. WangD.N. LeuT-desipramine structure reveals how antidepressants block neurotransmitter reuptakeScience20073171390139310.1126/science.114761417690258PMC3711652
+
+LeuT-desipramine structure reveals how antidepressants block neurotransmitter reuptake
+
+OrdwayG.A. JiaW. LiJ. ZhuM.Y. MandelaP. PanJ. Norepinephrine transporter function and desipramine: Residual drug effects versus short-term regulationJ. Neurosci. Methods200514321722510.1016/j.jneumeth.2004.11.00615814154
+
+Norepinephrine transporter function and desipramine: Residual drug effects versus short-term regulation
+
+ZhuM.Y. KyleP.B. HumeA.S. OrdwayG.A. The persistent membrane retention of desipramine causes lasting inhibition of norepinephrine transporter functionNeurochem. Res.20042941942710.1023/B:NERE.0000013747.04964.4615002740
+
+The persistent membrane retention of desipramine causes lasting inhibition of norepinephrine transporter function
+
+AndersenJ. KristensenA.S. Bang-AndersenB. StromgaardK. Recent advances in the understanding of the interaction of antidepressant drugs with serotonin and norepinephrine transportersChem. Commun.2009153677369210.1039/b903035m19557250
+
+Recent advances in the understanding of the interaction of antidepressant drugs with serotonin and norepinephrine transporters
+
+HymanS.E. NestlerE.J. Initiation and adaptation: A paradigm for understanding psychotropic drug actionAm. J. Psychiatry199615315116210.1176/ajp.153.2.1518561194
+
+Initiation and adaptation: A paradigm for understanding psychotropic drug action
+
+ElojeimyS. HolmanD.H. LiuX. El-ZawahryA. VillaniM. ChengJ.C. MahdyA. ZeidanY. BielwaskaA. HannunY.A. New insights on the use of desipramine as an inhibitor for acid ceramidaseFEBS Lett.20065804751475610.1016/j.febslet.2006.07.07116901483
+
+New insights on the use of desipramine as an inhibitor for acid ceramidase
+
+HurwitzR. FerlinzK. SandhoffK. The tricyclic antidepressant desipramine causes proteolytic degradation of lysosomal sphingomyelinase in human fibroblastsBiol. Chem. Hoppe Seyler199437544745010.1515/bchm3.1994.375.7.4477945993
+
+The tricyclic antidepressant desipramine causes proteolytic degradation of lysosomal sphingomyelinase in human fibroblasts
+
+KolzerM. WerthN. SandhoffK. Interactions of acid sphingomyelinase and lipid bilayers in the presence of the tricyclic antidepressant desipramineFEBS Lett.2004559969810.1016/S0014-5793(04)00033-X14960314
+
+Interactions of acid sphingomyelinase and lipid bilayers in the presence of the tricyclic antidepressant desipramine
+
+LaiM. RealiniN. La FerlaM. PassalacquaI. MatteoliG. GanesanA. PistelloM. MazzantiC.M. PiomelliD. Complete Acid Ceramidase ablation prevents cancer-initiating cell formation in melanoma cellsSci. Rep.20177741110.1038/s41598-017-07606-w28785021PMC5547127
+
+Complete Acid Ceramidase ablation prevents cancer-initiating cell formation in melanoma cells
+
+SaadA.F. MeachamW.D. BaiA. AnelliV. ElojeimyS. MahdyA.E. TurnerL.S. ChengJ. BielawskaA. BielawskiJ. The functional effects of acid ceramidase overexpression in prostate cancer progression and resistance to chemotherapyCancer Biol. Ther.200761455146010.4161/cbt.6.9.462317881906
+
+The functional effects of acid ceramidase overexpression in prostate cancer progression and resistance to chemotherapy
+
+SeelanR.S. QianC. YokomizoA. BostwickD.G. SmithD.I. LiuW. Human acid ceramidase is overexpressed but not mutated in prostate cancerGenes. Chromosomes Cancer20002913714610.1002/1098-2264(2000)9999:9999<::AID-GCC1018>3.0.CO;2-E10959093
+
+Human acid ceramidase is overexpressed but not mutated in prostate cancer
+
+BeckhamT.H. LuP. ChengJ.C. ZhaoD. TurnerL.S. ZhangX. HoffmanS. ArmesonK.E. LiuA. MarrisonT. Acid ceramidase-mediated production of sphingosine 1-phosphate promotes prostate cancer invasion through upregulation of cathepsin BInt. J. Cancer20121312034204310.1002/ijc.2748022322590PMC3384773
+
+Acid ceramidase-mediated production of sphingosine 1-phosphate promotes prostate cancer invasion through upregulation of cathepsin B
+
+AwojooduA.O. KeeganP.M. LaneA.R. ZhangY. LynchK.R. PlattM.O. BotchweyE.A. Acid sphingomyelinase is activated in sickle cell erythrocytes and contributes to inflammatory microparticle generation in SCDBlood20141241941195010.1182/blood-2014-01-54365225075126PMC4168349
+
+Acid sphingomyelinase is activated in sickle cell erythrocytes and contributes to inflammatory microparticle generation in SCD
+
+LangP.A. SchenckM. NicolayJ.P. BeckerJ.U. KempeD.S. LupescuA. KokaS. EiseleK. KlarlB.A. RubbenH. Liver cell death and anemia in Wilson disease involve acid sphingomyelinase and ceramideNat. Med.20071316417010.1038/nm153917259995
+
+Liver cell death and anemia in Wilson disease involve acid sphingomyelinase and ceramide
+
+MomchilovaA. PankovR. AlexandrovA. MarkovskaT. PankovS. KrastevP. StanevaG. VassilevaE. KrastevN. PinkasA. Sphingolipid Catabolism and Glycerophospholipid Levels Are Altered in Erythrocytes and Plasma from Multiple Sclerosis PatientsInt. J. Mol. Sci.202223759210.3390/ijms2314759235886939PMC9315580
+
+Sphingolipid Catabolism and Glycerophospholipid Levels Are Altered in Erythrocytes and Plasma from Multiple Sclerosis Patients
+
+ChoiS.Y. LiJ. JoS.H. LeeS.J. OhS.B. KimJ.S. LeeJ.H. ParkK. Desipramine inhibits Na+/H+ exchanger in human submandibular cellsJ. Dent. Res.20068583984310.1177/15440591060850091216931868
+
+Desipramine inhibits Na+/H+ exchanger in human submandibular cells
+
+EllegaardA.M. DehlendorffC. VindA.C. AnandA. CederkvistL. PetersenN.H.T. NylandstedJ. StenvangJ. MellemgaardA. OsterlindK. Repurposing Cationic Amphiphilic Antihistamines for Cancer TreatmentEBioMedicine2016913013910.1016/j.ebiom.2016.06.01327333030PMC4972561
+
+Repurposing Cationic Amphiphilic Antihistamines for Cancer Treatment
+
+PetersenN.H. OlsenO.D. Groth-PedersenL. EllegaardA.M. BilginM. RedmerS. OstenfeldM.S. UlanetD. DovmarkT.H. LonborgA. Transformation-associated changes in sphingolipid metabolism sensitize cells to lysosomal cell death induced by inhibitors of acid sphingomyelinaseCancer Cell20132437939310.1016/j.ccr.2013.08.00324029234
+
+Transformation-associated changes in sphingolipid metabolism sensitize cells to lysosomal cell death induced by inhibitors of acid sphingomyelinase
+
+ArimochiH. MoritaK. Desipramine induces apoptotic cell death through nonmitochondrial and mitochondrial pathways in different types of human colon carcinoma cellsPharmacology20088116417210.1159/00011114418025841
+
+Desipramine induces apoptotic cell death through nonmitochondrial and mitochondrial pathways in different types of human colon carcinoma cells
+
+PakkanenK. SalonenE. MakelaA.R. Oker-BlomC. VattulainenI. VuentoM. Desipramine induces disorder in cholesterol-rich membranes: Implications for viral traffickingPhys. Biol.2009604600410.1088/1478-3975/6/4/04600419741281
+
+Desipramine induces disorder in cholesterol-rich membranes: Implications for viral trafficking
+
+SalataC. CalistriA. ParolinC. BaritussioA. PaluG. Antiviral activity of cationic amphiphilic drugsExpert. Rev. Anti Infect. Ther.20171548349210.1080/14787210.2017.130588828286997PMC7103695
+
+Antiviral activity of cationic amphiphilic drugs
+
+PanX. GiustariniD. LangF. RossiR. WiederT. KoberleM. GhashghaeiniaM. Desipramine induces eryptosis in human erythrocytes, an effect blunted by nitric oxide donor sodium nitroprusside and N-acetyl-L-cysteine but enhanced by Calcium depletionCell Cycle2023221827185310.1080/15384101.2023.223417737522842PMC10599211
+
+Desipramine induces eryptosis in human erythrocytes, an effect blunted by nitric oxide donor sodium nitroprusside and N-acetyl-L-cysteine but enhanced by Calcium depletion

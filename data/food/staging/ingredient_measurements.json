@@ -1,0 +1,7666 @@
+{
+  "total_foods_with_portions": 7644,
+  "total_portion_records": 14583,
+  "records": [
+    {
+      "food_id": "usda_sr-167512",
+      "name": "Pillsbury Golden Layer Buttermilk Biscuits, Artificial Flavor, refrigerated dough",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 34.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167513",
+      "name": "Pillsbury, Cinnamon Rolls with Icing, refrigerated dough",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1 roll with icing",
+          "grams": 44.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167514",
+      "name": "Kraft Foods, Shake N Bake Original Recipe, Coating for Pork, dry",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167515",
+      "name": "George Weston Bakeries, Thomas English Muffins",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167516",
+      "name": "Waffles, buttermilk, frozen, ready-to-heat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 waffle, square",
+          "grams": 39.0
+        },
+        {
+          "description": "1 waffle, round",
+          "grams": 38.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167517",
+      "name": "Waffle, buttermilk, frozen, ready-to-heat, toasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.0
+        },
+        {
+          "description": "1 waffle round (4\" dia)",
+          "grams": 33.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167518",
+      "name": "Waffle, buttermilk, frozen, ready-to-heat, microwaved",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 waffle",
+          "grams": 35.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167519",
+      "name": "Waffle, plain, frozen, ready-to-heat, microwave",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 waffle, round (4\"dia)",
+          "grams": 32.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167520",
+      "name": "Pie Crust, Cookie-type, Graham Cracker, Ready Crust",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 crust",
+          "grams": 183.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167521",
+      "name": "Pie Crust, Cookie-type, Chocolate, Ready Crust",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 crust",
+          "grams": 182.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167522",
+      "name": "Pie, Dutch Apple, Commercially Prepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.12 pie 1 pie (1/8 of 9\" pie)",
+          "grams": 131.0
+        },
+        {
+          "description": "1 slice",
+          "grams": 137.0
+        },
+        {
+          "description": "1 pie",
+          "grams": 1137.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167523",
+      "name": "Pie crust, deep dish, frozen, unbaked, made with enriched flour",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pie crust (average weight)",
+          "grams": 225.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167524",
+      "name": "Waffles, chocolate chip, frozen, ready-to-heat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2 waffles",
+          "grams": 70.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167525",
+      "name": "Tostada shells, corn",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 12.3
+        },
+        {
+          "description": "3 pieces (mean serving weight, aggregated over brands)",
+          "grams": 37.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167526",
+      "name": "Bread, salvadoran sweet cheese (quesadilla salvadorena)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving (approximate serving size)",
+          "grams": 55.0
+        },
+        {
+          "description": "1 cake square (average weight of whole item)",
+          "grams": 399.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167527",
+      "name": "Bread, pound cake type, pan de torta salvadoran",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 55.0
+        },
+        {
+          "description": "1 cake square",
+          "grams": 622.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167528",
+      "name": "Pastry, Pastelitos de Guava (guava pastries)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 86.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167529",
+      "name": "Crackers, snack, Goya Crackers",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving (1 NLEA serving - about 4 crackers)",
+          "grams": 30.0
+        },
+        {
+          "description": "1 cracker",
+          "grams": 12.7
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167530",
+      "name": "Crackers, cream, Gamesa Sabrosas",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "11 crackers (1 NLEA serving)",
+          "grams": 31.0
+        },
+        {
+          "description": "1 cracker",
+          "grams": 3.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167531",
+      "name": "Crackers, cream, La Moderna Rikis Cream Crackers",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 crackers (1 NLEA serving)",
+          "grams": 32.0
+        },
+        {
+          "description": "1 cracker",
+          "grams": 3.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167532",
+      "name": "Bread, white wheat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167533",
+      "name": "Bagels, wheat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bagel",
+          "grams": 98.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167534",
+      "name": "Cream puff, eclair, custard or cream filled, iced",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167535",
+      "name": "Tortillas, ready-to-bake or -fry, flour, shelf stable",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tortilla",
+          "grams": 49.0
+        },
+        {
+          "description": "1 package",
+          "grams": 484.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167536",
+      "name": "Snacks, beef jerky, chopped and formed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 piece, large",
+          "grams": 20.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167537",
+      "name": "Snacks, corn-based, extruded, chips, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (7 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167538",
+      "name": "Snacks, corn-based, extruded, chips, barbecue-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (7 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167539",
+      "name": "Snacks, corn-based, extruded, cones, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167540",
+      "name": "Snacks, fruit leather, pieces",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 package",
+          "grams": 27.0
+        },
+        {
+          "description": "1 packet (.75 oz)",
+          "grams": 21.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167541",
+      "name": "Snacks, fruit leather, rolls",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 large",
+          "grams": 21.0
+        },
+        {
+          "description": "1 small",
+          "grams": 14.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167542",
+      "name": "Snacks, granola bars, hard, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar",
+          "grams": 21.0
+        },
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        },
+        {
+          "description": "1 bar",
+          "grams": 25.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167543",
+      "name": "Snacks, granola bars, hard, almond",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar",
+          "grams": 24.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167544",
+      "name": "Snacks, granola bars, soft, uncoated, raisin",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1.5 oz)",
+          "grams": 43.0
+        },
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167545",
+      "name": "Snacks, granola bars, soft, coated, milk chocolate coating, chocolate chip",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1.25 oz)",
+          "grams": 35.0
+        },
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167546",
+      "name": "Candies, honey-combed, with peanut butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167547",
+      "name": "Snacks, granola bars, soft, coated, milk chocolate coating, peanut butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar",
+          "grams": 37.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167548",
+      "name": "Snacks, granola bars, soft, uncoated, peanut butter and chocolate chip",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167549",
+      "name": "Snacks, popcorn, oil-popped, microwave, regular flavor, no trans fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 11.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167550",
+      "name": "Snacks, popcorn, cakes",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cake",
+          "grams": 10.0
+        },
+        {
+          "description": "2 cakes",
+          "grams": 20.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167551",
+      "name": "Snacks, popcorn, caramel-coated, with peanuts",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz (approx 2/3 cup)",
+          "grams": 28.35
+        },
+        {
+          "description": "2 oz",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167552",
+      "name": "Snacks, popcorn, caramel-coated, without peanuts",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167553",
+      "name": "Snacks, potato chips, made from dried potatoes, reduced fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 can (6 oz)",
+          "grams": 170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167554",
+      "name": "Snacks, potato chips, made from dried potatoes, sour-cream and onion-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 can (6.75 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167555",
+      "name": "Snacks, pretzels, hard, plain, salted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "10 twists",
+          "grams": 60.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167556",
+      "name": "Snacks, pretzels, hard, confectioner's coating, chocolate-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 pretzel",
+          "grams": 11.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167557",
+      "name": "Snacks, rice cakes, brown rice, sesame seed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cake",
+          "grams": 9.0
+        },
+        {
+          "description": "2 cakes",
+          "grams": 18.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167558",
+      "name": "Snacks, tortilla chips, plain, white corn, salted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag",
+          "grams": 213.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167559",
+      "name": "Snacks, tortilla chips, nacho cheese",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167560",
+      "name": "Snacks, tortilla chips, ranch-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (7 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167561",
+      "name": "Snacks, trail mix, regular",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 150.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1.5 oz",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167562",
+      "name": "Candies, ALMOND JOY Candy Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 package 1.76 oz",
+          "grams": 49.0
+        },
+        {
+          "description": "1 bar snack size",
+          "grams": 19.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167563",
+      "name": "Candies, TWIZZLERS CHERRY BITES",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "18 pieces",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167564",
+      "name": "Candies, NESTLE, BIT-O'-HONEY Candy Chews",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 6 pieces",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167565",
+      "name": "Candies, NESTLE, BUTTERFINGER Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 2.1 oz bar",
+          "grams": 60.0
+        },
+        {
+          "description": "1 serving 1 fun size bar 0.65 oz",
+          "grams": 18.0
+        },
+        {
+          "description": "1 serving 0.75 oz bar",
+          "grams": 21.0
+        },
+        {
+          "description": "1 bar bite size",
+          "grams": 7.0
+        },
+        {
+          "description": "1 bar king size",
+          "grams": 108.0
+        },
+        {
+          "description": "10 Butterfinger BB's",
+          "grams": 26.0
+        },
+        {
+          "description": "2 tbsp",
+          "grams": 25.0
+        },
+        {
+          "description": "1 cup BB's",
+          "grams": 174.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167566",
+      "name": "Candies, caramels, chocolate-flavor roll",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 6.6
+        },
+        {
+          "description": "1 bar 2.25 oz",
+          "grams": 64.0
+        },
+        {
+          "description": "1 serving 6 pieces",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167567",
+      "name": "Baking chocolate, unsweetened, liquid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167568",
+      "name": "Baking chocolate, unsweetened, squares",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz square Bakers",
+          "grams": 29.0
+        },
+        {
+          "description": "1 cup, grated",
+          "grams": 132.0
+        },
+        {
+          "description": "0.5 oz Hersheys",
+          "grams": 14.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167569",
+      "name": "Candies, confectioner's coating, yogurt",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup chips",
+          "grams": 170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167570",
+      "name": "Candies, confectioner's coating, peanut butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup chips",
+          "grams": 168.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167571",
+      "name": "Candies, white chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 tbsp",
+          "grams": 14.0
+        },
+        {
+          "description": "1 cup chips",
+          "grams": 170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167572",
+      "name": "Ice creams, vanilla, light",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1/2 cup",
+          "grams": 76.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167573",
+      "name": "Ice creams, vanilla, rich",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup",
+          "grams": 107.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167574",
+      "name": "Desserts, flan, caramel custard, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup",
+          "grams": 153.0
+        },
+        {
+          "description": "1 recipe yield",
+          "grams": 1531.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167575",
+      "name": "Ice creams, vanilla",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1/2 cup",
+          "grams": 66.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167576",
+      "name": "Ice creams, vanilla, light, soft-serve",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1/2 cup",
+          "grams": 88.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167577",
+      "name": "Sherbet, orange",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup (4 fl oz)",
+          "grams": 74.0
+        },
+        {
+          "description": "1 bar (2.75 fl oz)",
+          "grams": 66.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167578",
+      "name": "Candies, fudge, peanut butter, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 16.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167579",
+      "name": "Candies, fudge, vanilla, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167580",
+      "name": "Candies, fudge, vanilla with nuts",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167581",
+      "name": "Candies, NESTLE, GOOBERS Chocolate Covered Peanuts",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 package 1.375 oz",
+          "grams": 39.0
+        },
+        {
+          "description": "1 serving 0.25 cup",
+          "grams": 41.0
+        },
+        {
+          "description": "1 serving fun size",
+          "grams": 48.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167582",
+      "name": "Candies, NESTLE, BABY RUTH Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 2.1 oz bar",
+          "grams": 60.0
+        },
+        {
+          "description": "1 serving fun size bar 0.65 oz",
+          "grams": 18.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167583",
+      "name": "Candies, TWIZZLERS Strawberry Twists Candy",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 pieces 1.6oz",
+          "grams": 45.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167584",
+      "name": "Syrups, table blends, pancake, with butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1/4 cup",
+          "grams": 73.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167585",
+      "name": "Ice creams, chocolate, light",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 68.0
+        },
+        {
+          "description": "1 unit",
+          "grams": 100.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167586",
+      "name": "Candies, NESTLE, CHUNKY Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1.4 oz bar",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167587",
+      "name": "Candies, milk chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar, miniature",
+          "grams": 7.0
+        },
+        {
+          "description": "1 bar (1.55 oz)",
+          "grams": 44.0
+        },
+        {
+          "description": "1 cup chips",
+          "grams": 168.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167588",
+      "name": "Puddings, banana, dry mix, instant, prepared with 2% milk",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup From 19191",
+          "grams": 147.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167589",
+      "name": "Puddings, banana, dry mix, regular, prepared with 2% milk",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup From 19211",
+          "grams": 142.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167590",
+      "name": "Andrea's, Gluten Free Soft Dinner Roll",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 roll",
+          "grams": 69.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167591",
+      "name": "Crunchmaster, Multi-Grain Crisps, Snack Crackers, Gluten-Free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 crackers",
+          "grams": 3.9
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167592",
+      "name": "Glutino, Gluten Free Cookies, Chocolate Vanilla Creme",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 cookies",
+          "grams": 44.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167593",
+      "name": "Glutino, Gluten Free Cookies, Vanilla Creme",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 cookies",
+          "grams": 45.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167594",
+      "name": "Pepperidge Farm, Goldfish, Baked Snack Crackers, Original",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 goldfish",
+          "grams": 5.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167595",
+      "name": "Pepperidge Farm, Goldfish, Baked Snack Crackers, Parmesan",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 goldfish",
+          "grams": 5.3
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167596",
+      "name": "Pepperidge Farm, Goldfish, Baked Snack Crackers, Pizza",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 goldfish",
+          "grams": 5.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167597",
+      "name": "Rudi's, Gluten-Free Bakery, Original Sandwich Bread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 34.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167598",
+      "name": "Udi's, Gluten Free, Soft & Delicious White Sandwich Bread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167599",
+      "name": "Udi's, Gluten Free, Soft & Hearty Whole Grain Bread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 25.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167600",
+      "name": "Udi's, Gluten Free, Whole Grain Dinner Rolls",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 roll",
+          "grams": 44.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167601",
+      "name": "Van's, Gluten Free, Totally Original Pancakes",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pancake",
+          "grams": 48.0
+        },
+        {
+          "description": "1 box",
+          "grams": 352.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167602",
+      "name": "Seaweed, Canadian Cultivated EMI-TSUNOMATA, dry",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.25 cup",
+          "grams": 5.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167603",
+      "name": "Seaweed, Canadian Cultivated EMI-TSUNOMATA, rehydrated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.25 cup",
+          "grams": 25.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167604",
+      "name": "Potatoes, hash brown, refrigerated, unprepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup unprepared",
+          "grams": 159.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167605",
+      "name": "Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup prepared",
+          "grams": 130.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167606",
+      "name": "Sweet Potatoes, french fried, frozen as packaged, salt added in processing",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "12 fries",
+          "grams": 51.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167632",
+      "name": "Squash, Indian, cooked, boiled (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167633",
+      "name": "Bread, kneel down (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167634",
+      "name": "Mutton, cooked, roasted (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167635",
+      "name": "Frybread, made with lard (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 152.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167636",
+      "name": "Tamales (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 186.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167653",
+      "name": "Corn, dried, yellow (Northern Plains Indians)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167657",
+      "name": "ON THE BORDER, soft taco with ground beef, cheese and lettuce",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving varied from 2-3 tacos per serving",
+          "grams": 324.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167658",
+      "name": "Restaurant, Mexican, soft taco with ground beef, cheese and lettuce",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving varied from 1 to 3 tacos per serving",
+          "grams": 281.0
+        },
+        {
+          "description": "1 taco",
+          "grams": 134.0
+        },
+        {
+          "description": "2 taco",
+          "grams": 279.0
+        },
+        {
+          "description": "3 taco",
+          "grams": 389.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167659",
+      "name": "Restaurant, Latino, chicken and rice, entree, prepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 141.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167660",
+      "name": "Restaurant, Latino, empanadas, beef, prepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 89.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167661",
+      "name": "Restaurant, Latino, pupusas con frijoles (pupusas, bean)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 126.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167662",
+      "name": "Restaurant, Latino, pupusas con queso (pupusas, cheese)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 117.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167663",
+      "name": "Restaurant, Latino, pupusas del cerdo (pupusas, pork)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 122.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167664",
+      "name": "Restaurant, Latino, tamale, corn",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 166.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167665",
+      "name": "Restaurant, Mexican, spanish rice",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 116.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167666",
+      "name": "Restaurant, Mexican, refried beans",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 148.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167667",
+      "name": "Restaurant, Chinese, egg rolls, assorted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 89.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167668",
+      "name": "Restaurant, Chinese, fried rice, without meat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 137.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167669",
+      "name": "CRACKER BARREL, steak fries",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167670",
+      "name": "CRACKER BARREL, grilled sirloin steak",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 steak",
+          "grams": 151.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167671",
+      "name": "CRACKER BARREL, macaroni n' cheese plate, from kid's menu",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 257.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 149.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167672",
+      "name": "DENNY'S, french fries",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 165.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167673",
+      "name": "DENNY'S, top sirloin steak",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 steak",
+          "grams": 107.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167674",
+      "name": "Restaurant, Chinese, lemon chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 623.0
+        },
+        {
+          "description": "3 pieces",
+          "grams": 73.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167675",
+      "name": "Restaurant, Chinese, general tso's chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 535.0
+        },
+        {
+          "description": "3 pieces",
+          "grams": 53.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167676",
+      "name": "Restaurant, Chinese, kung pao chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 604.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167677",
+      "name": "Restaurant, Chinese, vegetable lo mein, without meat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 741.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 136.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167678",
+      "name": "Restaurant, Chinese, chicken and vegetables",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 693.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 153.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167679",
+      "name": "Restaurant, Chinese, orange chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 648.0
+        },
+        {
+          "description": "3 pieces",
+          "grams": 63.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167680",
+      "name": "Restaurant, Italian, spaghetti with meat sauce",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 554.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167681",
+      "name": "Beverages, fruit-flavored drink, dry powdered mix, low calorie, with aspartame",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tsp",
+          "grams": 8.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167682",
+      "name": "Pectin, liquid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz assumed specific gravity of honey",
+          "grams": 28.4
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167683",
+      "name": "Frozen novelties, ice cream type, vanilla ice cream, light, no sugar added, chocolate coated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar",
+          "grams": 78.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167684",
+      "name": "Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 245.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167685",
+      "name": "Bologna, beef and pork, low fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup pieces",
+          "grams": 138.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 14.0
+        },
+        {
+          "description": "1 slice, medium",
+          "grams": 28.0
+        },
+        {
+          "description": "1 slice, thick",
+          "grams": 43.0
+        },
+        {
+          "description": "1 slice, thin",
+          "grams": 14.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167686",
+      "name": "Milk dessert, frozen, milk-fat free, chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 137.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167687",
+      "name": "Whipped topping, frozen, low fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 75.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167688",
+      "name": "Cream substitute, powdered, light",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 94.0
+        },
+        {
+          "description": "1 packet",
+          "grams": 3.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167689",
+      "name": "Candies, MARS SNACKFOOD US, M&M's Peanut Butter Chocolate Candies",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1.63 oz singles bag",
+          "grams": 46.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 203.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 2.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167690",
+      "name": "Babyfood, apple yogurt dessert, strained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 jar NFS",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Beech-Nut Stage 2 (4 oz)",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167691",
+      "name": "Vegetable oil-butter spread, reduced calorie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 13.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 207.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167692",
+      "name": "Salad dressing, blue or roquefort cheese dressing, light",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 16.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 249.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167693",
+      "name": "Salad dressing, french dressing, reduced calorie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 16.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 260.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167694",
+      "name": "Sausage, turkey and pork, fresh, bulk, patty or link, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, cooked",
+          "grams": 130.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.0
+        },
+        {
+          "description": "1 oz cooked, yield",
+          "grams": 21.0
+        },
+        {
+          "description": "1 patty, cooked",
+          "grams": 25.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167695",
+      "name": "Mayonnaise, made with tofu",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 240.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167696",
+      "name": "Frankfurter, beef, low fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 frankfurter",
+          "grams": 57.0
+        },
+        {
+          "description": "1 cup, sliced",
+          "grams": 151.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167697",
+      "name": "Milk, buttermilk, fluid, cultured, reduced fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 245.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167698",
+      "name": "Pork sausage rice links, brown and serve, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2 links 1 NLEA serving",
+          "grams": 45.0
+        },
+        {
+          "description": "3 links 1 NLEA serving",
+          "grams": 60.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167699",
+      "name": "Salad dressing, blue or roquefort cheese dressing, fat-free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 17.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 265.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167700",
+      "name": "Salad Dressing, mayonnaise-like, fat-free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 16.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 256.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167701",
+      "name": "Candies, MARS SNACKFOOD US, MILKY WAY Midnight Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 1.76 oz bar",
+          "grams": 50.0
+        },
+        {
+          "description": "1 bar fun size",
+          "grams": 19.0
+        },
+        {
+          "description": "1 serving 5 miniatures",
+          "grams": 41.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167702",
+      "name": "Oil, flaxseed, cold pressed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 13.6
+        },
+        {
+          "description": "1 cup",
+          "grams": 218.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167703",
+      "name": "Cheese, cottage, lowfat, 1% milkfat, lactose reduced",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 227.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167704",
+      "name": "Salad dressing, bacon and tomato",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 240.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167705",
+      "name": "Cheese, parmesan, low sodium",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, grated",
+          "grams": 100.0
+        },
+        {
+          "description": "1 tbsp",
+          "grams": 5.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167706",
+      "name": "Jams, preserves, marmalade, reduced sugar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tablespoon",
+          "grams": 17.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167707",
+      "name": "Beverages, fruit-flavored drink, powder, with high vitamin C with other added vitamins, low calorie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tsp",
+          "grams": 2.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167708",
+      "name": "Tomato and vegetable juice, low sodium",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 242.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167709",
+      "name": "Turkey, wing, smoked, cooked, with skin, bone removed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz with bone, cooked (yield after bone removed)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 cubic inch, boneless",
+          "grams": 17.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167710",
+      "name": "Turkey, drumstick, smoked, cooked, with skin, bone removed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz with bone, cooked (yield after bone removed)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 cubic inch, boneless",
+          "grams": 17.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167711",
+      "name": "Beverages, Chocolate-flavored drink, whey and milk based",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 244.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167712",
+      "name": "Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 slice cooked",
+          "grams": 8.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167713",
+      "name": "Turkey, light or dark meat, smoked, cooked, skin and bone removed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 medium slice (approx 3\" x 2\" x 1/4\")",
+          "grams": 28.0
+        },
+        {
+          "description": "1 thick slice (approx 3\" x 2\" x 3/8\")",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167715",
+      "name": "Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1.25 cup (1 NLEA serving)",
+          "grams": 59.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167716",
+      "name": "Cheese, cottage, lowfat, 1% milkfat, with vegetables",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 226.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167717",
+      "name": "Yeast extract spread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tsp",
+          "grams": 6.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167718",
+      "name": "Babyfood, juice, pear",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 31.2
+        },
+        {
+          "description": "1 bottle Earth's Best (4.2 fl oz)",
+          "grams": 131.0
+        },
+        {
+          "description": "1 bottle Heinz Strained (4 fl oz)",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle Gerber First Food (4 fl oz)",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle Beech-Nut Stage I (4 fl oz)",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle NFS",
+          "grams": 125.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167719",
+      "name": "Chicken, meatless, breaded, fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 130.0
+        },
+        {
+          "description": "1 cup pieces",
+          "grams": 168.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 36.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167720",
+      "name": "Babyfood, meat, beef with vegetables, toddler",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 jar NFS",
+          "grams": 179.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167721",
+      "name": "Frozen novelties, juice type, juice with cream",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2.5 oz",
+          "grams": 71.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167722",
+      "name": "Tofu yogurt",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 262.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167723",
+      "name": "Alcoholic beverage, rice (sake)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 29.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167724",
+      "name": "Millet, puffed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 21.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167725",
+      "name": "Cereals ready-to-eat, OAT BRAN FLAKES, HEALTH VALLEY",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup (1 NLEA serving)",
+          "grams": 50.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167726",
+      "name": "Babyfood, mixed fruit yogurt, strained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 jar NFS",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Gerber Second Food (4 oz)",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Beech-Nut Stage 2 (4 oz)",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Heinz Strained-2 (4.25 oz)",
+          "grams": 120.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167727",
+      "name": "Beverages, ABBOTT, ENSURE PLUS, ready-to-drink",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 252.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 31.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167728",
+      "name": "Babyfood, rice and apples, dry",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 2.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167729",
+      "name": "Babyfood, juice, apple - cherry",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 31.2
+        },
+        {
+          "description": "1 bottle Heinz Strained (4 fl oz)",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle NFS",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle Beech-Nut Stage 2 (4 fl oz)",
+          "grams": 125.0
+        },
+        {
+          "description": "1 bottle Gerber Second Foods (4 fl oz)",
+          "grams": 125.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167730",
+      "name": "Milk, imitation, non-soy",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 244.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167731",
+      "name": "Babyfood, cereal, rice with pears and apple, dry, instant fortified",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 15.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167732",
+      "name": "Babyfood, banana no tapioca, strained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 jar NFS",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Beech-Nut Baby's First (2.5 oz)",
+          "grams": 71.0
+        },
+        {
+          "description": "1 jar Beech-Nut Stage I (4 oz)",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Gerber First Foods (2.5 oz)",
+          "grams": 71.0
+        },
+        {
+          "description": "1 jar Earth's Best (4.5 oz)",
+          "grams": 128.0
+        },
+        {
+          "description": "1 jar Heinz Beginner-1 (2.5 oz)",
+          "grams": 71.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167733",
+      "name": "Babyfood, banana apple dessert, strained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 jar NFS",
+          "grams": 113.0
+        },
+        {
+          "description": "1 jar Gerber Second Food (4 oz)",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167734",
+      "name": "Breakfast bar, corn flake crust with fruit",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar",
+          "grams": 37.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167735",
+      "name": "Cheese, mozzarella, low sodium",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 132.0
+        },
+        {
+          "description": "1 cup, shredded",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 18.0
+        },
+        {
+          "description": "1 slice (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167736",
+      "name": "Mayonnaise dressing, no cholesterol",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 239.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167737",
+      "name": "Oil, corn, peanut, and olive",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tablespoon",
+          "grams": 14.0
+        },
+        {
+          "description": "1 teaspoon",
+          "grams": 4.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167738",
+      "name": "Pie fillings, blueberry, canned",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 151.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 262.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167739",
+      "name": "Beverages, Cocktail mix, non-alcoholic, concentrated, frozen",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 36.0
+        },
+        {
+          "description": "1 serving 2 fl oz",
+          "grams": 71.0
+        },
+        {
+          "description": "1 can 10 fl oz",
+          "grams": 355.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167740",
+      "name": "Puddings, chocolate flavor, low calorie, regular, dry mix",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 9.9
+        },
+        {
+          "description": "1 package",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167741",
+      "name": "Puddings, all flavors except chocolate, low calorie, regular, dry mix",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 260.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167742",
+      "name": "Mollusks, scallop, (bay and sea), cooked, steamed",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167743",
+      "name": "Syrup, Cane",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 21.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167744",
+      "name": "Mollusks, snail, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167745",
+      "name": "Turtle, green, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167746",
+      "name": "Lemons, raw, without peel",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sections",
+          "grams": 212.0
+        },
+        {
+          "description": "1 fruit (2-1/8\" dia)",
+          "grams": 58.0
+        },
+        {
+          "description": "1 fruit (2-3/8\" dia)",
+          "grams": 84.0
+        },
+        {
+          "description": "1 wedge or slice (1/8 of one 2-1/8\" dia lemon)",
+          "grams": 7.0
+        },
+        {
+          "description": "1 NLEA serving",
+          "grams": 58.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167747",
+      "name": "Lemon juice, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 244.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.5
+        },
+        {
+          "description": "1 lemon yields",
+          "grams": 48.0
+        },
+        {
+          "description": "1 wedge yields",
+          "grams": 5.9
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167748",
+      "name": "Lemon juice from concentrate, canned or bottled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 tsp",
+          "grams": 5.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 30.5
+        },
+        {
+          "description": "1 cup",
+          "grams": 244.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167749",
+      "name": "Lemon peel, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 6.0
+        },
+        {
+          "description": "1 tsp",
+          "grams": 2.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167750",
+      "name": "Prickly pears, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 149.0
+        },
+        {
+          "description": "1 fruit without refuse",
+          "grams": 103.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167751",
+      "name": "Plums, dried (prunes), stewed, without added sugar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, pitted",
+          "grams": 248.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167752",
+      "name": "Plums, dried (prunes), stewed, with added sugar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, pitted",
+          "grams": 248.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167753",
+      "name": "Prune juice, canned",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 256.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 32.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167754",
+      "name": "Pummelo, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sections",
+          "grams": 190.0
+        },
+        {
+          "description": "1 fruit without refuse",
+          "grams": 609.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167755",
+      "name": "Raspberries, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 123.0
+        },
+        {
+          "description": "1 pint as purchased, yields",
+          "grams": 312.0
+        },
+        {
+          "description": "10 raspberries",
+          "grams": 19.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167756",
+      "name": "Raspberries, canned, red, heavy syrup pack, solids and liquids",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 256.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167757",
+      "name": "Raspberries, frozen, red, sweetened",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, thawed",
+          "grams": 250.0
+        },
+        {
+          "description": "1 package (10 oz)",
+          "grams": 284.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167758",
+      "name": "Rhubarb, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 122.0
+        },
+        {
+          "description": "1 stalk",
+          "grams": 51.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167759",
+      "name": "Sapodilla, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, pulp",
+          "grams": 241.0
+        },
+        {
+          "description": "1 sapodilla",
+          "grams": 170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167760",
+      "name": "Sapote, mamey, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup 1\" pieces",
+          "grams": 175.0
+        },
+        {
+          "description": "1 fruit without refuse",
+          "grams": 558.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167761",
+      "name": "Soursop, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, pulp",
+          "grams": 225.0
+        },
+        {
+          "description": "1 fruit (7\" x 5-1/4\" dia)",
+          "grams": 625.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167762",
+      "name": "Strawberries, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, halves",
+          "grams": 152.0
+        },
+        {
+          "description": "1 cup, pureed",
+          "grams": 232.0
+        },
+        {
+          "description": "1 cup, sliced",
+          "grams": 166.0
+        },
+        {
+          "description": "1 cup, whole",
+          "grams": 144.0
+        },
+        {
+          "description": "1 extra large (1-5/8\" dia)",
+          "grams": 27.0
+        },
+        {
+          "description": "1 large (1-3/8\" dia)",
+          "grams": 18.0
+        },
+        {
+          "description": "1 medium (1-1/4\" dia)",
+          "grams": 12.0
+        },
+        {
+          "description": "1 pint as purchased, yields",
+          "grams": 357.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167763",
+      "name": "Tamarinds, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, pulp",
+          "grams": 120.0
+        },
+        {
+          "description": "1 fruit (3\" x 1\")",
+          "grams": 2.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167764",
+      "name": "Fruit salad, (pineapple and papaya and banana and guava), tropical, canned, heavy syrup, solids and liquids",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 257.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167765",
+      "name": "Watermelon, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, balls",
+          "grams": 154.0
+        },
+        {
+          "description": "1 cup, diced",
+          "grams": 152.0
+        },
+        {
+          "description": "1 melon (15\" long x 7-1/2\" dia)",
+          "grams": 4518.0
+        },
+        {
+          "description": "1 wedge (approx 1/16 of melon)",
+          "grams": 286.0
+        },
+        {
+          "description": "10 watermelon balls",
+          "grams": 122.0
+        },
+        {
+          "description": "1 NLEA serving",
+          "grams": 280.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167766",
+      "name": "Maraschino cherries, canned, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cherry (NLEA serving)",
+          "grams": 5.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167767",
+      "name": "Pineapple, canned, juice pack, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, chunks",
+          "grams": 181.0
+        },
+        {
+          "description": "1 cup, crushed",
+          "grams": 195.0
+        },
+        {
+          "description": "1 cup, sliced",
+          "grams": 162.0
+        },
+        {
+          "description": "1 spear",
+          "grams": 26.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167768",
+      "name": "Apricots, canned, heavy syrup, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, halves",
+          "grams": 219.0
+        },
+        {
+          "description": "1 cup, whole",
+          "grams": 182.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167769",
+      "name": "Cherries, sour, canned, water pack, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 168.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167770",
+      "name": "Cherries, sweet, canned, pitted, heavy syrup, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 179.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167771",
+      "name": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 248.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 31.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167772",
+      "name": "Applesauce, canned, unsweetened, with added ascorbic acid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 244.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167773",
+      "name": "Applesauce, canned, sweetened, with salt",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 255.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167774",
+      "name": "Grapefruit juice, pink, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 247.0
+        },
+        {
+          "description": "1 fruit yields",
+          "grams": 196.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167775",
+      "name": "Apple juice, frozen concentrate, unsweetened, diluted with 3 volume water, with added ascorbic acid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 239.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 29.9
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167776",
+      "name": "Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sliced",
+          "grams": 140.0
+        },
+        {
+          "description": "1 small",
+          "grams": 152.0
+        },
+        {
+          "description": "1 medium",
+          "grams": 177.0
+        },
+        {
+          "description": "1 large",
+          "grams": 227.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167777",
+      "name": "Pears, raw, red anjou",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 small",
+          "grams": 126.0
+        },
+        {
+          "description": "1 medium",
+          "grams": 157.0
+        },
+        {
+          "description": "1 large",
+          "grams": 223.0
+        },
+        {
+          "description": "1 cup, sliced",
+          "grams": 140.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167778",
+      "name": "Pears, raw, bosc (Includes foods for USDA's Food Distribution Program)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sliced",
+          "grams": 140.0
+        },
+        {
+          "description": "1 small",
+          "grams": 159.0
+        },
+        {
+          "description": "1 medium",
+          "grams": 179.0
+        },
+        {
+          "description": "1 large",
+          "grams": 219.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167779",
+      "name": "Pears, raw, green anjou (Includes foods for USDA's Food Distribution Program)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sliced",
+          "grams": 140.0
+        },
+        {
+          "description": "1 small",
+          "grams": 172.0
+        },
+        {
+          "description": "1 medium",
+          "grams": 202.0
+        },
+        {
+          "description": "1 large",
+          "grams": 242.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167780",
+      "name": "Prune puree",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2 tbsp",
+          "grams": 36.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167782",
+      "name": "Abiyuch, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup",
+          "grams": 114.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167783",
+      "name": "Rowal, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup",
+          "grams": 114.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167784",
+      "name": "Guava nectar, canned, with added ascorbic acid",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 251.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167785",
+      "name": "Mango nectar, canned",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 251.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167786",
+      "name": "Tamarind nectar, canned",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 251.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167787",
+      "name": "Pomegranate juice, bottled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 249.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 31.4
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167788",
+      "name": "Nance, canned, syrup, drained",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 fruit without pits",
+          "grams": 11.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167789",
+      "name": "Nance, frozen, unsweetened",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup without pits, thawed",
+          "grams": 112.0
+        },
+        {
+          "description": "3 fruit without pits, thawed",
+          "grams": 9.8
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167790",
+      "name": "Naranjilla (lulo) pulp, frozen, unsweetened",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup thawed",
+          "grams": 120.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167791",
+      "name": "Horned melon (Kiwano)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 233.0
+        },
+        {
+          "description": "1 fruit (4-2/3\" long x 2-3/4\" dia)",
+          "grams": 209.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167792",
+      "name": "Orange Pineapple Juice Blend",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "8 fl oz",
+          "grams": 246.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167793",
+      "name": "Apples, raw, fuji, with skin (Includes foods for USDA's Food Distribution Program)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, sliced",
+          "grams": 109.0
+        },
+        {
+          "description": "1 large",
+          "grams": 236.0
+        },
+        {
+          "description": "1 medium",
+          "grams": 192.0
+        },
+        {
+          "description": "1 small",
+          "grams": 158.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167794",
+      "name": "Orange juice, chilled, includes from concentrate, with added calcium and vitamins A, D, E",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 249.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 31.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167795",
+      "name": "Fruit juice smoothie, NAKED JUICE, MIGHTY MANGO",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "8 fl oz",
+          "grams": 240.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167796",
+      "name": "Fruit juice smoothie, NAKED JUICE, GREEN MACHINE",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 275.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167797",
+      "name": "Fruit juice smoothie, BOLTHOUSE FARMS, BERRY BOOST",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 252.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167798",
+      "name": "Fruit juice smoothie, BOLTHOUSE FARMS, GREEN GOODNESS",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 230.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167799",
+      "name": "Fruit juice smoothie, BOLTHOUSE FARMS, strawberry banana",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 233.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167800",
+      "name": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid, calcium, and potassium",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "6 fl oz",
+          "grams": 177.0
+        },
+        {
+          "description": "10 fl oz",
+          "grams": 295.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167801",
+      "name": "Lemon juice from concentrate, bottled, CONCORD",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 tsp",
+          "grams": 5.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167802",
+      "name": "Lemon juice from concentrate, bottled, REAL LEMON",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 tsp",
+          "grams": 5.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167803",
+      "name": "Cranberry sauce, whole, canned, OCEAN SPRAY",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.25 cup",
+          "grams": 70.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167804",
+      "name": "Cranberry sauce, jellied, canned, OCEAN SPRAY",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.25 cup",
+          "grams": 70.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167805",
+      "name": "Ruby Red grapefruit juice blend (grapefruit, grape, apple), OCEAN SPRAY, bottled, with added vitamin C",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "8 fl oz",
+          "grams": 248.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167807",
+      "name": "Cherry juice, tart",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 269.0
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 31.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167810",
+      "name": "Pork, fresh, composite of trimmed leg, loin, shoulder, and spareribs, (includes cuts to be cured), separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167811",
+      "name": "Pork, fresh, backfat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167812",
+      "name": "Pork, fresh, belly, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167813",
+      "name": "Pork, fresh, separable fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167814",
+      "name": "Pork, fresh, leg (ham), rump half, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167815",
+      "name": "Pork, fresh, leg (ham), rump half, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 135.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167816",
+      "name": "Pork, fresh, leg (ham), rump half, separable lean only, raw (Includes foods for USDA's Food Distribution Program)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        },
+        {
+          "description": "1 roast",
+          "grams": 3952.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167817",
+      "name": "Pork, fresh, leg (ham), rump half, separable lean only, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 3027.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167818",
+      "name": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 151 g)",
+          "grams": 117.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167819",
+      "name": "Pork, fresh, loin, whole, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 151 g)",
+          "grams": 89.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167820",
+      "name": "Pork, fresh, loin, whole, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 151 g)",
+          "grams": 87.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167821",
+      "name": "Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 151 g)",
+          "grams": 89.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167822",
+      "name": "Pork, fresh, loin, blade (chops or roasts), bone-in, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 263.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167823",
+      "name": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 206.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167824",
+      "name": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 219.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167825",
+      "name": "Pork, fresh, loin, blade (roasts), bone-in, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 830.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167826",
+      "name": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 187.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167827",
+      "name": "Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop without refuse (Yield from 1 cooked chop, with refuse, weighing 209g)",
+          "grams": 157.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167828",
+      "name": "Pork, fresh, loin, center loin (roasts), bone-in, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 900.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167829",
+      "name": "Pork, fresh, loin, center loin (chops), bone-in, separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop without refuse (Yield from 1 raw chop, with refuse, weighing 259g)",
+          "grams": 178.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167830",
+      "name": "Pork, fresh, loin, center rib (chops), bone-in, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 187.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167831",
+      "name": "Pork, fresh, loin, center rib (chops), bone-in, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 chop without refuse (Yield from 1 cooked chop, with refuse, weighing 172g)",
+          "grams": 112.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167832",
+      "name": "Pork, fresh, loin, center rib (roasts), bone-in, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 783.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167833",
+      "name": "Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 151 g)",
+          "grams": 86.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167834",
+      "name": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 180.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167835",
+      "name": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 195.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167836",
+      "name": "Pork, fresh, loin, sirloin (roasts), bone-in, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast without refuse (Yield from 1 cooked roast, with refuse, weighing 1515g)",
+          "grams": 1046.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167837",
+      "name": "Pork, fresh, loin, sirloin (chops or roasts), bone-in, separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        },
+        {
+          "description": "1 roast without refuse (Yield from 1 raw roast, with refuse, weighing 1818g)",
+          "grams": 1217.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167838",
+      "name": "Pork, fresh, loin, sirloin (chops), bone-in, separable lean only, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 180.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167839",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 185.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167840",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 chop",
+          "grams": 135.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167841",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 chop",
+          "grams": 145.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167842",
+      "name": "Pork, fresh, loin, top loin (roasts), boneless, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 848.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167843",
+      "name": "Pork, fresh, shoulder, whole, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167844",
+      "name": "Pork, fresh, shoulder, whole, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 135.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167845",
+      "name": "Pork, fresh, shoulder, whole, separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167846",
+      "name": "Pork, fresh, shoulder, whole, separable lean only, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 135.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167847",
+      "name": "Pork, fresh, shoulder, arm picnic, separable lean only, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 2252.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167848",
+      "name": "Pork, fresh, shoulder, arm picnic, separable lean only, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 191.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167849",
+      "name": "Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 steak without refuse (Yield from 1 raw steak, with refuse, weighing 380g)",
+          "grams": 288.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167850",
+      "name": "Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 steak without refuse (Yield from 1 cooked steak, with refuse, weighing 249g)",
+          "grams": 185.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167851",
+      "name": "Pork, fresh, shoulder, blade, boston (steaks), separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 steak, excluding refuse (yield from 1 raw steak, with refuse, weighing 300 g)",
+          "grams": 169.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167852",
+      "name": "Pork, fresh, shoulder, blade, boston (roasts), separable lean only, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 238.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167853",
+      "name": "Pork, fresh, spareribs, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167854",
+      "name": "Pork, fresh, spareribs, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 177.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167855",
+      "name": "Pork, fresh, composite of trimmed retail cuts (leg, loin, and shoulder), separable lean only, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 231.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167856",
+      "name": "Pork, fresh, variety meats and by-products, chitterlings, cooked, simmered",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167857",
+      "name": "Pork, fresh, variety meats and by-products, ears, frozen, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 ear",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167858",
+      "name": "Pork, fresh, variety meats and by-products, ears, frozen, cooked, simmered",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 ear (yield after cooking)",
+          "grams": 111.0
+        },
+        {
+          "description": "1 unit, cooked (yield from 1 lb raw meat)",
+          "grams": 422.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167859",
+      "name": "Pork, fresh, variety meats and by-products, feet, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167860",
+      "name": "Pork, fresh, variety meats and by-products, kidneys, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167861",
+      "name": "Pork, fresh, variety meats and by-products, leaf fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167862",
+      "name": "Pork, fresh, variety meats and by-products, liver, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167863",
+      "name": "Pork, fresh, variety meats and by-products, liver, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167864",
+      "name": "Pork, fresh, variety meats and by-products, lungs, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167865",
+      "name": "Pork, fresh, variety meats and by-products, spleen, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167866",
+      "name": "Pork, fresh, variety meats and by-products, spleen, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167867",
+      "name": "Pork, fresh, variety meats and by-products, stomach, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167868",
+      "name": "Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 215.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167869",
+      "name": "Canadian bacon, unprepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "2 slices (6 per 6-oz pkg.)",
+          "grams": 57.0
+        },
+        {
+          "description": "1 package (6 oz)",
+          "grams": 170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167870",
+      "name": "Pork, cured, feet, pickled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167871",
+      "name": "Pork, cured, ham, boneless, extra lean (approximately 5% fat), roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167872",
+      "name": "Pork, cured, ham, boneless, regular (approximately 11% fat), roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167873",
+      "name": "Pork, cured, ham, patties, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 patty",
+          "grams": 65.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167874",
+      "name": "Pork, cured, ham, steak, boneless, extra lean, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 slice",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167875",
+      "name": "Pork, cured, ham, whole, separable lean and fat, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167876",
+      "name": "Pork, cured, ham, whole, separable lean only, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167877",
+      "name": "Pork, cured, separable fat (from ham and arm picnic), unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167878",
+      "name": "Pork, cured, separable fat (from ham and arm picnic), roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167879",
+      "name": "Pork, cured, shoulder, arm picnic, separable lean and fat, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167880",
+      "name": "Pork, cured, shoulder, arm picnic, separable lean only, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167881",
+      "name": "Pork, fresh, variety meats and by-products, tail, cooked, simmered",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 275.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167882",
+      "name": "Pork, fresh, loin, center loin (chops), bone-in, separable lean only, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 172.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167883",
+      "name": "Pork, fresh, loin, center rib (chops), bone-in, separable lean only, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 169.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167884",
+      "name": "Pork, fresh, loin, blade (chops), bone-in, separable lean and fat, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 215.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167885",
+      "name": "Pork, cured, ham, extra lean and regular, canned, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167886",
+      "name": "Pork, cured, ham, extra lean and regular, canned, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167887",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 142.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167888",
+      "name": "Pork, fresh, composite of trimmed retail cuts (leg, loin, shoulder, and spareribs), separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167889",
+      "name": "Pork, fresh, loin, center rib (chops or roasts), boneless, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 101.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167890",
+      "name": "Pork, fresh, loin, center rib (chops), boneless, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 81.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167891",
+      "name": "Pork, fresh, loin, center rib (chops), boneless, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 80.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167892",
+      "name": "Pork, fresh, loin, center rib (chops), boneless, separable lean and fat, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 75.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167893",
+      "name": "Pork, fresh, loin, center rib (chops), boneless, separable lean only, cooked, pan-fried",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 66.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167894",
+      "name": "Pork, fresh, loin, center rib (roasts), boneless, separable lean only, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 283.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167895",
+      "name": "Pork, fresh, loin, country-style ribs, separable lean and fat, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 rib without refuse (Yield from 1 raw rib, with refuse, weighing 196g)",
+          "grams": 128.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167896",
+      "name": "Pork, fresh, loin, country-style ribs, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 rib without refuse (Yield from 1 cooked rib, with refuse, weighing 140g)",
+          "grams": 86.0
+        },
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167897",
+      "name": "Pork, fresh, loin, country-style ribs, separable lean and fat, bone-in, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 rack",
+          "grams": 138.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167898",
+      "name": "Pork, fresh, loin, sirloin (chops), boneless, separable lean and fat, cooked, braised",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 82.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167899",
+      "name": "Pork, fresh, loin, sirloin (chops), boneless, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 159.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167900",
+      "name": "Pork, fresh, loin, sirloin (roasts), boneless, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 638.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167901",
+      "name": "Pork, fresh, loin, sirloin (chops or roasts), boneless, separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        },
+        {
+          "description": "1 chop",
+          "grams": 210.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167902",
+      "name": "Pork, fresh, ground, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "4 oz",
+          "grams": 113.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167903",
+      "name": "Pork, fresh, ground, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167904",
+      "name": "Pork, fresh, loin, tenderloin, separable lean and fat, cooked, broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop, excluding refuse (yield from 1 raw chop, with refuse, weighing 113 g)",
+          "grams": 76.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167905",
+      "name": "Pork, fresh, loin, tenderloin, separable lean and fat, cooked, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast",
+          "grams": 402.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167906",
+      "name": "Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean and fat, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 261.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167907",
+      "name": "Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean only, raw",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 lb",
+          "grams": 453.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167908",
+      "name": "Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean only, cooked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 piece, cooked, excluding refuse (yield from 1 lb raw meat with refuse)",
+          "grams": 236.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167909",
+      "name": "HORMEL, Cure 81 Ham",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 84.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167910",
+      "name": "HORMEL ALWAYS TENDER, Pork Tenderloin, Teriyaki-Flavored",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "4 oz",
+          "grams": 112.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167911",
+      "name": "HORMEL Canadian Style Bacon",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 56.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167912",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean only, with added solution, cooked, pan-broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop boneless",
+          "grams": 150.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167913",
+      "name": "Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, with added solution, cooked, pan-broiled",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 chop boneless (yield from 189g raw meat)",
+          "grams": 150.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167914",
+      "name": "Pork, cured, bacon, cooked, baked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        },
+        {
+          "description": "1 slice cooked",
+          "grams": 8.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167915",
+      "name": "Pork, cured, ham -- water added, rump, bone-in, separable lean only, heated, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 serving (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast rump",
+          "grams": 2970.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167916",
+      "name": "Pork, cured, ham -- water added, rump, bone-in, separable lean only, unheated",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167917",
+      "name": "Pork, cured, ham -- water added, shank, bone-in, separable lean only, heated, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast shank",
+          "grams": 3054.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167918",
+      "name": "Pork, cured, ham -- water added, slice, bone-in, separable lean only, heated, pan-broil",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 slice",
+          "grams": 436.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167919",
+      "name": "Pork, cured, ham with natural juices, rump, bone-in, separable lean only, heated, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast rump",
+          "grams": 2673.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167920",
+      "name": "Pork, cured, ham with natural juices, shank, bone-in, separable lean only, heated, roasted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving (3 oz)",
+          "grams": 85.0
+        },
+        {
+          "description": "1 roast shank",
+          "grams": 3170.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167921",
+      "name": "Pillsbury Grands, Buttermilk Biscuits, refrigerated dough",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 biscuit",
+          "grams": 34.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167922",
+      "name": "Heinz, Weight Watcher, Chocolate Eclair, frozen",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 eclair, frozen",
+          "grams": 59.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167923",
+      "name": "Interstate Brands Corp, Wonder Hamburger Rolls",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 43.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167924",
+      "name": "Nabisco, Nabisco Snackwell's Fat Free Devil's Food Cookie Cakes",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 16.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167925",
+      "name": "Crackers, cheese, sandwich-type with cheese filling",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "6 cracker 1 cracker = 6.5g",
+          "grams": 39.0
+        },
+        {
+          "description": "1 sandwich",
+          "grams": 6.5
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167926",
+      "name": "Pancakes, plain, frozen, ready-to-heat, microwave (includes buttermilk)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 pancake",
+          "grams": 38.0
+        },
+        {
+          "description": "1 serving (3 pancakes)",
+          "grams": 144.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167927",
+      "name": "Toaster Pastries, fruit, frosted (include apples, blueberry, cherry, strawberry)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 53.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167928",
+      "name": "Toaster pastries, fruit, toasted (include apple, blueberry, cherry, strawberry)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pastry",
+          "grams": 51.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167929",
+      "name": "Muffin, blueberry, commercially prepared, low-fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 muffin small",
+          "grams": 71.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167930",
+      "name": "Pie crust, refrigerated, regular, baked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pie crust",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167931",
+      "name": "Pie crust, deep dish, frozen, baked, made with enriched flour",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pie crust (average weight)",
+          "grams": 202.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167932",
+      "name": "Pie crust, refrigerated, regular, unbaked",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 pie crust (average weight)",
+          "grams": 229.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167933",
+      "name": "Crackers, whole-wheat, reduced fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 29.0
+        },
+        {
+          "description": "1 cracker",
+          "grams": 4.2
+        },
+        {
+          "description": "6 Triscuits, regular size",
+          "grams": 29.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167934",
+      "name": "Crackers, wheat, reduced fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 29.0
+        },
+        {
+          "description": "1 cracker",
+          "grams": 1.8
+        },
+        {
+          "description": "16 crackers, Wheat Thins",
+          "grams": 29.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167935",
+      "name": "Bread, pan dulce, sweet yeast bread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice (average weight of 1 slice)",
+          "grams": 63.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167936",
+      "name": "Keikitos (muffins), Latino bakery item",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167937",
+      "name": "Cake, pound, Bimbo Bakeries USA, Panque Casero, home baked style",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 39.0
+        },
+        {
+          "description": "1 loaf",
+          "grams": 311.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167938",
+      "name": "Pan Dulce, La Ricura, Salpora de Arroz con Azucar, cookie-like, contains wheat flour and rice flour",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece (1 serving)",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167939",
+      "name": "Garlic bread, frozen",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice presliced",
+          "grams": 43.0
+        },
+        {
+          "description": "1 slice",
+          "grams": 59.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167940",
+      "name": "Cinnamon buns, frosted (includes honey buns)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bun",
+          "grams": 65.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167941",
+      "name": "Crackers, cheese, reduced fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 30.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167942",
+      "name": "Crackers, saltines, whole wheat (includes multi-grain)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 14.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167943",
+      "name": "Bread, potato",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 32.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167944",
+      "name": "Bread, cheese",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 48.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167945",
+      "name": "Focaccia, Italian flatbread, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167946",
+      "name": "SCHIFF,TIGER'S MILK BAR",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar",
+          "grams": 35.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167947",
+      "name": "Candies, TOBLERONE, milk chocolate with honey and almond nougat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar",
+          "grams": 35.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167948",
+      "name": "Snacks, corn-based, extruded, onion-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "2 oz",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167949",
+      "name": "Snacks, corn-based, extruded, puffs or twists, cheese-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz crunchy (about 21 pieces)",
+          "grams": 28.35
+        },
+        {
+          "description": "1 oz puffs (about 13 pieces)",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167950",
+      "name": "Snacks, KRAFT, CORNNUTS, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "2 oz",
+          "grams": 57.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167951",
+      "name": "Snacks, crisped rice bar, chocolate chip",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167952",
+      "name": "Snacks, granola bars, hard, chocolate chip",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar",
+          "grams": 24.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167953",
+      "name": "Fruit syrup",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 334.0
+        },
+        {
+          "description": "0.25 cup",
+          "grams": 84.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167954",
+      "name": "Snacks, granola bars, soft, uncoated, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167955",
+      "name": "Snacks, granola bars, soft, uncoated, peanut butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167956",
+      "name": "Topping, SMUCKER'S MAGIC SHELL",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2 tablespoon",
+          "grams": 34.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167957",
+      "name": "Syrup, fruit flavored",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 20.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167958",
+      "name": "Snacks, oriental mix, rice-based",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "2 oz",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167959",
+      "name": "Snacks, popcorn, air-popped",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 8.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167960",
+      "name": "Snacks, popcorn, cheese-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 11.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167961",
+      "name": "Snacks, pork skins, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "0.5 oz",
+          "grams": 14.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167962",
+      "name": "Snacks, potato chips, barbecue-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (7 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167963",
+      "name": "Snacks, potato chips, sour-cream-and-onion-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (7 oz)",
+          "grams": 198.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167964",
+      "name": "Snacks, M&M MARS, COMBOS Snacks Cheddar Cheese Pretzel",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "10 pieces",
+          "grams": 30.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167965",
+      "name": "Snacks, pretzels, hard, whole-wheat including both salted and unsalted",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "2 oz",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167966",
+      "name": "Snacks, rice cracker brown rice, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cake",
+          "grams": 9.0
+        },
+        {
+          "description": "2 cakes",
+          "grams": 18.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167967",
+      "name": "Snacks, rice cakes, brown rice, buckwheat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cake",
+          "grams": 9.0
+        },
+        {
+          "description": "2 cakes",
+          "grams": 18.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167968",
+      "name": "Snacks, trail mix, tropical",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 140.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1.5 oz",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167969",
+      "name": "Snacks, trail mix, regular, with chocolate chips, salted nuts and seeds",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 146.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1.5 oz",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167970",
+      "name": "Snacks, tortilla chips, taco-flavor",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bag (8 oz)",
+          "grams": 227.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167971",
+      "name": "Candies, TOOTSIE ROLL, chocolate-flavor roll",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 6 pieces",
+          "grams": 40.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 6.6
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167972",
+      "name": "Candies, butterscotch",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "3 pieces",
+          "grams": 16.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167973",
+      "name": "Candies, carob, unsweetened",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar (3 oz)",
+          "grams": 87.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167974",
+      "name": "Candies, caramels",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 package (2.5 oz)",
+          "grams": 71.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 10.1
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167975",
+      "name": "Candies, CARAMELLO Candy Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar 1.25 oz",
+          "grams": 35.0
+        },
+        {
+          "description": "1 bar 1.6 oz",
+          "grams": 45.0
+        },
+        {
+          "description": "6 blocks",
+          "grams": 43.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167976",
+      "name": "Candies, semisweet chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 14.5
+        },
+        {
+          "description": "1 cup large chips",
+          "grams": 182.0
+        },
+        {
+          "description": "1 cup mini chips",
+          "grams": 173.0
+        },
+        {
+          "description": "1 oz (approx 60 pcs)",
+          "grams": 28.35
+        },
+        {
+          "description": "1 cup chips (6 oz package)",
+          "grams": 168.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167977",
+      "name": "Candies, sweet chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 bar (1.45 oz)",
+          "grams": 41.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167978",
+      "name": "Candies, sweet chocolate coated fondant",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 patty, large",
+          "grams": 43.0
+        },
+        {
+          "description": "1 patty, small",
+          "grams": 11.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167979",
+      "name": "Candies, HERSHEY'S GOLDEN ALMOND SOLITAIRES",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "13 pieces",
+          "grams": 41.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167980",
+      "name": "Candies, confectioner's coating, butterscotch",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup chips",
+          "grams": 170.0
+        },
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167981",
+      "name": "Ice creams, french vanilla, soft-serve",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup (4 fl oz)",
+          "grams": 86.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167982",
+      "name": "Candies, YORK Peppermint Pattie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 patty 1.5 oz",
+          "grams": 43.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167983",
+      "name": "Candies, TWIZZLERS NIBS CHERRY BITS",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "27 pieces",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167984",
+      "name": "Candies, SYMPHONY Milk Chocolate Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar 1.5 oz",
+          "grams": 42.0
+        },
+        {
+          "description": "1 bar 2.4 oz",
+          "grams": 68.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167985",
+      "name": "Candies, 5TH AVENUE Candy Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar 2 oz",
+          "grams": 56.0
+        },
+        {
+          "description": "1 bar snack size",
+          "grams": 16.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167986",
+      "name": "Candies, fondant, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167987",
+      "name": "Candies, fudge, chocolate, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 17.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167988",
+      "name": "Candies, fudge, chocolate, with nuts, prepared-from-recipe",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167989",
+      "name": "Candies, gumdrops, starch jelly pieces",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup gumdrops",
+          "grams": 182.0
+        },
+        {
+          "description": "10 gumdrops",
+          "grams": 36.0
+        },
+        {
+          "description": "10 gummy bears",
+          "grams": 22.0
+        },
+        {
+          "description": "10 gummy dinosaurs",
+          "grams": 63.0
+        },
+        {
+          "description": "10 gummy fish",
+          "grams": 50.0
+        },
+        {
+          "description": "10 gummy worms",
+          "grams": 74.0
+        },
+        {
+          "description": "1 spice stick",
+          "grams": 9.5
+        },
+        {
+          "description": "1 spice drop",
+          "grams": 24.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167990",
+      "name": "Candies, hard",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 piece",
+          "grams": 6.0
+        },
+        {
+          "description": "1 piece, small",
+          "grams": 3.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167991",
+      "name": "Candies, jellybeans",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 small",
+          "grams": 11.0
+        },
+        {
+          "description": "10 large (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167992",
+      "name": "Candies, KIT KAT Wafer Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1.5 oz)",
+          "grams": 42.0
+        },
+        {
+          "description": "1 bar, miniature (.35 oz)",
+          "grams": 10.0
+        },
+        {
+          "description": "1 bar (1.625 oz)",
+          "grams": 46.0
+        },
+        {
+          "description": "1 bar (2.8 oz)",
+          "grams": 78.0
+        },
+        {
+          "description": "1 bar (3.375 oz)",
+          "grams": 96.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167993",
+      "name": "Candies, KRACKEL Chocolate Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar 1.45 oz",
+          "grams": 41.0
+        },
+        {
+          "description": "1 bar 2 oz",
+          "grams": 56.0
+        },
+        {
+          "description": "3 blocks",
+          "grams": 37.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167994",
+      "name": "Candies, MARS SNACKFOOD US, MARS Almond Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar (1.76 oz)",
+          "grams": 50.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167995",
+      "name": "Candies, marshmallows",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup of miniature",
+          "grams": 50.0
+        },
+        {
+          "description": "10 miniatures",
+          "grams": 7.0
+        },
+        {
+          "description": "1 regular",
+          "grams": 7.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167996",
+      "name": "Candies, halavah, plain",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167997",
+      "name": "Candies, NESTLE, OH HENRY! Bar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 bar 2 oz",
+          "grams": 57.0
+        },
+        {
+          "description": "1 serving fun size bar",
+          "grams": 26.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167998",
+      "name": "Puddings, chocolate, dry mix, instant, prepared with 2% milk",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "0.5 cup From 19211",
+          "grams": 142.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-167999",
+      "name": "Baking chocolate, mexican, squares",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tablet",
+          "grams": 20.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168000",
+      "name": "Chocolate-flavored hazelnut spread",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 2 TBSP",
+          "grams": 37.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168001",
+      "name": "Candies, milk chocolate coated peanuts",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 149.0
+        },
+        {
+          "description": "10 pieces",
+          "grams": 40.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168002",
+      "name": "Glutino, Gluten Free Wafers, Lemon Flavored",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 cookies",
+          "grams": 30.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168003",
+      "name": "Glutino, Gluten Free Wafers, Milk Chocolate",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 cookies",
+          "grams": 23.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168004",
+      "name": "Mary's Gone Crackers, Original Crackers, Organic Gluten Free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 crackers",
+          "grams": 7.4
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168005",
+      "name": "Pepperidge Farm, Goldfish, Baked Snack Crackers, Cheddar",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 goldfish",
+          "grams": 5.2
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168006",
+      "name": "Pepperidge Farm, Goldfish, Baked Snack Crackers, Explosive Pizza",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "10 goldfish",
+          "grams": 5.3
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168007",
+      "name": "Sage Valley, Gluten Free Vanilla Sandwich Cookies",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 cookies",
+          "grams": 44.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168008",
+      "name": "Schar, Gluten-Free, Classic White Rolls",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 roll",
+          "grams": 78.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168010",
+      "name": "Udi's, Gluten Free, Classic French Dinner Rolls",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 roll",
+          "grams": 36.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168011",
+      "name": "Van's, Gluten Free, Totally Original Waffles",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 waffle",
+          "grams": 47.0
+        },
+        {
+          "description": "1 box",
+          "grams": 255.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168012",
+      "name": "Van's, The Perfect 10, Crispy Six Whole Grain + Four Seed Baked Crackers, Gluten Free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 crackers",
+          "grams": 8.4
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168013",
+      "name": "Bread, multi-grain (includes whole-grain)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 slice regular",
+          "grams": 26.0
+        },
+        {
+          "description": "1 slice large",
+          "grams": 41.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168014",
+      "name": "Cookies, animal crackers (includes arrowroot, tea biscuits)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        },
+        {
+          "description": "1 Arrowroot biscuit (include Arrowroot cookie)",
+          "grams": 4.9
+        },
+        {
+          "description": "1 cracker",
+          "grams": 2.5
+        },
+        {
+          "description": "1 individual box (2 oz)",
+          "grams": 57.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168015",
+      "name": "Sweet Potatoes, french fried, crosscut, frozen, unprepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168016",
+      "name": "Sweet Potato puffs, frozen, unprepared",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "3 oz",
+          "grams": 85.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168041",
+      "name": "Tortilla, includes plain and from mutton sandwich (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 197.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168042",
+      "name": "Stew, dumpling with mutton (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 308.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168043",
+      "name": "Stew, hominy with mutton (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 411.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168044",
+      "name": "Stew, mutton, corn, squash (Navajo)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 303.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168062",
+      "name": "Restaurant, Italian, chicken parmesan without pasta",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 301.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168063",
+      "name": "Restaurant, Latino, arroz con leche (rice pudding)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 283.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 253.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168064",
+      "name": "Restaurant, Latino, Arroz con frijoles negros (rice and black beans)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 461.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 146.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168065",
+      "name": "Restaurant, Latino, Arroz con habichuelas colorados (Rice And Red Beans)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 590.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 157.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168066",
+      "name": "Restaurant, Latino, Arroz con grandules (rice and pigeonpeas)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 653.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 115.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168067",
+      "name": "Restaurant, Latino, tamale, pork",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 142.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168068",
+      "name": "Restaurant, Latino, black bean soup",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 246.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168069",
+      "name": "Restaurant, Latino, tripe soup",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup",
+          "grams": 200.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168070",
+      "name": "Restaurant, Latino, arepa (unleavened cornmeal bread)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 98.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168071",
+      "name": "Restaurant, Latino, bunuelos (fried yeast bread)",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 70.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168072",
+      "name": "Restaurant, Chinese, beef and vegetables",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 574.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168073",
+      "name": "CRACKER BARREL, chicken tenderloin platter, fried, from kid's menu",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 103.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 36.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168074",
+      "name": "CRACKER BARREL, country fried shrimp platter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 149.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168075",
+      "name": "CRACKER BARREL, farm raised catfish platter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 178.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 124.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168076",
+      "name": "DENNY'S, mozzarella cheese sticks",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 228.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 27.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168077",
+      "name": "DENNY'S, golden fried shrimp",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 piece",
+          "grams": 16.0
+        },
+        {
+          "description": "1 serving",
+          "grams": 100.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168078",
+      "name": "DENNY'S, macaroni & cheese, from kid's menu",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 180.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 134.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168079",
+      "name": "DENNY'S, chicken nuggets, star shaped, from kid's menu",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving 4 pieces in serving",
+          "grams": 67.0
+        },
+        {
+          "description": "1 piece",
+          "grams": 16.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168080",
+      "name": "Restaurant, Chinese, shrimp and vegetables",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 601.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168081",
+      "name": "Restaurant, Chinese, sweet and sour chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 706.0
+        },
+        {
+          "description": "3 pieces",
+          "grams": 55.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168082",
+      "name": "Restaurant, Chinese, sweet and sour pork",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 609.0
+        },
+        {
+          "description": "3 pieces",
+          "grams": 42.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168083",
+      "name": "Restaurant, Chinese, chicken chow mein",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 604.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168084",
+      "name": "Restaurant, Chinese, vegetable chow mein, without meat or noodles",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 777.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 195.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168085",
+      "name": "OLIVE GARDEN, spaghetti with meat sauce",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 525.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168086",
+      "name": "CARRABBA'S ITALIAN GRILL, spaghetti with meat sauce",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 serving",
+          "grams": 537.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168087",
+      "name": "Restaurant, Chinese, sesame chicken",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 order",
+          "grams": 547.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168088",
+      "name": "Syrups, grenadine",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 20.0
+        },
+        {
+          "description": "1 tsp",
+          "grams": 6.7
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168089",
+      "name": "Imitation cheese, american or cheddar, low cholesterol",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, shredded",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 18.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168090",
+      "name": "Babyfood, banana juice with low fat yogurt",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 31.5
+        },
+        {
+          "description": "1 bottle NFS",
+          "grams": 126.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168091",
+      "name": "Babyfood, mixed fruit juice with low fat yogurt",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 31.5
+        },
+        {
+          "description": "1 bottle NFS",
+          "grams": 126.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168092",
+      "name": "Ham, turkey, sliced, extra lean, prepackaged or deli",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup pieces",
+          "grams": 138.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 20.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168093",
+      "name": "Salad dressing, peppercorn dressing, commercial, regular",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 13.4
+        },
+        {
+          "description": "1 fl oz",
+          "grams": 26.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168094",
+      "name": "Mayonnaise, reduced-calorie or diet, cholesterol-free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 14.6
+        },
+        {
+          "description": "1 cup",
+          "grams": 231.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168095",
+      "name": "Granola bar, soft, milk chocolate coated, peanut butter",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 oz",
+          "grams": 28.35
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168096",
+      "name": "Salad dressing, italian dressing, reduced calorie",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 14.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 216.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168097",
+      "name": "Cream substitute, liquid, light",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 fl oz",
+          "grams": 30.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 242.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168098",
+      "name": "Cheese, monterey, low fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 cup, diced",
+          "grams": 132.0
+        },
+        {
+          "description": "1 cup, shredded",
+          "grams": 113.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 17.0
+        },
+        {
+          "description": "1 slice (1 oz)",
+          "grams": 28.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168099",
+      "name": "Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie, fat-free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 17.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 264.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168100",
+      "name": "Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie, cholesterol-free",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 tbsp",
+          "grams": 15.0
+        },
+        {
+          "description": "1 cup",
+          "grams": 234.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168101",
+      "name": "Bologna, beef, low fat",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "1 slice",
+          "grams": 28.0
+        },
+        {
+          "description": "1 cubic inch",
+          "grams": 14.0
+        },
+        {
+          "description": "1 slice, medium",
+          "grams": 28.0
+        },
+        {
+          "description": "1 slice, thick",
+          "grams": 43.0
+        },
+        {
+          "description": "1 slice, thin",
+          "grams": 14.0
+        }
+      ]
+    },
+    {
+      "food_id": "usda_sr-168102",
+      "name": "Candies, MARS SNACKFOOD US, TWIX chocolate fudge cookie bars",
+      "source": "usda_sr",
+      "licence": "CC0 / Public Domain",
+      "portions": [
+        {
+          "description": "2 cookie 2011 label",
+          "grams": 51.0
+        }
+      ]
+    }
+  ]
+}

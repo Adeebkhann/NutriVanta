@@ -1,0 +1,9 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 35: RecipeDB Qualification, Forkue Closure & Data Strategy",
+  "date": "2026-12-17",
+  "recipedb": {"status": "EXCLUDED", "licence": "CC BY-NC-SA 3.0", "reason": "Non-Commercial + ShareAlike incompatible with reusable/commercial NutriVanta collection"},
+  "indian_references": {"sangat_and_katori": "Cooked-dish macro references only; not ingredient-level recipes"},
+  "forkue_212_closure": {"verified": 3, "closed_insufficient_data": 212},
+  "consolidated_verified_keto": 13,
+  "recommendation": "Stop bulk external dataset mining; adopt first-party measured-recipe curation with exact gram weights against Composition (11,159 records)."
+}

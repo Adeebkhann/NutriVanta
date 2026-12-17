@@ -1,0 +1,889 @@
+Plant-Based Dietary Practices and Socioeconomic Factors That Influence Anemia in India
+
+While rates of malnutrition have declined over the last decade in India due to successful government interventions, the prevalence of anemia remains high. Staple foods provide almost 70% of the daily iron intake. As staple foods are a rich source of phytate, this ingested iron is poorly absorbed. Currently, 59% of children below 3 years of age, 50% of expectant mothers and 53% of women aged 15–19 years are anemic. The most common intervention strategy has been through the use of iron supplements. While the compliance has been low and supplies irregular, such high rates of anemia cannot be explained by iron deficiency alone. This review attempts to fit dietary and cooking practices, field-level diagnostics, cultural beliefs and constraints in implementation of management strategies into a larger picture scenario to offer insights as to why anemia continues to plague India. Since the rural Indian diet is predominantly vegetarian, we also review dietary factors that influence non-heme iron absorption. As a reference point, we also contrast anemia-related trends in India to the U.S.A. Thus, this review is an effort to convey a holistic evaluation while providing approaches to address this public health crisis.
+
+1. Introduction
+
+Vitamins and minerals, which are classified as micronutrients, are essential nutrients required in small amounts to ensure optimal health and functioning of the human body. Iron is one such micronutrient that serves many key biologic functions—such as gene regulation, DNA synthesis, immune function, cofactor for enzymes, neurotransmitter synthesis, oxidation/reduction reactions and other metabolic reactions [1]. A key function of iron is the synthesis of the oxygen transporting proteins, hemoglobin (Hb) and myoglobin. A shortage of iron depletes the body of Hb, resulting in adverse health outcomes.
+
+Even though iron is one of the most abundant elements present in the earth’s crust, its deficiency is also one of the most frequent nutritional disorders [2]. Iron depletion occurs when the mobilizable iron stores in the body get exhausted, but there is sufficient iron supplied to the erythron to carry out red blood cell (RBC) production. Over longer periods of depletion, there is less iron available to maintain the iron balance, unavoidably causing a decline in the RBC count. This pathological condition is termed as iron deficiency anemia (IDA) [3]. The most reliable clinical indicators to diagnose IDA are serum ferritin, serum total iron binding capacity and soluble transferrin receptor (sTfR) [4].
+
+Currently, IDA affects over 1.2 billion people worldwide. It has been estimated that iron deficiency, without anemia, is at least twice as prevalent as IDA [5]. A recent data analysis by the World Health Organization (WHO) of 185 different countries from 1990 to 2011 showed that anemia has the highest prevalence and severity in pre-school children and women of reproductive age [6].
+
+Several other etiologies have been implicated in the onset and progression of anemia. These include nutritional deficiencies in folate (B9), cobalamin (B12) and pyridoxine (B6); genetic disorders such as sickle cell anemia, thalassemia or aplastic anemia; acquired hemolytic anemia; anemia of inflammation or defective iron absorption due to celiac disease or other underlying etiologies [7,8]. Additionally, there is some evidence that vitamin A and D deficiencies may also contribute to anemia [9,10,11], but the exact mechanisms remain inconclusive.
+
+The social and economic burden of IDA on developing countries is massive. In countries with a high prevalence of IDA, the productivity losses seem to be the greatest. It has been estimated that the impact of IDA on 6–59 months old children alone would account for USD 23 billion in total lifetime production losses, or a 1.3% loss of India’s GDP [12]. Although sustained efforts have been made to reduce the impact of iron deficiency through supplementation, fortification and biofortification programs, the prevalence of iron deficiency remains high [13].
+
+As we will review in the following sections, IDA can have nutritional, physiological, pathological and (or) socioeconomic etiologies. Great efforts have been made to review one or few of these causal factors in-depth, hence providing only a partial perspective. However, to truly understand the magnitude of this nutritional issue, a more holistic outlook is warranted. Therefore, the objective of this article is to bridge varied disciplines in an attempt to offer a more complete evaluation of IDA, with a special focus on India. In the presented work, we examine dietary trends, cooking practices, environmental factors and societal norms that cause IDA in India, as well as past and current management strategies.
+
+2. Iron Deficiency Anemia: The Indian Context
+
+Even though India is self-sufficient in food production, it still suffers from high rates of undernutrition [14]. According to the fourth round of the National Family Health Survey (NFHS) in 2015–2016, anemia affects 59% of children below the age of 3 years, 50% of expectant mothers and 53% of women aged between 15 to 49 years in India [15]. This represents a minor improvement from the data collected during the third round of this survey in 2005–2006 [16]. However, across groups, this improvement was observed in the severe cases of anemia, which could also be a function of an increase in population size. In contrast, there was a 2% increase in children affected by mild anemia from 2005–2006 to 2015–2016. The rates of anemia in women have also increased from 2005–2006 to 2012–2014, with Uttar Pradesh showing a 40% rise in anemia prevalence [17]. In general, the prevalence of anemia is higher in poorer areas, socioeconomically lagging communities (scheduled castes and scheduled tribes) and among children born to uneducated women [16]. Despite the intervention strategies and a sustained rapid economic growth, IDA remains at the forefront of the public health catastrophes that plague India today.
+
+Although it is difficult to predict the number of anemic cases caused due to iron deficiency, it is estimated to be responsible for 25–60% of anemia [18,19]. Specifically in India, over half of the anemia burden can be attributed to dietary iron deficiency [13]. In South Asian countries including India, maternal anemia accounted for 18% of perinatal mortality and 20% of maternal mortality [20]. According to the Indian Council of Medical Research (ICMR), dietary iron deficiency contributed to 11% of all disability in India in 2016 [21].
+
+2.1. Dietary Trends
+
+According to Edelstein, India has more vegetarians than the rest of the world combined [22]. While this approximation may seem like an exaggeration, about 29% Indians aged 15 years and above are vegetarians [23]. Around 83% of those vegetarians adhere to a lactovegetarian dietary pattern, forgoing all animal-derived products except for dairy, 11% are lacto-ovo vegetarians (no meat, dairy and eggs are acceptable) and the remaining are vegans (dairy products prohibited) [24]. Dietary iron in foods may be categorized as one of two forms: inorganic iron (non-heme, primarily derived from vegetarian food sources, but also present in animal products) or organic iron (heme, derived from hemoglobin and myoglobin in meat) [25]. Meat-based heme iron has a much higher absorption (up to 35%) when compared to plant-based non-heme iron (2–10%) [4]. Moreover, meat can also enhance the absorption of non-heme iron [26,27]. However, in Indian diets, up to 95% of the total daily iron intake is through non-heme iron [28]. The main dietary iron sources in a vegetarian diet are legumes, dried beans, millets, soybean, nuts, dried fruits and green leafy vegetables [29]. Even though vegetarian diets may contain iron amounts comparable to omnivorous diets [30], the bioavailability of plant-based iron is impacted due to the presence of intrinsic factors that hinder absorption. Moreover, the bioavailability of plant-based iron can also be negatively affected upon co-consumption with other inhibitory foods. Since a routine meal may include several promoters and inhibitors of iron absorption, the net effect of these interactions on iron bioavailability can be difficult to predict [31], and this trend is clearly evident in Figure 1. Kerala has a predominant non-vegetarian population (97%), while over 60% of the population in Gujarat are vegetarians [23]. Likely, the consumption of animal flesh foods containing highly bioavailable iron resulted in a lower anemia prevalence in the Keralite population. Therefore, the quality or form of dietary iron is of crucial consideration. These results may also highlight the need to evaluate the relative contribution of other anemic etiologies, as will be reviewed in later sections. Wheat and polished rice form an integral part of the Indian dietary framework [32]. In 2011–2012, the bottom 25% of the Indian population received approximately 75% of their daily calories from staple cereals, while only 95 calories per day came from the consumption of fruits and vegetables [33]. As a result, the majority of the iron consumed per day was through staple cereal consumption. Meanwhile, the share of staple cereal in total calorie intake has witnessed a decrease in the past few years. However, this calorie deficit seems to have been met with an increased consumption of oil and sugar, while the share of fruits and vegetables or livestock has remained unchanged during this period [17]. Lastly, meat consumption in India is at 3.3 kg/capita, which is much lower than the world average of 34.3 kg/capita [34]. The resulting imbalance between requirements, intake and absorption through such limiting diets may predispose individuals to iron deficiency anemia. In contrast, while vegetarians may have lower iron stores than non-vegetarians [35,36,37,38,39], Hb levels of healthy vegetarians tend to be similar to non-vegetarians [40,41,42,43], suggesting that a balanced and well-planned vegetarian diet with iron coming from diverse food sources to promote adequate iron stores can offset lower Fe bioavailability.
+
+To counterbalance low iron bioavailability, the U.S. Institute of Medicine (IOM) suggested that vegetarians should consume 80% more dietary iron [3]. Although in the right direction, this strategy might not be an immediately achievable solution with respect to India, where 89% of the population still consume an iron-deficient diet [45]. Due to a predominantly non-heme dietary pattern, poor iron bioavailability (50% lower) and Indian population characteristics, the ICMR has set higher levels of recommended dietary allowance (RDA) for iron for Indians, in comparison to the U.S. recommendations (Table S1, Supplementary Materials) [46].
+
+Historically, adoption of the green revolution induced a shift towards maximizing the output of major staple crops—wheat, rice and maize. This caused two events: (1) reduced prices of these staple cereals [47], and (2) a decline in the cultivation of traditional nutrient-dense crops such as millets and pulses [48]. In many cases, this led people to consume more staples to meet their caloric demand and drastically diminished the dietary diversity [48], further enabling iron deficiency [49]. Such ramifications could be attributed, partially, to India’s food policy to favor caloric sufficiency over a nutritionally diversified food system [17].
+
+2.2. The Contribution of Cooking Practices to Iron Deficiency Anemia in India
+
+The past few decades have seen changes in cooking and food preparation methods in India. The use of traditional iron pots has been disregarded in favor of lighter, more aesthetic and easier-to-clean aluminum and stainless steel cooking vessels. As iron leaches into the food when cooked in cast iron pots [50,51,52,53,54,55,56], the transition away from it may have contributed to the rise in IDA [52]. Indeed, the beneficial effects from foods prepared in cast iron pots on iron status has been well documented [51,57,58,59]. Foods with an acidic pH tend to promote iron release from the vessel [60]. In contrast, a randomized control study on 6–59 months old infants and their mothers in Tanzania found no evidence that using stainless steel pots improved their iron status [61]. A study found that cooking traditional Indian chicken curry in iron karahi (Indian wok) improved the iron content fivefold over stainless steel cookware, while a staggering 27-fold increase was observed when cooking acidic (pH 4.14) tomato chutney [62]. The iron content of Indian snacks was enhanced by 16.2% when fried in a cast iron pot [51]. Kumari et al. also found a threefold increase when cooking green leafy vegetables in iron utensils when compared with steel or aluminum utensils [63]. While the benefits of cooking in iron pots is ancient knowledge, its popularity has not picked up despite the wide prevalence of IDA. One of the main reasons for the low compliance could be because cast iron vessels may rust and render a certain taste and color to the food, which may make it undesirable. This issue is aggravated when food is stored overnight in pots or when the pot is soaked in water for a longer duration to enhance the cleaning process [64]. In Ethiopia, it was found that smaller cast iron pots were generally more acceptable than larger pots [65]. Nonetheless, the use of cast iron pots is a feasible and inexpensive way to improve the intake level of bioaccessible iron.
+
+In addition, around 90% of rural Indian households and 32% of urban Indian households use biomass (dung, wood, straw, crop residue, charcoal) or fossil fuels (coal, kerosene) as an energy source [66]. The smoke emitted from the use of such fuels has been shown to elevate the risk of moderate to severe anemia (relative risk 1.79, 95% confidence interval 1.53–2.09) in pregnant women in Nagpur, India [67], likely due to the inflammatory mechanisms associated with chronic smoke inhalation [68].
+
+2.3. Socioeconomic Etiologies
+
+Socioeconomic self-explanatory determinants include joblessness, poor wages, poor sanitation and poverty, which may play a significant role in promoting IDA [69]. Irrespective of the household food security, certain traditional norms, such as “women eating last”, may have aggravated food insecurity amongst this demographic and pushed them towards IDA [70]. Most recently, Soumya et al. exhibited that empowering women in agricultural activities in Maharashtra enhanced their iron status, likely due to improved intrahousehold access to nutritional food [71]. It is important to highlight the role of sanitation as a cause of anemia in India. India has the highest number of open defecation-practicing population in the world [72]. The pathogens in the fecal matter can spread through contact. Amongst other adverse outcomes, microbial ingestion can decrease iron absorption through inflammatory pathways, as described in Section 4.3. In fact, anemia of inflammation (AI, also called anemia of chronic disease) is believed to be the second most common form of anemia globally [73].
+
+2.4. Consequences of Iron Deficiency in Pregnancy
+
+As per the ICMR, the RDA values for iron ranges from 17 mg for adult males, 21 mg for non-pregnant, non-lactating females and up to 35 mg for pregnant females [28]. Therefore, the demand on iron uptake for pregnant females is crucial. Clinical manifestations arising from iron deficiency anemia include pallor, fatigue, reduced working capacity and restless legs syndrome [74]. Due to the increased requirements for iron and smaller liver iron reserves, pregnant or menstruating women are at prime risk of developing this nutritional deficiency [75]. In fact, with every 1 mL of blood loss, there is a corresponding loss of 0.5 mg iron [76]. The maternal iron amount to cover pregnancy and childbirth in a 55 kg woman can be over 1200 mg [75]. Most of this iron transfer from the mother to the fetus occurs during the third trimester of gestation [77]. Since a considerable amount of placental blood transfusion takes places during the first few minutes after birth, premature umbilical cord clamping may promote iron deficiency in infants, especially in those born to anemic mothers [78]. Delayed cord clamping by 2–3 min can provide the infant with up to 24–32 mL of blood/kg body weight [79], equivalent to 75 mg of iron [80]. While immediate cord clamping is the common practice in India [81], the Government of India has recommended delayed cord clamping under the Anemia Mukt Bharat program instituted in 2018 to improve the iron status of infants [82]. It has been estimated that maternal iron deficiency anemia affects up to 50% of pregnancies [83,84], and not only predisposes the fetus to anemia, but also puts the mother’s life at great risk [85]. Accumulating evidence suggests that iron-deficient anemic women have shorter pregnancy durations than non-anemic women [86,87]. This can result in low birth weights and complications, including overall elevated maternal and neonatal mortality, caused by intrauterine growth retardation and pre-term delivery [88]. In this context, frequent blood testing in neonates lowers their iron status and increases the risk of IDA. Under iron deficiency, iron delivery is prioritized to meet the erythropoietic demands of the neonate rather than brain development [89]. Underdevelopment of the brain between 6–24 months of infant age cannot be reversed with iron supplementation later in life [90] and can lead to impaired cognitive function and delayed physical growth in children. It is noteworthy to mention here that traditional iron biomarkers measure only neonatal erythropoietic function, but there are currently no indicators to test for brain iron status [91]. As a result, brain iron deficiency may go undiagnosed and present adverse effects later. An additional condition that may enhance iron deficiency anemia is frequent pregnancy [3]. Given that the mother would have already spent over 1 g of her iron stores in her previous pregnancy, it is advisable that a sufficient time gap be given to the body to reaccumulate iron needed for her well-being, lactation (0.5–0.7 mg iron/d through breast milk) [92,93] and for the requirements of a subsequent pregnancy. Although it is recommended to have a birth spacing of at least 24 months, 27% of births in India occurred within 24 months of the previous birth [15]. IDA has severe consequences for the future generation, and without proper nutritional intervention, can eventually lead to a “double-burdened” society, with both the mother and the child being anemic.
+
+2.5. The Contribution of Infant Complementary Feeding Practices to Iron Deficiency Anemia in India
+
+Breast milk not only nourishes the infant, but also populates the infant gut microbiome and provides immunoglobulins that confer immunity against pathogens [94]. The nutrient requirements of the infant below 6 months of age can be met by adequate feeding of exclusive breast milk, provided that the mother and infant are in good health [95]. It has been estimated that the iron RDA of the infant is 0.23 mg/day [96]. Usually, the iron stores of the infant at birth are sufficient to last until 6 months. For infants born pre-term, these stores may be smaller and iron supplementation in the form of medicinal drops should be implemented at around 2–3 months of age to prevent iron deficiency anemia [97]. After 6 months of age, breast milk alone cannot meet the iron requirements and the infant should be introduced to optimal complementary foods to ensure proper growth and development. While breast milk remains an important nutrient source for the infant, and should be continued until 2 years of age, the WHO suggests that infants should be fed semi-solid foods rich in iron, and usually some meat products [95].
+
+In India, it is recommended to feed the infant a thick porridge made from staples such as semolina, broken wheat, wheat flour or millet. Other foods could include lentils, mashed fruits or iron-fortified instant food mixes [98]. However, these cereal-based complementary foods suffer from low iron bioavailability and may defeat the purpose altogether. The minimum acceptable diet criterion is a function of minimum dietary diversity and minimum feeding frequency, set forth by the WHO [95]. Minimum dietary diversity is explained as consuming at least four food groups while meeting the minimum meal frequency. These food groups are grains, roots and tubers; legumes and nuts; dairy; flesh foods; eggs; vitamin A-rich food and vegetables; other fruits and vegetables [95]. In the most recent NFHS survey in India, only 4.9% of children aged 6–8 months met this criterion [15]. This survey also collected dietary information on iron-rich food intake based on a 24 h recall period. Only about 18% of children aged 6–59 months consumed iron-rich foods on the previous day of the survey, while 20.7% of non-breastfed children in the 6–23 months age group consumed fortified baby foods. Consequently, only 8.7% of breastfeeding children (rural and urban) aged 6–23 months received a minimum acceptable diet.
+
+2.6. The Relationship between Iron Deficiency and Lead Toxicity
+
+Lead (Pb2+) is a toxic heavy metal that can adversely affect cognitive development in children [99]. While lead toxicity affects children across sociodemographics, children belonging to the lower socioeconomic status present the highest burden. Children belonging to poor families are more likely to reside in sub-standard housing with lead-based paint, or in areas near industrial waste or a landfill. Lead exposure can be substantial in such children [100]. As anemia is widely prevalent in this age group [15], it can aggravate lead toxicity. This is because under chronic iron deficiency, iron transporter divalent metal transporter-1 (DMT1) becomes more efficient at absorbing divalent metals [101], and due to the frequent hand-to-mouth activity in children, can result in lead poisoning [102]. A high amount of blood lead levels (>10 μg/dL) have been reported in Indian children [103,104,105]. Since lead in gasoline was also a contributing factor towards lead toxicity in children, its removal from industrial gasoline production is reported to have decreased blood lead concentrations [106,107]. In such children, iron fortification was found to reduce blood lead concentrations [105], likely due to the higher affinity of DMT1 for iron as compared to lead. Consequently, this would have improved the child’s iron status and in turn reduced the DMT1 activity.
+
+2.7. Laboratory Diagnostic Biomarkers and On-Field Practices
+
+Generally, Hb determination is employed to detect anemia in rural areas in India, where facilities to conduct more specialized tests are often lacking [15]. As such, Hb testing is a non-specific marker to determine IDA. In rural areas with poor water, sanitation and hygiene (WASH) practices, it may be most important to differentiate between IDA and AI (Table 1). As discussed earlier, severely depleted body iron stores lead to IDA. In contrast, iron is sequestered in ferritin under AI. Therefore, serum ferritin is a widely used measurement, with values lower than 15 μg/L indicative of IDA, and < 30 μg/L as diagnostic for IDA in the presence of infection [108]. It is important to note that IDA and inflammation may coexist. The accurate assessment of IDA, thus, requires multiple test results. Certain acute-phase proteins, such as C-reactive protein and α1-acid glycoprotein, have been used in this regard. Since the spike in C-reactive protein levels is short-lived under inflammation, α1-acid glycoprotein is usually preferred, as these values tend to stay higher for longer, usually weeks, allowing for an easier diagnosis [109]. Under iron deficiency, sTfR is upregulated, while its values remain unaffected under inflammatory conditions [110,111]. Therefore, sTfR is a very useful biomarker to differentiate between the anemia of iron deficiency or anemia of chronic inflammation [112]. A combination of these indicators provides a simple and reliable diagnosis of iron deficiency in populations [113]. Other definitive and well-established biochemical measurements that can be used to detect IDA are zinc protoporphyrin levels, transferrin saturation and reticulocyte hemoglobin.
+
+To alleviate anemia symptoms, most interventions focus on providing high-dose iron supplementation to at-risk populations (as outlined in the subsequent section). While iron supplementation has proven beneficial in clearly iron-deficient populations [116,117,118,119,120,121,122], it has been detrimental in communities with high infection rates and/or in iron-replete individuals [123,124]. It has been observed that supplementing iron in the form of micronutrient powders in malaria-endemic areas increased intestinal inflammation and enhanced the abundance of enteric pathogens in the gut microbiome of anemic infants in Kenya [125]; increased the rates of hospital admissions (relative risk 1.11, 95% confidence interval 1.01–1.23) and mortality (relative risk 1.16, 95% confidence interval 0.92–1.47) in children aged 1–35 months in Pemba, Zanzibar [126] and caused gastrointestinal (G.I.) distress and bloody diarrhea (relative risk 1.63, 95% confidence interval 1.12–2.39) in 6–18 months old children in Pakistan [127]. Therefore, untargeted iron supplementation in high infection transmission areas may inadvertently worsen health outcomes, and it is advisable to proceed with caution when implementing universal iron supplementation programs.
+
+3. Management Strategies
+
+3.1. Government Iron Supplementation Programs
+
+The Government of India has initiated several key programs in the past to combat the burden of IDA in India (Table S2, Supplementary Materials). However, iron–folic acid (IFA) supplementation has been met with low compliance from the beneficiaries. Certain side effects, such as vomiting, mild nausea, gastritis, constipation and dark stool, have been attributed as reasons for forgoing IFA tablet use [128]. In 2001, the Supreme Court of India mandated the Indian government to provide hot cooked meals in government schools for 200 days per annum [129]. These mid-day meals have benefited over 120 million schoolchildren by providing a balanced and nutritious meal [130], and may have also ensured continuous school enrolment [131] and daily pupil attendance [132]. The most recent strategy by the Government of India and the Ministry of Health and Family Welfare is the Intensified National Iron Plus Initiative (I-NIPI) in 2018 with the motto “anemia mukt bharat” (anemia-free India). This initiative was conceived with an ambitious goal to reduce anemia by 50% among women of reproductive age (WRA) by 2025, and lower anemia rates in infants, adolescents and WRA by 3% points each year until 2020, covering 450 million beneficiaries. This multi-pronged program includes the provision of prophylactic IFA pills; deworming tablets; testing and treatment of anemic cases; iron- and FA- fortified foods through government public health programs; increasing awareness about anemia and its causes and including behavior change modules focused on compliance, deworming, infant feeding practices, improving dietary diversity and intake of iron-rich foods and delaying cord clamping during birth by 3 min [82].
+
+3.2. Food-Based Approaches
+
+Food fortification is an inexpensive, effective and scalable public health solution that has been successfully implemented in many countries to increase dietary iron intake [133]. The Copenhagen Consensus expert panel ranked iron fortification as the second highest development priority [134]. According to the WHO, if iron-fortified foods were available to 50% of the population in the Southeast Asian sub-region (including India), it will save an estimated 587,052 disability-adjusted life years (DALYs), resulting in USD 43 per DALY averted [135]. India has previously seen success with mandatory fortification programs. With mandatory iodine fortification of salt since 1998, 93.1% households have reported consuming iodine fortified salt on a daily basis [15]. In fact, the sale of non-iodized salt for human consumption is banned in India [136].
+
+Due to their mass consumption in areas where plant-based diets and anemia predominate, cereal flours and rice are two of the most commonly iron fortified food vehicles [137,138]. Almost 65% of the Indian population consider rice as a food staple, while the average consumption of wheat flour in Indian adults has been estimated to be around 150–200 g per day [139]. Clinical studies on iron fortification in salt [140,141], rice [105,119,142,143,144], wheat flour [117] and other foods [145,146,147] in Indian population have shown to improve Hb concentrations, serum ferritin levels and alleviate iron deficiency anemia. In 2016, the Food Safety and Standards Authority of India (FSSAI) adopted standards to fortify common staple foods such as wheat flour, rice and salt with iron. Fortified products are denoted with an F+ logo (Figure S1, Supplementary Materials) to differentiate them from unfortified foods. The recommended fortification rates for these three food staples have been included in Table 2. Incremental costs to fortify food staples with iron is minimal, ranging from 8 paise/kg flour (USD 0.001/kg) to 4 INR/kg salt (USD 0.054/kg). To maintain the quality and cost-effectiveness in the long term, iron-fortified wheat flour requires pre-packaging at a centralized facility with trained personnel. Such branded flours incur a 5% goods and sales tax (GST), levied by the government. In contrast, the unpackaged (and largely unfortified) flour obtained through the local village-level miller comprises 95% of the Indian market and is GST exempt. It can be a challenge for local millers to cover the initial capital costs associated with the purchase and maintenance of balances, feeders and blenders needed for fortification, and employing trained personnel to operate equipment. Moreover, the markets for commonly fortifiable foods are largely unorganized [148]. To overcome the above challenges for a successful fortification program, recommendations include: (1) central government financial assistance to cover the initial costs needed for fortification for small producers; (2) GST tax differential should be adequately addressed; (3) stringent monitoring programs should be implemented to ensure compliance and (4) a steady supply of iron-fortified foods in the market should be ensured.
+
+Biofortification is a recent food-based strategy to enhance the concentrations of targeted micronutrients in staple food crops using conventional breeding and agronomic approaches [149]. Given that iron deficiency anemia afflicts poor people the most, biofortification can improve nutritional security in populations that predominantly rely on calorie-dense staples for nourishment, and where coverage concerns make continued food supply an issue. Moreover, most of the produce is consumed within local communities. This approach is self-sustaining as it only requires a one-time dissemination or purchase of seeds [150]. It has been estimated that the biofortification of rice and wheat alone could reduce the burden of iron deficiency in India by as much as 58% [151]. While there is currently no commercially available iron-biofortified food crop in India, randomized trials with iron-biofortified pearl millet have shown to improve indices of iron nutrition [152] and cognition [153] in children. However, the presence of inhibitors, such as phytic acid, may affect iron bioavailability, and remains a cause of concern. Nevertheless, biofortification as a supplemental approach holds tremendous promise in reducing the iron deficit gap with minimum research and implementation investment.
+
+Enhancing dietary diversity is another approach to improve iron nutrition in vulnerable populations. This requires continuous access to varied foods from different food groups and in adequate quantities. Aside from increasing dietary iron intake, this approach may also improve the intake of other nutrients simultaneously. The National Nutrition Mission (Poshan Abhiyaan) is a new initiative by the Government of India to reduce malnutrition in children (6 months–6 years) and women (15–49 years) [154]. Amongst other nutrition strategies, food fortification and dietary diversification are key components of this mission [155]. In addition, knowledge dissemination on reviving traditional nutrient-rich food systems and behavior change practices are emphasized [156]. State missions are being encouraged to promote nutrition-sensitive integrated farming systems in order to enable the diversification of diets and ensure food availability throughout the year [157]. Despite improved access to iron-rich foods, poorer populations may have financial constraints to purchasing a wide range of foods, posing a major limitation.
+
+4. Modulators of Iron Bioavailability
+
+Bioavailability can be defined as the fraction of an ingested nutrient that is available to the body through absorption for utilization in normal physiological functions and for metabolic processes [158]. The amount of iron present in the diet and its relative bioavailability are the two most critical determinants in ensuring optimal iron nutrition [49]. Non-heme iron bioavailability is heavily influenced by meal composition. Once the iron in a meal is ingested, it enters a labile pool in the lumen of the gastrointestinal (G.I.) tract, where its absorption is dependent on the presence of various inhibitors or promoters [159].
+
+4.1. Dietary Inhibitors of Iron Absorption
+
+Phytic acid (myo-inositol hexaphosphoric acid) is a naturally occurring compound in cereal grains, legumes, oil seeds and nuts as the principal storage form of phosphorus. Concentrations of phytates in cereal and legume grains may be as high as 5% of the dry weight [160]. Phytic acid forms insoluble aggregates with iron in the G.I. lumen and makes it unavailable for absorption under the physiologic pH of the small intestine [161]. Certain food processing and preparation strategies, such as germination, malting, soaking and fermentation, can be effectively utilized to degrade phytate and release bound iron, primarily by improving the activity of the enzyme phytase that catalyzes the breakdown of phytate [162,163]. Interestingly, preparation of chapatis (form of Indian bread) from flour has been shown to increase phytic degradation by 40–50% [164,165]. Indians consume an estimated 1287–2500 mg of phytate per day [166,167,168]. To put that into perspective, an increase in phytate content from 0.3 g/d to 1.3 g/d in Indian regional diets decreased iron availability from 7.9% to 1.52% [169]. Therefore, such high daily intakes of phytate can have far-reaching consequences. The average phytate and iron content of common staple cereals are listed in Table 3.
+
+Polyphenols are effective iron chelators [175] and similar to phytic acid, can also complex with iron. Since polyphenols are ubiquitous in most foods, their interaction with non-heme iron is unavoidable. Siegenberg et al. exhibited that even a minor inclusion of tannic acid (55 mg) in a bread meal reduced iron absorption by 67% in Indian women [176]. It is noteworthy to mention that not all polyphenols possess the same inhibitory effect on bioavailable iron. For the same amount of polyphenolic content, black tea polyphenols had a sharper inhibitory effect than red wine, herbal tea and coffee polyphenols [177,178]. India is the largest consumer of black tea in the world with the consumption of over one billion kilograms in 2020 alone [179]. This may play a major contribution towards IDA in India, especially since the intake of black tea with milk (as is the regular consumption practice in India) has been shown to have a larger inhibitory effect on iron absorption than tea alone [180]. Spices are rich in polyphenols and abundantly consumed in India. Tuntipopipat et al. showed that except for tamarind, all of the spices tested (chili pepper, garlic, shallots and turmeric) decreased the amount of dialyzable iron in a dose-dependent manner in vitro [181]. In contrast, while chili inhibited iron absorption in female subjects, turmeric had no effect [182].
+
+Even though some vegetables are rich sources of iron, their bioavailability is severely impacted due to the presence of iron inhibitors, such as oxalate. Commonly consumed Indian vegetables were reported to contain high amounts of oxalate, ranging from 5 g/100 g DM in Colocasia leaves to over 12.5 g/100 g DM in spinach [183].
+
+4.2. Dietary Promoters of Iron Absorption
+
+Considering a vegetarian dietary pattern, ascorbic acid (AA, vitamin C) is a strong enhancer of non-heme iron absorption [184]. The potentiating effect of AA is primarily attributed to its ability to reduce Fe3+ to Fe2+, but it is also a potent iron chelator [185]. In fact, AA can successfully negate the inhibitory effects of both polyphenols [186] and phytates [187,188]. Supplementation of ascorbic acid to Indian meals have shown to significantly improve iron status [189,190,191,192]. However, the average Indian intake of vitamin C has been reported to be very low [169]. Onions and garlic, alone [193] or in combination with dried mango powder (amchur), and β-carotene rich vegetables [194] have also been shown to produce synergistic improvements in the amount of bioaccessible iron through cereal and pulses in an Indian meal.
+
+4.3. Influence of Physiologic Factors on Iron Absorption
+
+Besides the dietary composition, the subjects’ physiologic conditions also influence non-heme iron absorption. The iron requirement is greater during pregnancy [77], iron deficiency [195], adolescence and menstruation. In such situations, the body tends to absorb more iron from inorganic sources to maintain an iron balance. The need for iron is escalated in pubertal girls, as on one hand they require iron to accommodate the increase in blood volume associated with a growth spurt, while they also begin to undergo iron losses due to menstruation [196,197]. Anemia is often observed under clinical cases of infection or inflammation, termed as anemia of inflammation. Much like for humans, iron is an essential growth nutrient for pathogens. As a stress response to infection, the body withholds iron from pathogens by releasing the hepatic hormone hepcidin, thereby (1) inhibiting iron efflux from enterocytes and macrophages via the degradation of iron exporter ferroportin, and (2) limiting the release of stored iron from hepatocytes [198]. Recent studies have exhibited the putative role of the cytokine interleukin-6 in stimulating hepcidin production [199,200]. These events limit iron availability to pathogens. In fact, under inflammatory conditions, plasma ferritin can increase by as much as 300% [201].
+
+5. Conclusions
+
+Despite iron supplementation programs in place, anemia has continued to prevail, especially amongst the vulnerable. Hb quantification is the main screening test to detect anemia. Since anemia is multi-factorial and excess iron can be detrimental to health, iron studies at the field level will be beneficial in order to adequately determine and address the etiology of anemia. While technical limitations at the field level continue to impede a specific diagnosis, scientific advances and new rapid testing may make point-of-care hematology more accessible. It remains to be seen when such clinical capabilities can be effectively implemented.
+
+Given that rural areas may have high infection rates, it may be prudent to approach untargeted iron supplementation with caution as it may cause more detriment than benefit. In clearly iron-deficient populations, there should be continued availability of IFA tablets. Monitoring programs should be in place to assess the compliance, and regular supervision is advisable to ensure that monitoring is carried out effectively. Food-based approaches may be the most acceptable method to improve iron intakes in such populations. Because food fortification programs require effective coverage, accessibility and equitable distribution to be successful, complementary practices that can be easily performed at the household level, such as healthy and balanced food preparation to reduce phytate content in foods, co-consumption of meals with iron promoters or cooking in cast iron pots, should be encouraged. Iron-rich traditional hardy crops, such as pearl millet and sorghum, can improve the iron status and health of at-risk communities. Biofortification can further enhance the iron content in these cereals. Looking ahead, the ability of biofortification to make a nutritionally significant impact on the iron status in India is dependent on collaborative efforts between the policy makers, agricultural research institutes, food and seed companies and farmers.
+
+For the above interventions to be successful, there is a strong need to increase education on sanitary guidelines and implementable strategies to improve nutrition. Only under such circumstances can diet-based interventions yield desirable results.
+
+Acknowledgments
+
+The authors would like to thank Dennis D. Miller, Xin Gen Lei and Shuang Qiu for their inputs on the manuscript.
+
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+Supplementary Materials
+
+The following are available online at https://www.mdpi.com/article/10.3390/nu13103538/s1, Figure S1: Fortification logo used in India., Table S1: Recommended dietary allowances (RDA) for iron for Indian Council of Medical Research (ICMR) as compared to U.S. Institute of Medicine (IOM) recommendations (mg/d), Table S2: Previous iron and folic acid (IFA) supplementation programs in India.
+
+Click here for additional data file.
+
+Author Contributions
+
+Conceptualization, O.I.P.-Z. and R.S.B.; resources, O.I.P.-Z.; writing—original draft preparation, R.S.B.; writing—review and editing, O.I.P.-Z., funding acquisition, O.I.P.-Z. and R.S.B. All authors have read and agreed to the published version of the manuscript.
+
+Funding
+
+The first author acknowledges financial support from the Tata-Cornell Institute for Agriculture and Nutrition, Cornell University, Ithaca, NY, United States.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest.
+
+References
+
+AntonidesA. SchoonderwoerdA.C. ScholzG. BergB.M. NordquistR.E. van der StaayF.J. Pre-Weaning Dietary Iron Deficiency Impairs Spatial Learning and Memory in the Cognitive Holeboard Task in PigletsFront. Behav. Neurosci.2015929110.3389/fnbeh.2015.0029126578919PMC4626557
+
+Pre-Weaning Dietary Iron Deficiency Impairs Spatial Learning and Memory in the Cognitive Holeboard Task in Piglets
+
+DíazJ.R. de las CagigasA. RodríguezR. Micronutrient Deficiencies in Developing and Affluent CountriesEur. J. Clin. Nutr.200357S70S7210.1038/sj.ejcn.160182012947458
+
+Micronutrient Deficiencies in Developing and Affluent Countries
+
+Institute of Medicine (U.S.) Panel on Micronutrients Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and ZincNational Academies PressWashington, DC, USA200125057538
+
+ZimmermannM.B. HurrellR.F. Nutritional Iron DeficiencyLancet200737051152010.1016/S0140-6736(07)61235-517693180
+
+Nutritional Iron Deficiency
+
+CamaschellaC. Iron DeficiencyBlood2019133303910.1182/blood-2018-05-81594430401704
+
+Iron Deficiency
+
+World Health Organization The Global Prevalence of Anaemia in 2011WHOGeneva, Switzerland2015
+
+DubéC. RostomA. SyR. CranneyA. SaloojeeN. GarrittyC. SampsonM. ZhangL. YazdiF. MamaladzeV. The Prevalence of Celiac Disease in Average-Risk and at-Risk Western European Populations: A Systematic ReviewGastroenterology2005128S57S6710.1053/j.gastro.2005.02.01415825128
+
+The Prevalence of Celiac Disease in Average-Risk and at-Risk Western European Populations: A Systematic Review
+
+AbbaspourN. HurrellR. KelishadiR. Review on Iron and Its Importance for Human HealthJ. Res. Med. Sci.20141916417424778671PMC3999603
+
+Review on Iron and Its Importance for Human Health
+
+SembaR.D. BloemM.W. The Anemia of Vitamin A Deficiency: Epidemiology and PathogenesisEur. J. Clin. Nutr.20025627128110.1038/sj.ejcn.160132011965502
+
+The Anemia of Vitamin A Deficiency: Epidemiology and Pathogenesis
+
+AtkinsonM.A. MelamedM.L. KumarJ. RoyC.N. MillerE.R. FurthS.L. FadrowskiJ.J. Vitamin D, Race, and Risk for Anemia in ChildrenJ. Pediatr.2014164153158.e110.1016/j.jpeds.2013.08.06024112861PMC3872204
+
+Vitamin D, Race, and Risk for Anemia in Children
+
+SimJ.J. LacP.T. LiuI.L.A. MeguerditchianS.O. KumarV.A. KujubuD.A. RasgonS.A. Vitamin D Deficiency and Anemia: A Cross-Sectional StudyAnn. Hematol.20108944745210.1007/s00277-009-0850-319841921PMC2840674
+
+Vitamin D Deficiency and Anemia: A Cross-Sectional Study
+
+PlessowR. AroraN.K. BrunnerB. TzogiouC. EichlerK. BrüggerU. WieserS. Social Costs of Iron Deficiency Anemia in 6–59-Month-Old Children in IndiaPLoS ONE201510e013658110.1371/journal.pone.013658126313356PMC4552473
+
+Social Costs of Iron Deficiency Anemia in 6–59-Month-Old Children in India
+
+SwaminathanS. GhoshS. VargheseJ.S. SachdevH.S. KurpadA.V. ThomasT. Dietary Iron Intake and Anemia Are Weakly Associated, Limiting Effective Iron Fortification Strategies in IndiaJ. Nutr.201914983183910.1093/jn/nxz00931050752
+
+Dietary Iron Intake and Anemia Are Weakly Associated, Limiting Effective Iron Fortification Strategies in India
+
+SanchezP.A. SwaminathanM.S. Hunger in Africa: The Link between Unhealthy People and Unhealthy SoilsLancet200536544244410.1016/S0140-6736(05)17834-915680461
+
+Hunger in Africa: The Link between Unhealthy People and Unhealthy Soils
+
+IipsI. National Family Health Survey (NFHS-4) 2015-2016International Institute for Population Sciences (IIPS)Mumbai, India2017791846
+
+International Institute for Population Sciences (IIPS) National Family Health Survey (NFHS-3) 2005-2006, Volume 1Government of India, IIPSMumbai, India2007
+
+MeenakshiJ.V. Trends and Patterns in the Triple Burden of Malnutrition in IndiaAgric. Econ.20164711513410.1111/agec.12304
+
+Trends and Patterns in the Triple Burden of Malnutrition in India
+
+BlackR.E. AllenL.H. BhuttaZ.A. CaulfieldL.E. de OnisM. EzzatiM. MathersC. RiveraJ. Maternal and Child Undernutrition: Global and Regional Exposures and Health ConsequencesLancet200837124326010.1016/S0140-6736(07)61690-018207566
+
+Maternal and Child Undernutrition: Global and Regional Exposures and Health Consequences
+
+PetryN. OlofinI. HurrellR.F. BoyE. WirthJ.P. MoursiM. Donahue AngelM. RohnerF. The Proportion of Anemia Associated with Iron Deficiency in Low, Medium, and High Human Development Index Countries: A Systematic Analysis of National SurveysNutrients2016869310.3390/nu811069327827838PMC5133080
+
+The Proportion of Anemia Associated with Iron Deficiency in Low, Medium, and High Human Development Index Countries: A Systematic Analysis of National Surveys
+
+RahmanM.M. AbeS.K. RahmanM.S. KandaM. NaritaS. BilanoV. OtaE. GilmourS. ShibuyaK. Maternal Anemia and Risk of Adverse Birth and Health Outcomes in Low- and Middle-Income Countries: Systematic Review and Meta-Analysis1,2Am. J. Clin. Nutr.201610349550410.3945/ajcn.115.10789626739036
+
+Maternal Anemia and Risk of Adverse Birth and Health Outcomes in Low- and Middle-Income Countries: Systematic Review and Meta-Analysis1,2
+
+Indian Council of Medical Research Public Health Foundation of India Institute for Health Metrics and Evaluation India: Health of the Nation’s States: The India State-Level Disease Burden Initiative: Disease Burden Trends in the States of India, 1990 to 2016ICMRNew Delhi, IndiaPHFINew Delhi, IndiaIHMENew Delhi, India2017
+
+EdelsteinS. Food Science: An Ecological ApproachJones & Bartlett PublishersBurlington, MA, USA2014
+
+Office of the Registrar General and Census Commissioner of IndiaSample Registration System Baseline Survey2014Available online: https://www.censusindia.gov.in/vital_statistics/baseline%20TABLES07062016.pdf(accessed on 4 July 2020)
+
+Sample Registration System Baseline Survey
+
+AgrawalS. MillettC.J. DhillonP.K. SubramanianS. EbrahimS. Type of Vegetarian Diet, Obesity and Diabetes in Adult Indian PopulationNutr. J.20141311810.1186/1475-2891-13-8925192735PMC4168165
+
+Type of Vegetarian Diet, Obesity and Diabetes in Adult Indian Population
+
+KraemerK. Nutritional AnemiaSight and Life PressBasel, Switzerland2007
+
+BaechS.B. HansenM. BukhaveK. JensenM. SørensenS.S. KristensenL. PurslowP.P. SkibstedL.H. SandströmB. Nonheme-Iron Absorption from a Phytate-Rich Meal Is Increased by the Addition of Small Amounts of Pork MeatAm. J. Clin. Nutr.20037717317910.1093/ajcn/77.1.17312499338
+
+Nonheme-Iron Absorption from a Phytate-Rich Meal Is Increased by the Addition of Small Amounts of Pork Meat
+
+Navas-CarreteroS. Pérez-GranadosA.M. SarriáB. CarbajalA. PedrosaM.M. RoeM.A. Fairweather-TaitS.J. VaqueroM.P. Oily Fish Increases Iron Bioavailability of a Phytate Rich Meal in Young Iron Deficient WomenJ. Am. Coll Nutr.2008279610110.1080/07315724.2008.1071968018460487
+
+Oily Fish Increases Iron Bioavailability of a Phytate Rich Meal in Young Iron Deficient Women
+
+NairK.M. IyengarV. Iron Content, Bioavailability & Factors Affecting Iron Status of IndiansIndian J. Med. Res.200913063464520090120
+
+Iron Content, Bioavailability & Factors Affecting Iron Status of Indians
+
+VenderleyA.M. CampbellW.W. Vegetarian Diets: Nutritional Considerations for AthletesSports Med.20063629330510.2165/00007256-200636040-0000216573356
+
+Vegetarian Diets: Nutritional Considerations for Athletes
+
+HuntJ.R. Bioavailability of Iron, Zinc, and Other Trace Minerals from Vegetarian DietsAm. J. Clin. Nutr.200378633S639S10.1093/ajcn/78.3.633S12936958
+
+Bioavailability of Iron, Zinc, and Other Trace Minerals from Vegetarian Diets
+
+MeyersL.D. Pitzi HellwigJ. OttenJ.J. Dietary Reference Intakes: The Essential Guide to Nutrient RequirementsNational Academies PressWashington, DC, USA2006
+
+DixitA.A. AzarK.M.J. GardnerC.D. PalaniappanL.P. Incorporation of Whole, Ancient Grains into a Modern Asian Indian Diet: Practical Strategies to Reduce the Burden of Chronic DiseaseNutr. Rev.20116947948810.1111/j.1753-4887.2011.00411.x21790614PMC3146027
+
+Incorporation of Whole, Ancient Grains into a Modern Asian Indian Diet: Practical Strategies to Reduce the Burden of Chronic Disease
+
+National Sample Survey Office Nutritional Intake in India, 2011–2012, NSS 68th RoundReport No. 560Ministry of Statistics and Programme Implementation, Government of IndiaNew Delhi, India2014
+
+OECD FAO Agricultural Outlook 2018–2027 OECD/FAO Agricultural Statistics (2018)OECD PublishingParis, FranceFAORome, Italy2018
+
+YenC.-E. YenC.-H. HuangM.-C. ChengC.-H. HuangY.-C. Dietary Intake and Nutritional Status of Vegetarian and Omnivorous Preschool Children and Their Parents in TaiwanNutr. Res.20082843043610.1016/j.nutres.2008.03.01219083442
+
+Dietary Intake and Nutritional Status of Vegetarian and Omnivorous Preschool Children and Their Parents in Taiwan
+
+KimM.-H. BaeY.J. Postmenopausal Vegetarians’ Low Serum Ferritin Level May Reduce the Risk for Metabolic SyndromeBiol Trace Elem. Res.2012149344110.1007/s12011-012-9405-x22528775
+
+Postmenopausal Vegetarians’ Low Serum Ferritin Level May Reduce the Risk for Metabolic Syndrome
+
+LeonardA.J. ChalmersK.A. CollinsC.E. PattersonA.J. The Effect of Nutrition Knowledge and Dietary Iron Intake on Iron Status in Young WomenAppetite20148122523110.1016/j.appet.2014.06.02124972132
+
+The Effect of Nutrition Knowledge and Dietary Iron Intake on Iron Status in Young Women
+
+AlexanderD. BallM.J. MannJ. Nutrient Intake and Haematological Status of Vegetarians and Age-Sex Matched OmnivoresEur. J. Clin. Nutr.1994485385467956998
+
+Nutrient Intake and Haematological Status of Vegetarians and Age-Sex Matched Omnivores
+
+ReddyS. SandersT.A. Haematological Studies on Pre-Menopausal Indian and Caucasian Vegetarians Compared with Caucasian OmnivoresBr. J. Nutr.19906433133810.1079/BJN199000352223738
+
+Haematological Studies on Pre-Menopausal Indian and Caucasian Vegetarians Compared with Caucasian Omnivores
+
+SambolS. ŠtimacD. OrlićŽ. GuinaT. Haematological, Biochemical and Bone Density Parameters in Vegetarians and Non-VegetariansWest. Indian Med. J.20095851220583676
+
+Haematological, Biochemical and Bone Density Parameters in Vegetarians and Non-Vegetarians
+
+DeriemaekerP. AerenhoutsD. De RidderD. HebbelinckM. ClarysP. Health Aspects, Nutrition and Physical Characteristics in Matched Samples of Institutionalized Vegetarian and Non-Vegetarian Elderly (>65yrs)Nutr. Metab.201183710.1186/1743-7075-8-3721672249PMC3135511
+
+Health Aspects, Nutrition and Physical Characteristics in Matched Samples of Institutionalized Vegetarian and Non-Vegetarian Elderly (>65yrs)
+
+LattaD. LiebmanM. Iron and Zinc Status of Vegetarian and Nonvegetarian MalesNutr. Rep. Int.198414141148
+
+Iron and Zinc Status of Vegetarian and Nonvegetarian Males
+
+AndersonB.M. GibsonR.S. SabryJ.H. The Iron and Zinc Status of Long-Term Vegetarian WomenAm. J. Clin. Nutr.1981341042104810.1093/ajcn/34.6.10427234735
+
+The Iron and Zinc Status of Long-Term Vegetarian Women
+
+National Nutrition Monitoring Bureau Diet & Nutritional Status of Population and Prevalence of Hypertension among Adults in Rural AreasTechnical Report No. 24National Institute of Nutrition, Indian Council of Medical ResearchHyderabad, India2006
+
+RaoN.D. MinJ. DeFriesR. Ghosh-JerathS. ValinH. FanzoJ. Healthy, Affordable and Climate-Friendly Diets in IndiaGlob. Environ. Chang.20184915416510.1016/j.gloenvcha.2018.02.013
+
+Healthy, Affordable and Climate-Friendly Diets in India
+
+NairK.P.M. AugustineL.F. Country-Specific Nutrient Requirements & Recommended Dietary Allowances for Indians: Current Status & Future DirectionsIndian J. Med. Res.20181485225303066697910.4103/ijmr.IJMR_1762_18PMC6366259
+
+Country-Specific Nutrient Requirements & Recommended Dietary Allowances for Indians: Current Status & Future Directions
+
+GómezM.I. BarrettC.B. RaneyT. Pinstrup-AndersenP. MeermanJ. CroppenstedtA. CarismaB. ThompsonB. Post-Green Revolution Food Systems and the Triple Burden of MalnutritionFood Policy20134212913810.1016/j.foodpol.2013.06.009
+
+Post-Green Revolution Food Systems and the Triple Burden of Malnutrition
+
+PingaliP.L. Green Revolution: Impacts, Limits, and the Path AheadProc. Natl. Acad. Sci. USA2012109123021230810.1073/pnas.091295310922826253PMC3411969
+
+Green Revolution: Impacts, Limits, and the Path Ahead
+
+MillerD.D. WelchR.M. Food System Strategies for Preventing Micronutrient MalnutritionFood Policy20134211512810.1016/j.foodpol.2013.06.008
+
+Food System Strategies for Preventing Micronutrient Malnutrition
+
+Prinsen GeerligsP.D. BrabinB.J. HartD.J. Fairweather-TaitS.J. Iron Contents of Malawian Foods When Prepared in Iron Cooking PotsInt. J. Vitam Nutr. Res.200474212610.1024/0300-9831.74.1.2115060897
+
+Iron Contents of Malawian Foods When Prepared in Iron Cooking Pots
+
+KulkarniS.A. EkboteV.H. SonawaneA. JeyakumarA. ChiplonkarS.A. KhadilkarA.V. Beneficial Effect of Iron Pot Cooking on Iron StatusIndian J. Pediatr20138098598910.1007/s12098-013-1066-z23868537
+
+Beneficial Effect of Iron Pot Cooking on Iron Status
+
+AdishA.A. EsreyS.A. GyorkosT.W. Jean-BaptisteJ. RojhaniA. Effect of Consumption of Food Cooked in Iron Pots on Iron Status and Growth of Young Children: A Randomised TrialLancet199935371271610.1016/S0140-6736(98)04450-X10073514
+
+Effect of Consumption of Food Cooked in Iron Pots on Iron Status and Growth of Young Children: A Randomised Trial
+
+BrittinH.C. NossamanC.E. Iron Content of Food Cooked in Iron UtensilsJ. Am. Diet. Assoc.1986868979013722654
+
+Iron Content of Food Cooked in Iron Utensils
+
+ChengY.J. BrittinH.C. Iron in Food: Effect of Continued Use of Iron CookwareJ. Food Sci.19915658458510.1111/j.1365-2621.1991.tb05331.x
+
+Iron in Food: Effect of Continued Use of Iron Cookware
+
+DroverD.P. MaddocksI. Iron Content of Native FoodsPNG Med. J.19751815171061443
+
+Iron Content of Native Foods
+
+MartinezF.E. VannucchiH. Bioavailability of Iron Added to the Diet by Cooking Food in an Iron PotNutr. Res.1986642142810.1016/S0271-5317(86)80183-X
+
+Bioavailability of Iron Added to the Diet by Cooking Food in an Iron Pot
+
+CharlesC.V. DeweyC.E. DaniellW.E. SummerleeA.J.S. Iron-Deficiency Anaemia in Rural Cambodia: Community Trial of a Novel Iron Supplementation TechniqueEur. J. Public Health201121434810.1093/eurpub/ckp23720110274
+
+Iron-Deficiency Anaemia in Rural Cambodia: Community Trial of a Novel Iron Supplementation Technique
+
+ArcanjoF.P.N. MacêdoD.R.R. SantosP.R. ArcanjoC.P.C. Iron Pots for the Prevention and Treatment of Anemia in PreschoolersIndian J. Pediatr.20188562563110.1007/s12098-017-2604-x29322365
+
+Iron Pots for the Prevention and Treatment of Anemia in Preschoolers
+
+BorigatoE.V. MartinezF.E. Iron Nutritional Status Is Improved in Brazilian Preterm Infants Fed Food Cooked in Iron PotsJ. Nutr.199812885585910.1093/jn/128.5.8559566993
+
+Iron Nutritional Status Is Improved in Brazilian Preterm Infants Fed Food Cooked in Iron Pots
+
+Kröger-OhlsenM.V. TrúgvasonT. SkibstedL.H. MichaelsenK.F. Release of Iron into Foods Cooked in an Iron Pot: Effect of PH, Salt, and Organic AcidsJ. Food Sci.2002673301330310.1111/j.1365-2621.2002.tb09582.x
+
+Release of Iron into Foods Cooked in an Iron Pot: Effect of PH, Salt, and Organic Acids
+
+TalleyL. WoodruffB.A. SealA. TrippK. MselleL.S. AbdallaF. BhatiaR. MirghaniZ. Evaluation of the Effectiveness of Stainless Steel Cooking Pots in Reducing Iron-Deficiency Anaemia in Food Aid-Dependent PopulationsPublic Health Nutr.20101310711510.1017/S136898000900525419335940
+
+Evaluation of the Effectiveness of Stainless Steel Cooking Pots in Reducing Iron-Deficiency Anaemia in Food Aid-Dependent Populations
+
+KolliparaU.K. BrittinH.C. Increased Iron Content of Some Indian Foods Due to CookwareJ. Am. Diet. Assoc.19969650851010.1016/S0002-8223(96)00140-X8621879
+
+Increased Iron Content of Some Indian Foods Due to Cookware
+
+KumariM. GuptaS. LakshmiA.J. PrakashJ. Iron Bioavailability in Green Leafy Vegetables Cooked in Different UtensilsFood Chem.20048621722210.1016/j.foodchem.2003.08.017
+
+Iron Bioavailability in Green Leafy Vegetables Cooked in Different Utensils
+
+GeerligsP.P. BrabinB. MkumbwaA. BroadheadR. CuevasL.E. Acceptability of the Use of Iron Cooking Pots to Reduce Anaemia in Developing CountriesPublic Health Nutr.2002561962410.1079/PHN200234112372154
+
+Acceptability of the Use of Iron Cooking Pots to Reduce Anaemia in Developing Countries
+
+GeerligsP.D.P. BrabinB.J. OmariA.A. Food Prepared in Iron Cooking Pots as an Intervention for Reducing Iron Deficiency Anaemia in Developing Countries: A Systematic ReviewJ. Hum. Nutr. Diet.20031627528110.1046/j.1365-277X.2003.00447.x12859709
+
+Food Prepared in Iron Cooking Pots as an Intervention for Reducing Iron Deficiency Anaemia in Developing Countries: A Systematic Review
+
+PrasadR. SinghA. GargR. HosmaneG.B. Biomass Fuel Exposure and Respiratory Diseases in IndiaBioSci. Trends2012621922810.5582/bst.2012.v6.5.21923229114
+
+Biomass Fuel Exposure and Respiratory Diseases in India
+
+PageC.M. PatelA. HibberdP.L. Does Smoke from Biomass Fuel Contribute to Anemia in Pregnant Women in Nagpur, India? A Cross-Sectional StudyPLoS ONE201510e012789010.1371/journal.pone.012789026024473PMC4449186
+
+Does Smoke from Biomass Fuel Contribute to Anemia in Pregnant Women in Nagpur, India? A Cross-Sectional Study
+
+DuttaA. RayM.R. BanerjeeA. Systemic Inflammatory Changes and Increased Oxidative Stress in Rural Indian Women Cooking with Biomass FuelsToxicol. Appl. Pharmacol.201226125526210.1016/j.taap.2012.04.00422521606
+
+Systemic Inflammatory Changes and Increased Oxidative Stress in Rural Indian Women Cooking with Biomass Fuels
+
+BharatiP. ShomeS. ChakrabartyS. BharatiS. PalM. Burden of Anemia and Its Socioeconomic Determinants among Adolescent Girls in IndiaFood Nutr. Bull.20093021722610.1177/15648265090300030219927601
+
+Burden of Anemia and Its Socioeconomic Determinants among Adolescent Girls in India
+
+GallowayR. DuschE. ElderL. AchadiE. GrajedaR. HurtadoE. FavinM. KananiS. MarsabanJ. MedaN. Women’s Perceptions of Iron Deficiency and Anemia Prevention and Control in Eight Developing CountriesSoc. Sci. Med.20025552954410.1016/S0277-9536(01)00185-X12188461
+
+Women’s Perceptions of Iron Deficiency and Anemia Prevention and Control in Eight Developing Countries
+
+GuptaS. PingaliP. Pinstrup-AndersenP. Women’s Empowerment and Nutrition Status: The Case of Iron Deficiency in IndiaFood Policy20198810176310.1016/j.foodpol.2019.101763
+
+Women’s Empowerment and Nutrition Status: The Case of Iron Deficiency in India
+
+WHO UNICEF Progress on Drinking Water, Sanitation and Hygiene: 2017 Update and SDG BaselinesWorld Health Organization (WHO)Geneva, SwitzerlandUnited Nations Children’s Fund (UNICEF)New York, NY, USA2017110
+
+WeissG. GoodnoughL.T. Anemia of Chronic DiseaseN. Engl. J. Med.20053521011102310.1056/NEJMra04180915758012
+
+Anemia of Chronic Disease
+
+WoodR.J. RonnenbergA. KingJ.C. CousinsR.J. DunnsJ.T. BurkR.F. LevanderO.A. Modern nutrition in health and diseaseLippincott’s Illustrated Reviews BiochemistryLippincott Williams & WilkinsBaltimore, MD, USA2005248270
+
+Modern nutrition in health and disease
+
+McMahonL.P. Iron Deficiency in PregnancyObs. Med.20103172410.1258/om.2010.100004PMC498976927582835
+
+Iron Deficiency in Pregnancy
+
+UmbreitJ. Iron Deficiency: A Concise ReviewAm. J. Hematol.20057822523110.1002/ajh.2024915726599
+
+Iron Deficiency: A Concise Review
+
+FisherA.L. NemethE. Iron Homeostasis during PregnancyAm. J. Clin. Nutr.20171061567S1574S10.3945/ajcn.117.15581229070542PMC5701706
+
+Iron Homeostasis during Pregnancy
+
+GuptaR. RamjiS. Effect of Delayed Cord Clamping on Iron Stores in Infants Born to Anemic Mothers: A Randomized Controlled TrialIndian Pediatr.20023913013511867842
+
+Effect of Delayed Cord Clamping on Iron Stores in Infants Born to Anemic Mothers: A Randomized Controlled Trial
+
+FarrarD. AireyR. LawG.R. TuffnellD. CattleB. DuleyL. Measuring Placental Transfusion for Term Births: Weighing Babies with Cord IntactBJOG Int. J. Obstet. Gynaecol.2011118707510.1111/j.1471-0528.2010.02781.x21083868
+
+Measuring Placental Transfusion for Term Births: Weighing Babies with Cord Intact
+
+ChaparroC.M. NeufeldL.M. Tena AlavezG. Eguia-Líz CedilloR. DeweyK.G. Effect of Timing of Umbilical Cord Clamping on Iron Status in Mexican Infants: A Randomised Controlled TrialLancet20063671997200410.1016/S0140-6736(06)68889-216782490
+
+Effect of Timing of Umbilical Cord Clamping on Iron Status in Mexican Infants: A Randomised Controlled Trial
+
+ChaparroC.M. Timing of Umbilical Cord Clamping: Effect on Iron Endowment of the Newborn and Later Iron StatusNutr. Rev.201169(Suppl. S1)S30S3610.1111/j.1753-4887.2011.00430.x22043880
+
+Timing of Umbilical Cord Clamping: Effect on Iron Endowment of the Newborn and Later Iron Status
+
+Ministry of Health and Family Welfare, Government of India Intensified National Iron Plus Initiative (I-NIPI)-Operational Guidelines for Programme Managers2018Available online: https://anemiamuktbharat.info/wp-content/uploads/2019/09/Anemia-Mukt-Bharat-Brochure_English.pdf(accessed on 30 March 2020)
+
+Intensified National Iron Plus Initiative (I-NIPI)-Operational Guidelines for Programme Managers
+
+SchollT.O. Iron Status during Pregnancy: Setting the Stage for Mother and InfantAm. J. Clin. Nutr.2005811218S1222S10.1093/ajcn/81.5.121815883455
+
+Iron Status during Pregnancy: Setting the Stage for Mother and Infant
+
+SteerP.J. Maternal Hemoglobin Concentration and Birth WeightAm. J. Clin. Nutr.2000711285S1287S10.1093/ajcn/71.5.1285s10799403
+
+Maternal Hemoglobin Concentration and Birth Weight
+
+United Nations Children’s Fund United Nations University World Health Organization Iron Deficiency Anemia: Assessment, Prevention, and Control. A Guide for Programme ManagersWHOGeneva, Switzerland2001
+
+SchollT.O. Maternal Iron Status: Relation to Fetal Growth, Length of Gestation, and Iron Endowment of the Neonate: Nutrition Reviews©, Vol. 69, No. S1Nutr. Rev.201169S23S2910.1111/j.1753-4887.2011.00429.x22043878PMC3227006
+
+Maternal Iron Status: Relation to Fetal Growth, Length of Gestation, and Iron Endowment of the Neonate: Nutrition Reviews©, Vol. 69, No. S1
+
+SchollT.O. HedigerM.L. FischerR.L. ShearerJ.W. Anemia vs Iron Deficiency: Increased Risk of Preterm Delivery in a Prospective StudyAm. J. Clin. Nutr.19925598598810.1093/ajcn/55.5.9851570808
+
+Anemia vs Iron Deficiency: Increased Risk of Preterm Delivery in a Prospective Study
+
+TotejaG.S. SinghP. DhillonB.S. SaxenaB.N. AhmedF.U. SinghR.P. PrakashB. VijayaraghavanK. SinghY. RaufA. Prevalence of Anemia among Pregnant Women and Adolescent Girls in 16 Districts of IndiaFood Nutr. Bull.20062731131510.1177/15648265060270040517209473
+
+Prevalence of Anemia among Pregnant Women and Adolescent Girls in 16 Districts of India
+
+ZamoraT.G. GuiangS.F. WidnessJ.A. GeorgieffM.K. Iron Is Prioritized to Red Blood Cells over the Brain in Phlebotomized Anemic Newborn LambsPediatr. Res.20167992292810.1038/pr.2016.2026866907PMC4899227
+
+Iron Is Prioritized to Red Blood Cells over the Brain in Phlebotomized Anemic Newborn Lambs
+
+LozoffB. BeardJ. ConnorJ. BarbaraF. GeorgieffM. SchallertT. Long-Lasting Neural and Behavioral Effects of Iron Deficiency in InfancyNutr. Rev.200664S34S4310.1301/nr.2006.may.S34-S4316770951PMC1540447
+
+Long-Lasting Neural and Behavioral Effects of Iron Deficiency in Infancy
+
+GeorgieffM.K. Iron Assessment to Protect the Developing BrainAm. J. Clin. Nutr.20171061588S1593S10.3945/ajcn.117.15584629070550PMC5701704
+
+Iron Assessment to Protect the Developing Brain
+
+GopinathS. SreelasyaK. KrishnaC. ShivalingappaD.B. Prevalence of Anemia in Pregnancy and Its Outcome in Rural Tertiary Care Centre in IndiaIndian J. Obstet. Gynecol. Res.20195104108
+
+Prevalence of Anemia in Pregnancy and Its Outcome in Rural Tertiary Care Centre in India
+
+VenkatachalamP.S. Iron Metabolism and Iron Deficiency in IndiaAm. J. Clin. Nutr.1968211156116110.1093/ajcn/21.10.11565686242
+
+Iron Metabolism and Iron Deficiency in India
+
+CachoN.T. LawrenceR.M. Innate Immunity and Breast MilkFront. Immunol.2017858410.3389/fimmu.2017.0058428611768PMC5447027
+
+Innate Immunity and Breast Milk
+
+World Health Organization UNICEF Indicators for Assessing Infant and Young Child Feeding PracticesPart 1: DefinitionsWHOGeneva, Switzerland2008
+
+AllowancesR.D. Nutrient Requirements and Recommended Dietary Allowances for IndiansNational Institute of Nutrition, Indian Council of Medical ResearchHyderabad, India2009
+
+RaoR. GeorgieffM.K. Iron Therapy for Preterm InfantsClin. Perinatol.200936274210.1016/j.clp.2008.09.01319161863PMC2657918
+
+Iron Therapy for Preterm Infants
+
+World Health Organization Infant and Young Child Feeding: Model Chapter for Textbooks for Medical Students and Allied Health ProfessionalsWHOGeneva, Switzerland200923905206
+
+CanfieldR.L. HendersonC.R. Cory-SlechtaD.A. CoxC. JuskoT.A. LanphearB.P. Intellectual Impairment in Children with Blood Lead Concentrations below 10 Μg per DeciliterN. Engl. J. Med.20033481517152610.1056/NEJMoa02284812700371PMC4046839
+
+Intellectual Impairment in Children with Blood Lead Concentrations below 10 Μg per Deciliter
+
+World Health Organization Childhood Lead PoisoningWHOGeneva, Switzerland2010
+
+MenonA.V. ChangJ. KimJ. Mechanisms of Divalent Metal Toxicity in Affective DisordersToxicology2016339587210.1016/j.tox.2015.11.00126551072PMC4724313
+
+Mechanisms of Divalent Metal Toxicity in Affective Disorders
+
+LanphearB.P. HornungR. HoM. HowardC.R. EberlyS. KnaufK. EberleS. Environmental Lead Exposure during Early ChildhoodJ. Pediatr.2002140404710.1067/mpd.2002.12051311815762
+
+Environmental Lead Exposure during Early Childhood
+
+JainN.B. LadenF. GullerU. ShankarA. KazaniS. GarshickE. Relation between Blood Lead Levels and Childhood Anemia in IndiaAm. J. Epidemiol.200516196897310.1093/aje/kwi12615870161
+
+Relation between Blood Lead Levels and Childhood Anemia in India
+
+PatelA.B. WilliamsS.V. FrumkinH. KondawarV.K. GlickH. GanjuA.K. Blood Lead in Children and Its Determinants in Nagpur, IndiaInt. J. Occup. Environ. Health2001711912610.1179/oeh.2001.7.2.11911373042
+
+Blood Lead in Children and Its Determinants in Nagpur, India
+
+ZimmermannM.B. MuthayyaS. MorettiD. KurpadA. HurrellR.F. Iron Fortification Reduces Blood Lead Levels in Children in Bangalore, IndiaPediatrics20061172014202110.1542/peds.2005-244016740843
+
+Iron Fortification Reduces Blood Lead Levels in Children in Bangalore, India
+
+KalraV. ChitralekhaK.T. DuaT. PandeyR.M. GuptaY. Blood Lead Levels and Risk Factors for Lead Toxicity in Children from Schools and an Urban Slum in DelhiJ. Trop. Pediatr.20034912112310.1093/tropej/49.2.12112729296
+
+Blood Lead Levels and Risk Factors for Lead Toxicity in Children from Schools and an Urban Slum in Delhi
+
+NichaniV. LiW.-I. SmithM.A. NoonanG. KulkarniM. KodavorM. NaeherL.P. Blood Lead Levels in Children after Phase-out of Leaded Gasoline in Bombay, IndiaSci. Total Environ.20063639510610.1016/j.scitotenv.2005.06.03316181659
+
+Blood Lead Levels in Children after Phase-out of Leaded Gasoline in Bombay, India
+
+World Health Organization Serum Ferritin Concentrations for the Assessment of Iron Status and Iron Deficiency in PopulationsVitamin and Mineral Nutrition Information SystemWHOGeneva, Switzerland2011
+
+Serum Ferritin Concentrations for the Assessment of Iron Status and Iron Deficiency in Populations
+
+WieringaF.T. DijkhuizenM.A. WestC.E. Northrop-ClewesC.A. Muhilal Estimation of the Effect of the Acute Phase Response on Indicators of Micronutrient Status in Indonesian InfantsJ. Nutr.20021323061306610.1093/jn/131.10.306112368396
+
+Muhilal Estimation of the Effect of the Acute Phase Response on Indicators of Micronutrient Status in Indonesian Infants
+
+BerlinT. MeyerA. Rotman-PikielnyP. NaturA. LevyY. Soluble Transferrin Receptor as a Diagnostic Laboratory Test for Detection of Iron Deficiency Anemia in Acute Illness of Hospitalized PatientsIsr. Med. Assoc. J.201113969821443035
+
+Soluble Transferrin Receptor as a Diagnostic Laboratory Test for Detection of Iron Deficiency Anemia in Acute Illness of Hospitalized Patients
+
+AndrewsN.C. Disorders of Iron MetabolismN. Engl. J. Med.19993411986199510.1056/NEJM19991223341260710607817
+
+Disorders of Iron Metabolism
+
+CookJ.D. Diagnosis and Management of Iron-Deficiency AnaemiaBest Pract. Res. Clin. Haematol.20051831933210.1016/j.beha.2004.08.02215737893
+
+Diagnosis and Management of Iron-Deficiency Anaemia
+
+WHO CDC WHO|Assessing the Iron Status of PopulationsJoint World Health Organization/Centers for Disease Control and Prevention Technical Consultation on the Assessment of Iron Status at the Population Level (2004: Geneva, Switzerland)World Health OrganizationGeneva, Switzerland2007
+
+WiansF.H. UrbanJ.E. KefferJ.H. KroftS.H. Discriminating Between Iron Deficiency Anemia and Anemia of Chronic Disease Using Traditional Indices of Iron Status vs Transferrin Receptor ConcentrationAm. J. Clin. Pathol.200111511211810.1309/6L34-V3AR-DW39-DH3011190796
+
+Discriminating Between Iron Deficiency Anemia and Anemia of Chronic Disease Using Traditional Indices of Iron Status vs Transferrin Receptor Concentration
+
+CamaschellaC. Iron-Deficiency AnemiaN. Engl. J. Med.20153721832184310.1056/NEJMra140103825946282
+
+Iron-Deficiency Anemia
+
+ThuyP.V. BergerJ. DavidssonL. KhanN.C. LamN.T. CookJ.D. HurrellR.F. KhoiH.H. Regular Consumption of NaFeEDTA-Fortified Fish Sauce Improves Iron Status and Reduces the Prevalence of Anemia in Anemic Vietnamese WomenAm. J. Clin. Nutr.20037828429010.1093/ajcn/78.2.28412885710
+
+Regular Consumption of NaFeEDTA-Fortified Fish Sauce Improves Iron Status and Reduces the Prevalence of Anemia in Anemic Vietnamese Women
+
+MuthayyaS. ThankachanP. HirveS. AmalrajanV. ThomasT. LubreeH. AgarwalD. SrinivasanK. HurrellR.F. YajnikC.S. Iron Fortification of Whole Wheat Flour Reduces Iron Deficiency and Iron Deficiency Anemia and Increases Body Iron Stores in Indian School-Aged ChildrenJ. Nutr.20121421997200310.3945/jn.111.15513523014487
+
+Iron Fortification of Whole Wheat Flour Reduces Iron Deficiency and Iron Deficiency Anemia and Increases Body Iron Stores in Indian School-Aged Children
+
+RiveraJ.A. ShamahT. VillalpandoS. MonterrubioE. Effectiveness of a Large-Scale Iron-Fortified Milk Distribution Program on Anemia and Iron Deficiency in Low-Income Young Children in MexicoAm. J. Clin. Nutr.20109143143910.3945/ajcn.2009.2810420016011
+
+Effectiveness of a Large-Scale Iron-Fortified Milk Distribution Program on Anemia and Iron Deficiency in Low-Income Young Children in Mexico
+
+MorettiD. ZimmermannM.B. MuthayyaS. ThankachanP. LeeT.-C. KurpadA.V. HurrellR.F. Extruded Rice Fortified with Micronized Ground Ferric Pyrophosphate Reduces Iron Deficiency in Indian Schoolchildren: A Double-Blind Randomized Controlled TrialAm. J. Clin. Nutr.20068482282910.1093/ajcn/84.4.82217023709
+
+Extruded Rice Fortified with Micronized Ground Ferric Pyrophosphate Reduces Iron Deficiency in Indian Schoolchildren: A Double-Blind Randomized Controlled Trial
+
+BallotD.E. MacPhailA.P. BothwellT.H. GilloolyM. MayetF.G. Fortification of Curry Powder with NaFe(111)EDTA in an Iron-Deficient Population: Report of a Controlled Iron-Fortification TrialAm. J. Clin. Nutr.19894916216910.1093/ajcn/49.1.1622492140
+
+Fortification of Curry Powder with NaFe(111)EDTA in an Iron-Deficient Population: Report of a Controlled Iron-Fortification Trial
+
+ViteriF.E. García-IbañezR. TorúnB. Sodium Iron NaFeEDTA as an Iron Fortification Compound in Central America. Absorption StudiesAm. J. Clin. Nutr.19783196197110.1093/ajcn/31.6.96196688
+
+Sodium Iron NaFeEDTA as an Iron Fortification Compound in Central America. Absorption Studies
+
+ViteriF.E. AlvarezE. BatresR. TorúnB. PinedaO. MejíaL.A. SylviJ. Fortification of Sugar with Iron Sodium Ethylenediaminotetraacetate (FeNaEDTA) Improves Iron Status in Semirural Guatemalan PopulationsAm. J. Clin. Nutr.1995611153116310.1093/ajcn/61.5.11537733042
+
+Fortification of Sugar with Iron Sodium Ethylenediaminotetraacetate (FeNaEDTA) Improves Iron Status in Semirural Guatemalan Populations
+
+MajumdarI. PaulP. TalibV.H. RangaS. The Effect of Iron Therapy on the Growth of Iron-replete and Iron-deplete ChildrenJ. Trop. Pediatr.200349848810.1093/tropej/49.2.8412729289
+
+The Effect of Iron Therapy on the Growth of Iron-replete and Iron-deplete Children
+
+IdjradinataP. WatkinsW.E. PollittE. Adverse Effect of Iron Supplementation on Weight Gain of Iron-Replete Young ChildrenLancet19943431252125410.1016/S0140-6736(94)92151-27910275
+
+Adverse Effect of Iron Supplementation on Weight Gain of Iron-Replete Young Children
+
+JaeggiT. KortmanG.A.M. MorettiD. ChassardC. HoldingP. DostalA. BoekhorstJ. TimmermanH.M. SwinkelsD.W. TjalsmaH. Iron Fortification Adversely Affects the Gut Microbiome, Increases Pathogen Abundance and Induces Intestinal Inflammation in Kenyan InfantsGut20156473174210.1136/gutjnl-2014-30772025143342
+
+Iron Fortification Adversely Affects the Gut Microbiome, Increases Pathogen Abundance and Induces Intestinal Inflammation in Kenyan Infants
+
+SazawalS. BlackR.E. RamsanM. ChwayaH.M. StoltzfusR.J. DuttaA. DhingraU. KaboleI. DebS. OthmanM.K. Effects of Routine Prophylactic Supplementation with Iron and Folic Acid on Admission to Hospital and Mortality in Preschool Children in a High Malaria Transmission Setting: Community-Based, Randomised, Placebo-Controlled TrialLancet200636713314310.1016/S0140-6736(06)67962-216413877
+
+Effects of Routine Prophylactic Supplementation with Iron and Folic Acid on Admission to Hospital and Mortality in Preschool Children in a High Malaria Transmission Setting: Community-Based, Randomised, Placebo-Controlled Trial
+
+SoofiS. CousensS. IqbalS.P. AkhundT. KhanJ. AhmedI. ZaidiA.K.M. BhuttaZ.A. Effect of Provision of Daily Zinc and Iron with Several Micronutrients on Growth and Morbidity among Young Children in Pakistan: A Cluster-Randomised TrialLancet2013382294010.1016/S0140-6736(13)60437-723602230
+
+Effect of Provision of Daily Zinc and Iron with Several Micronutrients on Growth and Morbidity among Young Children in Pakistan: A Cluster-Randomised Trial
+
+MithraP. UnnikrishnanB. RekhaT. NithinK. MohanK. KulkarniV. KulkarniV. AgarwalD. Compliance with Iron-Folic Acid (IFA) Therapy among Pregnant Women in an Urban Area of South IndiaAfr. Health Sci.20131388088510.4314/ahs.v13i4.324940307PMC4056486
+
+Compliance with Iron-Folic Acid (IFA) Therapy among Pregnant Women in an Urban Area of South India
+
+Supreme Court of India People’s Union for Civil Liberties vs. Union of India & Ors (CWP 196/2001)2001Available online: https://www.escr-net.org/caselaw/2006/peoples-union-civil-liberties-v-union-india-ors-supreme-court-india-civil-original(accessed on 18 April 2020)
+
+Supreme Court of India People’s Union for Civil Liberties vs. Union of India & Ors (CWP 196/2001)
+
+KheraR. Mid-Day Meals: Looking AheadEcon. Political Wkly.2013481214
+
+Mid-Day Meals: Looking Ahead
+
+JayaramanR. SimrothD. The Impact of School Lunches on Primary School Enrollment: Evidence from India’s Midday Meal SchemeScand. J. Econ.20151171176120310.1111/sjoe.12116
+
+The Impact of School Lunches on Primary School Enrollment: Evidence from India’s Midday Meal Scheme
+
+AfridiF. The Impact of School Meals on School Participation: Evidence from Rural IndiaJ. Dev. Stud.2011471636165610.1080/00220388.2010.514330
+
+The Impact of School Meals on School Participation: Evidence from Rural India
+
+World Health Organization Guidelines on Food Fortification with MicronutrientsWHOGeneva, Switzerland2006
+
+Copenhagen Consensus Center, Copenhagen Consensus: The Results2004Available online: https://www.copenhagenconsensus.com/publication/copenhagen-consensus-final-results(accessed on 7 March 2020)
+
+Copenhagen Consensus Center, Copenhagen Consensus: The Results
+
+BaltussenR. KnaiC. SharanM. Iron Fortification and Iron Supplementation Are Cost-Effective Interventions to Reduce Iron Deficiency in Four Subregions of the WorldJ. Nutr.20041342678268410.1093/jn/134.10.267815465766
+
+Iron Fortification and Iron Supplementation Are Cost-Effective Interventions to Reduce Iron Deficiency in Four Subregions of the World
+
+Food Safety and Standards Authority of India Gazette Notification on Food Safety and Standards (Prohibition and Restrictions on Sales) Second Amendment Regulations, 2019 Relating to Revision in Sub-Regulation 2.3.12: Restriction on Sale of Common Salt.; 2019; REGD. NO. D. L.-33004/99Available online: https://fssai.gov.in/upload/uploadfiles/files/Gazette_Notification_Common_Salt_04_07_2019.pdf(accessed on 25 September 2021)
+
+Food Safety and Standards Authority of India Gazette Notification on Food Safety and Standards (Prohibition and Restrictions on Sales) Second Amendment Regulations, 2019 Relating to Revision in Sub-Regulation 2.3.12: Restriction on Sale of Common Salt.; 2019; REGD. NO. D. L.-33004/99
+
+GayerJ. SmithG. Micronutrient Fortification of Food in Southeast Asia: Recommendations from an Expert WorkshopNutrients2015764665810.3390/nu701064625608937PMC4303859
+
+Micronutrient Fortification of Food in Southeast Asia: Recommendations from an Expert Workshop
+
+United Nations WHO Preventing Iron Deficiency in Women and Children: Background and Consensus on Key Technical Issues and Resources for Advocacy, Planning and Implementing National ProgrammesINFBoston, MA, USAWHOGeneva, Switzerland1999
+
+GR. GuptaA. Fortification of Foods with Vitamin D in IndiaNutrients201463601362310.3390/nu609360125221975PMC4179178
+
+Fortification of Foods with Vitamin D in India
+
+HaasJ.D. RahnM. VenkatramananS. MarquisG.S. WengerM.J. Murray-KolbL.E. WesleyA.S. ReinhartG.A. Double-Fortified Salt Is Efficacious in Improving Indicators of Iron Deficiency in Female Indian Tea PickersJ. Nutr.201414495796410.3945/jn.113.18322824744318PMC4018955
+
+Double-Fortified Salt Is Efficacious in Improving Indicators of Iron Deficiency in Female Indian Tea Pickers
+
+AnderssonM. ThankachanP. MuthayyaS. GoudR.B. KurpadA.V. HurrellR.F. ZimmermannM.B. Dual Fortification of Salt with Iodine and Iron: A Randomized, Double-Blind, Controlled Trial of Micronized Ferric Pyrophosphate and Encapsulated Ferrous Fumarate in Southern IndiaAm. J. Clin. Nutr.200888137813871899687510.3945/ajcn.2008.26149
+
+Dual Fortification of Salt with Iodine and Iron: A Randomized, Double-Blind, Controlled Trial of Micronized Ferric Pyrophosphate and Encapsulated Ferrous Fumarate in Southern India
+
+VarmaJ.L. DasS. SankarR. MannarM.G.V. LevinsonF.J. HamerD.H. Community-Level Micronutrient Fortification of a Food Supplement in India: A Controlled Trial in Preschool Children Aged 36–66 MoAm. J. Clin. Nutr.2007851127113310.1093/ajcn/85.4.112717413115
+
+Community-Level Micronutrient Fortification of a Food Supplement in India: A Controlled Trial in Preschool Children Aged 36–66 Mo
+
+World Food Programme WFP India Improving Child Nutrition Through Rice Fortification in GajapatiWFPNew Delhi, India2016
+
+HussainS.Z. SinghB. RatherA.H. Efficacy of Micronutrient Fortified Extruded Rice in Improving the Iron and Vitamin A Status in Indian SchoolchildrenInt. J. Agric. Food Sci. Technol.20145227238
+
+Efficacy of Micronutrient Fortified Extruded Rice in Improving the Iron and Vitamin A Status in Indian Schoolchildren
+
+ThankachanP. MuthayyaS. SierksmaA. EilanderA. ThomasT. DuchateauG.S. FrenkenL.G.J. KurpadA.V. Helicobacter Pylori Infection Does Not Influence the Efficacy of Iron and Vitamin B 12 Fortification in Marginally Nourished Indian ChildrenEur. J. Clin. Nutr.2010641101110710.1038/ejcn.2010.12620683455
+
+Helicobacter Pylori Infection Does Not Influence the Efficacy of Iron and Vitamin B 12 Fortification in Marginally Nourished Indian Children
+
+ThankachanP. SelvamS. SurendranD. ChellanS. PaulineM. AbramsS.A. KurpadA.V. Efficacy of a Multi Micronutrient-Fortified Drink in Improving Iron and Micronutrient Status among Schoolchildren with Low Iron Stores in India: A Randomised, Double-Masked Placebo-Controlled TrialEur. J. Clin. Nutr.201367364110.1038/ejcn.2012.18823232585
+
+Efficacy of a Multi Micronutrient-Fortified Drink in Improving Iron and Micronutrient Status among Schoolchildren with Low Iron Stores in India: A Randomised, Double-Masked Placebo-Controlled Trial
+
+SazawalS. DhingraP. DhingraU. GuptaS. IyengarV. MenonV.P. SarkarA. BlackR.E. Compliance with Home-Based Fortification Strategies for Delivery of Iron and Zinc: Its Effect on Haematological and Growth Markers among 6–24 Months Old Children in North IndiaJ. Health Popul. Nutr.20143221722625076659PMC4216958
+
+Compliance with Home-Based Fortification Strategies for Delivery of Iron and Zinc: Its Effect on Haematological and Growth Markers among 6–24 Months Old Children in North India
+
+Food Safety and Standards Authority of India Large-Scale Food Fortification in India: The Journey so Far and Road Ahead; 2017Available online: https://archive.fssai.gov.in/dam/jcr:c746d723-ebb1-47cf-8091-cdb2e7285632/Large_scale_Food_Fortification.pdf(accessed on 20 February 2019)
+
+Large-Scale Food Fortification in India: The Journey so Far and Road Ahead; 2017
+
+BouisH.E. HotzC. McClaffertyB. MeenakshiJ.V. PfeifferW.H. Biofortification: A New Tool to Reduce Micronutrient MalnutritionFood Nutr. Bull.201132S31S4010.1177/15648265110321S10521717916
+
+Biofortification: A New Tool to Reduce Micronutrient Malnutrition
+
+MeenakshiJ.V. JohnsonN.L. ManyongV.M. DeGrooteH. JavelosaJ. YanggenD.R. NaherF. GonzalezC. GarcíaJ. MengE. How Cost-Effective Is Biofortification in Combating Micronutrient Malnutrition? An Ex Ante AssessmentWorld Dev.201038647510.1016/j.worlddev.2009.03.014
+
+How Cost-Effective Is Biofortification in Combating Micronutrient Malnutrition? An Ex Ante Assessment
+
+SteinA.J. MeenakshiJ.V. QaimM. NestelP. SachdevH.P.S. BhuttaZ.A. Potential Impacts of Iron Biofortification in IndiaSoc. Sci. Med.2008661797180810.1016/j.socscimed.2008.01.00618291567
+
+Potential Impacts of Iron Biofortification in India
+
+FinkelsteinJ.L. MehtaS. UdipiS.A. GhugreP.S. LunaS.V. WengerM.J. Murray-KolbL.E. PrzybyszewskiE.M. HaasJ.D. A Randomized Trial of Iron-Biofortified Pearl Millet in School Children in IndiaJ. Nutr.20151451576158110.3945/jn.114.20800925948782
+
+A Randomized Trial of Iron-Biofortified Pearl Millet in School Children in India
+
+ScottS.P. Murray-KolbL.E. WengerM.J. UdipiS.A. GhugreP.S. BoyE. HaasJ.D. Cognitive Performance in Indian School-Going Adolescents Is Positively Affected by Consumption of Iron-Biofortified Pearl Millet: A 6-Month Randomized Controlled Efficacy TrialJ. Nutr.20181481462147110.1093/jn/nxy11330016516
+
+Cognitive Performance in Indian School-Going Adolescents Is Positively Affected by Consumption of Iron-Biofortified Pearl Millet: A 6-Month Randomized Controlled Efficacy Trial
+
+Press Information Bureau, Government of India, Ministry of Women and Child Development Poshan Abhiyaan2020Available online: https://pib.gov.in/newsite/PrintRelease.aspx?relid=199916(accessed on 12 May 2020)
+
+Poshan Abhiyaan
+
+Press Information Bureau, Government of India, Ministry of Women and Child Development POSHAN Abhiyaan to Address Malnutrition through Convergence, Use of Technology and a Targeted Approach2018Available online: https://pib.gov.in/newsite/PrintRelease.aspx?relid=177746(accessed on 12 May 2020)
+
+POSHAN Abhiyaan to Address Malnutrition through Convergence, Use of Technology and a Targeted Approach
+
+SmritiI. Poshan Abhiyaan Promises to Revive Traditional Food Systems across the Country While Addressing Malnutrition. Indian Express 2019Available online: https://indianexpress.com/article/opinion/columns/a-jan-aandolan-for-nutrition-6124546/(accessed on 12 May 2020)
+
+Poshan Abhiyaan Promises to Revive Traditional Food Systems across the Country While Addressing Malnutrition. Indian Express 2019
+
+Niti Aayog Transforming Nutrition in India: Poshan Abhiyaan2019Available online: https://www.niti.gov.in/sites/default/files/2020-02/POSHAN_Abhiyaan_first_progress_report_6_Feb_2019.pdf(accessed on 12 May 2020)
+
+Transforming Nutrition in India: Poshan Abhiyaan
+
+ParadaJ. AguileraJ.M. Food Microstructure Affects the Bioavailability of Several NutrientsJ. Food Sci.200772R21R3210.1111/j.1750-3841.2007.00274.x17995848
+
+Food Microstructure Affects the Bioavailability of Several Nutrients
+
+HurrellR.F. Iron Fortification Practices and Implications for Iron Addition to SaltJ. Nutr.20211513S14S10.1093/jn/nxaa17533582781PMC7882371
+
+Iron Fortification Practices and Implications for Iron Addition to Salt
+
+GuptaR.K. GangoliyaS.S. SinghN.K. Reduction of Phytic Acid and Enhancement of Bioavailable Micronutrients in Food GrainsJ. Food Sci. Technol.20155267668410.1007/s13197-013-0978-y25694676PMC4325021
+
+Reduction of Phytic Acid and Enhancement of Bioavailable Micronutrients in Food Grains
+
+MinihaneA.M. RimbachG. Iron Absorption and the Iron Binding and Anti-Oxidant Properties of Phytic AcidInt. J. Food Sci. Technol.20023774174810.1046/j.1365-2621.2002.00619.x
+
+Iron Absorption and the Iron Binding and Anti-Oxidant Properties of Phytic Acid
+
+EgliI. DavidssonL. JuilleratM.A. BarclayD. HurrellR.F. The Influence of Soaking and Germination on the Phytase Activity and Phytic Acid Content of Grains and Seeds Potentially Useful for Complementary FeedingJ. Food Sci.2002673484348810.1111/j.1365-2621.2002.tb09609.x
+
+The Influence of Soaking and Germination on the Phytase Activity and Phytic Acid Content of Grains and Seeds Potentially Useful for Complementary Feeding
+
+SharmaK.K. Improving Bioavailability of Iron in Indian Diets through Food-Based Approaches for the Control of Iron Deficiency AnaemiaFood Nutr. Agric.2003325161
+
+Improving Bioavailability of Iron in Indian Diets through Food-Based Approaches for the Control of Iron Deficiency Anaemia
+
+KhanN. ZamanR. ElahiM. Effect of Heat Treatments on the Phytic Acid Content of Maize ProductsJ. Sci. Food Agric.19915415315610.1002/jsfa.2740540117
+
+Effect of Heat Treatments on the Phytic Acid Content of Maize Products
+
+AgteV.V. Effect of Traditional Food Processing on Phytate Degradation in Wheat and MilletsJ. Agric. Food Chem.1997451659166110.1021/jf9605308
+
+Effect of Traditional Food Processing on Phytate Degradation in Wheat and Millets
+
+ThankachanP. MuthayyaS. WalczykT. KurpadA.V. HurrellR.F. An Analysis of the Etiology of Anemia and Iron Deficiency in Young Women of Low Socioeconomic Status in Bangalore, IndiaFood Nutr. Bull.20072832833610.1177/15648265070280030917974366
+
+An Analysis of the Etiology of Anemia and Iron Deficiency in Young Women of Low Socioeconomic Status in Bangalore, India
+
+Al HasanS.M. HassanM. SahaS. IslamM. BillahM. IslamS. Dietary Phytate Intake Inhibits the Bioavailability of Iron and Calcium in the Diets of Pregnant Women in Rural Bangladesh: A Cross-Sectional StudyBMC Nutr.201622410.1186/s40795-016-0064-8
+
+Dietary Phytate Intake Inhibits the Bioavailability of Iron and Calcium in the Diets of Pregnant Women in Rural Bangladesh: A Cross-Sectional Study
+
+KhokharS.P. FenwickG.R. Phytate Content of Indian Foods and Intakes by Vegetarian Indians of Hisar Region, Haryana StateJ. Agric. Food Chem.1994422440244410.1021/jf00047a014
+
+Phytate Content of Indian Foods and Intakes by Vegetarian Indians of Hisar Region, Haryana State
+
+National Institute of Nutrition (ICMR) Annual Report 2005–2006National Institute of Nutrition, Indian Council of Medical ResearchHyderabad, India2006
+
+ThingnganingL. RajendranA. BhaskarK. VenkaiahK. Indian Food Composition TablesNational Institute of NutritionHyderabad, India2017
+
+PerssonD.P. HansenT.H. LaursenK.H. SchjoerringJ.K. HustedS. Simultaneous Iron, Zinc, Sulfur and Phosphorus Speciation Analysis of Barley Grain Tissues Using SEC-ICP-MS and IP-ICP-MSMetallomics2009141810.1039/b905688b21305146
+
+Simultaneous Iron, Zinc, Sulfur and Phosphorus Speciation Analysis of Barley Grain Tissues Using SEC-ICP-MS and IP-ICP-MS
+
+AfifyA.E.-M.M.R. El-BeltagiH.S. Abd El-SalamS.M. OmranA.A. Bioavailability of Iron, Zinc, Phytate and Phytase Activity during Soaking and Germination of White Sorghum VarietiesPLoS ONE20116e2551210.1371/journal.pone.002551222003395PMC3189212
+
+Bioavailability of Iron, Zinc, Phytate and Phytase Activity during Soaking and Germination of White Sorghum Varieties
+
+LestienneI. Icard-VernièreC. MouquetC. PicqC. TrècheS. Effects of Soaking Whole Cereal and Legume Seeds on Iron, Zinc and Phytate ContentsFood Chem.20058942142510.1016/j.foodchem.2004.03.040
+
+Effects of Soaking Whole Cereal and Legume Seeds on Iron, Zinc and Phytate Contents
+
+KatariaA. ChauhanB.M. GandhiS. Effect of Domestic Processing and Cooking on the Antinutrients of Black GramFood Chem.19883014915610.1016/0308-8146(88)90152-5
+
+Effect of Domestic Processing and Cooking on the Antinutrients of Black Gram
+
+PerronN.R. BrumaghimJ.L. A Review of the Antioxidant Mechanisms of Polyphenol Compounds Related to Iron BindingCell Biochem. Biophys.2009537510010.1007/s12013-009-9043-x19184542
+
+A Review of the Antioxidant Mechanisms of Polyphenol Compounds Related to Iron Binding
+
+SiegenbergD. BaynesR.D. BothwellT.H. MacfarlaneB.J. LamparelliR.D. CarN.G. MacPhailP. SchmidtU. TalA. MayetF. Ascorbic Acid Prevents the Dose-Dependent Inhibitory Effects of Polyphenols and Phytates on Nonheme-Iron AbsorptionAm. J. Clin. Nutr.19915353754110.1093/ajcn/53.2.5371989423
+
+Ascorbic Acid Prevents the Dose-Dependent Inhibitory Effects of Polyphenols and Phytates on Nonheme-Iron Absorption
+
+PetryN. Chapter 24-Polyphenols and Low Iron BioavailabilityPolyphenols in Human Health and Disease WatsonR.R. PreedyV.R. ZibadiS. Academic PressSan Diego, CA, USA2014311322
+
+Chapter 24-Polyphenols and Low Iron Bioavailability
+
+HurrellR.F. ReddyM. CookJ.D. Inhibition of Non-Haem Iron Absorption in Man by Polyphenolic-Containing BeveragesBr. J. Nutr.19998128929510.1017/S000711459900053710999016
+
+Inhibition of Non-Haem Iron Absorption in Man by Polyphenolic-Containing Beverages
+
+Statista Research Department Tea Market in India 2021-Statistics & FactsAvailable online: https://www.statista.com/topics/4652/tea-market-in-india/(accessed on 18 September 2021)
+
+Statista Research Department Tea Market in India 2021-Statistics & Facts
+
+GaurS.D.D. Miller Is Indian Tea (Chai) Detrimental to Dietary Iron Absorption?Int. Food Res. J.2015229971001
+
+Miller Is Indian Tea (Chai) Detrimental to Dietary Iron Absorption?
+
+TuntipopipatS. ZederC. SiriprapaP. CharoenkiatkulS. Inhibitory Effects of Spices and Herbs on Iron AvailabilityInt. J. Food Sci. Nutr.200960435510.1080/0963748080208484418651292
+
+Inhibitory Effects of Spices and Herbs on Iron Availability
+
+TuntipopipatS. JudprasongK. ZederC. WasantwisutE. WinichagoonP. CharoenkiatkulS. HurrellR. WalczykT. Chili, but Not Turmeric, Inhibits Iron Absorption in Young Women from an Iron-Fortified Composite MealJ. Nutr.20061362970297410.1093/jn/136.12.297017116705
+
+Chili, but Not Turmeric, Inhibits Iron Absorption in Young Women from an Iron-Fortified Composite Meal
+
+SavageG.P. RadekM. SavageG.P. Oxalates in Some Indian Green Leafy VegetablesInt. J. Food Sci. Nutr.2008592462601833533410.1080/09637480701791176
+
+Oxalates in Some Indian Green Leafy Vegetables
+
+HurrellR. EgliI. Iron Bioavailability and Dietary Reference ValuesAm. J. Clin. Nutr.2010911461S1467S10.3945/ajcn.2010.28674F20200263
+
+Iron Bioavailability and Dietary Reference Values
+
+TimoshnikovV.A. KobzevaT.V. PolyakovN.E. KontoghiorghesG.J. Redox Interactions of Vitamin C and Iron: Inhibition of the Pro-Oxidant Activity by DeferiproneInt. J. Mol. Sci.202021396710.3390/ijms21113967PMC731290632486511
+
+Redox Interactions of Vitamin C and Iron: Inhibition of the Pro-Oxidant Activity by Deferiprone
+
+KimE.-Y. HamS.-K. BradkeD. MaQ. HanO. Ascorbic Acid Offsets the Inhibitory Effect of Bioactive Dietary Polyphenolic Compounds on Transepithelial Iron Transport in Caco-2 Intestinal Cells12J. Nutr.201114182883410.3945/jn.110.13403121430251PMC3077886
+
+Ascorbic Acid Offsets the Inhibitory Effect of Bioactive Dietary Polyphenolic Compounds on Transepithelial Iron Transport in Caco-2 Intestinal Cells12
+
+HeW. LiX. DingK. LiY. LiW. Ascorbic Acid Can Reverse the Inhibition of Phytic Acid, Sodium Oxalate and Sodium Silicate on Iron Absorption in Caco-2 CellsInt. J. Vitam Nutr. Res.201888657210.1024/0300-9831/a00050331119995
+
+Ascorbic Acid Can Reverse the Inhibition of Phytic Acid, Sodium Oxalate and Sodium Silicate on Iron Absorption in Caco-2 Cells
+
+HallbergL. BruneM. RossanderL. Iron Absorption in Man: Ascorbic Acid and Dose-Dependent Inhibition by PhytateAm. J. Clin. Nutr.19894914014410.1093/ajcn/49.1.1402911999
+
+Iron Absorption in Man: Ascorbic Acid and Dose-Dependent Inhibition by Phytate
+
+ThankachanP. WalczykT. MuthayyaS. KurpadA.V. HurrellR.F. Iron Absorption in Young Indian Women: The Interaction of Iron Status with the Influence of Tea and Ascorbic AcidAm. J. Clin. Nutr.20088788188610.1093/ajcn/87.4.88118400710
+
+Iron Absorption in Young Indian Women: The Interaction of Iron Status with the Influence of Tea and Ascorbic Acid
+
+WalczykT. MuthayyaS. WegmüllerR. ThankachanP. SierksmaA. FrenkenL.G.J. ThomasT. KurpadA. HurrellR.F. Inhibition of Iron Absorption by Calcium Is Modest in an Iron-Fortified, Casein- and Whey-Based Drink in Indian Children and Is Easily Compensated for by Addition of Ascorbic AcidJ. Nutr.20141441703170910.3945/jn.114.19341725332469
+
+Inhibition of Iron Absorption by Calcium Is Modest in an Iron-Fortified, Casein- and Whey-Based Drink in Indian Children and Is Easily Compensated for by Addition of Ascorbic Acid
+
+SeshadriS. ShahA. BhadeS. Haematologic Response of Anaemic Preschool Children to Ascorbic Acid SupplementationHum. Nutr. Appl. Nutr.1985391511544019257
+
+Haematologic Response of Anaemic Preschool Children to Ascorbic Acid Supplementation
+
+SharmaD.C. MathurR. Correction of Anemia and Iron Deficiency in Vegetarians by Administration of Ascorbic AcidIndian J. Physiol. Pharm.1995394034068582755
+
+Correction of Anemia and Iron Deficiency in Vegetarians by Administration of Ascorbic Acid
+
+GautamS. PlatelK. SrinivasanK. Higher Bioaccessibility of Iron and Zinc from Food Grains in the Presence of Garlic and OnionJ. Agric. Food Chem.2010588426842910.1021/jf100716t20597543
+
+Higher Bioaccessibility of Iron and Zinc from Food Grains in the Presence of Garlic and Onion
+
+GautamS. PlatelK. SrinivasanK. Promoting Influence of Combinations of Amchur, β-Carotene-Rich Vegetables and Allium Spices on the Bioaccessibility of Zinc and Iron from Food GrainsInt. J. Food Sci. Nutr.20116251852410.3109/09637486.2011.55610921736480
+
+Promoting Influence of Combinations of Amchur, β-Carotene-Rich Vegetables and Allium Spices on the Bioaccessibility of Zinc and Iron from Food Grains
+
+ShahY.M. MatsubaraT. ItoS. YimS.-H. GonzalezF.J. Intestinal Hypoxia-Inducible Transcription Factors Are Essential for Iron Absorption Following Iron DeficiencyCell Metab.2009915216410.1016/j.cmet.2008.12.01219147412PMC2659630
+
+Intestinal Hypoxia-Inducible Transcription Factors Are Essential for Iron Absorption Following Iron Deficiency
+
+MesíasM. SeiquerI. NavarroM.P. Iron Nutrition in AdolescenceCrit. Rev. Food Sci. Nutr.2013531226123710.1080/10408398.2011.56433324007425
+
+Iron Nutrition in Adolescence
+
+BeardJ.L. Iron Requirements in Adolescent FemalesJ. Nutr.2000130440S442S10.1093/jn/130.2.440S10721923
+
+Iron Requirements in Adolescent Females
+
+GanzT. NemethE. Iron Sequestration and Anemia of InflammationSemin. Hematol.20094638739310.1053/j.seminhematol.2009.06.00119786207PMC2755591
+
+Iron Sequestration and Anemia of Inflammation
+
+NemethE. RiveraS. GabayanV. KellerC. TaudorfS. PedersenB.K. GanzT. IL-6 Mediates Hypoferremia of Inflammation by Inducing the Synthesis of the Iron Regulatory Hormone HepcidinJ. Clin. Investig.20041131271127610.1172/JCI20042094515124018PMC398432
+
+IL-6 Mediates Hypoferremia of Inflammation by Inducing the Synthesis of the Iron Regulatory Hormone Hepcidin
+
+WrightingD.M. AndrewsN.C. Interleukin-6 Induces Hepcidin Expression through STAT3Blood20061083204320910.1182/blood-2006-06-02763116835372PMC1895528
+
+Interleukin-6 Induces Hepcidin Expression through STAT3
+
+Northrop-ClewesC.A. Interpreting Indicators of Iron Status during an Acute Phase Response–Lessons from Malaria and Human Immunodeficiency VirusAnn. Clin. Biochem.200845183210.1258/acb.2007.00716718275670
+
+Interpreting Indicators of Iron Status during an Acute Phase Response–Lessons from Malaria and Human Immunodeficiency Virus

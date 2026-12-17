@@ -1,0 +1,130 @@
+{
+ "source_id": "dr_khalid_jamil",
+ "author": "Dr. Khalid Jamil",
+ "work": "Keto Diet ebook (Urdu), first edition March 2025",
+ "work_url": "https://khalidjamil.com/ebook",
+ "licence": "All rights reserved. No permission to reproduce has been obtained.",
+ "checked": "2026-12-16",
+ "entries": [
+  {
+   "id": "DKJ-001",
+   "source_id": "dr_khalid_jamil",
+   "title": "Keto kebab",
+   "kind": "Meat dish",
+   "version": "Version 1",
+   "pages": "PDF page 80 (printed 62)",
+   "url": "https://download.khalidjamil.com/Dr%20Khalid%20Jamil%20Keto%20Diet%20Ebook_update_compressed.pdf#page=80",
+   "keto_presentation": "The text calls it a keto kebab.",
+   "missing": [
+    "Servings and kebab size",
+    "Boiling time",
+    "Salt and spices (none seen)",
+    "Nutrition values",
+    "Some amounts differ from version 2"
+   ],
+   "status": "source_reference_only",
+   "screen": {
+    "animal": [
+     "meat",
+     "egg"
+    ],
+    "words": [
+     "beef",
+     "liver",
+     "meat",
+     "egg",
+     "onion",
+     "garlic",
+     "ginger",
+     "ghee",
+     "fat"
+    ]
+   }
+  },
+  {
+   "id": "DKJ-002",
+   "source_id": "dr_khalid_jamil",
+   "title": "Keto kebab",
+   "kind": "Meat dish",
+   "version": "Version 2",
+   "pages": "PDF pages 85-86 (printed 67-68)",
+   "url": "https://download.khalidjamil.com/Dr%20Khalid%20Jamil%20Keto%20Diet%20Ebook_update_compressed.pdf#page=85",
+   "keto_presentation": "Given in the book's keto diet section.",
+   "missing": [
+    "Servings and kebab size",
+    "Boiling time",
+    "Salt and spices (none seen)",
+    "Nutrition values",
+    "Some amounts differ from version 1"
+   ],
+   "status": "source_reference_only",
+   "screen": {
+    "animal": [
+     "meat",
+     "egg"
+    ],
+    "words": [
+     "beef",
+     "liver",
+     "meat",
+     "egg",
+     "onion",
+     "garlic",
+     "ginger",
+     "ghee",
+     "fat"
+    ]
+   }
+  },
+  {
+   "id": "DKJ-003",
+   "source_id": "dr_khalid_jamil",
+   "title": "Overnight salt and lemon water",
+   "kind": "Drink",
+   "version": "Version 1",
+   "pages": "PDF pages 78-79 (printed 60-61)",
+   "url": "https://download.khalidjamil.com/Dr%20Khalid%20Jamil%20Keto%20Diet%20Ebook_update_compressed.pdf#page=78",
+   "keto_presentation": "Part of the book's plan for starting keto. The name here is NutriVanta's description.",
+   "missing": [
+    "Number of servings",
+    "Differs from version 2 in one ingredient"
+   ],
+   "status": "source_reference_only",
+   "screen": {
+    "animal": [],
+    "words": [
+     "water",
+     "salt",
+     "lemon",
+     "ginger",
+     "clove"
+    ]
+   }
+  },
+  {
+   "id": "DKJ-004",
+   "source_id": "dr_khalid_jamil",
+   "title": "Overnight salt and lemon water",
+   "kind": "Drink",
+   "version": "Version 2",
+   "pages": "PDF page 83 (printed 65)",
+   "url": "https://download.khalidjamil.com/Dr%20Khalid%20Jamil%20Keto%20Diet%20Ebook_update_compressed.pdf#page=83",
+   "keto_presentation": "Part of the book's low-carb chart, not its keto chart. The name here is NutriVanta's description.",
+   "missing": [
+    "Number of servings",
+    "Differs from version 1 in one ingredient"
+   ],
+   "status": "source_reference_only",
+   "screen": {
+    "animal": [],
+    "words": [
+     "water",
+     "salt",
+     "lemon",
+     "ginger",
+     "radish"
+    ]
+   }
+  }
+ ]
+}

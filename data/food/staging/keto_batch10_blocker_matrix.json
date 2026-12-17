@@ -1,0 +1,8 @@
+{
+  "total_with_servings": 1738,
+  "blockers": {
+    "household_unit": 1557,
+    "unmapped_ingredient": 161,
+    "missing_qty": 20
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "recipe_id": "NV-REC-005",
+ "recipe_name": "Chapati",
+ "recipe_source": "original_demonstration",
+ "recipe_source_id": null,
+ "licence": "NutriVanta project content; no third-party recipe copied. Ingredient data: see food records (CoFID OGL v3.0 / USDA CC0).",
+ "recipe_version": "0.1",
+ "ingredients": [
+  "Whole wheat flour (atta)",
+  "Salt, table"
+ ],
+ "ingredient_food_ids": [
+  "NV-FOOD-003",
+  "NV-FOOD-050"
+ ],
+ "ingredient_quantities": [
+  200,
+  2
+ ],
+ "quantity_units": [
+  "g",
+  "g"
+ ],
+ "raw_edible_weight": {
+  "total_g": 202,
+  "note": "Authored input weights of the edible part. Excludes water. Not weighed in a kitchen."
+ },
+ "preparation_method": "Knead flour, salt and water into dough; rest, roll and cook on a hot pan.",
+ "cooking_notes": "Not cooked or tested.",
+ "water_added": {
+  "ml": 125,
+  "measured": false
+ },
+ "oil_added": {
+  "g": 0
+ },
+ "salt_added": {
+  "g": 2
+ },
+ "final_yield_if_measured": null,
+ "serving_definition": "1 of 3 equal shares of the batch (authored; no gram portion or household measure claimed)",
+ "dietary_tags": [
+  "vegetarian",
+  "vegan"
+ ],
+ "allergen_status": {
+  "gluten": {
+   "status": "yes",
+   "yes_from": [
+    "NV-FOOD-003"
+   ],
+   "unknown_from": [
+    "NV-FOOD-050"
+   ]
+  },
+  "milk": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  },
+  "peanut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  },
+  "tree_nut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  },
+  "soy": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  },
+  "sesame": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  },
+  "mustard": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-003",
+    "NV-FOOD-050"
+   ]
+  }
+ },
+ "missing_data_status": [
+  "cooked yield not measured",
+  "no nutrient retention factors",
+  "cross-contact not assessed",
+  "onion/garlic and other observance rules not assessed"
+ ],
+ "author": "Original demonstration recipe drafted by Claude Code (AI) for NutriVanta, 2026-12-14",
+ "independent_checker": null,
+ "review_status": "candidate_not_checked"
+}

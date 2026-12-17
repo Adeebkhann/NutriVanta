@@ -1,0 +1,12 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 34: Structured Source Qualification & Targeted Recipe Recovery",
+  "date": "2026-12-17",
+  "sources": [
+    {"name": "Wikibooks Cookbook", "records": 3763, "licence": "CC BY-SA 4.0", "status": "qualified_existing", "verified_keto": 10},
+    {"name": "Forkue", "records": 2672, "licence": "CC-BY-4.0", "status": "qualified_partial", "verified_keto": 3, "remaining_prelim_blocked": 212},
+    {"name": "UniTools", "records": 501, "licence": "CC BY-SA 4.0", "status": "rejected_for_bulk_keto", "verified_keto": 0},
+    {"name": "Open Recipe Corpus (EN)", "records": 1561, "licence": "CC BY-SA 4.0", "status": "rejected_for_keto", "verified_keto": 0},
+    {"name": "Open Recipe Archive (Indian Kitchen)", "records": 1359, "licence": "Public Domain", "status": "closed_unsuitable", "verified_keto": 0}
+  ],
+  "consolidated_verified_keto_total": 13
+}

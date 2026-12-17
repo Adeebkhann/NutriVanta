@@ -1,0 +1,91 @@
+{
+  "ingredient_status": {
+    "mapped_gram_ok": 1188,
+    "unmapped_food": 2232,
+    "non_gram_unit": 1984
+  },
+  "top_10_unmapped": [
+    [
+      "salt and pepper",
+      207
+    ],
+    [
+      "oil for frying",
+      44
+    ],
+    [
+      "tomato paste",
+      37
+    ],
+    [
+      "plain flour",
+      36
+    ],
+    [
+      "neutral oil",
+      31
+    ],
+    [
+      "ground cumin",
+      30
+    ],
+    [
+      "bay leaves",
+      28
+    ],
+    [
+      "soured cream",
+      28
+    ],
+    [
+      "dry yeast",
+      27
+    ],
+    [
+      "warm water",
+      27
+    ]
+  ],
+  "top_10_units": [
+    [
+      "g",
+      1858
+    ],
+    [
+      "piece",
+      1199
+    ],
+    [
+      "ml",
+      597
+    ],
+    [
+      "tbsp",
+      458
+    ],
+    [
+      "totaste",
+      414
+    ],
+    [
+      "tsp",
+      370
+    ],
+    [
+      "clove",
+      187
+    ],
+    [
+      "kg",
+      166
+    ],
+    [
+      "pinch",
+      64
+    ],
+    [
+      "l",
+      48
+    ]
+  ]
+}

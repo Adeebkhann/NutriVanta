@@ -1,0 +1,43 @@
+{
+  "staged_count": 60,
+  "by_category": {
+    "A_indian_veg": 19,
+    "B_meat_poultry_eggs_seafood": 6,
+    "C_dairy_veg_protein": 7,
+    "D_nuts_seeds": 11,
+    "E_oils_fats": 6,
+    "F_flours_binders": 1,
+    "G_fruits": 4,
+    "H_herbs_spices_condiments": 6
+  },
+  "unavailable": [
+    [
+      "A_indian_veg",
+      "ridge gourd"
+    ],
+    [
+      "A_indian_veg",
+      "snake gourd"
+    ],
+    [
+      "B_meat_poultry_eggs_seafood",
+      "mutton_lamb"
+    ],
+    [
+      "F_flours_binders",
+      "almond flour"
+    ],
+    [
+      "F_flours_binders",
+      "coconut flour"
+    ],
+    [
+      "F_flours_binders",
+      "psyllium husk"
+    ],
+    [
+      "F_flours_binders",
+      "flaxseed meal"
+    ]
+  ]
+}

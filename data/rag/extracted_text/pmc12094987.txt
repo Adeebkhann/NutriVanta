@@ -1,0 +1,333 @@
+Modern challenges of iodine nutrition: vegan and vegetarian diets
+
+Vegetarian diets are gaining popularity worldwide, especially among women and in the younger part of the population, rising some concerns for the risk of inadequate iodine requirements if the diet is not correctly planned. Indeed, subjects under vegetarian dietary regimens, mainly the vegan ones, are at risk of developing both iodine deficiency and excess, due to lack of animal-derived foods on the one hand, and to the use of vegan alternatives (such as seaweed) and over-the-counter supplements on the other hand. Women in childbearing age and children are particularly vulnerable to the adverse thyroid consequences. Thus, this paper aims to provide some practical information to achieve adequate iodine intake and avoid adverse effects on thyroid in this population.
+
+Introduction
+
+In recent years there is growing awareness of the potential benefits of plant-based diets, and vegetarian diets, that avoid some or all foods of animal origin, have gained in popularity, so that increasing number of individuals at any age is turning to vegetarianism supported by ethical/religious and ecological motivations, health concerns, and taste preferences (1, 2).
+
+The umbrella term “vegetarianism” covers a range of dietary choices, whose common distinctive features are: i.) consumption of a wide variety of plant foods; ii.) Exclusion of flesh foods: all types of meat, meat products (sausages, salami, etc.), and fish (including sushi, mollusks and crustaceans). There are two main types of vegetarian diet: the lacto-ovo-vegetarianism (LOV), that includes dairy products, eggs, and honey (further subdivided in the subcategories lacto-vegetarianism which excludes eggs, and ovo-vegetarianism which excludes dairy products); and the veganism, that excludes animal foods at all (3, 4). There are also growing numbers of people in Western countries that have chosen to reduce their animal product consumption, and adopted a plant-base diet, ranging from pescatarian (excluding meat/poultry, but including fish/seafood) regimens, to demi-vegetarian (or flexitarian) that occasionally include meat/poultry/fish (less than once a week) (2). Consequently, the nutritional profiles of vegetarian and plant-base diets can vary considerably. Compared with omnivorous diets, vegetarian diets contain more folate, fibers, antioxidants, sterols, phytochemicals and carotenoids, and less saturated fatty acids, animal protein and cholesterol, but may be weak in some minerals, such as iron, calcium and iodine, and vitamins (mainly B12) from animal source foods, if not careful planned and well balanced according to current guidelines (2, 5).
+
+Moreover, the rising demand for exclusively plant-based products has increased the commercial offer for alternative products, such as plant-based milk- and meat-substitutes, but also highly processed, ready-to-eat foods (6). Although the variety of foods available for vegetarians has increased in the last years, and most commercial plant-based foods are enriched in vitamins and micronutrients (iron, calcium, B12, or vitamin D), there remain some concerns as for the difficulties in reaching adequate amounts of iodine (7). The risk of iodine shortfall is of particular concern in children and pregnant/breastfeeding women.
+
+Iodine nutrition and vegan/vegetarian diets
+
+Iodine is a rate-limiting element for the synthesis of thyroid hormones, and it becomes a determinant of thyroid disease when not adequately supplied. This trace element can be obtained exclusively through the diet or through iodine supplements, and cannot be replaced by any other nutrient. Iodine is naturally present in some foods, especially milk and seafood, mainly as an iodide salt, but also in other chemical forms, including iodate, molecular iodine or monoatomic iodine incorporated in proteins. Iodide is almost completely absorbed in the stomach and duodenum, and enters the circulation. The thyroid gland concentrates it in appropriate amounts for thyroid hormone synthesis due to a specific iodide-sodium symporter (NIS), expressed on thyroid cell surface, and most of the remaining amount is excreted in the urine (8). Urinary iodine reflects dietary intake directly because more than 90% of dietary iodine is excreted in the urine (9). Median urinary iodine concentrations of 100–199 μg/L in children and adults, 150–249 μg/L in pregnant women and >100 μg/L in lactating women indicate adequate iodine intakes (10). The Recommended Dietary Allowances (RDA) of iodine are 150 μg/day for adults and 250 μg for pregnant/lactating women, according to the World Health Organization (WHO) (11) ( Table 1 ). Similarly, dietary reference values have been provided by the European Food Safety Authority (EFSA), indicating as average requirement (AR) 150 µg/day for adults, 70-130 µg/day for infants aged 7–11 months and for children, and 200 µg/day for pregnant women. A value of 600 µg/day was also proposed as a Tolerable Upper Intake Level (UL) for adults, including pregnant and lactating women (12).
+
+Iodine recommended intakes and nutritional status evaluation in different populations.
+
+ID, iodine deficiency; UIC, urinary iodine concentrations. In bold the upper thresholds of UIC for iodine excess.
+
+*Pertinent references:
+
+World Health Organization. United Nations Children’s Fund & International Council for the Control of Iodine Deficiency Disorders. Assessment of iodine deficiency disorders and monitoring their elimination. 3rd ed. Geneva, Switzerland: WHO, 2007 (10).
+
+Institute of Medicine, Food and Nutrition Board. Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zincexternal link disclaimer. Washington, DC: National Academy Press, 2001 (53).
+
+EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). Scientific Opinion on Dietary Reference Values for iodine. EFSA Journal 2014; https://doi.org/10.2903/j.efsa.2014.3660 (12).
+
+https://sinu.it/wp-content/uploads/2025/01/APPENDICI_abcd.pdf (61).
+
+Leung AM, Avram AM, Brenner AV, et al. Potential risks of excess iodine ingestion and exposure: statement by the American Thyroid Association public health committee. Thyroid. 2015;25(2):145-146 (54).
+
+*The American Thyroid Association advises against 500 µg iodine daily for both children and adults and during pregnancy and lactation2.
+
+The iodine content of foods is highly variable between food categories as well as within each category, as shown in Table 2 . Good food sources of iodine include fish and other seafood as well as eggs and milk, as well as their derivatives, given that iodine content of milk and eggs is influenced by animal feeding and hygienic practices. Meat, animal products and dairy products, contain iodine in a variable amount depending on whether farm animals have received iodine fortified feeds. Anyway, milk represents a relevant source of iodine, mainly in children (13), whereas plant-based beverage used as milk substitutes, such as soy and almond beverages, contain relatively small amounts of iodine unless fortified (14). Most fruits and vegetables contain little amounts of iodine, depending on the iodine content of the soil, and fertilizer use. Similarly, cereals and bread are poor food sources of iodine unless fortified (15). Despite seaweed (such as kelp, nori, kombu, and wakame) are among the best food sources of iodine, the iodine amounts in different seaweed species vary greatly, and may result in iodine excess. Iodine can be added to salt, and it is accepted that 30 ppm (30 mg of potassium iodate per kilogram of salt) is the lowest level that will ensure the provision of 100 μg of iodine per day (10). Iodine fortification of salt has been implemented in several countries on a mandatory or voluntary basis. Finally, iodine is available as a dietary supplement, and its content must not exceed 225 μg daily. A supplement of 150 μg/day iodine in the form of potassium iodide is advisable in subjects at risk of inadequate iodine intake (11).
+
+Iodine content in common foods.
+
+*Iodine content can vary based on country-specific iodine food enrichment policies, iodine concentration in soil and in fodder.
+
+Green color indicates foods included in LactoOvo-Vegetarian and Vegan Diets. Adapted from the USDA, FDA and ODS-NIH Database for the Iodine Content of Common Foods per Serving, Release 4, October 2024 (https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_DATABASE_RELEASE_4_PER_SERVING.pdf).
+
+A U-shaped relationship exists between iodine nutritional status and thyroid disorders, indicating that either too little or too much iodine may be harmful to the gland (16). The interval between inadequate and a more-than-adequate iodine intake is relatively narrow, so that even small changes may have profound effects on the prevalence of thyroid dysfunction and goiter (17). Iodine deficiency (ID), defined as a median urinary iodine concentration (UIC) <100 μg/L, is a major cause of hypothyroidism worldwide, mainly when severe (UIC <20 μg/L) or moderate (UIC <50 μg/L), and it also favours the development of goitre and thyroid nodules (18). Nevertheless, also an excessive iodine intake, due to inappropriate supplementation or excess intake of iodine-rich food, can be harmful to the thyroid, increasing the risk for thyrotoxicosis, hypothyroidism and autoimmunity (16, 17).
+
+In general, an adequate iodine supplementation, reaching a population median UIC between 100 and 300 μg/L, is considered safe, with the benefits largely outweighing the potential risks. Universal salt iodization (USI) represents the best and safest strategy to implement iodine intake and prevent/eradicate ID in the general population, according to the WHO (10).
+
+Nowadays in most industrialized countries, the main sources of iodine are iodized salt, fortified foods (such as bread), and animal-derived foods (cow milk, dairy products, fish, seafood, eggs) (19), while plant-derived foods contain low-quantities of iodine, unless fortified, with the only exception of seaweed (20). In addition to iodized salt and seafood, milk and dairy products are among the major sources of iodine in Mediterranean and Western diets, due to supplementation of iodine in animal feed (21).
+
+As vegetarian diets are becoming more and more popular worldwide, especially among women and young people, concerns for iodine nutrition have raised (22). Indeed, plant-based foods have a lower iodine content than animal-derived ones, and vegan diets exclude many iodine-rich foods, including dairy, eggs, and/or fish (7). Since cow milk has demonstrated a significant role in contributing to the total iodine intake, especially in children, as demonstrated in UK and Norway-based studies, vegan diets eliminating milk-derived food are particularly at risk for iodine deficiency (23). Several studies have highlighted that subjects under vegan diet, who strongly restrict consumption of iodine-rich foods and are dependent only on iodine deriving from plants are at high risk of iodine deficiency (24). Iodine nutrition has been demonstrated to be inadequate among vegetarians, when assessed both as median UIC (25–28) and estimated iodine intake (25–29), and is particularly poor among vegans. Iodine intake in vegans appears to be even lower among women and in countries lacking USI programs, compared to countries in which iodine intake derives mainly from iodized salt or fortification of bread (30). Some studies also suggest that both vegetarians and vegans, especially women, also tend to consume less iodized salt (31). A further risk for vegetarians would stem from the combined risk of having also iron and selenium deficiency, which would increase the detrimental effect of iodine deficiency on thyroid function (25). For this reason, the most important Scientific Societies of Nutrition and Vegetarian/Vegan Nutrition recommend iodized salt and/or iodine containing supplements (150 μg/d) in childbearing age vegan women who do not consume iodized salt (28). Moreover, a LOV diet, that include milk, dairy products and eggs, provide adequate iodine sources, given that iodized salt is always recommended (23).
+
+Finally, in vegetarian diets, an alternative source of iodine is represented by seaweeds (such as macroalgae,nori and kelp). However, even seaweed has a highly variable content of iodine, according to the species and processing of food, and can even expose users to iodine excess, so that uncontrolled consumption of seaweed should be discouraged (32).
+
+Nutritional advices for mothers and children
+
+Iodine nutrition is particularly crucial in women in fertile age, since during pregnancy ID can cause an increased risk of growth retardation and brain damage for the fetus, and induce both maternal and fetal goiter (18, 33, 34). The iodine requirements increase during pregnancy, due both to an increased maternal thyroid hormone synthesis, greater urinary iodine loss due to an increased glomerular filtration rate and iodine transfer to the fetus (35). Several studies suggest that pregnant and lactating women may be at high risk of having inadequate iodine levels, even in countries where salt iodization programs are available (36, 37). Since iodized salt may not be a sufficient source of iodine to meet the minimum requirements of this vulnerable group, several international authorities recommend a daily supplement of 150 μg of iodine for pregnant and lactating women (38). This appears even more relevant since childbearing age women are generally more likely to follow a plant-based diet, especially in the 24–39 years age bracket (39). A recent Australian study specifically aimed at assessing iodine nutrition in women of childbearing age showed that vegan women had lower UIC and iodine intake when compared to omnivores, even if both groups had median UIC below the threshold for iodine deficiency (27).
+
+Another recent Australian study highlighted that pregnant women following a vegetarian diet were more likely to report multivitamin use, even if urinary iodine levels were similar between multivitamin users and non-users (40).
+
+It should be noted that a recent case report described a case of transient hypothyroidism with goiter due to severe ID in the child of a vegan mother with a severely restricted iodine intake from the UK (41). Nevertheless, studies regarding the possible impact of iodine deficiency in vegetarian/vegan mothers on pregnancy outcomes are lacking. Indeed, several studies show that a plant-based diet could reduce the risk of several pregnancy complications, such as pre-eclampsia, gestational diabetes and pre-term birth. In conclusion, vegetable based diets can be safe during pregnancy, but they may require a dedicated nutritional intervention to provide a balanced intake of key nutrients, including iodine, and to prevent maternal undernutrition (42).
+
+Also breastfeeding mothers have an increased requirement of iodine, and some recent evidence suggest that vegan mothers could be at risk of not providing enough iodine to their children with breast milk. A recent study performed on lactating women showed that the breast milk iodine content was lower in a small sample of vegan and vegetarian mothers when compared with omnivorous ones, and that most samples indicated an inadequate iodine content (43). A comparison of the micronutrient composition of breastmilk of vegan mothers compared to that of omnivorous breast milk donors showed lower iodine content, even if in the normal range, in the vegan group. UIC was lower in vegan mothers when compared with omnivorous ones, even if the estimated iodine intake was similar (44). Nevertheless, a recent study correlating the maternal dietary choices to the iodine status of the offspring did not find any correlation between vegetarian practice and whether or not the mothers included dairy products in their diets and the toddlers UIC (45).
+
+The risk of ID due to a plant-based diet is relevant also in children, since in vegetarian/vegan households children’s eating behavior depends on parents, who often share eating habits setting an example and wanting their children to share their beliefs. Moreover, several establishments such as kindergartens, colleges, schools and hospitals are providing vegetarian options for children for educational, health and environmental reasons. While plant-based diets provide a protection towards non-communicable diseases such as cardiovascular ones, initial data suggest that they could cause stunted growth (especially among vegan children) and alterations in body composition (46). In this context, data on iodine nutrition in vegetarian children are scarce. A recent German study found that both vegan and vegetarian children had lower iodine intake when compared to omnivores (47). On the contrary, a similar UIC was found by a Finnish study among vegan children when compared to omnivores (48). A recent study from the Czech Republic showed a trend towards lower UIC values in vegetarians and vegan children when compared to omnivores, even if median values were above the threshold for defining ID in all dietary groups. Vegan and vegetarian children also had a higher rate of AbTg positivity (49). Another possible source of concern is the widespread use of plant-based substitutes of cow milk for vegetarian and vegan newborns and toddlers: these drinks are usually not fortified with iodine and almost completely lack in this nutrient (50). Moreover, seaweed consumption is generally contraindicated in children, due to a higher risk of iodine overload and heavy metals contamination (51).
+
+Given the high risk of ID in children following a plant-based diets, it seems reasonable to suggest the use of iodized salt with a varying amount according to fortification regimens (52). In vegetarian/vegan women, a reasonable approach would be to start low-dose iodine supplements optimally 3 months prior to pregnancy, and to consume iodized salt adding an oral supplement of 150 – 225 μg per day of iodine, in the form of potassium iodide during pregnancy and breastfeeding (53).
+
+The supplement paradox: more isn’t always better
+
+Paradoxically, subjects under vegan and vegetarian diet are also at risk of developing complications from excess iodine, since vegan alternatives, such as seaweed, contain an excess amount of iodine that may disrupt thyroid homeostasis. Indeed, the availability of iodine from seaweed is largely variable, and it can provide amounts up to a hundred times the RDAs (54). Furthermore, dietary supplements marketed to improve iodine nutrition and thyroid function in vegan and vegetarians, often contain iodine and kelp products in amounts that largely exceed not only the RDA (150 µg per day in adults) but also the daily tolerable upper limit for iodine (TUL, 1000 µg per day) (55). An even lower threshold for safe iodine intake has been proposed by EFSA (600 µg iodine daily) (12) and by the American Thyroid Association (ATA) (500 µg iodine daily) (56). A recent review by Farebrother et al., showing data from a survey of U.S. multivitamin supplements, found significant discordance between label information and laboratory assay, most products containing excess iodine from kelp. These easily accessible dietary supplements potentially expose users to the risk of thyroid dysfunction (57). People should be aware that products deemed as ‘‘natural’’ are not automatically healthy and safe, and many iodine supplements contain kelp, thus providing excess amounts. Mostly, children and pregnant and breastfeeding women are more susceptible to adverse effects of excess iodine, as well as the elderly and individuals with preexisting thyroid diseases. For this reason, the American Thyroid Association (ATA) advises against the ingestion of iodine and kelp supplements containing in excess of 500 µg iodine daily for both children and adults and during pregnancy and lactation (56).
+
+As a source of iodine, vegetarians should use iodized salt, and, if convenient, supplements containing potassium iodide in adequate amounts (150 µg/day). As regarding the use of iodized salt, it should be mentioned that concerns exist on the cardiovascular risks deriving form excess salt consumption. There is evidence of a causal relationship between sodium intake and blood pressure, and excessive sodium consumption (>5 g sodium per day, e.g. one small teaspoon of salt per day) has been shown to be associated with an increased prevalence of hypertension with age (58). Accordingly, the 2020 International Society of Hypertension Global Hypertension Practice Guidelines (59), the 2018 European Society of Cardiology Hypertension Guidelines (60) and the WHO 2023 statement (61) recommend that sodium intake should be limited to <2 g per day (equivalent to <5 g salt per day) in the general population as well as in hypertensive patients. Beyond reducing the quantity of salt added as above reported, they recommended to limit the consumption of high salt containing foods, such as fast foods, soy sauce and processed foods, encouraging consumption of fresh vegetables and fruits. It is also worth of mention that, currently, there is no convincing evidence, from randomized controlled trials, that low salt intake (<2 g/day) is more effective than moderate intake (<5 g/day) in terms of reduction of cardiovascular risks and adverse outcomes (62). Thus, adding no more than 5 grams/d of iodized salt to foods provides 150 ug/die of iodine (that is the RDA) without increasing the risk of hypertension due to excess sodium intake (3, 63).
+
+The recommended use of added iodized salt (no more than 5 gr/day) is useful to the thyroid function and safe with regard to the risk of hypertension and related CVD. Thus, it should not represent a limitation to promote iodine supplementation in the general population (63). We suggest iodized salt to ensure iodine sufficiency both in vegetarians/vegans and in subjects following a Mediterranean diet. In vegetarian/vegan subjects, iodine nutrition should be improved also by assuming pharmacological supplements with a titrated dose of 150 µg/day, and by using enriched foods (see Table 2 for nutritional content of iodine in foods and vegan alternatives). Also iodine-exclusive supplements deriving from algae (mainly kelp) with a titrated dose (200-250 µg) of iodine are available, but the use of kelp products should be discouraged, according to the ATA recommendations (56). Also, they cautioned against taking iodine supplements with more than 150 μg in a daily dose, that represents RDA for adults.
+
+Conclusions
+
+In conclusion, a well-planned vegetarian diet can provide health benefits while aligning with ethical and environmental principles, provided that potential nutritional inadequacies should be taken into account. A healthy and nutritionally adequate vegetarian diet can be obtained including a wide variety of plant foods traditionally consumed in Mediterranean diets (cereals, pulses, vegetables, fruits, seeds, nuts, olive oil), and the necessary supplements (for instance, a reliable source of vitamin B12). Iodine nutrition is of concern since vegan diet are at risk of ID and guidelines on vegetarian/vegan diets often provide neutral advice on supplementing certain nutrients with plant sources without mentioning any potential risks. Iodized salt represents an effective, safe and inexpensive tool to improve iodine nutrition and it should be recommended in subjects under vegetarian regimens of any grade and at any age, as well in subjects following a Mediterranean diet. To further implement iodine intake, vegans should use iodine-fortified plant-based milk alternatives, while consumption of sea vegetables should be discouraged, to prevent excess iodine intake. A daily supplement containing 150 μg of iodine could be suggested, mainly to childbearing women ( Figure 1 ). Improved awareness of iodine sources to people under vegetarian/vegan diets is necessary to avoid both inadequate iodine intake in those who do not use iodized salt and/or supplements, and excess iodine intake in over-the-counter supplements and/or seaweed users. In any case, a nutritional counselling is essential to guarantee an adequate iodine intake while planning a vegetarian/vegan diet, particularly among the most susceptible population groups.
+
+Food pyramid including the typical food groups from Lacto-Ovo (LO)-Vegetarian and Vegan Diet, and possible risk factors for inadequate or excess iodine intake. A well planned and balanced dietary approach can ensure optimum nutrition and well-being. Be aware of having to: - Eat a wide variety of foods from each food group. Variety helps ensure you consume sufficient quantities of a broad range of nutrients, phytochemicals, and fiber. -Drink enough water to stay hydrated. - Use iodized salt and/or use a mineral supplement that provides 150 μg of iodine, to achieve an adequate and safe iodine intake.
+
+Author contributions
+
+LC: Writing – original draft. MR: Writing – review & editing. RR: Writing – original draft.
+
+Conflict of interest
+
+The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+Generative AI statement
+
+The author(s) declare that no Generative AI was used in the creation of this manuscript.
+
+Publisher’s note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+References
+
+GibbsJCappuccioFP. Plant-based dietary patterns for human and planetary health. Nutrients. (2022) 14:1614. doi: 10.3390/nu14081614 35458176 PMC9024616
+
+Plant-based dietary patterns for human and planetary health
+
+CraigWJMangelsARFresánUMarshKMilesFLSaundersAV. The safe and effective use of plant-based diets with guidelines for health professionals. Nutrients. (2021) 13:4144. doi: 10.3390/nu13114144 34836399 PMC8623061
+
+The safe and effective use of plant-based diets with guidelines for health professionals
+
+AgnoliCBaroniLBertiniICiappellanoSFabbriAPapaM. Position paper on vegetarian diets from the working group of the Italian Society of Human Nutrition. Nutr Metab Cardiovasc Dis. (2017) 27:1037–52. doi: 10.1016/j.numecd.2017.10.020 29174030
+
+Position paper on vegetarian diets from the working group of the Italian Society of Human Nutrition
+
+HessJMComeauME. Modeling lacto-vegetarian, pescatarian, and “pescavegan” USDA food patterns and assessing nutrient adequacy for healthy non-pregnant, non-lactating adults. Front Nutr. (2023) 10:1113792. doi: 10.3389/fnut.2023.1113792 36824178 PMC9941140
+
+Modeling lacto-vegetarian, pescatarian, and “pescavegan” USDA food patterns and assessing nutrient adequacy for healthy non-pregnant, non-lactating adults
+
+U.S. Department of Agriculture and U.S. Dietary guidelines for Americans, 2020-2025, 9th Edition. United States of America (2020).
+
+DunnCGSotoMJHuaSVKeenanEAJaacksLMWolfsonJA. Availability and nutrient composition of vegetarian items at US fast-food restaurants. J Acad Nutr Diet. (2021) 121:1306–1311.e8. doi: 10.1016/j.jand.2021.01.010 33775621
+
+Availability and nutrient composition of vegetarian items at US fast-food restaurants
+
+EveleighERConeyworthLJAveryAWelhamSJM. Vegans, vegetarians, and omnivores: how does dietary choice influence iodine intake? A systematic review. Nutrients. (2020) 12:1606. doi: 10.3390/nu12061606 32486114 PMC7352501
+
+Vegans, vegetarians, and omnivores: how does dietary choice influence iodine intake? A systematic review
+
+ZimmermannMB. Iodine deficiency. Endocr Rev. (2009) 30:376–408. doi: 10.1210/er.2009-0011 19460960
+
+Iodine deficiency
+
+PatrickL. Iodine: deficiency and therapeutic considerations. Altern Med Rev. (2008) 13:116–27.18590348
+
+Iodine: deficiency and therapeutic considerations
+
+WHO Team for Nutrition and Food Safety (NFS). Assessment of iodine deficiency disorders and monitoring their elimination: a guide for programme managers. 3rd ed. Geneva, Switzerland: World Health Organization (2007).
+
+WHO Teams for Monitoring and Surveillance Nutrition and Food Safety (MNF). Urinary iodine concentrations for determining iodine status in populations. (2013) Geneva, Switzerland: World Health Organization.
+
+European Food Safety Authority (EFSA). Scientific opinion on dietary reference values for iodine. EFSA J. (2014) 12:3660. doi: 10.2903/j.efsa.2014.3660 PMC1315982642125360
+
+Scientific opinion on dietary reference values for iodine
+
+GirelliMECoinPMianCNacamulliDZamboninLPiccoloM. Milk represents an important source of iodine in schoolchildren of the Veneto region, Italy. J Endocrinol Invest. (2004) 27:709–13. doi: 10.1007/BF03347510 15636421
+
+Milk represents an important source of iodine in schoolchildren of the Veneto region, Italy
+
+BathSCHillSInfanteHGElghulSNezianyaCJRaymanMP. Iodine concentration of milk-alternative drinks available in the UK in comparison with cows’ milk. Br J Nutr. (2017) 118:525–32. doi: 10.1017/S0007114517002136 PMC565004528946925
+
+Iodine concentration of milk-alternative drinks available in the UK in comparison with cows’ milk
+
+US Department of Agriculture. USDA FDA and ODS-NIH database for the iodine content of common foods release 4.0. (2024) United States of America.
+
+RuggeriRMTrimarchiF. Iodine nutrition optimization: are there risks for thyroid autoimmunity? J Endocrinol Invest. (2021) 44:1827–35. doi: 10.1007/s40618-021-01548-x 33683664
+
+Iodine nutrition optimization: are there risks for thyroid autoimmunity
+
+LaurbergPCerqueiraCOvesenLRasmussenLBPerrildHAndersenS. Iodine intake as a determinant of thyroid disorders in populations. Best Pract Res Clin Endocrinol Metab. (2010) 24:13–27.20172467 10.1016/j.beem.2009.08.013
+
+Iodine intake as a determinant of thyroid disorders in populations
+
+ZimmermannMBJoostePLPandavCS. Iodine-deficiency disorders. Lancet. (2008) 372:1251–62. doi: 10.1016/S0140-6736(08)61005-3 18676011
+
+Iodine-deficiency disorders
+
+ZimmermannMB. Iodine deficiency in industrialized countries. Clin Endocrinol (Oxf). (2011) 75:287–8. doi: 10.1111/j.1365-2265.2011.04168.x 21729125
+
+Iodine deficiency in industrialized countries
+
+GolubkinaNMoldovanAKekinaHKharchenkoVSekaraAVasilevaV. Joint biofortification of plants with selenium and iodine: new field of discoveries. Plants (Basel). (2021) 10:1352. doi: 10.3390/plants10071352 34371555 PMC8309223
+
+Joint biofortification of plants with selenium and iodine: new field of discoveries
+
+NieroGVisentinGCensiSRighiFManuelianCLFormigoniA. Invited review: Iodine level in dairy products-A feed-to-fork overview. J Dairy Sci. (2023) 106:2213–29. doi: 10.3168/jds.2022-22599 36870838
+
+Invited review: Iodine level in dairy products-A feed-to-fork overview
+
+GibbsJCFrancesco.P. Common nutritional shortcomings in vegetarians and vegans. Dietetics. (2024) 3:114–28. doi: 10.3390/dietetics3020010
+
+Common nutritional shortcomings in vegetarians and vegans
+
+NicolKNugentAPWoodsideJVHartKHBathSC. Iodine and plant-based diets: a narrative review and calculation of iodine content. Br J Nutr. (2024) 131:265–75. doi: 10.1017/S0007114523001873 PMC1075193937622183
+
+Iodine and plant-based diets: a narrative review and calculation of iodine content
+
+EveleighERConeyworthLWelhamSJM. Systematic review and meta-analysis of iodine nutrition in modern vegan and vegetarian diets. Br J Nutr. (2023) 130:1580–94. doi: 10.1017/S000711452300051X PMC1055147736912094
+
+Systematic review and meta-analysis of iodine nutrition in modern vegan and vegetarian diets
+
+DawczynskiCWeidauerTRichertCSchlattmannPDawczynskiKKiehntopfM. Nutrient intake and nutrition status in vegetarians and vegans in comparison to omnivores - the nutritional evaluation (NuEva) study. Front Nutr. (2022) 9:819106. doi: 10.3389/fnut.2022.819106 35651513 PMC9149309
+
+Nutrient intake and nutrition status in vegetarians and vegans in comparison to omnivores - the nutritional evaluation (NuEva) study
+
+Groufh-JacobsenSHessSYAakreIFolven GjengedalELBlandhoel PettersenKHenjumS. Vegans, vegetarians and pescatarians are at risk of iodine deficiency in Norway. Nutrients. (2020) 12:3555. doi: 10.3390/nu12113555 33233534 PMC7699510
+
+Vegans, vegetarians and pescatarians are at risk of iodine deficiency in Norway
+
+WhitbreadJSMurphyKJCliftonPMKeoghJB. Iodine excretion and intake in women of reproductive age in south Australia eating plant-based and omnivore diets: A pilot study. Int J Environ Res Public Health. (2021) 18:3547. doi: 10.3390/ijerph18073547 33805502 PMC8037805
+
+Iodine excretion and intake in women of reproductive age in south Australia eating plant-based and omnivore diets: A pilot study
+
+EveleighEConeyworthLZhouMBurdettHMallaJNguyenVH. Vegans and vegetarians living in Nottingham (UK) continue to be at risk of iodine deficiency. Br J Nutr. (2022) 129:1–18. doi: 10.1016/j.beem.2009.08.013 35057881
+
+Vegans and vegetarians living in Nottingham (UK) continue to be at risk of iodine deficiency
+
+JakšeBGodnovUPinterS. Nutritional, cardiovascular health and lifestyle status of ‘Health conscious’ Adult vegans and non-vegans from Slovenia: A cross-sectional self-reported survey. Int J Environ Res Public Health. (2021) 18:5968. doi: 10.3390/ijerph18115968 34199550 PMC8199727
+
+Nutritional, cardiovascular health and lifestyle status of ‘Health conscious’ Adult vegans and non-vegans from Slovenia: A cross-sectional self-reported survey
+
+BathSCVerkaik-KloostermanJSabatierMTer BorgSEilanderAHoraK. A systematic review of iodine intake in children, adults, and pregnant women in Europe-comparison against dietary recommendations and evaluation of dietary iodine sources. Nutr Rev. (2022) 80:2154–77. doi: 10.1093/nutrit/nuac032 PMC954959435713524
+
+A systematic review of iodine intake in children, adults, and pregnant women in Europe-comparison against dietary recommendations and evaluation of dietary iodine sources
+
+ZarembaAGramza-MichalowskaAPalKSzymandera-BuszkaK. The effect of a vegan diet on the coverage of the recommended dietary allowance (RDA) for iodine among people from Poland. Nutrients. (2023) 15:1163. doi: 10.3390/nu15051163 36904161 PMC10005417
+
+The effect of a vegan diet on the coverage of the recommended dietary allowance (RDA) for iodine among people from Poland
+
+DuinkerAI S Roiha. AmlundHDahlLKögelTMaageALunestadB. Potential risks posed by macroalgae for application as feed and food - a Norwegian perspective. Norway: National Institute of Nutrition and Seafood research (2016).
+
+BathSCSteerCDGoldingJEmmettPRaymanMP. Effect of inadequate iodine status in UK pregnant women on cognitive outcomes in their children: results from the Avon Longitudinal Study of Parents and Children (ALSPAC). Lancet. (2013) 382:331–7. doi: 10.1016/S0140-6736(13)60436-5 23706508
+
+Effect of inadequate iodine status in UK pregnant women on cognitive outcomes in their children: results from the Avon Longitudinal Study of Parents and Children (ALSPAC)
+
+RotondiMAmatoGBiondiBMazziottiGDel BuonoARotonda NicchioM. Parity as a thyroid size-determining factor in areas with moderate iodine deficiency. J Clin Endocrinol Metab. (2000) 85:4534–7. doi: 10.1210/jcem.85.12.7002 11134104
+
+Parity as a thyroid size-determining factor in areas with moderate iodine deficiency
+
+LeungAMPearceENBravermanLE. Iodine nutrition in pregnancy and lactation. Endocrinol Metab Clin North Am. (2011) 40:765–77. doi: 10.1016/j.ecl.2011.08.001 PMC326662122108279
+
+Iodine nutrition in pregnancy and lactation
+
+AnderssonMAeberliIWüstNPiacenzaAMBucherTHenschenI. The Swiss iodized salt program provides adequate iodine for school children and pregnant women, but weaning infants not receiving iodine-containing complementary foods as well as their mothers are iodine deficient. J Clin Endocrinol Metab. (2010) 95:5217–24. doi: 10.1210/jc.2010-0975 20810570
+
+The Swiss iodized salt program provides adequate iodine for school children and pregnant women, but weaning infants not receiving iodine-containing complementary foods as well as their mothers are iodine deficient
+
+WongEMSullivanKMPerrineCGRogersLMPeña-RosasJP. Comparison of median urinary iodine concentration as an indicator of iodine status among pregnant women, school-age children, and nonpregnant women. Food Nutr Bull. (2011) 32:206–12. doi: 10.1177/156482651103200304 22073794
+
+Comparison of median urinary iodine concentration as an indicator of iodine status among pregnant women, school-age children, and nonpregnant women
+
+CroceLChiovatoLTonaccheraMPetrosinoETandaMLMoletiM. Iodine status and supplementation in pregnancy: an overview of the evidence provided by meta-analyses. Rev Endocr Metab Disord. (2023) 24:241–50. doi: 10.1007/s11154-022-09760-7 PMC1002361436227457
+
+Iodine status and supplementation in pregnancy: an overview of the evidence provided by meta-analyses
+
+Alae-CarewCGreenRStewartCCookBDangourADScheelbeekPFD. The role of plant-based alternative foods in sustainable and healthy food systems: Consumption trends in the UK. Sci Total Environ. (2022) 807:151041. doi: 10.1016/j.scitotenv.2021.151041 34673070 PMC8724617
+
+The role of plant-based alternative foods in sustainable and healthy food systems: Consumption trends in the UK
+
+GalloLASteaneSEYoungSLde JerseySSchoenakerDAJMBorgDJ. Dietary supplements, guideline alignment and biochemical nutrient status in pregnancy: Findings from the Queensland Family Cohort pilot study. Matern Child Nutr. (2024) 20:e13589. doi: 10.1111/mcn.13589 37947159 PMC10750014
+
+Dietary supplements, guideline alignment and biochemical nutrient status in pregnancy: Findings from the Queensland Family Cohort pilot study
+
+ShaikhMGAndersonJMHallSKJacksonMA. Transient neonatal hypothyroidism due to a maternal vegan diet. J Pediatr Endocrinol Metab. (2003) 16:111–3. doi: 10.1515/JPEM.2003.16.1.111 12585349
+
+Transient neonatal hypothyroidism due to a maternal vegan diet
+
+SebastianiGHerranz BarberoABorrás-NovellCAlsina CasanovaMAldecoa-BilbaoVAndreu-FernándezV. The effects of vegetarian and vegan diet during pregnancy on the health of mothers and offspring. Nutrients. (2019) 11:557. doi: 10.3390/nu11030557 30845641 PMC6470702
+
+The effects of vegetarian and vegan diet during pregnancy on the health of mothers and offspring
+
+PawlakRJuddNDonatiGLPerrinMT. Prevalence and predictors of low breast milk iodine concentration in women following vegan, vegetarian, and omnivore diets. Breastfeed Med. (2023) 18:37–42. doi: 10.1089/bfm.2022.0211 36450113
+
+Prevalence and predictors of low breast milk iodine concentration in women following vegan, vegetarian, and omnivore diets
+
+Ureta-VelascoNKellerKEscuder-ViecoDFontechaJCalvoMVMegino-TelloJ. Human milk composition and nutritional status of omnivore human milk donors compared with vegetarian/vegan lactating mothers. Nutrients. (2023) 15:1855. doi: 10.3390/nu15081855 37111074 PMC10146700
+
+Human milk composition and nutritional status of omnivore human milk donors compared with vegetarian/vegan lactating mothers
+
+AakreIMorsethMSDahlLHenjumSKjellevoldMMoeV. Iodine status during pregnancy and at 6 weeks, 6, 12 and 18 months post-partum. Matern Child Nutr. (2021) 17:e13050. doi: 10.1111/mcn.13050 32602197 PMC7729798
+
+Iodine status during pregnancy and at 6 weeks, 6, 12 and 18 months post-partum
+
+DesmondMAFewtrellMSWellsJCK. Plant-based diets in children: secular trends, health outcomes, and a roadmap for urgent practice recommendations and research-A systematic review. Nutrients. (2024) 16:723. doi: 10.3390/nu16050723 38474851 PMC10934552
+
+Plant-based diets in children: secular trends, health outcomes, and a roadmap for urgent practice recommendations and research-A systematic review
+
+WederSKellerMFischerMBeckerKAlexyU. Intake of micronutrients and fatty acids of vegetarian, vegan, and omnivorous children (1–3 years) in Germany (VeChi Diet Study). Eur J Nutr. (2022) 61:1507–20. doi: 10.1007/s00394-021-02753-3 PMC892105834855006
+
+Intake of micronutrients and fatty acids of vegetarian, vegan, and omnivorous children (1–3 years) in Germany (VeChi Diet Study)
+
+HovinenTKorkaloLFreeseRSkaffariEIsohanniPNiemiM. Vegan diet in young children remodels metabolism and challenges the statuses of essential nutrients. EMBO Mol Med. (2021) 13:e13492. doi: 10.15252/emmm.202013492 33471422 PMC7863396
+
+Vegan diet in young children remodels metabolism and challenges the statuses of essential nutrients
+
+SvětničkaMHenikováMSelingerEOuřadováAPotočkováJKuhnT. Prevalence of iodine deficiency among vegan compared to vegetarian and omnivore children in the Czech Republic: cross-sectional study. Eur J Clin Nutr. (2023) 77:1061–70. doi: 10.1038/s41430-023-01312-9 PMC1063013137488261
+
+Prevalence of iodine deficiency among vegan compared to vegetarian and omnivore children in the Czech Republic: cross-sectional study
+
+Escobar-SáezDMontero-JiménezLGarcía-HerreraPSánchez-MataMC. Plant-based drinks for vegetarian or vegan toddlers: Nutritional evaluation of commercial products, and review of health benefits and potential concerns. Food Res Int. (2022) 160:111646. doi: 10.1016/j.foodres.2022.111646 36076378
+
+Plant-based drinks for vegetarian or vegan toddlers: Nutritional evaluation of commercial products, and review of health benefits and potential concerns
+
+DesideriDCantaluppiCCeccottoFMeliMARoselliCFeduziL. Essential and toxic elements in seaweeds for human consumption. J Toxicol Environ Health A. (2016) 79:112–22. doi: 10.1080/15287394.2015.1113598 26817952
+
+Essential and toxic elements in seaweeds for human consumption
+
+BaroniLGoggiSBattaglinoRBerveglieriMFasanIFilippinD. Vegan nutrition for mothers and children: practical tools for healthcare providers. Nutrients. (2018) 11:5. doi: 10.3390/nu11010005 30577451 PMC6356233
+
+Vegan nutrition for mothers and children: practical tools for healthcare providers
+
+AlexanderEKPearceENBrentGABrownRSChenHDosiouC. 2017 Guidelines of the american thyroid association for the diagnosis and management of thyroid disease during pregnancy and the postpartum. Thyroid. (2017) 27:315–89. doi: 10.1089/thy.2016.0457 28056690
+
+2017 Guidelines of the american thyroid association for the diagnosis and management of thyroid disease during pregnancy and the postpartum
+
+BougaMCombetE. Emergence of seaweed and seaweed-containing foods in the UK: focus on labeling, iodine content, toxicity and nutrition. Foods. (2015) 4:240–53. doi: 10.3390/foods4020240 PMC530231928231201
+
+Emergence of seaweed and seaweed-containing foods in the UK: focus on labeling, iodine content, toxicity and nutrition
+
+I.o.M.U.F.a. Nutrition, and Board. Dietary reference intakes: A risk assessment model for establishing upper intake levels for nutrients. (1998) Washington (DC): National Academies Press (US). Available online at: https://pubmed.ncbi.nlm.nih.gov/?sort=date&term=Institute+of+Medicine+%28US%29+Food+and+Nutrition%0A++++++++++++++++++++Board%5BCorporate+Author%5D.20845565
+
+LeungAMAvramAMBrennerAVDuntasLHEhrenkranzJHennesseyJV. Potential risks of excess iodine ingestion and exposure: statement by the american thyroid association public health committee. Thyroid. (2015) 25:145–6. doi: 10.1089/thy.2014.0331 PMC432176725275241
+
+Potential risks of excess iodine ingestion and exposure: statement by the american thyroid association public health committee
+
+FarebrotherJZimmermannMBAnderssonM. Excess iodine intake: sources, assessment, and effects on thyroid function. Ann N Y Acad Sci. (2019) 1446:44–65. doi: 10.1111/nyas.2019.1446.issue-1 30891786
+
+Excess iodine intake: sources, assessment, and effects on thyroid function
+
+GrilloASalviLCoruzziPSalviPParatiG. Sodium intake and hypertension. Nutrients. (2019) 11:1970. doi: 10.3390/nu11091970 31438636 PMC6770596
+
+Sodium intake and hypertension
+
+UngerTBorghiCCharcharFKhanNAPoulterNRPrabhakaranD. 2020 International society of hypertension global hypertension practice guidelines. Hypertension. (2020) 75:1334–57. doi: 10.1161/HYPERTENSIONAHA.120.15026 32370572
+
+2020 International society of hypertension global hypertension practice guidelines
+
+WilliamsBManciaGSpieringWAgabiti RoseiEAziziMBurnierM. 2018 ESC/ESH Guidelines for the management of arterial hypertension. Eur Heart J. (2018) 39:3021–104. doi: 10.1093/eurheartj/ehy339 30165516
+
+2018 ESC/ESH Guidelines for the management of arterial hypertension
+
+World Health Organization. WHO global report on sodium intake reduction. (2023) (Geneva, Switzerland: World Health Organization).
+
+O’DonnellMMenteAAldermanMHBradyAJBDiazRGuptaR. Salt and cardiovascular disease: insufficient evidence to recommend low sodium intake. Eur Heart J. (2020) 41:3363–73. doi: 10.1093/eurheartj/ehaa586 33011774
+
+Salt and cardiovascular disease: insufficient evidence to recommend low sodium intake
+
+Società Italiana di Nutrizione Umana - SINU. Livelli di Assunzione di Riferimento di Nutrienti ed energia per la popolazione italiana - V Revisione. (2025) Italy: Biomedia editore.

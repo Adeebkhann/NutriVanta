@@ -1,0 +1,483 @@
+Food sources of macro- and micronutrients in young children and adults following vegan, vegetarian, and omnivorous diets
+
+Purpose
+
+Understanding key nutrient sources in the rapidly changing food environment is essential for advising balanced food choices across different diets. We examined the main food sources of macro- and micronutrients in Finnish children and their caregivers following vegan (VGN), vegetarian or pesco-vegetarian (VGT), and omnivorous (OMN) diets.
+
+Methods
+
+In this cross-sectional study, food consumption and nutrient intakes were analyzed from 3-day food records and compared across diet groups in 73 children aged 2–7 years (n = 29, n = 18, and n = 26 for VGN, VGT, and OMN diets, respectively) and 93 caregivers (n = 34, n = 27, and n = 32).
+
+Results
+
+Dairy products and plant-based dairy alternatives (PBDAs), the latter often fortified, were the most significant sources of calcium, riboflavin, vitamin D and vitamin B12. In both children and adults, higher consumption of pulses, seeds, nuts and PBDAs contributed to greater intake of fiber, polyunsaturated fatty acids, and folate in the VGT and VGN groups compared to the OMN. The VGN diet was associated with a more favourable fat quality (highest intake of polyunsaturated fatty acids, lowest intake of saturated fatty acids); however, eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) were absent from diets that contained no fish or eggs.
+
+Conclusion
+
+Consumption of fortified dairy and PBDA products was widespread and played an important role in supporting adequate nutrition across different diet groups. Greater attention should be given to dietary sources of iodine and long-chain n-3 fatty acids.
+
+Supplementary Information
+
+The online version contains supplementary material available at 10.1007/s00394-026-03898-9.
+
+Introduction
+
+Over the past decade, plant-based diets (PBD) have gained increasing attention for their health and environmental benefits, leading to endorsements from researchers and public health authorities [1–5]. PBDs include vegan (VGN) and vegetarian (VGT) diets. A VGN diet consists exclusively of plant-based foods, whereas a VGT diets excludes meat but may include dairy products, eggs, and/or fish [5]. An omnivorous (OMN) diet imposes no dietary restrictions. While global consumption of animal-source foods continues to rise [6], a shift toward PBDs is projected to grow in high-income countries, including Finland [7, 8]. According to Healthy Finland survey by the Finnish Institute of Health and Welfare, 4.7% of the Finnish adult population followed a VGN or VGT (including lacto-ovo- and pesco-vegetarian) diets in 2022 and 2023 (personal communication, M. Simojoki, October 2025, 10.1093/eurpub/ckaf161.1366). Hereafter, we refer to vegetarian and pesco-vegetarian diets as the VGT diet.
+
+Balanced PBDs are associated with higher intakes of fiber and polyunsaturated fatty acids (PUFA), and lower intakes of energy, saturated fatty acids (SFA), and cholesterol compared to omnivorous (OMN) diets [9]. These dietary characteristics are linked to better weight management, improved fasting blood glucose, and lower concentrations of LDL and total cholesterol [9–11]. Prospective cohort studies further suggest that adherence to PBDs is associated with a decreased risk of type 2 diabetes, certain cancers, and mortality from ischemic heart disease [10, 11]. Conversely, high consumption of red and processed meat has been associated with increased risk of obesity, type 2 diabetes, and cancer [4, 12].
+
+Animal-source foods are central to diets in high-income countries [2]. In Finland, milk and dairy, meat, eggs, and fish contribute over 30% of energy and nearly 70% of protein intake in adults [13]. Finnish food culture is characterized by high milk and dairy consumption, which are important sources of several micronutrients, including calcium, iodine, riboflavin, and—due to a strong fortification policy, vitamin D [13, 14]. Though vitamin D fortification is voluntary practice, it is widely adopted by the food industry [15]. Although PBDs offer several health advantages, reducing the intake of animal-source foods require careful planning to ensure adequate intake of nutrients [10, 16, 17]. This is particularly important during childhood, as the unique nutritional requirements for physical growth and development add a layer of complexity to the implementation of these diets [1, 18, 19].
+
+Currently, there is limited research on nutrient intake among individuals following VGN, VGT, and OMN diets in the contemporary food environment, where various vegan food products, including both fortified and non-fortified meat and dairy alternatives, are available. To date, only a few studies have examined food group consumption and nutrient intake across these diets [20–23]. Understanding the main food sources of nutrients is essential for developing public health strategies, establishing food-based dietary guidelines, informing dietary supplement use, and providing dietary counselling to enhance diet quality. This study aimed to identify the primary food sources of key nutrients: protein, fiber, SFA, PUFA—including linoleic acid (LA, 18:2n-6), α-linolenic acid (ALA, 18:3n-3), eicosapentaenoic acid (EPA, 20:5n-3) and docosahexaenoic acid (DHA, 22:6n-3)–, riboflavin (vitamin B2), folate, vitamin B12, vitamin D, calcium, iron, and iodine, in young children and adults following VGN, VGT, and OMN diets, and to describe the nutrient intake within these diets. These nutrients were selected based on prior literature highlighting both their positive associations with VGN diet and concerns regarding potential deficiencies [16, 24].
+
+Materials and methods
+
+Study design and participants
+
+This study uses data from the cross-sectional MIRA2 study, described in detail elsewhere [25]. The City of Helsinki granted a research permit for the study, which was limited to Early Childhood Education and Care (ECEC) centers where at least one child had a vegan menu ordered for them. Participants included children aged 2–6 years at the time of informed consent and their caregivers. Three children turned 7 before data collection was completed, resulting in a final age range of 2–7 years.
+
+The participant enrolment process is shown in Fig. 1. Recruitment was conducted via email lists administered by municipal ECEC centers. Only centers with at least one child opting for the VGN meal option were approached (n = 107 centers). Recruitment occurred in two phases: first targeting children following a VGN diet, followed by the recruitment of children following VGT and OMN diets from the same centers. Initially, only municipal ECEC centers were included; however, to ensure an adequate sample size, recruitment was expanded in March 2022 to include private ECEC centers (n = 3), applying the same criteria. Exclusion criteria for children included the following: use of oral medications (except for allergy medications), extensive food allergies, a gluten-free diet, diabetes mellitus, a body weight < 10 kg, or being breastfed during the study period. Caregivers were invited to participate regardless of their diet and were eligible if they had resided with the child for more than 50% of the time during the past year. Breastfeeding (n = 10) and pregnant (n = 4) women were included in the analysis to avoid reducing sample size, as the primary focus of this study was on food sources rather than overall nutrient adequacy.Fig. 1Flowchart of the participant enrolment process
+
+Flowchart of the participant enrolment process
+
+Sample size
+
+The sample size was determined by recruitment feasibility. No formal power calculation was performed, as the study design relied on effect sizes identified in our previous study with 40 child participants, which revealed significant differences in nutrient intakes, nutritional status and metabolism biomarkers [18].
+
+Data collection
+
+Data collection included background questionnaires, 3-day food records, and children’s anthropometric measurements. Separate questionnaires for children and caregivers were collected via the Research Electronic Data Capture (REDCap) tool (version 14.0.40, Vanderbilt University). Questionnaires were filled by the participants at home. Caregivers reported the child’s diet outside care hours and diet ordered at ECEC (8 options, detailed below in ‘Dietary assessment’), dietary supplement use during the past month (product, frequency and dose), and parental education level. Additional open-ended questions addressed types of salt and fat/oil used in cooking, and this information was used when entering the food record data. Caregiver questionnaire additionally covered topics on lifestyle characteristics and self-reported height and weight. Education was categorised as: basic (less than bachelor’s degree), mid (bachelor’s degree or equivalent), and high (master’s degree or higher). During a single site visit, trained research personnel measured children’s height (Seca 213 portable stadiometer), and weight (Seca 878 Mobile flat scale or Seca 704 Column scale; Seca GmbH & Co, Germany) at the University of Helsinki.
+
+Dietary assessment
+
+Participants were categorized into self-identified diet groups. Diet was determined via a multiple-choice question with 8 options: (1) no special diet, (2) lactose-free or low lactose, (3) gluten-free, (4) excluding red meat, (5) vegan (excluding all animal-sourced products), (6) vegetarian (excluding meat but including fish, eggs, and/or dairy), (7) restricted for religious reasons, and (8) other, with an open-text field for specification. Options 1–4 and 8 were classified as the OMN group using the open-text information for clarification if needed, option 6 as the VGT group, and option 5 as the VGN group. No children were reported to follow a gluten-free diet as specified in the exclusion criteria, and no responses were recorded for option 7. Participants were assigned to OMN, VGT, or VGN groups based on this parent/self-reported diet or inferred from food records if such information was lacking (n = 5). For VGT participants, the use of eggs, dairy, fish, and seafood was further clarified with an additional question. In case caregivers reported different diets for the child at home and at ECEC, the least restrictive diet for the child was assigned.
+
+Food records were available for 73 children and 93 adults. Food record days (two weekdays and one weekend day) were assigned by research personnel. These days were not always consecutive days, and the families had a possibility to change the dates if the assigned days were unsuitable to them (e.g., due to travel or illness). Caregivers recorded child’s food intake at home, while ECEC staff did so during care hours on a separate form, both for the same days. Food consumption was documented using validated food picture booklets [26, 27] to estimate portion sizes. The research team resolved inconsistencies in food records by requesting clarification during the site visit or via telephone. Four children had incomplete food records, mainly due to unreported daycare meals. Therefore, only one day of complete data was available for two OMN participants, and two days for one OMN and one VGT participant. Municipal food services provided recipes and information about the food products used at ECEC centers.
+
+Food records were entered into Aromi Diet Software (CGI Inc. Version 14.10.14), linked to the National Food Composition Database (Fineli®, Release 20). New products and recipes were manually added based on nutrient labels and ingredient lists provided by manufacturers and recipe compilation by the research team when no matching items were available in the Fineli database. After data entry, composite dishes were disaggregated and ingredient-level data was exported and categorized into 20 different groups according to the Global Individual Food consumption data Tool (GIFT) [28], with minor adjustments. The analysis was performed using the main group classification, except for plant-based dairy alternatives (PBDAs), which were classified as their own group from the main groups of ‘cereals’, ‘roots and tubers’, and ‘pulses, nuts, and seeds’ (see Supplementary Appendix [SA] Table S1). The groups ‘foods for particular nutritional uses’, ‘supplementary foods’ and ‘food additives’ were merged into a single group labelled ‘other’. Extensive checks were performed on food records by examining extreme values of nutrient intakes and unusual food volumes consumed, separately for children and adults. Nutrient intakes calculated at the ingredient level reflect raw forms and do not account for cooking-related nutrient losses.
+
+Individual daily food consumption and nutrient intakes were calculated as the mean of recorded days. To adjust for energy intake, daily intake values were divided by total energy (excluding energy from alcohol in adults), resulting in average intake per megajoule (MJ). Group-level intakes were derived from individual means [29]. Absolute food group intakes are presented in the SA [Table S2]. Percentages of energy intake (E%) were calculated for carbohydrates, protein, fat, PUFA, monounsaturated fatty acids (MUFA) and SFA. Main food sources and intakes for protein, fiber, riboflavin, folate, vitamin B12, vitamin D, calcium, iron, iodine, and fatty acids (SFA, PUFA, LA, ALA, EPA, and DHA) are reported here; intakes of other nutrients are provided in the SA [Table S3]. Food group contributions to nutrient intake are expressed as percentages, available in the SA [TablesS4–S34]. Consistent with Finnish nutrition policy, which emphasizes meeting nutrient needs primarily through foods rather than supplements, we excluded nutrient intake from dietary supplements in this analysis.
+
+Statistical analyses
+
+Statistical analyses were performed in R Studio (version 2024.12.0; Posit Software, PBC, Boston, MA). Differences in food consumption and nutrient intakes between diet groups separately in children and adults were assessed with the non-parametric Kruskal–Wallis test. Post hoc pairwise comparisons were conducted using two-tailed Wilcoxon Rank Sum Test, with p-values corrected for multiple testing using the Benjamini–Hochberg False Discovery Rate method. Such corrected p-value of < 0.05 was considered statistically significant. For the consumption of ‘milk and dairy’, ‘eggs’, ‘fish’, and ‘meat’, pairwise comparisons were conducted only between the OMN and VGT groups, as consumption in the VGN group was expected to be zero.
+
+Results
+
+Participant characteristics
+
+The mean age was 4.1 years (SD 1.4) for children, and 37.9 years (4.3) for adults (Table 1). Among the children, there were 10 sibling pairs. 6% of VGT children and 4% of VGT adults were categorized as lacto-vegetarians, 28% and 37% as lacto-ovo vegetarians, and 67% and 59% as pesco-vegetarians. One (3%) OMN adult reported consuming no red meat. Majority of both children and adults were classified as having normal weight based on BMI reference values [30, 31]. Vitamin D supplement use was common across all diet groups, and all children in the VGN group consumed vitamin B12 supplements (Table 1). Four women were pregnant, and 10 women were breastfeeding. Adult participants were generally well educated.Table 1Participant characteristicsChildrenAdultsOMNVGTVGNOMNVGTVGNN (Female, %)26 (48%)18 (50%)29 (59%)32 (59%)27 (59%)34 (71%)Age, years, mean (SD)4.1 (1.3)4.2 (1.6)4.1 (1.5)37.5 (4.6)39.7 (4.3)36.8 (3.4)(ISO-)BMI, kg/m2, mean (SD)21.8 (3.9)23.1 (3.8)21.7 (3.5)23.9 (2.8)24.4 (3.7)23.8 (4.4) Underweight (BMI < 18.5 kg/m2), n (%)6 (23%)3 (17%)2 (7%)0 (0%)1 (4%)1 (3%) Normal weight (BMI 18.5–25 kg/m2), n (%)12 (46%)9 (50%)23 (79%)21 (66%)12 (44%)24 (71%) Overweight or obese (BMI > 25 kg/m2), n (%)6 (23%)6 (33%)4 (14%)9 (28%)12 (44%)9 (26%) Missing values, n (%)2 (8%)0 (0%)0 (0%)2 (6%)2 (7%)0 (0%)Mother’s diet, OMN: VGT: VGN, %a87: 13: 00: 100: 00: 0: 100Father’s diet, OMN: VGT: VGN, % a100: 0: 017: 83: 013: 13: 73Dietary supplement use, yes, n(%)b Vitamin D23 (88%)18 (100%)29 (100%)24 (75%)20 (74%)32 (94%) Vitamin B127 (27%)9 (50%)29 (100%)8 (25%)13 (48%)31 (97%) Iodine5 (19%)7 (39%)26 (90%)6 (19%)7 (26%)28 (82%) N-3 fatty acids2 (8%)3 (17%)4 (14%)3 (9%)5 (19%)4 (12%) Missing values, n (%)1 (4%)0 (0%)0 (0%)2 (6%)2 (7%)0 (0%)Educational levelc Basic level education3 (9%)0 (0%)4 (12%) Mid-level education11 (34%)5 (19%)7 (21%) High-level education16 (50%)20 (74%)23 (68%)Pregnant, yes, n (%)d2 (11%)2 (12%)0 (0%)Breastfeeding, yes, n (%)d4 (21%)1 (6%)5 (21%)OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan dietBMI, body-mass-index. Age and sex-adjusted ISO-BMI for children was calculated according to Finnish health information online service Terveyskirjasto (Saari A. www.terveyskirjasto.fi, 2024). BMI for adults was calculated according to Finnish health information online service Terveyskirjasto (Pelttari H. www.terveyskirjasto.fi, 2024)aParental diet information is available only for participating parentsbReported use of dietary supplements in the background questionnaire. ‘Yes’ indicates use of any supplement containing the nutrient of interestcMissing values from n = 2 OMN and n = 2 VGT adultsdPercentages calculated within the female population. Missing values from n = 1 OMN adult
+
+Participant characteristics
+
+OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan diet
+
+BMI, body-mass-index. Age and sex-adjusted ISO-BMI for children was calculated according to Finnish health information online service Terveyskirjasto (Saari A. www.terveyskirjasto.fi, 2024). BMI for adults was calculated according to Finnish health information online service Terveyskirjasto (Pelttari H. www.terveyskirjasto.fi, 2024)
+
+aParental diet information is available only for participating parents
+
+bReported use of dietary supplements in the background questionnaire. ‘Yes’ indicates use of any supplement containing the nutrient of interest
+
+cMissing values from n = 2 OMN and n = 2 VGT adults
+
+dPercentages calculated within the female population. Missing values from n = 1 OMN adult
+
+Food group consumption
+
+Children: Consumption (g/MJ) of ‘pulses, seeds, and nuts’ was significantly higher in the VGN and VGT groups compared to the OMN (Table 2). The combined intake of ‘fruits and vegetables’ was lowest in the OMN group. Consumption (g/MJ) of ‘PBDAs’ was highest in the VGN group, while ‘milk and dairy’ consumption was highest in the OMN group. There were no significant differences in the consumption of ‘fish’ and ‘eggs’ between the VGT and OMN groups.Table 2Food group consumption as per megajoule in children and adultsChildrenAdultsOMNVGTVGNOMNVGTVGNFood group, g/MJn = 26n = 18n = 29p-valuen = 32n = 27n = 34p-valueCereals2525270.4092327250.056[19–30] [20–28][23–32][18–27][23–31][22–29]Roots, tubers7.88.36.60.4858.13.96.50.340[4.8–15.2][3.3–11.4][3.7–9.1][2.8–10.1][1.0–9.7][3.7–10.3]Pulses, seeds, nuts1.4a7.8b11.4b< 0.0012.3a15.7b18.0b< 0.001[0.2–3.4][5.4–13.3][8.8–13.7][0.5–6.7][6.7–21][15.3–22.7]Plant-based dairy alternatives (PBDA)0a41b86c< 0.0012a28b46c< 0.001[0–8][20–63][67–107][0–12][16–32][30–58]Milk, dairyd69a38b00.04133a13b0< 0.001[58–108][15–63][0–0][20–50][5–15][0–0]Sum of milk, dairy, PBDAs8290860.9843835460.428[61–117][73–103][67–107][30–54][29–52][30–58]Eggsd1.90.500.0741.70.400.378[0.7–4.7][0–1.5][0–0][0.5–3.5][0–4.4][0–0]Fishd4.30.500.1004.3a0b00.004[0–8.6][0–4.4][0–0][1.0–6.7][0–1.9][0–0]Meatd9a0b0< 0.00112.5a0b0< 0.001[6.1–13.7][0–0][0–0][7.4–20][0–0][0–0]Vegetables2019180.41724a34b28a,b0.003[14–26][15–33][14–21][16–31][28–53][22–37]Fruits2431310.14514a14a,b21b0.044[13–35][23–39][25–37][6–20][9–24][10–33]Sum of fruits, vegetables40a58b48a,b0.03139a53b47b0.009[33–55][48–74][39–59][27–52][39–66][42–67]Fats, oils3.73.43.90.4443.12.54.50.385[2.2–4.7][2.4–4][2.9–4.9][2–3.9][1.9–4.5][2.2–5.4]Sweets, sugars2.74.83.90.5794.643.40.784[1.6–6.3][1.9–6.3][2.1–5.5][1.6–7.5][2.1–6.4][2.4–5.6]Spices, condiments1.11.31.30.4261.92.12.30.663[0.3–1.7][0.8–1.6][0.7–2.5][0.8–3.2][1.4–3.6][1.2–3.9]Beverages3340450.1839794970.714[21–47][28–45][32–59][82–128][69–132][47–123]Savory snacks0000.3640a0b0a,b0.022[0–0][0–0][0–0][0–0][0–1.8][0–1.2]Othere0.10.20.40.0840.10.10.30.058[0–0.4][0–0.6][0.1–0.6][0–0.3][0–0.3][0.1–0.5]OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan dietData are presented as medians and interquartile ranges [25th–75th percentiles]Group differences were assessed using the Kruskal–Wallis test. For variables with p < 0.05, pairwise comparisons were performed using the Wilcoxon rank-sum test. P-values were adjusted for multiple testing using the Benjamini–Hochberg false discovery rate method. Statistically significant differences (adjusted p < 0.05) are indicated by different superscript letters (a, b, c), i.e. medians not sharing a common superscript letter are significantly different from each otherdFor these food groups, only pairwise comparisons between OMN and VGT groups were assessedeFood group ‘Other’ includes: foods for particular nutritional uses (baby foods (porridges), protein powders, protein bars, protein shakes); nutritional yeast, vegemite, psyllium; food additives (sweeteners, lifting agents, baking yeast)
+
+Food group consumption as per megajoule in children and adults
+
+OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan diet
+
+Data are presented as medians and interquartile ranges [25th–75th percentiles]
+
+Group differences were assessed using the Kruskal–Wallis test. For variables with p < 0.05, pairwise comparisons were performed using the Wilcoxon rank-sum test. P-values were adjusted for multiple testing using the Benjamini–Hochberg false discovery rate method. Statistically significant differences (adjusted p < 0.05) are indicated by different superscript letters (a, b, c), i.e. medians not sharing a common superscript letter are significantly different from each other
+
+dFor these food groups, only pairwise comparisons between OMN and VGT groups were assessed
+
+eFood group ‘Other’ includes: foods for particular nutritional uses (baby foods (porridges), protein powders, protein bars, protein shakes); nutritional yeast, vegemite, psyllium; food additives (sweeteners, lifting agents, baking yeast)
+
+Adults: As in children, similar observations were made for the consumption (g/MJ) of ‘pulses, seeds, and nuts’, ‘milk and dairy’ and ‘PBDAs’ in adults (Table 2). The combined intake of ‘fruits and vegetables’ was higher in the VGN and VGT groups compared to the OMN group. ‘Fish’ consumption was highest in the OMN group, while one participant in the VGT group reported consuming ‘meat’.
+
+General: Withing the group ‘PBDAs’, 84% of the reported drinks and yogurts were fortified with calcium (most commonly 120 mg/100 mL), 69% with riboflavin (0.21 mg/100 mL), 79% with vitamin B12 (0.38 µg/100 mL), 77% with vitamin D (0.75 µg/100 mL), and 19% with folate and/or iodine (30 µg and 22.5 µg/100 mL, respectively). Furthermore, ‘drinks and yogurts’ accounted for 94% of total PBDA consumption (g/d) and contributed 80% of the total energy intake from this food group.
+
+Energy and macronutrient intake and main sources
+
+Children: The OMN group had the lowest energy intake (4.6 MJ; Table 3). Protein (E%) intake was lowest in the VGN and highest in the OMN group (11 vs. 16 E%, respectively; Table 3). Key sources of energy and protein for all diet groups included ‘cereals’, ‘milk and dairy products’, and/or ‘PBDAs’ (Fig. 2A). ‘Pulses, seeds, and nuts’ accounted for 25% (VGN) and 18% (VGT) of protein intake, while meat accounted for 19% of the intake in the OMN group [SA; Table S5]. No difference in fat (E%) intake was observed (Table 3). Intake of carbohydrates (53 E%) and fiber (15 g/d, 3.1 g/MJ) were lowest in the OMN group. Higher consumption of ‘pulses, seeds, and nuts’ and ‘PBDAs’ contributed to the higher fiber intake observed in VGT and VGN groups (Fig. 2B).Table 3Nutrient intakes by diet groups in children and adultsChildrenAdultsOMNVGTVGNOMNVGTVGNNutrientn = 26n = 18n = 29p-valuen = 32n = 27n = 34p-valueDaily energy, MJ4.6a5.7b5.2b0.0198.38.58.40.887[4.3–5.6][5.1–6.4][4.9–6.6][7.5–9.3][7.2–9.7][7.6–10]Protein, E%16a14b11c< 0.00117a14b14b< 0.001[14–18][14, 15][11–13][16–19][13–16][12–15]g/kg body weight2.8a2.5a,b2.2b0.0301.2a1.0b0.9b0.005[2.5–3.1][2.1–2.7][1.9–2.7][0.9–1.6][0.9–1.1][0.8–1.1]g/d45a49a40b0.00385a72a,b64b0.001[39–56][41–55][33–45][68–101][58–87][57–81]g/MJ9.3a8.2b6.7c< 0.00110a8.4b8b< 0.001[8.4–10.6][8–8.7][6.5–7.4][9.5–11.2][7.8–9.3][6.8–8.9]Carbohydrate, E%53a53a,b57b0.02544a46a,b47b0.004[48–55][50–56][52–60][39–48][43–51][45–53]g/d137a173b166b0.011188a206a,b225b0.036[126–163][150–187][148–201][160–229][189–246][200–262]g/MJ3030310.07624a25a,b26b0.039[27–31][28–31][29–33][21–27][24–28][24–29]Fiber, g/d15a24b26b< 0.00121a33b39b< 0.001[14–18][20–29][23–30][17–28][28–41][32–46]g/MJ3.1a4.1b4.6b< 0.0012.6a3.9b4.3b< 0.001[2.8–3.7][3.6–4.8][4.3–4.9][2.1–3.1][3.3–4.7][3.8–4.7]Fat, E%3232320.9953838380.633[30–34][30–33][30–36][36–42][35–43][35–42]g/d4148470.1309093800.892[35–54][43–56][40–55][71–106][67–111][69–114]g/MJ8.78.78.60.99510.210.310.30.633[8.1–9.3][8.2–8.9][8–9.7][9.7–11.5][9.5–11.5][9.4–11.4]Saturated fatty acids, E%11a9a7b< 0.00114a12b9c< 0.001[9–13][8–11][6–8][12–16][8–14][7–10]g/d15a13a10b< 0.00131a27a19b< 0.001[11–18][12–19][8–12][24–40][18–37][14–27]g/MJ2.9a2.4a1.8b< 0.0013.8a3.2b2.4c< 0.001[2.5–3.5][2.1–3.1][1.6–2.1][3.2–4.4][2.2–3.9][1.9–2.7]Monounsaturated fatty acids, E%1212130.6131414150.949[11–14][11–13][11–14][13–17][13–17][13–16]g/d1518180.1713536310.967[13–20][17–21][15–22][27–39][25–40][26–43]g/MJ3.43.23.40.6133.93.83.90.949[3–3.7][3–3.5][3.1–3.7][3.5–4.6][3.4–4.6][3.5–4.4]Polyunsaturated fatty acids, E%6a8b10c< 0.0017a9b10c< 0.001[5–8][6–8][8–11][6–8][8–10][9–12]g/d8a11b15c< 0.00115a19b23c< 0.001[7–9][10–14][12–17][13–19][17–22][19–32]g/MJ1.6a2.1b2.7c< 0.0011.8a2.4b2.8c< 0.001[1.4–2.0][1.7–2.3][2.3–3][1.6–2.0][2.1–2.6][2.6–3.3]Riboflavin, mg/d1.31.51.50.5811.81.51.70.806[1.0–1.7][1.2–1.7][1.1–1.7][1.2–2.1][1.3–1.9][1.3–2.0]mg/MJ0.260.250.250.8470.200.190.190.863[0.24–0.31][0.21–0.3][0.21–0.3][0.17–0.22][0.17–0.22][0.16–0.24]Folate, µg/d157a230b287c< 0.001262a374b456c< 0.001[138–180][219–238][219–343][230–306][308–492][393–527]µg/MJ31a40b53c< 0.00131a42b56c< 0.001[25–37][33–46][43–61][26–36][36–57][46–61]Vitamin B12, µg/d3.1a2.7a,b2.2b0.0215.5a2.9b1.9c< 0.001[2.5–4][1.5–3.6][1.6–3][3.3–7.2][1.6–4.3][1.3–2.8]µg/MJ0.6a0.4b0.4b0.0010.7a0.3b0.2c< 0.001[0.5–0.8][0.2–0.6][0.3–0.5][0.5–0.8][0.2–0.5][0.2–0.3]Vitamin D, µg/d7.36.57.50.6418.66.16.80.045[5.5–10.7][5.3–9.6][6.5–9.2][5.6–10.6][3.4–9.2][4.4–8.5]µg/MJ1.51.41.50.1311a0.7b0.7a,b0.028[1.2–2.1][0.9–1.6][1.1–1.7][0.7–1.3][0.5–1][0.6–1]Calcium, mg/d7458257480.525101010109200.467[597–990][723–967][590–910][703–1270][858–1250][730–1150]mg/MJ1601451260.2051251261060.308[122–189][127–182][110–156][99–138][110–150][87–137]Iodine, µg/d155a135a98b0.001215a168b109c< 0.001[113–180][115–182][82–125][178–254][132–189][87–152]µg/MJ30a26b17c< 0.00126a18b14c< 0.001[26–34][21–30][13–22][23–31][15–24][12–15]Iron, mg/d6.8a9.5b10.8b< 0.00111.1a14.8b17.6b< 0.001[6.1–8][7.7–11.8][8.9–12.6][9.7–12.5][12.5–18.4][14.6–20.5]mg/MJ1.4a1.8a,b1.9b< 0.0011.4a1.9b2c< 0.001[1.2–1.5][1.4–2][1.8–2.1][1.2–1.5][1.5–2.1][1.8–2.4]Linoleic acid (LA, 18:2n-6), g/d4.7a7.1b10.3c< 0.00110.2a14.7b17.9b< 0.001[3.8–6.6][6.3–8.4][8.0–13.1][7.8–12.7][12.5–17.2][13.3–23.3]g/MJ0.9a1.3b1.9c< 0.0011.2a1.7b2.1c< 0.001[0.8–1.2][1.0–1.5][1.6–2.1][0.9–1.4][1.5–2.1][1.7–2.4]α–Linolenic acid (ALA, 18:3n-3), g/d1.3a2.0b2.5b< 0.0012.4a3.3b4.6c< 0.001[0.9–1.7][1.7–2.6][1.8–3.5][1.8–3.2][2.5–4.3][3.1–6.4]g/MJ0.3a0.3b0.4b< 0.0010.3a0.4b0.6c< 0.001[0.2–0.3][0.3–0.5][0.4–0.5][0.2–0.4][0.3–0.5][0.4–0.6]Eicosapentaenoic acid (EPA, 20:5n-3), mg/d18.8a2.9b0c< 0.001165a0b0c< 0.001[6.4–85.8][0–52.9][0–0][29.4–288][0–25.4][0–0]mg/MJ4.5a0.5b0c< 0.00119.2a0b0c< 0.001[1.2–19.4][0–10.6][0–0][3.4–30.6][0–3.3][0–0]Docosahexaenoic acid (DHA, 22:6n-3), mg/d66.2a13b0c< 0.001431a39.2b0c< 0.001[24.6–254][1.8–171][0–0][57–897][7.9–94.6][0–0.3]mg/MJ16.2a2.36b0c< 0.00154.2a5.22b0c< 0.001[6.2–49.8][0.3–33.8][0–0][8.4–94][0.9–12.5][0–0] OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan dietData are presented as medians and interquartile ranges [25th–75th percentiles]Group differences were assessed using the Kruskal–Wallis test. For variables with p < 0.05, pairwise comparisons were performed using the Wilcoxon rank-sum test. P-values were adjusted for multiple testing using the Benjamini–Hochberg false discovery rate method. Statistically significant differences (adjusted p < 0.05) are indicated by different superscript letters (a, b, c), i.e. medians not sharing a common superscript letter are significantly different from each otherFig. 2Mean intake of (A) protein, (B) fiber, (C) riboflavin, (D) vitamin D, (E) folate, and (F) iron from different food sources in children following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Nutrient intakes by diet groups in children and adults
+
+OMN, omnivorous diet; VGT, vegetarian diet; VGN, vegan diet
+
+Data are presented as medians and interquartile ranges [25th–75th percentiles]
+
+Group differences were assessed using the Kruskal–Wallis test. For variables with p < 0.05, pairwise comparisons were performed using the Wilcoxon rank-sum test. P-values were adjusted for multiple testing using the Benjamini–Hochberg false discovery rate method. Statistically significant differences (adjusted p < 0.05) are indicated by different superscript letters (a, b, c), i.e. medians not sharing a common superscript letter are significantly different from each other
+
+Mean intake of (A) protein, (B) fiber, (C) riboflavin, (D) vitamin D, (E) folate, and (F) iron from different food sources in children following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Adults: No difference in energy or fat (E%) intake were observed (Table 3). Protein (E%) intake was highest in the OMN group (Fig. 3A), where ‘meat’ was the primary source and accounted for 26% of intake. In contrast, nearly 70% of protein intake in the VGN group was obtained from ‘pulses, seeds, nuts’ and ‘cereals’ [SA; Table S5]. Intake of carbohydrates (44 E%) and fiber (21 g/d, 2.6 g/MJ) were lowest in the OMN group (Table 3).Fig. 3Mean intake of (A) protein, (B) fiber, (C) riboflavin, (D) vitamin D, (E) folate, and (F) iron from different food sources in adults following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Mean intake of (A) protein, (B) fiber, (C) riboflavin, (D) vitamin D, (E) folate, and (F) iron from different food sources in adults following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Micronutrient intakes and main sources
+
+Children: No differences in riboflavin, vitamin D, or calcium intakes were observed (Table 3). ‘Milk and dairy’ and/or ‘PBDAs’ were the main sources of riboflavin (Fig. 2C) and calcium [SA; Table S23]. Vitamin D was also obtained from these foods, in addition to ‘fats and oils’ across diet groups, and ‘fish’ in the VGT and OMN groups (Fig. 2D). Folate intake was highest in the VGN and lowest in the OMN group (287 vs. 157 µg/d, respectively; Table 3), primarily due to higher consumption of ‘PBDAs’ and ‘pulses, seeds, and nuts’ in the VGN group (Fig. 2E).
+
+In the VGN group, 91% of vitamin B12 intake was obtained from ‘PBDAs’, with the remainder sourced from products like nutritional yeast (classified under ‘Other’) [SA; Table S17]. Cereals were the main source of iron, and higher intakes in the VGN and VGT groups were due to greater consumption of ‘PBDAs’ and ‘pulses, seeds, and nuts’ (Fig. 2F). Iodine intake was lowest in the VGN and highest in the OMN group (98 vs. 155 µg/d, respectively; Table 3). Key sources included ‘milk and dairy’, ‘PBDAs’, ‘cereals’, and approximately 20% from ‘spices and condiments’ (mainly iodized salt) across diet groups [SA; Table S24].
+
+Adults: As in children, no differences in riboflavin or calcium intakes were observed (Table 3). ‘Milk and dairy’, and/or ‘PBDAs’ were the primary sources for these nutrients, with ‘pulses, seeds, and nuts’ contributing 26% of calcium intake in the VGN group [SA; Tables S13, S23]. ‘Fish’ contributed 34% (OMN) and 21% (VGT) of vitamin D intake, while 98% of the intake was sourced from ‘PBDAs’ and ‘fats and oils’ in the VGN group [SA; Table S20].
+
+Folate intake was highest in the VGN and lowest in the OMN group (456 vs. 262 µg/d, respectively), whereas iodine intake showed the opposite trend (109 vs. 215 µg/d; Table 3). Trends in vitamin B12 and iron intakes were similar to those observed in children (Table 3). In the VGN group, 30% of iron intake was obtained from ‘pulses, seeds, and nuts’ [SA; Table S25].
+
+Fatty acid intake and main sources
+
+Children: PUFA intake was highest in the VGN and lowest in the OMN group (10 vs. 6 E%, respectively; Table 3). In contrast, SFA intake was highest in the VGT and OMN groups, due to ‘milk and dairy’, and ‘meat’ consumption (the latter only in OMNs) (Fig. 4B). Key sources of LA and ALA were ‘cereals’ and ‘fats and oils’ across diet groups, with higher intakes in the VGN and VGT groups supported by greater consumption of ‘pulses, seeds, and nuts’ and ‘PBDAs’ [SA; Tables S31, S32]. Intakes of long-chain n-3 fatty acids EPA and DHA were zero in the VGN group, as these were exclusively sourced from ‘fish’ and ‘eggs’, consumed only in the OMN and VGT groups (Fig. 4C).Fig. 4Mean intake of polyunsaturated fatty acids (PUFA), saturated fatty acids (SFA), and docosahexaenoic acid (DHA) from different food sources in children (A–C) and adults (D–F) following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Mean intake of polyunsaturated fatty acids (PUFA), saturated fatty acids (SFA), and docosahexaenoic acid (DHA) from different food sources in children (A–C) and adults (D–F) following omnivorous (OMN), vegetarian (VGT), and vegan (VGN) diets
+
+Adults: Fatty acid intakes and main sources in adults mirrored those observed in children.
+
+Discussion
+
+In this study, we found that pulses, seeds, nuts and PBDA were important sources of several key nutrients—such as protein, PUFA, folate and iron—in the diets of VGT and VGN Finnish children and adults. Our findings highlight the critical role of food fortification in supporting adequate intake of riboflavin, vitamin B12, calcium, and iodine in individuals following these diets. Furthermore, vitamin D fortification effectively supports adequate intake across all diet groups. In the diets of OMN Finnish children and adults, animal-source foods were major contributors to energy, protein, and several micronutrients, including vitamin B12, vitamin D, riboflavin, calcium, iodine, EPA, and DHA. Notably, EPA and DHA were absent in diets that excluded fish and eggs.
+
+Macronutrients and fiber
+
+On average, children and adults across diet groups met the Nordic Nutrition Recommendations (NNR) 2023 for protein (E%) intake (recommended intake [RI], 10–20 E% for both children and adults) [1]. However, protein intake was lower in the VGN group compared to the OMN group, primarily due to the contribution of animal-source protein in the latter. Replacing animal protein sources—such as milk, meat, eggs, and fish—with plant-based alternatives raises concerns about protein quality and bioavailability, as plant proteins may contain antinutritional compounds that reduce bioavailability, and are limited in certain amino acids, including lysine, tryptophan (in cereals), methionine, and cysteine (in pulses) [32]. Still, increasing plant protein intake while reducing animal protein is considered beneficial, due to health-promoting components such as PUFAs and fiber present in plant sources (e.g., legumes) [33, 34]. A systematic review and meta-analysis found a positive association between higher total and animal protein intake and increased BMI, while low protein intake was not shown to impair growth in well-nourished Western children [35]. Previous studies have similarly reported lower protein content in PBDs compared to OMN diets [16, 24].
+
+Average intakes of carbohydrates (RI for all 45–60 E%) and fiber (RI 2–3 g/MJ for children and ≥ 3 g/MJ for adults) were within the RI´s for all child groups as well as the adult VGN and VGT groups, but less than the RI´s in the adult OMN group. According to the FinDiet 2017 Study, approximately 70% of Finnish adults have inadequate carbohydrate intake, and only 11% of adult men and 2% of women meet the RI for fiber [13]. Similar challenges in the intake of carbohydrates have been reported in other Nordic countries [36]. In our study, the main source of carbohydrates was cereals, while on average fruit and vegetable consumption did not reach the RI of 500–800 g/d in any adult group [37]. PBDs, characterized by higher consumption of pulses, seeds, nuts, and vegetables, are associated with greater fiber intake [22]. Thus, the inclusion of these fiber-rich foods such as pulses, seeds, and nuts could substantially improve fiber intake in individuals following OMN diets.
+
+Fat quality was more favourable in the VGN group among children and adults, as characterized by lowest intake of SFA (E%) and highest intake of PUFA (E%). To improve dietary fat quality, individuals following OMN diets could benefit from partially replacing foods containing animal fat with plant-source foods rich in MUFAs and PUFAs, such as vegetable oils, nuts, seeds, and pulses. Essential fatty acids—LA and ALA—were primarily obtained from such plant sources. In contrast, long-chain n-3 fatty acids, EPA and DHA, were obtained exclusively from animal-source foods, particularly fish and, to a lesser extent, eggs. Consequently, children and adults following a VGN diet, as well as other participants with low or no fish consumption, had negligible intakes of EPA and DHA. Current Finnish National Nutrition Recommendations advice a daily n-3 PUFA intake of 1 E%, and it is assumed that sufficient ALA intake supports adequate DHA status in vegans [37]. The recommendations include no guidance on long-chain n-3 fatty acid supplement use. However, the long-term health implications of chronically low intakes of DHA among VGN and some VGT populations remains unclear. This concern may be particularly relevant during pregnancy and early childhood, a critical period in which DHA plays a vital role in brain and retinal development [38].
+
+Vitamin D and iodine
+
+PBDAs, the majority of which were fortified, contributed significantly to vitamin D and iodine intake in VGN and VGT diets—similar to milk and dairy products in OMN diets, particularly among children. In Finland, most fluid milk products are fortified with vitamin D [15], as natural sources are mainly limited to fatty fish, fish liver oil, and to a lesser extent, egg yolk [39]. National voluntary fortification practices include the addition of vitamin D3 to fluid milk products (1 µg/100 mL) and fat spreads (20 µg/100 g) [14]. The Finnish National Nutrition Recommendations advice the use of fortified PBDAs as alternatives for dairy products [37]. To bridge nutritional gaps between plant-based and animal-source foods, many PBDAs in Finland are voluntarily fortified with vitamin D2. Similar vitamin D intake observed across diet groups in children aligns with findings from our MIRA Helsinki pilot study [20], but contrasts with earlier studies reporting lower vitamin D intake among VGN groups [22, 40–43]. Overall, vitamin D intake in our study was higher than reported in other countries due to frequent consumption of fortified dairy and PBDA products and fat spreads [21, 22].
+
+Milk and dairy were the main sources of iodine for children in the OMN and VGT groups. In contrast, for adults—who consumed less dairy—the main sources were the ‘spices and condiments’ group, and cereals. The Finnish National Nutrition Council recommends the use of iodized salt (iodine content of 25 µg/g) in households, food industry and food services [44], and iodine supplementation is advised for those following dairy-free diets [1]. Across all diet groups, the use of iodized salt in mixed dishes (as reflected in the ‘spices and condiments’ group) and by the food industry and bakeries (as reflected in the ‘cereals’ group) formed the basis of iodine intake. However, intake was lowest among children and adults in the VGN group. Our results suggest that broader implementation of iodine fortification in PBDAs warrants consideration to address lower intakes among those following VGN diets.
+
+Riboflavin, vitamin B12, folate, and iron
+
+Milk and dairy products are naturally rich in several nutrients, including riboflavin and vitamin B12 [37]. In our study, fortified PBDAs emerged as a significant dietary source of these nutrients for VGT, and particularly VGN, participants. VGT and VGN participants exhibited lower intakes of vitamin B12 compared to their OMN peers. However, vitamin B12 fortification has likely increased over the past decade, as the intake among VGN Finnish adults measured in 2011 was lower than in the present study [45].
+
+As in prior studies, VGN diet provided the highest folate and iron intake [20, 45–47]. Notably, folate intake in OMN group was particularly low, aligning with findings from the FinDiet 2017 study, which reported inadequate folate intake in nearly 40% of women and 30% of men [13]. Moreover, evidence remains inconclusive regarding whether the lower bioavailability of iron from plant sources contributes to suboptimal iron status or, conversely, is associated with certain health benefits [48].
+
+Strengths and limitations
+
+Our dietary assessment methodology has several strengths. First, we employed the National Food Composition Database (Fineli®) and carried out extensive work to compile information on new recipes and food items. Second, collaboration with municipal food services enabled the inclusion of detailed information on recipes used in ECEC centers during the study. Third, we used the GIFT tool to standardize food group classification, enhancing the comparability and alignment of our findings with future research.
+
+Our study does face certain limitations, such as the inherent challenges of dietary intake assessment methods related to accurate reporting by participants and ECEC staff. We mitigated these by using food picture books to improve the accuracy of portion size estimation and by collecting dietary data across two weekdays and one weekend day to capture day-to-day variability. Additionally, evaluating dietary intake remains challenging due to the frequent introduction of new food products and the laborious process of updating food composition databases. Finally, the families were recruited from the Helsinki capital area, and based on the caregivers’ educational levels, likely represented higher-than-average socioeconomic backgrounds, which may limit the generalizability of our results. However, individuals following a VGN diet are predominantly concentrated in larger cities, including Helsinki (personal communication, M. Simojoki, October 2025, 10.1093/eurpub/ckaf161.1366); therefore, our results likely provide a good overview of the VGN diet in Finland.
+
+Conclusions
+
+PBDs are characterized by high consumption of foods that are linked to beneficial health effects, including pulses, seeds, and nuts, which is reflected in higher intakes of dietary fiber, folate, and PUFAs compared to OMN diets. Additionally, food fortification has been instrumental in bridging gaps between OMN and PBDs, promoting comparable intakes of several key nutrients such as vitamin D, riboflavin, vitamin B12, and calcium, particularly through fortified PBDAs. However, continued efforts are required to support individuals following VGN and VGT diets, as the exclusion or reduction of animal-source foods, if not accompanied by appropriate dietary knowledge about key plant-based sources of critical nutrients, may increase the risk of inadequate intakes. Of particular concern are iodine and long-chain n-3 fatty acids.
+
+Supplementary Information
+
+Below is the link to the electronic supplementary material.Supplementary Appendix (PDF 111 kb)
+
+Supplementary Appendix (PDF 111 kb)
+
+Abbreviations
+
+Body-mass index
+
+Docosahexaenoic acid
+
+Early childhood education and care
+
+Eicosapentaenoic acid
+
+Monounsaturated fatty acids
+
+Nordic nutrition recommendation
+
+Omnivorous diet
+
+Plant-based diet
+
+Plant-based dairy alternative
+
+Polyunsaturated fatty acids
+
+Recommended intake
+
+Saturated fatty acids
+
+Vegan diet
+
+Vegetarian diet
+
+Acknowledgements
+
+The authors thank all participants and ECEC centre personnel for their commitment to the MIRA2 study.
+
+Author contributions
+
+VT, TH, EK, RF, STI, ME, AS, and LK contributed to the conceptualization and design of the study. VT and EK performed the data collection. VT conducted the statistical analyses, drafted the manuscript, and prepared the figures. VT, TH, EK, RF, STI, ME, AS, and LK reviewed the manuscript. All authors read and approved the final manuscript.
+
+Funding
+
+Open Access funding provided by University of Helsinki (including Helsinki University Central Hospital). MIRA2 was supported by Päivikki and Sakari Sohlberg Foundation, Signe and Ane Gyllenberg Foundation and Foundation for Nutrition Research. Venla Tilli has received personal research grants from Signe and Ane Gyllenberg Foundation and The Finnish Food Research Foundation. The funders had no role in the design, analysis, or writing of this article.
+
+Data availability
+
+The datasets analyzed in this study are not publicly available due to data protection and the risk of participant identification. Data can be made available upon request and following a data-sharing agreement by contacting the MIRA2 Principal Investigator, Dr. Liisa Korkalo.
+
+Declarations
+
+Conflict of interest
+
+The authors declare no conflict of interest.
+
+Ethics approval
+
+Ethical approval was obtained from the Ethics Committee of the Helsinki and Uusimaa Hospital District (2061/2021) and the study was conducted in compliance with the guidelines defined in the Declaration of Helsinki. Written informed consent was obtained from adult participants, and legal guardians (caregivers) provided a written informed consent on behalf of their child prior to participation.
+
+References
+
+BlomhoffRAndersenRArnesenENordic nutrition recommendations 20232023CopenhagenNordic Council of Ministers
+
+Blomhoff R, Andersen R, Arnesen E et al (2023) Nordic nutrition recommendations 2023. Nordic Council of Ministers, Copenhagen
+
+McMichaelAJPowlesJWButlerCDUauyRFood, livestock production, energy, climate change, and healthLancet20073701253126310.1016/S0140-6736(07)61256-217868818
+
+Food, livestock production, energy, climate change, and health
+
+McMichael AJ, Powles JW, Butler CD, Uauy R (2007) Food, livestock production, energy, climate change, and health. Lancet 370:1253–1263. 10.1016/S0140-6736(07)61256-217868818 10.1016/S0140-6736(07)61256-2
+
+RockströmJThilstedSHWillettWCThe EAT–lancet commission on healthy, sustainable, and just food systemsLancet20254061625170010.1016/S0140-6736(25)01201-241046857
+
+The EAT–lancet commission on healthy, sustainable, and just food systems
+
+Rockström J, Thilsted SH, Willett WC et al (2025) The EAT–lancet commission on healthy, sustainable, and just food systems. Lancet 406:1625–1700. 10.1016/S0140-6736(25)01201-241046857 10.1016/S0140-6736(25)01201-2
+
+World Cancer Research Fund, American Institute for Cancer Research (2018) Diet, nutrition, physical activity and cancer: a global perspective. Continuous Update Project Expert Report 2018. World Cancer Research Fund International
+
+World Health Organization (2021) Plant-based diets and their impact on health, sustainability and the environment. WHO European Office for the Prevention and Control of Noncommunicable Diseases, Copenhagen: WHO Regional Office for Europe
+
+MillerVReedyJCudheaFGlobal, regional, and national consumption of animal-source foods between 1990 and 2018: findings from the global dietary databaseLancet Planet Health20226e243e25610.1016/S2542-5196(21)00352-135278390PMC8926870
+
+Global, regional, and national consumption of animal-source foods between 1990 and 2018: findings from the global dietary database
+
+Miller V, Reedy J, Cudhea F et al (2022) Global, regional, and national consumption of animal-source foods between 1990 and 2018: findings from the global dietary database. Lancet Planet Health 6:e243–e256. 10.1016/S2542-5196(21)00352-135278390 10.1016/S2542-5196(21)00352-1PMC8926870
+
+JallinojaPJauhoMPöyryEMiten suomi söi 2008–2016? : Erityisruokavaliot ja niiden taustatekijät [How did Finland eat in 2008–2016? Special diets and their determinants]Yhteiskuntapolitiikka201984135151
+
+Miten suomi söi 2008–2016? : Erityisruokavaliot ja niiden taustatekijät [How did Finland eat in 2008–2016? Special diets and their determinants]
+
+Jallinoja P, Jauho M, Pöyry E (2019) Miten suomi söi 2008–2016? : Erityisruokavaliot ja niiden taustatekijät [How did Finland eat in 2008–2016? Special diets and their determinants]. Yhteiskuntapolitiikka 84:135–151
+
+LehtoEKaartinenNESääksjärviKVegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017Br J Nutr20221271060107210.1017/S000711452100171934184978PMC8924490
+
+Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017
+
+Lehto E, Kaartinen NE, Sääksjärvi K et al (2022) Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017. Br J Nutr 127:1060–1072. 10.1017/S000711452100171934184978 10.1017/S0007114521001719PMC8924490
+
+WangTMasedunskasAWillettWCFontanaLVegetarian and vegan diets: benefits and drawbacksEur Heart J2023443423343910.1093/eurheartj/ehad43637450568PMC10516628
+
+Vegetarian and vegan diets: benefits and drawbacks
+
+Wang T, Masedunskas A, Willett WC, Fontana L (2023) Vegetarian and vegan diets: benefits and drawbacks. Eur Heart J 44:3423–3439. 10.1093/eurheartj/ehad43637450568 10.1093/eurheartj/ehad436PMC10516628
+
+ApplebyPNKeyTJThe long-term health of vegetarians and vegansProc Nutr Soc20167528729310.1017/S002966511500433426707634
+
+The long-term health of vegetarians and vegans
+
+Appleby PN, Key TJ (2016) The long-term health of vegetarians and vegans. Proc Nutr Soc 75:287–293. 10.1017/S002966511500433426707634 10.1017/S0029665115004334
+
+DinuMAbbateRGensiniGFVegetarian, vegan diets and multiple health outcomes: a systematic review with meta-analysis of observational studiesCrit Rev Food Sci Nutr2017573640364910.1080/10408398.2016.113844726853923
+
+Vegetarian, vegan diets and multiple health outcomes: a systematic review with meta-analysis of observational studies
+
+Dinu M, Abbate R, Gensini GF et al (2017) Vegetarian, vegan diets and multiple health outcomes: a systematic review with meta-analysis of observational studies. Crit Rev Food Sci Nutr 57:3640–3649. 10.1080/10408398.2016.113844726853923 10.1080/10408398.2016.1138447
+
+ShiWHuangXSchoolingCMZhaoJVRed meat consumption, cardiovascular diseases, and diabetes: a systematic review and meta-analysisEur Heart J2023442626263510.1093/eurheartj/ehad33637264855
+
+Red meat consumption, cardiovascular diseases, and diabetes: a systematic review and meta-analysis
+
+Shi W, Huang X, Schooling CM, Zhao JV (2023) Red meat consumption, cardiovascular diseases, and diabetes: a systematic review and meta-analysis. Eur Heart J 44:2626–2635. 10.1093/eurheartj/ehad33637264855 10.1093/eurheartj/ehad336
+
+ValstaLKaartinenNTapanainenHNutrition in Finland-the national FinDiet 2017 survey2018HelsinkiNational Institute for Health and Welfare
+
+Valsta L, Kaartinen N, Tapanainen H et al (2018) Nutrition in Finland-the national FinDiet 2017 survey. National Institute for Health and Welfare, Helsinki
+
+National Nutrition Council (2010) D vitamiinityöryhmän raportti [Report of the vitamin D working group]. Available: https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/vrn/d-vitamiiniraportti2010.pdf.
+
+JääskeläinenTItkonenSTLundqvistAThe positive impact of general vitamin D food fortification policy on vitamin D status in a representative adult Finnish population: evidence from an 11-y follow-up based on standardized 25-hydroxyvitamin D dataAm J Clin Nutr20171051512152010.3945/ajcn.116.15141528490516
+
+The positive impact of general vitamin D food fortification policy on vitamin D status in a representative adult Finnish population: evidence from an 11-y follow-up based on standardized 25-hydroxyvitamin D data
+
+Jääskeläinen T, Itkonen ST, Lundqvist A et al (2017) The positive impact of general vitamin D food fortification policy on vitamin D status in a representative adult Finnish population: evidence from an 11-y follow-up based on standardized 25-hydroxyvitamin D data. Am J Clin Nutr 105:1512–1520. 10.3945/ajcn.116.15141528490516 10.3945/ajcn.116.151415
+
+BakaloudiDRHalloranARippinHLIntake and adequacy of the vegan diet. a systematic review of the evidenceClin Nutr2021403503352110.1016/j.clnu.2020.11.03533341313
+
+Intake and adequacy of the vegan diet. a systematic review of the evidence
+
+Bakaloudi DR, Halloran A, Rippin HL et al (2021) Intake and adequacy of the vegan diet. a systematic review of the evidence. Clin Nutr 40:3503–3521. 10.1016/j.clnu.2020.11.03533341313 10.1016/j.clnu.2020.11.035
+
+SutterDOBenderNNutrient status and growth in vegan childrenNutr Res202191132510.1016/j.nutres.2021.04.00534130207
+
+Nutrient status and growth in vegan children
+
+Sutter DO, Bender N (2021) Nutrient status and growth in vegan children. Nutr Res 91:13–25. 10.1016/j.nutres.2021.04.00534130207 10.1016/j.nutres.2021.04.005
+
+HovinenTKorkaloLFreeseRVegan diet in young children remodels metabolism and challenges the statuses of essential nutrientsEMBO Mol Med202113e1349210.15252/emmm.20201349233471422PMC7863396
+
+Vegan diet in young children remodels metabolism and challenges the statuses of essential nutrients
+
+Hovinen T, Korkalo L, Freese R et al (2021) Vegan diet in young children remodels metabolism and challenges the statuses of essential nutrients. EMBO Mol Med 13:e13492. 10.15252/emmm.20201349233471422 10.15252/emmm.202013492PMC7863396
+
+KlugABarbareskoJAlexyUUpdate of the DGE position on vegan diet—position statement of the German nutrition society (DGE)Ernahrungs Umschau202471608510.4455/eu.2024.22
+
+Update of the DGE position on vegan diet—position statement of the German nutrition society (DGE)
+
+Klug A, Barbaresko J, Alexy U et al (2024) Update of the DGE position on vegan diet—position statement of the German nutrition society (DGE). Ernahrungs Umschau 71:60–85. 10.4455/eu.2024.22
+
+KorkaloLHovinenTSkaffariELasten sekaruokavaliossa maitotuotteet ovat merkittävä energian ja ravintoaineiden lähde [Dairy products constitute a significant source of energy and nutrients in children consuming a mixed diet]Suom Lääkäril202378e36058
+
+Lasten sekaruokavaliossa maitotuotteet ovat merkittävä energian ja ravintoaineiden lähde [Dairy products constitute a significant source of energy and nutrients in children consuming a mixed diet]
+
+Korkalo L, Hovinen T, Skaffari E et al (2023) Lasten sekaruokavaliossa maitotuotteet ovat merkittävä energian ja ravintoaineiden lähde [Dairy products constitute a significant source of energy and nutrients in children consuming a mixed diet]. Suom Lääkäril 78:e36058
+
+AlexyUFischerMWederSFood group intake of children and adolescents (6–18 years) on a vegetarian, vegan or omnivore diet: results of the VeChi youth studyBr J Nutr202212885186210.1017/S000711452100360334511141
+
+Food group intake of children and adolescents (6–18 years) on a vegetarian, vegan or omnivore diet: results of the VeChi youth study
+
+Alexy U, Fischer M, Weder S et al (2022) Food group intake of children and adolescents (6–18 years) on a vegetarian, vegan or omnivore diet: results of the VeChi youth study. Br J Nutr 128:851–862. 10.1017/S000711452100360334511141 10.1017/S0007114521003603
+
+AllèsBBaudryJMéjeanCComparison of sociodemographic and nutritional characteristics between self-reported vegetarians, vegans, and meat-eaters from the NutriNet-Santé studyNutrients20179102310.3390/nu909102328926931PMC5622783
+
+Comparison of sociodemographic and nutritional characteristics between self-reported vegetarians, vegans, and meat-eaters from the NutriNet-Santé study
+
+Allès B, Baudry J, Méjean C et al (2017) Comparison of sociodemographic and nutritional characteristics between self-reported vegetarians, vegans, and meat-eaters from the NutriNet-Santé study. Nutrients 9:1023. 10.3390/nu909102328926931 10.3390/nu9091023PMC5622783
+
+MulkerrinsIMedinACGroufh-JacobsenSDietary intake among youth adhering to vegan, lacto-ovo-vegetarian, pescatarian or omnivorous diets in SwedenFront Nutr202512152825210.3389/fnut.2025.152825240129673PMC11930832
+
+Dietary intake among youth adhering to vegan, lacto-ovo-vegetarian, pescatarian or omnivorous diets in Sweden
+
+Mulkerrins I, Medin AC, Groufh-Jacobsen S et al (2025) Dietary intake among youth adhering to vegan, lacto-ovo-vegetarian, pescatarian or omnivorous diets in Sweden. Front Nutr 12:1528252. 10.3389/fnut.2025.152825240129673 10.3389/fnut.2025.1528252PMC11930832
+
+KollerARohrmannSWakolbingerMHealth aspects of vegan diets among children and adolescents: a systematic review and meta-analysesCrit Rev Food Sci Nutr202464132471325810.1080/10408398.2023.226357437811643
+
+Health aspects of vegan diets among children and adolescents: a systematic review and meta-analyses
+
+Koller A, Rohrmann S, Wakolbinger M et al (2024) Health aspects of vegan diets among children and adolescents: a systematic review and meta-analyses. Crit Rev Food Sci Nutr 64:13247–13258. 10.1080/10408398.2023.226357437811643 10.1080/10408398.2023.2263574
+
+ItkonenSTHovinenTKettunenEBone and mineral metabolism in 2–7-year-old Finnish children and their caregivers following vegan, vegetarian, and omnivorous dietsEur J Nutr20256427610.1007/s00394-025-03758-y40936036PMC12426156
+
+Bone and mineral metabolism in 2–7-year-old Finnish children and their caregivers following vegan, vegetarian, and omnivorous diets
+
+Itkonen ST, Hovinen T, Kettunen E et al (2025) Bone and mineral metabolism in 2–7-year-old Finnish children and their caregivers following vegan, vegetarian, and omnivorous diets. Eur J Nutr 64:276. 10.1007/s00394-025-03758-y40936036 10.1007/s00394-025-03758-yPMC12426156
+
+NissinenKSillanpääHKorkaloLAnnoskuvakirja : lasten ruokamäärien arvioinnin avuksi [The children’s food picture book : a tool for estimating children’s food portion sizes]20163HelsinkiRTY ry/Dieettimedia Oy
+
+Nissinen K, Sillanpää H, Korkalo L et al (2016) Annoskuvakirja : lasten ruokamäärien arvioinnin avuksi [The children’s food picture book : a tool for estimating children’s food portion sizes], 3rd edn. RTY ry/Dieettimedia Oy, Helsinki
+
+PaturiMNieminenRReinivuoHOvaskainenM-LRuokien annoskuvakirja [Picture book of food portion sizes]2006HelsinkiNational Public Health Institute
+
+Paturi M, Nieminen R, Reinivuo H, Ovaskainen M-L (2006) Ruokien annoskuvakirja [Picture book of food portion sizes]. National Public Health Institute, Helsinki
+
+Food and Agriculture Organization of the United Nations (2022) FAO/WHO Global Individual Food consumption data Tool (GIFT): methodological documents. https://openknowledge.fao.org/handle/20.500.14283/cb8809en
+
+Krebs-SmithSMKottPSGuentherPMMean proportion and population proportion: two answers to the same question?J Am Diet Assoc19898967167610.1016/S0002-8223(21)02224-02723291
+
+Mean proportion and population proportion: two answers to the same question?
+
+Krebs-Smith SM, Kott PS, Guenther PM (1989) Mean proportion and population proportion: two answers to the same question? J Am Diet Assoc 89:671–676. 10.1016/S0002-8223(21)02224-02723291
+
+Saari A (2024) Lasten painoindeksi (ISO-BMI) [Children’s body mass index (ISO-BMI)]. Duodecim Terveyskirjasto. https://www.terveyskirjasto.fi/dlk01073
+
+Pelttari H (2024) Painoindeksi (BMI) [Body mass index (BMI)]. Duodecim Terveyskirjasto. https://www.terveyskirjasto.fi/dlk01001
+
+LangyanSYadavaPKhanFNSustaining protein nutrition through plant-based foodsFront Nutr2022877257310.3389/fnut.2021.77257335118103PMC8804093
+
+Sustaining protein nutrition through plant-based foods
+
+Langyan S, Yadava P, Khan FN et al (2022) Sustaining protein nutrition through plant-based foods. Front Nutr 8:772573. 10.3389/fnut.2021.77257335118103 10.3389/fnut.2021.772573PMC8804093
+
+2025 Dietary Guidelines Advisory Committee (2024) Scientific report of the 2025 dietary guidelines advisory committee: advisory report to the secretary of health and human services and secretary of agriculture. U.S. Department of Health and Human Services
+
+HovinenTKettunenEErkkolaMNutrient intakes and metabolomic profiles associated with animal source energy percentage in children’s dietsSci Rep2025151856810.1038/s41598-025-02114-840425646PMC12116860
+
+Nutrient intakes and metabolomic profiles associated with animal source energy percentage in children’s diets
+
+Hovinen T, Kettunen E, Erkkola M et al (2025) Nutrient intakes and metabolomic profiles associated with animal source energy percentage in children’s diets. Sci Rep 15:18568. 10.1038/s41598-025-02114-840425646 10.1038/s41598-025-02114-8PMC12116860
+
+ArnesenEKThorisdottirBLamberg-AllardtCProtein intake in children and growth and risk of overweight or obesity: a systematic review and meta-analysisFood Nutr Res202266824210.29219/fnr.v66.8242PMC886185835261578
+
+Protein intake in children and growth and risk of overweight or obesity: a systematic review and meta-analysis
+
+Arnesen EK, Thorisdottir B, Lamberg-Allardt C et al (2022) Protein intake in children and growth and risk of overweight or obesity: a systematic review and meta-analysis. Food Nutr Res 66:8242. 10.29219/fnr.v66.824210.29219/fnr.v66.8242PMC886185835261578
+
+LemmingEWPitsiTThe Nordic Nutrition Recommendations 2022—food consumption and nutrient intake in the adult population of the Nordic and Baltic countriesFood Nutr Res202266857210.29219/fnr.v66.8572PMC919983335757440
+
+The Nordic Nutrition Recommendations 2022—food consumption and nutrient intake in the adult population of the Nordic and Baltic countries
+
+Lemming EW, Pitsi T (2022) The Nordic Nutrition Recommendations 2022—food consumption and nutrient intake in the adult population of the Nordic and Baltic countries. Food Nutr Res 66:8572. 10.29219/fnr.v66.857210.29219/fnr.v66.8572PMC919983335757440
+
+National Nutrition Council, Finnish Institute for Health and WelfareSustainable health from food—national nutrition recommendations2024HelsinkiPunaMusta Oy
+
+National Nutrition Council, Finnish Institute for Health and Welfare (2024) Sustainable health from food—national nutrition recommendations. PunaMusta Oy, Helsinki
+
+InnisSMDietary omega 3 fatty acids and the developing brainBrain Res20081237354310.1016/j.brainres.2008.08.07818789910
+
+Dietary omega 3 fatty acids and the developing brain
+
+Innis SM (2008) Dietary omega 3 fatty acids and the developing brain. Brain Res 1237:35–43. 10.1016/j.brainres.2008.08.07818789910 10.1016/j.brainres.2008.08.078
+
+ItkonenSTAndersenRBjörkAKVitamin D status and current policies to achieve adequate vitamin D intake in the Nordic countriesScand J Public Health20214961662710.1177/140349481989687831916497
+
+Vitamin D status and current policies to achieve adequate vitamin D intake in the Nordic countries
+
+Itkonen ST, Andersen R, Björk AK et al (2021) Vitamin D status and current policies to achieve adequate vitamin D intake in the Nordic countries. Scand J Public Health 49:616–627. 10.1177/140349481989687831916497 10.1177/1403494819896878
+
+DesmondMASobieckiJGJaworskiMGrowth, body composition, and cardiovascular and nutritional risk of 5- to 10-y-old children consuming vegetarian, vegan, or omnivore dietsAm J Clin Nutr20211131565157710.1093/ajcn/nqaa44533740036PMC8176147
+
+Growth, body composition, and cardiovascular and nutritional risk of 5- to 10-y-old children consuming vegetarian, vegan, or omnivore diets
+
+Desmond MA, Sobiecki JG, Jaworski M et al (2021) Growth, body composition, and cardiovascular and nutritional risk of 5- to 10-y-old children consuming vegetarian, vegan, or omnivore diets. Am J Clin Nutr 113:1565–1577. 10.1093/ajcn/nqaa44533740036 10.1093/ajcn/nqaa445PMC8176147
+
+KristensenNBMadsenMLHansenTHIntake of macro- and micronutrients in Danish vegansNutr J20151411510.1186/s12937-015-0103-326518233PMC4628270
+
+Intake of macro- and micronutrients in Danish vegans
+
+Kristensen NB, Madsen ML, Hansen TH et al (2015) Intake of macro- and micronutrients in Danish vegans. Nutr J 14:115. 10.1186/s12937-015-0103-326518233 10.1186/s12937-015-0103-3PMC4628270
+
+LarssonCLJohanssonGKDietary intake and nutritional status of young vegans and omnivores in SwedenAm J Clin Nutr20027610010610.1093/ajcn/76.1.10012081822
+
+Dietary intake and nutritional status of young vegans and omnivores in Sweden
+
+Larsson CL, Johansson GK (2002) Dietary intake and nutritional status of young vegans and omnivores in Sweden. Am J Clin Nutr 76:100–106. 10.1093/ajcn/76.1.10012081822 10.1093/ajcn/76.1.100
+
+SchüpbachRWegmüllerRBerguerandCMicronutrient status and intake in omnivores, vegetarians and vegans in SwitzerlandEur J Nutr20175628329310.1007/s00394-015-1079-726502280
+
+Micronutrient status and intake in omnivores, vegetarians and vegans in Switzerland
+
+Schüpbach R, Wegmüller R, Berguerand C et al (2017) Micronutrient status and intake in omnivores, vegetarians and vegans in Switzerland. Eur J Nutr 56:283–293. 10.1007/s00394-015-1079-726502280 10.1007/s00394-015-1079-7
+
+National Nutrition Council (2015) Toimenpidesuositus väestön jodin saannin parantamiseksi 2015 [Action recommendation for improving population iodine intake 2015]. Available: https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/vrn/vrn_jodi_toimenpidesuositus_10.2.2015_suomi.pdf
+
+ElorinneA-LAlfthanGErlundIFood and nutrient intake and nutritional status of Finnish vegans and non-vegetariansPLoS ONE201611e014823510.1371/journal.pone.014823526840251PMC4739591
+
+Food and nutrient intake and nutritional status of Finnish vegans and non-vegetarians
+
+Elorinne A-L, Alfthan G, Erlund I et al (2016) Food and nutrient intake and nutritional status of Finnish vegans and non-vegetarians. PLoS ONE 11:e0148235. 10.1371/journal.pone.014823526840251 10.1371/journal.pone.0148235PMC4739591
+
+AlexyUFischerMWederSNutrient intake and status of German children and adolescents consuming vegetarian, vegan or omnivore diets: results of the VeChi youth studyNutrients202113170710.3390/nu1305170734069944PMC8157583
+
+Nutrient intake and status of German children and adolescents consuming vegetarian, vegan or omnivore diets: results of the VeChi youth study
+
+Alexy U, Fischer M, Weder S et al (2021) Nutrient intake and status of German children and adolescents consuming vegetarian, vegan or omnivore diets: results of the VeChi youth study. Nutrients 13:1707. 10.3390/nu1305170734069944 10.3390/nu13051707PMC8157583
+
+DaveyGKSpencerEAApplebyPNEPIC–Oxford: lifestyle characteristics and nutrient intakes in a cohort of 33 883 meat-eaters and 31 546 non meat-eaters in the UKPublic Health Nutr2003625926810.1079/PHN200243012740075
+
+EPIC–Oxford: lifestyle characteristics and nutrient intakes in a cohort of 33 883 meat-eaters and 31 546 non meat-eaters in the UK
+
+Davey GK, Spencer EA, Appleby PN et al (2003) EPIC–Oxford: lifestyle characteristics and nutrient intakes in a cohort of 33 883 meat-eaters and 31 546 non meat-eaters in the UK. Public Health Nutr 6:259–268. 10.1079/PHN200243012740075 10.1079/PHN2002430
+
+HaiderLMSchwingshacklLHoffmannGEkmekciogluCThe effect of vegetarian diets on iron status in adults: a systematic review and meta-analysisCrit Rev Food Sci Nutr2018581359137410.1080/10408398.2016.125921027880062
+
+The effect of vegetarian diets on iron status in adults: a systematic review and meta-analysis
+
+Haider LM, Schwingshackl L, Hoffmann G, Ekmekcioglu C (2018) The effect of vegetarian diets on iron status in adults: a systematic review and meta-analysis. Crit Rev Food Sci Nutr 58:1359–1374. 10.1080/10408398.2016.125921027880062 10.1080/10408398.2016.1259210

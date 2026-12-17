@@ -1,0 +1,88 @@
+[
+  {
+    "food_id": "NV-FOOD-004",
+    "food_name": "Whole wheat flour (atta) - UK brown chapati flour",
+    "original_source_id": "11-895",
+    "dataset_name": "McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)",
+    "match_classification": "proxy_only",
+    "reason": "'Brown' chapati flour; fibre is lower than CoFID wholemeal, so it is not established as whole-grain atta."
+  },
+  {
+    "food_id": "NV-FOOD-006",
+    "food_name": "Toor dal - USDA whole pigeon pea",
+    "original_source_id": "172436",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "match_classification": "unusable",
+    "reason": "Whole mature seed, not the split dehulled dal."
+  },
+  {
+    "food_id": "NV-FOOD-008",
+    "food_name": "Masoor dal - USDA generic lentils",
+    "original_source_id": "172420",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "match_classification": "proxy_only",
+    "reason": "Generic whole lentil; not the split red dal."
+  },
+  {
+    "food_id": "NV-FOOD-013",
+    "food_name": "Chana dal - Kabuli split chickpea",
+    "original_source_id": "13-076",
+    "dataset_name": "McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)",
+    "match_classification": "proxy_only",
+    "reason": "Kabuli split chickpea; chana dal is split desi (Bengal gram)."
+  },
+  {
+    "food_id": "NV-FOOD-017",
+    "food_name": "Kidney beans - Foundation dry-matter record",
+    "original_source_id": "747440",
+    "dataset_name": "USDA FoodData Central - Foundation Foods",
+    "match_classification": "unusable",
+    "reason": "Reported on 0% moisture basis; not comparable with as-purchased food."
+  },
+  {
+    "food_id": "NV-FOOD-037",
+    "food_name": "Orange - stand-in for Indian santra",
+    "original_source_id": "169097",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "match_classification": "proxy_only",
+    "reason": "Sweet orange; santra is a mandarin and mosambi a sweet lime."
+  },
+  {
+    "food_id": "NV-FOOD-042",
+    "food_name": "Paneer - queso fresco stand-in",
+    "original_source_id": "172223",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "match_classification": "unusable",
+    "reason": "Different cheese (usually rennet set and salted); not paneer. Rennet source unknown."
+  },
+  {
+    "food_id": "NV-FOOD-044",
+    "food_name": "Vanaspati - UK vegetable ghee stand-in",
+    "original_source_id": "12-502",
+    "dataset_name": "McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID)",
+    "match_classification": "proxy_only",
+    "reason": "UK vegetable-oil ghee; hydrogenation and fatty acids may not match Indian vanaspati."
+  },
+  {
+    "food_id": "NV-FOOD-054",
+    "food_name": "Mustard seed, ground (USDA)",
+    "original_source_id": "170929",
+    "dataset_name": "USDA FoodData Central - SR Legacy",
+    "match_classification": "proxy_only",
+    "reason": "Ground form, species not stated; Indian tempering uses whole black/brown seed."
+  },
+  {
+    "source": "https://github.com/rdkcentral/Katori",
+    "checked": "2026-12-14",
+    "reason": "HTTP 404 (web and API); no such repository visible publicly. Nothing imported."
+  },
+  {
+    "source": "https://getkatori.com/data and https://github.com/Vshivam01/indian-food-nutrition-dataset",
+    "checked": "2026-12-14",
+    "reason": "Possible namesake, not confirmed as the intended source. Recipe estimates, not ingredient composition; CC BY 4.0 covers the published dataset, not the gram recipes on dish pages. Nothing imported."
+  },
+  {
+    "source": "CoFID_oldFoods.xlsx",
+    "reason": "Not downloaded: publisher says these foods were not reviewed or validated in later updates."
+  }
+]

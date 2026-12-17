@@ -1,0 +1,401 @@
+Nutritional Profiles of Yoom Noon Rice from Royal Initiative of Southern Thailand: A Comparison of White Rice, Brown Rice, and Germinated Brown Rice
+
+For long-term food sustainability and security, it is crucial to recognize and preserve Indigenous rice varieties and their diversity. Yoom Noon is one of the non-glutinous rice (Oryza sativa L.) varieties being conserved as part of the Phanang Basin Area Development Project, which is administered by the Royal Initiative of Nakhon Si Thammarat in Southern Thailand. The goal of this research was to compare the nutritional profiles of Yoom Noon white rice, brown rice, and germinated brown rice. The results indicated that carbohydrate content was found to be the most plentiful macronutrient in all processed Yoom Noon rice types, accounting for 67.1 to 81.5% of the total. White rice had the highest carbohydrate content (p < 0.05), followed by brown rice and germinated brown rice. Brown rice had more protein and fat than white rice (p < 0.05). The maximum protein, dietary fiber, and ash content were found in germinated brown rice, followed by brown rice and white rice (p < 0.05). White rice had the highest amylose content, around 24% (p < 0.05), followed by brown rice (22%), and germinated brown rice (20%). Mg levels in all white, brown, and germinated brown rice ranged from 6.59 to 10.59 mg/100 g, which was shown to be the highest among the minerals studied (p < 0.05). Zn (4.10–6.18 mg/100 g) was the second most abundant mineral, followed by Fe (3.45–4.92 mg/100 g), K (2.61–3.81 mg/100 g), Mn (1.20–4.48 mg/100 g), Ca (1.14–1.66 mg/100 g), and Cu (0.16–0.23 mg/100 g). Se was not found in any processed Yoom Noon rice. Overall, brown rice had the highest content of macro- and micronutrients (p < 0.05). In all processed rice, thiamin was found in the highest amount (56–85 mg/100 g), followed by pyridoxine (18–44 g/100 g) and nicotinamide (4–45 g/100 g) (p < 0.05). Riboflavin was not identified in any of the three types of processed Yoom Noon rice. Individual vitamin concentrations varied among processed rice, with germinated brown rice having the highest thiamine content by around 1.5 and 1.3 folds compared to white and brown rice, respectively. The GABA level was the highest in germinated rice (585 mg/kg), which was around three times higher than in brown rice (p < 0.05), whereas GABA was not detectable in white rice. The greatest total extractable flavonoid level was found in brown rice (495 mg rutin equivalent (RE)/100 g), followed by germinated brown rice (232 mg RE/100 g), while white rice had no detectable total extractable flavonoid. Brown rice had the highest phytic acid level (11.2 mg/100 g), which was 1.2 times higher than germinated brown rice (p < 0.05). However, phytic acid was not detected in white rice. White rice (10.25 mg/100 g) and brown rice (10.04 mg/100 g) had the highest non-significant rapidly available glucose (RAG) values, while germinated brown rice had the lowest (5.33 mg/100 g). In contrast, germinated brown rice had the highest slowly available glucose (SAG) value (9.19 mg/100 g), followed by brown rice (3.58 mg/100 g) and white rice (1.61 mg/100 g) (p < 0.05).
+
+1. Introduction
+
+Rice (Oryza sativa L.) is a good and amenable food delivery system for nutrients for a wide population of humanity due to its high intake and significant supply of carbohydrates, vitamins, minerals, and bioactive compounds [1,2,3,4,5,6]. By 2050, it is predicted that global rice production will treble as a result of growing consumer demand [7].
+
+The nutritional characteristics, as well as other compositional, physicochemical, and bioactive qualities of rice, can be affected by processing techniques such as milling and germination [6,8]. Brown rice is a crucial variety of whole grains that has attracted a lot of interest because of its possible health advantages, and this has recently received a lot of attention [8]. Three layers make up brown rice: the bran, the embryo, and the endosperm; the majority of the bran and embryo are eliminated during the production of white rice [8]. Thus, polyphenolics, dietary fiber, minerals, vitamins, carotenoids, and γ-oryzanols are among the many phytonutrients that are plentiful in brown rice [9,10]. The unwanted degradation of key cellular biomolecules such as proteins, lipids, and DNA may be prevented by these substances acting as natural antioxidants [9,11]. Additionally, the nutritional value of whole grains is significantly increased during germination [4,6]. Germinated rice has recently drawn more attention as a functional food due to its health-promoting benefits and highly nutritious attributes, such as vitamins, fiber, amino acids, minerals, flavonoids, and phenolic acids [4,5,6,12]. The bioprocessing strategy of germinating promotes the formation of secondary metabolites, including polyphenols and γ-aminobutyric acid (GABA) [2,6,13]. As public awareness of nutrition and health has increased, research has recently evolved to focus on the development of functional food products with bioactive components. This is also relevant in rice where numerous studies [1,2,3,6,14] have been conducted to determine how refining and germination affect the functional, physicochemical, and nutritional aspects of different rice cultivars.
+
+Therefore, advancing rice functional foods and ingredients from Indigenous rice, also known as traditional rice, is essential to the needs of health-targeted security and sustainability of the food supply. These traditional rice varieties have been grown by Indigenous people for many generations, who have modified them to fit their traditions and environments. Indigenous rice is deeply ingrained in the cultural traditions and legacies of Indigenous populations. These variations connect ancestry, identity, and knowledge and are significant from a cultural and social standpoint [15,16]. Protecting Indigenous food sources also entails preserving traditional practices and cultural heritage associated with its cultivation, which contributes to the overall diversity and richness of global culinary traditions [17]. Indigenous rice is, therefore, essential to sustaining food security and national sovereignty in an era of rising globalization and population [2,4,5,6]. Communities can lessen their reliance on external food supplies and exert more control over their own food systems by encouraging the growth and consumption of an array of rice varieties [6,18,19].
+
+In Thailand, various native rice cultivars have been grown. In Southern Thailand, more than 4000 regional rice varieties have been found [6]. Domestic non-glutinous rice cultivars have been raised rapidly and consistently using the same farming methods as organic Thai rice, particularly in Nakhon Si Thammarat. However, Yoom Noon, one of the native rice varieties, has been planted more frequently as a result of the Royal Initiative to preserve the Indigenous rice varieties [6]. Yoom Noon is one of the rice types under conservation in the Phanang Basin Area Development Project under the Royal Initiative of Nakhon Si Thammarat, Southern Thailand [19]. In Southern Thailand, “Yoom Noon” refers to “jackfruit”. Local farmers named this rice variety due to the mild jackfruit scent it gives off when cooked [19]. Previously, the antioxidant compositions and in vitro antioxidant functionality of Yoom Noon rice processed with different techniques (brown rice, germinated brown rice, white rice, and rice grass) were studied alongside four varieties of Southern Thai rice (Kaab Dum, Khai Mod Rin, Look Lai, and Yar Ko) [6]. Rice’s antioxidant compounds and antioxidative capacities were shown to be significantly influenced by both variety and processing. All rice cultivars contained high quantities of total extractable phenolic compounds and carotenoids, particularly rice grass and germinated brown rice [6]. Furthermore, a greater γ-oryzanol content was discovered following germination. After sprouting, all rice cultivars had greater phenolic compounds, ascorbic acid, and carotenoid contents. Overall, the highest total phenolic content was found in Yoom Noon rice grass. The greatest γ-oryzanol content was found in Yoom Noon’s germinated brown rice. The aqueous extracts of all rice cultivars had exceptional ABTS free radical scavenging activity [6]. The findings could be applied as a guideline to choose the best rice variety and processing method to meet the requirements of farmers who like to advance rice as a functional food ingredient and to encourage health-conscious customers to consume Indigenous rice, with Yoom Noon being a good choice as a result of this study. However, it is important to determine the quality of the nutritional value of Yoom Noon rice as a fundamental standard for healthy consumption in order to consider its potential applications and to support the concept of healthy food ingredients. Therefore, the goal of this study was to examine the nutritional profiles of the white, brown, and germinated forms of Yoom Noon rice from Southern Thailand. Investigating the nutritional benefits of Indigenous rice not only advances scientific understanding but also sets the pathway for supporting sustainable agriculture and cultural preservation.
+
+2. Materials and Methods
+
+2.1. Chemicals
+
+All chemicals, such as gamma-amino butyric acid (GABA), sodium acetate, and ethanol, were procured from Sigma-Aldrich Corp. (St. Louis, MO, USA). Enzymes like amyloglucosidase, amylase (heat-stable), and pancreatin were also obtained from Sigma-Aldrich.
+
+2.2. White Rice, Brown Rice, and Germinated Brown Rice Samples
+
+A native Southern Thai non-glutinous rice (Oryza sativa L.), var. Yoom Noon, was harvested in Ban Phoeng, Pak Phanang, Nakhon Si Thammarat, Thailand. A total of 300 kg of paddy rice was used. White and brown rice were manufactured using a domestic method, and nutritional contents were compared to germinated brown rice (Figure 1). To acquire brown rice samples with intact bran layers and germ, the paddies were milled to remove the hull using a home-scale miller model (THU35B; SATAKE, Hiroshima, Japan). The bran layer was removed during the next round of milling, yielding white rice samples. The rice seeds were tested for germinability (at least 90% germination) before being used to produce germinated brown rice. To prepare the germinated brown rice, brown rice was soaked in water (pH = 5) with a brown rice-to-water ratio of 1:4 for 96 h at 35 °C, changing the water every 6 h, and then towel dried [6]. To prepare the samples for analysis, white rice, brown rice, and germinated brown rice were ground for 5 min using a grinder (MK 5087M Panasonic Food Processor, Selangor Darul Ehsan, Malaysia). The samples were sealed in ethylene-vinyl alcohol copolymer (EVOH) bags and stored at −20 °C until used. The storage period was no longer than 1 month.
+
+2.3. Analyses
+
+2.3.1. Proximate Composition and Amylose
+
+For proximate composition analysis, the AOAC [20] standard methods were used. Moisture, protein (a conversion factor = 5.95), ash, fiber, fat, and carbohydrate (calculated by difference) contents were determined.
+
+Amylose content was evaluated using the method of Chumsri et al. [5]. The sample (100 mg) was mixed with 1 mL of 95% (v/v) ethanol and 9 mL of 2 M NaOH. The mixture was raised to 100 mL with deionized water (DI), and then 2 mL of 0.2% (w/v) iodine solution was added. After that, the absorbance was measured at 620 nm with a spectrophotometer (Shimadzu UV-2100, Columbia, MD, USA). A calibration curve made with standard potato amylose was used to calculate the amylose content.
+
+2.3.2. Mineral and Vitamin
+
+Magnesium (Mg), zinc (Zn), iron (Fe), calcium (Ca), potassium (K), manganese (Mn), copper (Cu), and selenium (Se) were measured using the AOAC method [20]. Samples (4 g) were mixed with strong nitric acid (4 mL) and violently shaken for 5 min. On a hot plate, the combinations were heated until digestion was accomplished. The digested products were placed into a volumetric flask and poured to a total volume of 10 mL with DI. An inductively coupled plasma optical emission spectrophotometer (Perkin-Elmer, Model 4300DV, Norwalk, CT, USA) was used to analyze the solution. Flow rates of argon to plasma, auxiliary, and nebulizer were set at 15, 0.2, and 0.8 L/min, respectively. The flow rate of sample was set at 1.5 mL/min.
+
+Water-soluble vitamins such as thiamin (B1), riboflavin (B2), nicotinamide (B3), and pyridoxine (B6) were measured using high-performance liquid chromatography (HPLC) methods [5,21]. A 25 mL solution of 0.1 N H2SO4 was added to the sample (2 g), which was then incubated at 121 °C for 30 min. After cooling, a 2.5 M sodium acetate was utilized to adjust the pH to 4.5. The mixture was left to incubate overnight at 35 °C after 50 mg of α-amylase was added. The resulting filtrate was mixed with distilled water to 50 mL after filtering with a Whatman No. 4 filter paper before being filtered again with a 0.45 μm Millipore filter. To separate the sample (5 μL injection), a C18-MS II Cosmosil (46 × 150 mm) column, Purosphere (Merck), was employed. As a mobile phase, absolute methanol:25 mM phosphate buffer pH 3.5 (33:67, v/v) was utilized with an isocratic flow of 0.6 mL/min, 25 °C, and UV scanned at 160–800 nm for detection. The standard solution calibration curves were performed.
+
+2.3.3. GABA, Total Extractable Flavonoid (TEF), and Phytic Acid (PA)
+
+For GABA analysis, the method of Zhang et al. [13] was used. Sample (1 g) was mixed with 5 mL of deionized water (DI). The mixture was oscillated and extracted for 1 h before being filtered (Whatman No. 1). After that, 0.5 mL of the filtrate was collected and mixed with 0.2 mL of 0.2 M borate buffer (pH 9.0), 1 mL of 6% phenol, and 0.4 mL of 9% sodium hypochlorite. After intense oscillation, the combination was immersed in boiling water for 10 min, then transferred to an ice bath for 20 min, and continuously oscillated until a blue color developed. Thereafter, 2 mL of 60% ethanol was added, and the sample was spectrophotometrically examined at 645 nm. Standard curve was prepared using standard GABA.
+
+For TEF, a 0.5 g sample was extracted repeatedly with 8 mL of 80% methanol) at 35 °C for 1 h in an ultrasonic bath (40 kHz, Ultrasons-H model 3000841 JP Selecta, Barcelona, Spain. After centrifugation at 5000× g for 25 min (RC-5B plus centrifuge, Sorvall, Norwalk, CT, USA), the free flavonoid fraction was obtained. The pH of the supernatant was then adjusted to 4.5–5.5 using 6 M HCl. The aforementioned residue was washed once again with 20 mL of distilled water. Following water elimination, the samples were ultrasonically blended twice with 4 M NaOH (20 mL) for 2 h. Using 6 M HCl, the pH of the mixture was elevated to 4.5–5.5. Following centrifugation under the same conditions, the bound flavonoid fraction supernatant was recovered [6]. The TEF content of the combined fractions was then determined. In a nutshell, 5 mL of 2% methanolic AlCl3 was combined with 5 mL of extract. After a 10 min incubation at 35 °C, the absorbance at 415 nm was measured with a Libra S22 UV-vis spectrophotometer. A control sample with no AlCl3 was used. TEF was determined using the rutin standard curve and represented as mg rutin equivalent (RE)/100 g sample [22].
+
+For PA, the sample (0.3 g) was combined with 10 mL of 0.2 M HCl and shaken for 2 h before centrifugation (10,000× g/10 min/25 °C). Then, 2.5 mL of supernatant was combined with 0.2% FeCl3 (2 mL), which was then heated in a water bath for 30 min before cooling and centrifuging at 10,000× g for 15 min. Consequently, the supernatant was discarded, and the remainder was repeatedly rinsed with 5 mL of DI. The residue was treated with 3 mL of 1.5 M NaOH, vortexed for 2 min, and centrifuged (10,000× g/10 min). The supernatant was eliminated, and the remaining mixture was dissolved in 10 mL of 0.5 M HCl. To make the final volume of 50 mL, DI was added. An atomic absorption spectrophotometer (Shimadzu, AA6300, Tokyo, Japan) was used to analyze the Fe content of the solution. The PA content was estimated by multiplying using the factor of 4.2 [23].
+
+2.3.4. Rapidly Available Glucose (RAG) and Slowly Available Glucose (SAG)
+
+RAG and SAG of cooked rice were analyzed using the procedure of Englyst et al. [24,25]. Cooked rice was prepared using the domestic rice cooker. Briefly, cooked rice (3 g) was incubated with a mixture of enzymes (amyloglucosidase, amylase, and pancreatin) under controlled conditions (37 °C/pH 5.2). Viscosity was standardized using guar gum in the mixture, according to the Englyst protocol [24]. Subsamples were taken from the mixture at certain time periods (20 and 120 min) and analyzed for glucose content, which was then utilized to determine the RAG and SAG values. RAG (g/100 g) = (G20 × 100)/w(1) SAG (g/100 g) = [(G120 − G20) × 100]/w(2) where w = weight of sample (g).
+
+2.4. Statistical Analysis
+
+All of the tests were carried out in triplicate (n = 3). On the data, an ANOVA analysis was conducted. Duncan’s multiple range analysis was used to compare the means. The statistical analysis was performed using SPSS 23.0 (SPSS Inc., Chicago, IL, USA).
+
+3. Results and Discussion
+
+3.1. Proximate Composition and Amylose Content
+
+The processing stages may alter the presence of key nutrients in rice. As a result, the proximate composition of three different processed Yoom Noon rice was investigated, as shown in Figure 2. Carbohydrate, primarily starch, was the most abundant macronutrient in all processed Yoom Noon rice, accounting for 67.1 to 81.5% of the total. White rice contained the highest amount of carbohydrates, followed by brown rice and germinated brown rice (p < 0.05). The processed methods influenced carbohydrate reimaging, with polishing significantly removing the aleurone outermost layer (mixed tissues of the pericarp, testa, aleurone, and embryo) of rice grain and leaving starchy endosperm [26]. Brown rice, on the other hand, had aleurone outermost layers of proteins, minerals, lipids, and fibers, resulting in fewer carbohydrates than white rice. Yoom Noon brown rice has a higher protein and lipid content than white rice, which corresponds to its lower carbohydrate counterpart. The same explanation was provided for germinated brown rice, which contained less carbohydrates than white rice. Moisture is the second most common component found in all processed Yoom Noon rice, with germinated brown rice having the highest moisture content (19%). This was because water was significantly diffused to the rice grain during the immersion step, which was required for germination and sprouting. Brown rice and white rice had moisture contents of 12% and 10%, respectively, which were within the 11–14% range for standard rice moisture content, allowing for long-term storage [27]. Protein content ranged from 7 to 11%, while lipid content ranged from 0.8 to 1.8% (Figure 2). Germinated brown rice had the greatest protein content (11%), followed by brown rice (9%) and white rice (7%). The increase in protein content caused by germination could be attributed to the production of some proteins, peptides, and amino acids during renewed protein biosynthesis. Protein synthesis is thought to have increased in three stages: (a) concomitant with swelling; (b) during the lag phase between the end of water intake and the start of development; (c) shortly following protrusion through the seed coat [28]. The additional source of nitrogen that serves as a precursor for protein synthesis may come from the air and water that the seed may absorb during soaking and germination. The increased protein content of germinated Yoom Noon brown rice may provide a nutritional advantage. Brown rice had the highest lipid content (1.8%), followed by germinated brown rice (1.4%) and white rice (0.8%), respectively (Figure 2). Lipids are typically deposited in rice germ, which is largely removed after milling [29]. Kim et al. [30] found a slight difference in lipid content between non-germinated and germinated brown rice, which was consistent with our findings. Germinated brown rice had a higher dietary fiber content of 2.2% compared to brown rice (1.8%), while white rice possessed the lowest dietary fiber content (0.7%). The dietary fiber content increased after rice germination, most likely due to the synthesis of new constituents upon germination [30]. Furthermore, the increase in brown rice’s dietary fiber content is primarily due to insoluble dietary fiber in aleurone cell walls [31]. The highest ash content was found in germinated brown rice (1.5%), followed by brown rice (0.9%) and white rice (0.7%). The amount of ash in rice is generally related to mineral element quantities [4]. The high concentration of ash in germinated brown rice may result from the adsorption of several minerals required for germination [32]. According to Kranner and Colville [33], efficient mineral retention in seeds is required for the proper germination and development of subsequent vegetative phases of rice crops, such as the high Fe requirement during the rice life cycle [34]. Mineral elements are required for seed germination because nutrients stored in seed structures are mobilized during germination for various growth and metabolic needs [35]. The presence of aleurone layers with high mineral content in brown rice may explain its higher ash content when compared to white rice [36]. According to our previous studies on the proximate composition of two brown Indigenous rice, the moisture content ranged from 5.00 to 5.06%, the protein content ranged from 6.35 to 8.14%, the ash content ranged from 2.0 to 2.2%, the crude fiber content ranged from 2.06 to 2.85%, the fat content ranged from 1.08 to 2.0%, and the carbohydrate content ranged from 85.79 to 87.82% [4]. The difference could be due to the rice cultivar and processing methods. Brown rice is processed minimally and, thus, retains most of the original nutrients within the grain, whereas white rice or polished rice lacks most nutrients because they are forced into the grain’s husk during manufacturing and then eliminated throughout polishing [37]. In addition, the decomposition of high-molecular-weight polymers during germination yields bio-functional substances and improves nutritional and organoleptic properties [38]. From the results, brown rice and germinated brown rice provide more essential nutrients than white rice.
+
+The different processing methods were aligned to the amylose content of Yoom Noon rice, as shown in Figure 3. White rice had the highest amylose content, approximately 24%, followed by brown rice (22%) and germinated brown rice (20%), respectively (p < 0.05). Sun et al. [39] determined that the starch content, particularly amylose and amylopectin, varies depending on the processing method. Typically, rice with a high amylose content has a lower glycemic index (GI) because amylose is more difficult to metabolize as part of the diet than simple sugars like glucose [40]. As a result, it ensures a sustained release of sugar into the blood without spiking immediately after a meal. The other components were largely removed during the polishing of white rice, resulting in a higher concentration of starch. Similarly, the higher presence of non-starch components in brown rice resulted in a lower amylose content [41]. This was in line with the results of Chatterjee and Das [41], who observed that the amylose content of polished samples ranged from 11.06 to 19.40% in all ten rice varieties due to the fact that starch is mostly concentrated in the endosperm and less in the bran. Amylose-bound complexes with other substances, such as proteins and lipids, might also result in less extractable amylose in the solution leading to a lower relative amylose content measured from brown rice. Likewise, the low amylose content of germinated Yoom Noon rice may have contributed to the activation of endogenous amylase, resulting in amylose molecule decomposition. This process could be related to sprouting, which requires the use of stored starch for seedling growth. The findings were consistent with Wu et al. [42], who discovered a decrease in total starch, amylose, and amylopectin content during brown rice germination. Similarly, Zheng et al. [43] observed that the total starch, amylose, and amylopectin contents of brown rice gradually decreased after germination, with amylose content decreasing faster than amylopectin content. Some amylose leaching during brown rice soaking may also be associated with a reduction in amylose in final germinated brown rice (Figure 3). Amylose, due to its lower molecular weight, is more easily converted into a water-soluble component than amylopectin. Yenrina et al. [44] hypothesized that amylose is easier to become a water-soluble component compared to amylopectin due to its smaller molecular weight. According to the results, the amylose content of Yoom Noon rice varies depending on the processing methods.
+
+3.2. Mineral Profiles
+
+Minerals, both major and minor content, including K, Na, Mg, Ca, Zn, Mn, Fe, Cu, Al, and Cr, are regarded as essential and significant in biological systems because of their potential to regulate bodily functions [45]. The mineral profile of three different processed Indigenous Yoom Noon rice is shown in Table 1. Mg content ranged from 6.59 to 10.59 mg/100 g in all white, brown, and germinated brown Yoom Noon rice, which was found to be the highest among all investigated (p < 0.05). The second highest mineral content in Yoom Noon rice was Zn (4.10–6.18 mg/100 g), followed by Fe (3.45–4.92 mg/100 g), K (2.61–3.81 mg/100 g), Mn (1.20–4.48 mg/100 g), Ca (1.14–1.66 mg/100 g), and Cu (0.16–0.23 mg/100 g), respectively (p < 0.05, Table 1). It should be noted that Se was not found in any of the three types of processed Yoom Noon rice. All minerals reported in this study had a higher content than 10 dehulled rice varieties from Pakistan [45], indicating that Indigenous Yoom Noon rice is a rich source of minerals. According to Sangha and Sachdeva [46], different rice genotypes have different mineral concentrations. There were some similarities and differences between our study and Huang et al. [47], who observed that brown rice contains an average amount of minerals, with a clear presence of P (4652 mg/kg) and K (3810 mg/kg), followed by Mg (1558 mg/kg), and a very low amount of Zn (34 mg/kg) and Fe (12 mg/kg). The difference between our study and others could be attributed to mineral content accumulation in grains being significantly affected by planting sites with variations in soil composition [48]. Brown rice had the highest content of macro- and micro-mineral elements among the processed Yoom Noon rice types (p < 0.05, Table 1). Mineral elements are concentrated primarily in the outer layers of rice grains [49], with rice bran accounting for 61% of the total grain mineral content [50]. The presence of aleurone layers in brown rice is associated with higher levels of Fe and Zn compared to other processed rice [34]. Furthermore, rice polishing reduced Mn and Fe content by 50% and 60%, respectively [29], which explains why white rice contained less of both minerals than brown rice. This was in agreement with Lu et al. [32], who found that the mineral concentration in polished rice (endosperm) was smaller than in hull and bran (embryo + aleurone layer). The relative concentrations of K, Fe, and Zn in the different grain portions were as follows: bran > hull > whole grain > brown rice > polished rice, whereas Ca and Mn were as follows: hull > bran > whole grain > brown rice > polished rice [32]. Except for Mg and Mn, germinated brown rice contained fewer macro- and micro-mineral elements than white rice (p < 0.05). This could be attributed to the partial leaching of these minerals during the soaking step of the germination process as well as the utilization of specific minerals during germination. This was in agreement with the findings of Rahman et al. [51], who observed that the longer the sprouting stage or the longer the immersion and germination steps, the lower the Mg and Fe content. The act of immersion is primarily responsible for mineral solubility, allowing minerals in rice to be reduced. Typically, mineral content, solubility, and bioavailability change during germination or pre-germination [52]. Although germinated brown rice had the highest ash content (Figure 2), it appeared to have lower concentrations of the eight tested minerals than that of brown rice, which could be explained by the fact that numerous minerals were untested, such as P and Na.
+
+3.3. Vitamin Profiles, GABA, TEF, and PA
+
+Table 2 illustrates the vitamin content of three different processed Yoom Noon rice. Thiamin content was the highest (56–85 mg/100 g), followed by pyridoxine (18–44 g/100 g) and nicotinamide (4–45 g/100 g) (p < 0.05). Riboflavin was not found in any of the three processed types of Yoom noon. It should be noted that thiamin was the most abundant vitamin present in all processed Yoom noon rice, outnumbering the other two vitamins tested. Chaudhari et al. [53] suggested that rice is high in B-complex vitamins like thiamin, riboflavin, and niacin, which replenish the skin and blood vessels while also lowering LDL-cholesterol. There was some variation in individual vitamin concentrations among differently processed Yoom Noon rice, with germinated brown rice having the highest thiamin content by roughly 1.52 and 1.31 folds compared to white and brown rice, respectively (Table 2). This corresponded to our earlier report [2], which showed that thiamin content increased during the germination of some Thai rice cultivars. Similarly, germinated Korean rice had a 1.70–2.10 folds increase in thiamin content compared to brown rice [54]. Brown rice had the highest nicotinamide content (45 μg/100 g), which was 11.25 times higher than white rice and 1.45 times higher than germinated brown rice (p < 0.05). Because L-tryptophan is a precursor for nicotinamide synthesis, its presence in rice is strongly related to the amount of nicotinamide [55]. The loss of protein during rice polishing could explain why nicotinamide levels are lower in white Yoom Noon rice. Furthermore, the loss of precursor substrate, L-tryptophan, or water-soluble nicotinamide during the rice soaking step of germination may result in a decrease in nicotinamide in germinated brown rice. It should be noted that there is a smaller difference in nicotinamide content between brown Yoom Noon rice and its germinated counterpart (Table 2). In contrast to our findings, Jeong et al. [54] found an increase in nicotinamide content after the germination of three Korean rice cultivars. The difference could be attributed to the different rice cultivars and germination processes. The same pattern was observed in pyridoxine content, with brown rice having the highest concentration (44 μg/100 g), followed by germinated brown rice (21 μg/100 g) and white rice (18 μg/100 g). This study found that the tested vitamin content of Yoom Noon rice varies depending on the processing method used, with white rice having the lowest tested vitamins. The milling and polishing processes destroy 67% of vitamin B3, 80% of vitamin B1, and 90% of vitamin B6 present in the raw unmilled variety [29].
+
+GABA has been suggested to be useful in lowering blood pressure, managing hyperglycemia and cholesterol levels, accelerating brain cell metabolism, preventing cancer and Alzheimer’s disease, and treating anxiety-related conditions [56]. GABA biosynthesis involves the decarboxylation of glutamic acid, which is catalyzed by glutamate decarboxylase (GAD) during seed germination. The highest GABA content was found in germinated Yoom Noon rice (585 mg/kg), which was 2.97 times greater than brown rice (p < 0.05, Table 2). GABA was not detected in white rice. Chaijan and Panpipat [2] observed that the GABA content of two Thai rice varieties, Khemtong and Khai Mod Rin, increased during germination. Similarly, the GABA content of rough rice increased from 15.34 mg/100 g to 31.79 mg/100 g after germination [30]. Germination is primarily a metabolic process that elevates the synthesis of secondary metabolites, particularly GABA [57], which is related to substrate level, glutamic acid, and GAD activity [58].
+
+Flavonoids are produced by the phenylpropanoid metabolic pathway, which consists primarily of a 15-carbon skeleton residing in two aromatic rings (A- and B-rings) interconnected by a 3-carbon chain (structure C6-C3-C6) [59]. Flavonoids are recognized for their capability to provide electrons and halt chain reactions, resulting in potent antioxidant activity. Brown Yoom Noon rice contained the largest amount of total extractable flavonoid (TEF) (495 mg RE/100 g), followed by germinated rice (232 mg RE/100 g), and white Yoom Noon rice had no detectable TEF (Table 2). Because flavonoids are mostly deposited in the bran and outer layer of rice grain, brown rice had a higher concentration of TEF in this study. Goufo and Trindade [59] reported that TFC is typically found in the bran (576.8 mg/100 g), which is higher than the husk (1.8 times), whole grain (3.1–4.2 times), and endosperm (5.4–15.6 times). This also supported our finding that TEF was not detectable in white Yoom Noon rice (Table 2). Furthermore, flavonoid loss in germinated Yoom Noon rice caused by the leaching effect during the immersion step of germination resulted in lower TEF content in germinated Yoom Noon brown rice compared to brown rice (p < 0.05). Seven flavonoids are typically reported in rice, with tricin appearing to be the most abundant in the bran, reaching approximately 77%, and others showing up in the following order: luteolin (14%), apigenin (6%), quercetin (3%) iso-rhamnetin (1%), kaempferol (1%), and myricetin (1%) [59]. Considering our results, polishing and germination may have adverse effects on the TEF antioxidant in Yoom Noon rice.
+
+Phytic acid (PA) is widely recognized as an anti-nutritional factor [60]. PA may have potential health benefits such as antioxidant, anti-cancer, and anti-coronary disease properties [61]. High-phytate grain-based foods are widely thought to increase iron and zinc deficiency in developing countries, whereas excreted phytate contributes to environmental pollution by being washed into surface water in developed countries where livestock are largely given grain-based feed [62]. Table 2 shows the PA content of three different processed Yoom Noon rice. The highest PA content was found in brown rice (11.2 mg/100 g), which was 1.17 times greater than that of germinated brown rice (p < 0.05). Bagchi et al. [60] proposed that endogenous phytase activity is primarily responsible for PA retention in rice. Endogenous phytase activity and PA diffusion into the soaking medium are two factors that could explain why germinated brown rice retains less PA than brown rice. Perlas and Gibson [63] suggested that endogenous phytase is a key factor in lowering PA levels in various rice-based products. Since phytates play a role in germination and are related to the synthesis of gibberellins and abscisic acid, the hormones involved in seed germination [64] lead to the destruction of PA with a significant reduction in PA in germinated Yoom Noon rice (Table 2). This result was in agreement with Azeke et al. [64], who observed a significant decrease in PA during rice germination accompanied by increased phytase activity. No PA was detected in white Yoom Noon rice (Table 2). PA accumulates primarily in the aleurone layers of rice endosperm, which are distinct from the inner starchy endosperm of rice seeds [65]. Thus, rice polishing may be associated with the absence of PA in white Yoom Noon rice. This result was the basis to explain the lower mineral content of white Yoom Noon rice (Table 1), as most minerals in rice are associated with phytate [66].
+
+3.4. RAG and SAG
+
+The digestibility of starch corresponds directly to the health impact of rice-consuming communities [67]. Generally, in vitro testing can be used to evaluate carbohydrate breakdown and the consequent release of glucose (available for absorption). Englyst et al. [68] established an in vitro approach to dietary carbohydrate digestion and coined two terminologies related to glucose release from carbohydrates. Slowly available glucose (SAG) and rapidly available glucose (RAG) were the terminology used. The amount of glucose rendered available for absorption from a diet during the first 20 min of in vitro incubation is defined as RAG. It essentially refers to glucose liberated from readily digestible starch (RDS) as well as glucose liberated from food in the form of glucose monomer or glucose derived from sucrose. SAG is described as the quantity of glucose released for absorption from food during the incubation times of 20 min and 120 min. In effect, it is the glucose liberated from a diet from slowly digested starch (SDS) as well as any additional glucose released from the food in the form of free glucose. These terms, when used together, may help provide information on how food may behave in vivo [69].
+
+Figure 4a,b show the RAG and SAG contents of white rice, brown rice, and germinated brown rice of Yoom Noon rice from Southern Thailand. The non-significant RAG with the highest value was found in white (10.25 mg/100 g) and brown rice (10.04 mg/100 g), while germinated brown rice had the lowest RAG value (5.33 mg/100 g) (Figure 4a). In contrast, the highest SAG value was present in germinated brown rice (9.19 mg/100 g), followed by brown rice (3.58 mg/100 g), and white rice (1.61 mg/100 g) (p < 0.05, Figure 4b). Because carbohydrates are the primary driver of rice’s glycemic index, a measure of the quantity of glucose accessible for immediately apparent cellular metabolism or storage for later utilization [70], the high RAG levels of white and brown rice may be related to their high carbohydrate content (Figure 2). According to Abubakar et al. [71], the GI of two germinated Malaysian rice (MR) was lower than that of white and brown type counterparts, except for MR 74 rice. The GI value of rice is thus determined by rice variety. Despite the fact that brown rice had a similar amount of RAG value, it had a higher SAG value when compared to white rice (Figure 4a), which may reduce the net GI of that brown rice (Figure 4b). Imam et al. [72] found that white rice produced more fasting plasma glucose (FPG) in normal rats than brown rice and germinated brown rice, demonstrating that white rice has a high GI. The presence of bioactive compounds in brown rice, particularly phenolic compounds or dietary fiber in germinated brown rice, may be associated with lower glycemic and insulin indices when compared to white rice [73]. According to Nyambe-Silavwe et al. [74], dietary polyphenols may inhibit α-amylase activity, lowering starch digestibility.
+
+4. Conclusions
+
+For the first time, the nutritional profiles of Yoom Noon white rice, brown rice, and germinated brown rice were determined and presented. The results showed that both macro- and micronutrients vary amongst processed rice. Brown rice, both non-germinated and germinated, had higher levels of all nutrients except carbohydrates and amylose. Regardless of processing condition, Mg was the richest mineral in Yoom Noon rice, followed by Zn, Fe, K, Mn, Ca, and Cu. Thiamin was the most abundant in all processed rice, followed by pyridoxine and nicotinamide. Germinated brown rice had the highest thiamin and GABA content, while brown rice had the highest TEF and PA content. RAG values were higher in white rice and brown rice than in germinated brown rice. Germinated brown rice, on the other hand, had the highest SAG value, followed by brown rice and white rice, which may be related to the lower GI of brown rice/germinated brown rice.
+
+Scientific research on the nutritional values of Indigenous rice plays a crucial role in informing policy development and advocacy efforts. Evidence-based knowledge about the unique nutritional benefits of Indigenous rice provides a strong foundation for policymakers, nutritionists, and public health professionals to develop guidelines, programs, and initiatives. Such efforts may include integrating Indigenous rice into national dietary guidelines, promoting local production and consumption, supporting small-scale farmers, and advocating for the conservation and sustainable use of Indigenous rice genetic resources.
+
+Acknowledgments
+
+The authors thank the Food Technology and Innovation Research Center of Excellence, Walailak University, for facility support.
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+Author Contributions
+
+Conceptualization, P.S., S.M., M.C., P.B. and W.P.; methodology, P.S., S.M., M.C., P.B. and W.P.; software, S.M., W.P. and M.C.; validation, S.M., W.P. and M.C.; investigation, P.S., N.D.-a., S.M., M.C. and W.P.; resources, S.M, W.P. and M.C.; data curation, P.S., S.M., M.C. and W.P.; writing—original draft preparation, P.S., N.D.-a., S.M., W.P., P.B., N.D., S.R., K.S. and M.C.; writing—review and editing, P.S., N.D.-a., S.M., W.P., P.B., N.D., S.R., K.S. and M.C.; funding acquisition, W.P., M.C. and S.R. All authors have read and agreed to the published version of the manuscript.
+
+Data Availability Statement
+
+The data used to support the findings of this study can be made available by the corresponding author upon request.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest.
+
+References
+
+YeL. ZhouS. LiuL. LiuL. WatersD.L. ZhongK. ZhouX. MaX. LiuX. Phenolic compounds and antioxidant capacity of brown rice in ChinaInt. J. Food Eng.20161253754610.1515/ijfe-2015-0346
+
+Phenolic compounds and antioxidant capacity of brown rice in China
+
+ChaijanM. PanpipatW. Nutritional composition and bioactivity of germinated Thai indigenous rice extracts: A feasibility studyPLoS ONE202015e023784410.1371/journal.pone.023784432834013PMC7446816
+
+Nutritional composition and bioactivity of germinated Thai indigenous rice extracts: A feasibility study
+
+ReddyC.K. KimiL. HaripriyaS. KangN. Effects of polishing on proximate composition, physico-chemical characteristics, mineral composition and antioxidant properties of pigmented riceRice Sci.20172424125210.1016/j.rsci.2017.05.002
+
+Effects of polishing on proximate composition, physico-chemical characteristics, mineral composition and antioxidant properties of pigmented rice
+
+OppongD. PanpipatW. ChaijanM. Chemical, physical, and functional properties of Thai indigenous brown rice floursPLoS ONE202116e02556943434320810.1371/journal.pone.0255694PMC8330919
+
+Chemical, physical, and functional properties of Thai indigenous brown rice flours
+
+ChumsriP. ChaijanM. PanpipatW. A comparison of nutritional values, physicochemical features and in vitro bioactivities of Southern Thai short-grain brown rice with commercial long-grain varietiesInt. J. Food Sci. Technol.2021566515652610.1111/ijfs.15371
+
+A comparison of nutritional values, physicochemical features and in vitro bioactivities of Southern Thai short-grain brown rice with commercial long-grain varieties
+
+SummpunnP. PanpipatW. ManurakchinakornS. BhoopongP. CheongL.Z. ChaijanM. Comparative analysis of antioxidant compounds and antioxidative properties of Thai indigenous rice: Effects of rice variety and processing conditionMolecules20222751803601441810.3390/molecules27165180PMC9415374
+
+Comparative analysis of antioxidant compounds and antioxidative properties of Thai indigenous rice: Effects of rice variety and processing condition
+
+OfoeduC.E. AkosimC.Q. IwounoJ.O. ObiC.D. ShorstkiiI. OkpalaC.O.R. Characteristic changes in malt, wort, and beer produced from different Nigerian rice varieties as influenced by varying malting conditionsPeerJ20219e109683377752310.7717/peerj.10968PMC7983859
+
+Characteristic changes in malt, wort, and beer produced from different Nigerian rice varieties as influenced by varying malting conditions
+
+SalehA.S. WangP. WangN. YangL. XiaoZ. Brown rice versus white rice: Nutritional quality, potential health benefits, development of food products, and preservation technologiesCompr. Rev. Food Sci. Food Saf.2019181070109610.1111/1541-4337.1244933336992
+
+Brown rice versus white rice: Nutritional quality, potential health benefits, development of food products, and preservation technologies
+
+WuN.N. LiH.H. TanB. ZhangM. XiaoZ.G. TianX.H. ZhaiX. LiuM. LiuY. WangL. Free and bound phenolic profiles of the bran from different rice varieties and their antioxidant activity and inhibitory effects on α-amylose and α-glucosidaseJ. Cereal Sci.20188220621210.1016/j.jcs.2018.06.013
+
+Free and bound phenolic profiles of the bran from different rice varieties and their antioxidant activity and inhibitory effects on α-amylose and α-glucosidase
+
+VermaD.K. SrivastavP.P. Proximate composition, mineral content and fatty acids analyses of aromatic and non-aromatic Indian riceRice Sci.201724213110.1016/j.rsci.2016.05.005
+
+Proximate composition, mineral content and fatty acids analyses of aromatic and non-aromatic Indian rice
+
+SumczynskiD. KotáskováE. DružbíkováH. MlčekJ. Determination of contents and antioxidant activity of free and bound phenolics compounds and in vitro digestibility of commercial black and red rice (Oryza sativa L.) varietiesFood Chem.201621133934610.1016/j.foodchem.2016.05.08127283641
+
+Determination of contents and antioxidant activity of free and bound phenolics compounds and in vitro digestibility of commercial black and red rice (Oryza sativa L.) varieties
+
+LiuT. ZhouY. WuD. ChenQ. ShuX. Germinated high-resistant starch rice: A potential novel functional foodInt. J. Food Sci. Technol.2022575439544910.1111/ijfs.15876
+
+Germinated high-resistant starch rice: A potential novel functional food
+
+ZhangQ. XiangJ. ZhangL. ZhuX. EversJ. van der WerfW. DuanL. Optimizing soaking and germination conditions to improve gamma-aminobutyric acid content in japonica and indica germinated brown riceJ. Funct. Foods.20141028329110.1016/j.jff.2014.06.009
+
+Optimizing soaking and germination conditions to improve gamma-aminobutyric acid content in japonica and indica germinated brown rice
+
+PaivaF.F. VanierN.L. BerriosJ.D.J. PanJ. de Almeida VillanovaF. TakeokaG. EliasM.C. Physicochemical and nutritional properties of pigmented rice subjected to different degrees of millingJ. Food Compost. Anal.201435101710.1016/j.jfca.2014.05.003
+
+Physicochemical and nutritional properties of pigmented rice subjected to different degrees of milling
+
+DebD. Rice cultures of BengalGastron. J. Food Cult.2021219110110.1525/gfc.2021.21.3.91
+
+Rice cultures of Bengal
+
+BandumulaN. Rice production in Asia: Key to global food securityProc. Natl. Acad. Sci. India Sect. B Biol. Sci.2018881323132810.1007/s40011-017-0867-7
+
+Rice production in Asia: Key to global food security
+
+SwiderskaK. ArgumedoA. WekesaC. NdaliloL. SongY. RastogiA. RyanP. Indigenous peoples’ food systems and biocultural heritage: Addressing indigenous priorities using decolonial and interdisciplinary research approachesSustainability2022141131110.3390/su141811311
+
+Indigenous peoples’ food systems and biocultural heritage: Addressing indigenous priorities using decolonial and interdisciplinary research approaches
+
+ThruppL.A. Linking agricultural biodiversity and food security: The valuable role of agrobiodiversity for sustainable agricultureInt. Aff.20007626528110.1111/1468-2346.0013318383639
+
+Linking agricultural biodiversity and food security: The valuable role of agrobiodiversity for sustainable agriculture
+
+JitpakdeeR. WongsawatS. Thep of rice farmer at Pakpanang Basin in maintaining identity of native riceArea Based Dev. Res.201685675
+
+Thep of rice farmer at Pakpanang Basin in maintaining identity of native rice
+
+AOAC Official Methods of Analysis16th ed.Association of Official Analytical ChemistsWashington, DC, USA2000
+
+SaeleeN. Effects of soil salinity on nutritional compositions of fresh Jak (Nypa fruticans) sapJ. Food Compost. Anal.202211410476710.1016/j.jfca.2022.104767
+
+Effects of soil salinity on nutritional compositions of fresh Jak (Nypa fruticans) sap
+
+SungpudC. PanpipatW. Sae-YoonA. ChaijanM. Tuning of virgin coconut oil and propylene glycol ratios for maximizing the polyphenol recovery and in vitro bioactivities of mangosteen (Garcinia mangostana L.) pericarpProcess Biochem.20198717918610.1016/j.procbio.2019.08.023
+
+Tuning of virgin coconut oil and propylene glycol ratios for maximizing the polyphenol recovery and in vitro bioactivities of mangosteen (Garcinia mangostana L.) pericarp
+
+DaiF. WangJ. ZhangS. XuZ. ZhangG. Genotypic and environmental variation in phytic acid content and its relation to protein content and malt quality in barleyFood Chem.200710560661110.1016/j.foodchem.2007.04.019
+
+Genotypic and environmental variation in phytic acid content and its relation to protein content and malt quality in barley
+
+EnglystK.N. HudsonG.J. EnglystH.N. Starch analysis in foodEncyclopaedia of Analytical Chemistry MeyersR.A. Wiley & SonsChichester, UK200042464262
+
+Starch analysis in food
+
+EnglystK.N. VinoyS. EnglystH.N. LangV. Glycaemic index of cereal products explained by their content of rapidly and slowly available glucoseBr. J. Nutr.2003893293401262802810.1079/BJN2002786
+
+Glycaemic index of cereal products explained by their content of rapidly and slowly available glucose
+
+YuR. WuX. LiuJ. HowittC.A. BirdA.R. LiuC.M. LarkinP.J. Rice with multilayer aleurone: A larger sink for multiple micronutrientsRice2021141023490208210.1186/s12284-021-00543-3PMC8669085
+
+Rice with multilayer aleurone: A larger sink for multiple micronutrients
+
+AlhendiA.S. Al-RawiS.H. JasimA.M. Effect of moisture content of two paddy varieties on the physical and cooked properties of produced riceBraz. J. Food Technol.201922e201818410.1590/1981-6723.18418
+
+Effect of moisture content of two paddy varieties on the physical and cooked properties of produced rice
+
+de KlerkG.J. SmuldersR. Protein synthesis in embryos of dormant and germinating Agrostemma githago L. seedsPlant Physiol.19847592993510.1104/pp.75.4.92916663762PMC1067026
+
+Protein synthesis in embryos of dormant and germinating Agrostemma githago L. seeds
+
+Rathna PriyaT.S. Eliazer NelsonA.R.L. RavichandranK. AntonyU. Nutritional and functional properties of coloured rice varieties of South India: A reviewJ. Ethn. Foods2019611
+
+Nutritional and functional properties of coloured rice varieties of South India: A review
+
+KimH.Y. HwangI.G. KimT.M. WooK.S. ParkD.S. KimJ.H. JeongH.S. Chemical and functional components in different parts of rough rice (Oryza sativa L.) before and after germinationFood Chem.2012134288293
+
+Chemical and functional components in different parts of rough rice (Oryza sativa L.) before and after germination
+
+CollinsH.M. BurtonR.A. ToppingD.L. LiaoM.L. BacicA. FincherG.B. Variability in fine structures of noncellulosic cell wall polysaccharides from cereal grains: Potential importance in human health and nutritionCereal Chem.201087272282
+
+Variability in fine structures of noncellulosic cell wall polysaccharides from cereal grains: Potential importance in human health and nutrition
+
+LuL. TianS. LiaoH. ZhangJ. YangX. LabavitchJ.M. ChenW. Analysis of metal element distributions in rice (Oryza sativa L.) seeds and relocation during germination based on X-ray fluorescence imaging of Zn, Fe, K., Ca, and MnPLoS ONE20138e573602345121210.1371/journal.pone.0057360PMC3579824
+
+Analysis of metal element distributions in rice (Oryza sativa L.) seeds and relocation during germination based on X-ray fluorescence imaging of Zn, Fe, K., Ca, and Mn
+
+KrannerI. ColvilleL. Metals and seeds: Biochemical and molecular implications and their significance for seed germinationEnviron. Exp. Bot.2011729310510.1016/j.envexpbot.2010.05.005
+
+Metals and seeds: Biochemical and molecular implications and their significance for seed germination
+
+WalkerE.L. WatersB.M. The role of transition metal homeostasis in plant seed developmentCurr. Opin. Plant Biol.20111431832410.1016/j.pbi.2011.03.02521530368
+
+The role of transition metal homeostasis in plant seed development
+
+TakahashiM. NozoyeT. KitajimaN. FukudaN. HokuraA. TeradaY. NishizawaN. In vivo analysis of metal distribution and expression of metal transporters in rice seed during germination process by microarray and X-ray Fluorescence Imaging of Fe, Zn, Mn, and CuPlant Soil.2009325395110.1007/s11104-009-0045-7
+
+In vivo analysis of metal distribution and expression of metal transporters in rice seed during germination process by microarray and X-ray Fluorescence Imaging of Fe, Zn, Mn, and Cu
+
+YuX.R. LiangZ. XiongF. ZhongW. Structural and histochemical characterization of developing rice caryopsisRice Sci.20142114214910.1016/S1672-6308(13)60176-6
+
+Structural and histochemical characterization of developing rice caryopsis
+
+SrisawasW. JindalV.K. Sensory evaluation of cooked rice in relation to water-to-rice ratio and physicochemical propertiesJ. Texture Stud.200738214110.1111/j.1745-4603.2007.00084.x
+
+Sensory evaluation of cooked rice in relation to water-to-rice ratio and physicochemical properties
+
+WuF. YangN. ChenH. JinZ. XuX. Effect of germination on flavor volatiles of cooked brown riceCereal Chem.20118849750310.1094/CCHEM-04-11-0057
+
+Effect of germination on flavor volatiles of cooked brown rice
+
+SunQ. SpiegelmanD. van DamR.M. HolmesM.D. MalikV.S. WillettW.C. HuF.B. White rice, brown rice, and risk of type 2 diabetes in US men and womenArch. Intern. Med.201017096196910.1001/archinternmed.2010.10920548009PMC3024208
+
+White rice, brown rice, and risk of type 2 diabetes in US men and women
+
+Brand-MillerJ. McMillan-PriceJ. SteinbeckK. CatersonI. Dietary glycemic index: Health implicationsJ. Am. Coll. Nutr.200928(Suppl. S4)446S449S10.1080/07315724.2009.1071811020234031
+
+Dietary glycemic index: Health implications
+
+ChatterjeeL. DasP. Study on amylose content of ten rice varieties recommended for AssamInt. J. Pure Appl. Biosci.201861230123310.18782/2320-7051.6491
+
+Study on amylose content of ten rice varieties recommended for Assam
+
+WuF. ChenH. YangN. WangJ. DuanX. JinZ. XuX. Effect of germination time on physicochemical properties of brown rice flour and starch from different rice cultivarsJ. Cereal Sci.20135826327110.1016/j.jcs.2013.06.008
+
+Effect of germination time on physicochemical properties of brown rice flour and starch from different rice cultivars
+
+ZhengY.M. HeR.G. HuangX. ZhengL. HuQ.L. HuaP. Effects of germination on composition of carbohydrate and activity of relevant enzymes in different varieties of brown riceCereal Feed Ind.2006513
+
+Effects of germination on composition of carbohydrate and activity of relevant enzymes in different varieties of brown rice
+
+YenrinaR. AnggrainiT. ChaniaN.E. The effects of various way of processing black glutinous rice (Oryza sativa L.) on digestibility and energy value of the productsIOP Conf. Ser. Earth Environ. Sci.2019327012013
+
+The effects of various way of processing black glutinous rice (Oryza sativa L.) on digestibility and energy value of the products
+
+MuhammadZ. FarooqA. ShaukatA. TahiraI. Proximate composition and minerals profile of selected rice (Oryza sativa L.) varieties of PakistanAsian J. Chem.201224417421
+
+Proximate composition and minerals profile of selected rice (Oryza sativa L.) varieties of Pakistan
+
+SanghaJ.K. SachdevaR. Mineral and trace element composition of some rice varitiesJ. Dairy Foods Home Sci.199918130132
+
+Mineral and trace element composition of some rice varities
+
+HuangS. WangP. YamajiN. MaJ.F. Plant nutrition for human nutrition: Hints from rice research and future perspectivesMol. Plant20201382583510.1016/j.molp.2020.05.00732434072
+
+Plant nutrition for human nutrition: Hints from rice research and future perspectives
+
+QianL. ZhangC. ZuoF. ZhengL. LiD. ZhangA. ZhangD. Effects of fertilizers and pesticides on the mineral elements used for the geographical origin traceability of riceJ. Food Compost. Anal.20198310327610.1016/j.jfca.2019.103276
+
+Effects of fertilizers and pesticides on the mineral elements used for the geographical origin traceability of rice
+
+WangK.M. WuJ.G. LiG. YangZ.W. ShiC.H. Distribution of phytic acid and mineral elements in three indica rice (Oryza sativa L.) cultivarsJ. Cereal Sci.20115411612110.1016/j.jcs.2011.03.002
+
+Distribution of phytic acid and mineral elements in three indica rice (Oryza sativa L.) cultivars
+
+LambertsL. De BieE. VandeputteG.E. VeraverbekeW.S. DeryckeV. De ManW. DelcourJ.A. Effect of milling on colour and nutritional properties of riceFood Chem.20071001496150310.1016/j.foodchem.2005.11.042
+
+Effect of milling on colour and nutritional properties of rice
+
+RahmanA.N.F. AsfarM. SuwandiN. AmirM.R.R. The effect of grain germination to improve rice qualityIOP Conf. Ser. Earth Environ. Sci.201935501211010.1088/1755-1315/355/1/012110
+
+The effect of grain germination to improve rice quality
+
+do NascimentoL.Á. AbhilashaA. SinghJ. EliasM.C. ColussiR. Rice germination and its impact on technological and nutritional properties: A reviewRice Sci.20222920121510.1016/j.rsci.2022.01.009
+
+Rice germination and its impact on technological and nutritional properties: A review
+
+ChaudhariP.R. TamrakarN. SinghL. TandonA. SharmaD. Rice nutritional and medicinal properties: A review articleJ. Pharmacogn. Phytochem.20187150156
+
+Rice nutritional and medicinal properties: A review article
+
+JeongB.G. MoonH.G. ChunJ. Water-soluble vitamin and GABA contents of brown rice affected by germinationJ. Korean Soc. Food Sci. Nutr.2019481359136510.3746/jkfn.2019.48.12.1359
+
+Water-soluble vitamin and GABA contents of brown rice affected by germination
+
+ShibataK. FukuwatariT. KawamuraT. Conversion percentage of tryptophan to nicotinamide is higher in rice protein diet than in wheat protein diet in ratsInt. J. Tryptophan Res.20158192510.4137/IJTR.S2244425788834PMC4356474
+
+Conversion percentage of tryptophan to nicotinamide is higher in rice protein diet than in wheat protein diet in rats
+
+WangH.F. TsaiY.S. LinM.L. OuA.S.M. Comparison of bioactive components in GABA tea and green tea produced in TaiwanFood Chem.20069664865310.1016/j.foodchem.2005.02.046
+
+Comparison of bioactive components in GABA tea and green tea produced in Taiwan
+
+KomatsuzakiN. TsukaharaK. ToyoshimaH. SuzukiT. ShimizuN. KimuraT. Effect of soaking and gaseous treatment on GABA content in germinated brown riceJ. Food Eng.20077855656010.1016/j.jfoodeng.2005.10.036
+
+Effect of soaking and gaseous treatment on GABA content in germinated brown rice
+
+MoongngarmA. SaetungN. Comparison of chemical compositions and bioactive compounds of germinated rough rice and brown riceFood Chem.201012278278810.1016/j.foodchem.2010.03.053
+
+Comparison of chemical compositions and bioactive compounds of germinated rough rice and brown rice
+
+GoufoP. TrindadeH. Rice antioxidants: Phenolic acids, flavonoids, anthocyanins, proanthocyanidins, tocopherols, tocotrienols, γ-oryzanol, and phytic acidFood Sci. Nutr.201427510410.1002/fsn3.8624804068PMC3959956
+
+Rice antioxidants: Phenolic acids, flavonoids, anthocyanins, proanthocyanidins, tocopherols, tocotrienols, γ-oryzanol, and phytic acid
+
+BagchiT.B. ChattopadhyayK. SivashankariM. RoyS. KumarA. BiswasT. PalS. Effect of different processing technologies on phenolic acids, flavonoids and other antioxidants content in pigmented riceJ. Cereal Sci.202110010326310.1016/j.jcs.2021.103263
+
+Effect of different processing technologies on phenolic acids, flavonoids and other antioxidants content in pigmented rice
+
+FeblesC.I. AriasA. HardissonA. Rodrıguez-AlvarezC. SierraA. Phytic acid level in wheat floursJ. Cereal Sci.200236192310.1006/jcrs.2001.0441
+
+Phytic acid level in wheat flours
+
+LottJ.N. OckendenI. RaboyV. BattenG.D. Phytic acid and phosphorus in crop seeds and fruits: A global estimateSeed Sci. Res.200010113310.1017/S0960258500000039
+
+Phytic acid and phosphorus in crop seeds and fruits: A global estimate
+
+PerlasL.A. GibsonR.S. Use of soaking to enhance the bioavailability of iron and zinc from rice-based complementary foods used in the PhilippinesJ. Sci. Food Agric.2002821115112110.1002/jsfa.1156
+
+Use of soaking to enhance the bioavailability of iron and zinc from rice-based complementary foods used in the Philippines
+
+AzekeM.A. EgielewaS.J. EigbogboM.U. IhimireI.G. Effect of germination on the phytase activity, phytate and total phosphorus contents of rice (Oryza sativa), maize (Zea mays), millet (Panicum miliaceum), sorghum (Sorghum bicolor) and wheat (Triticum aestivum)J. Food Sci. Technol.20114872472910.1007/s13197-010-0186-y23572811PMC3551043
+
+Effect of germination on the phytase activity, phytate and total phosphorus contents of rice (Oryza sativa), maize (Zea mays), millet (Panicum miliaceum), sorghum (Sorghum bicolor) and wheat (Triticum aestivum)
+
+WuX. LiuJ. LiD. LiuC.M. Rice caryopsis development II: Dynamic changes in the endospermJ. Integr. Plant Biol.20165878679810.1111/jipb.1248827449987
+
+Rice caryopsis development II: Dynamic changes in the endosperm
+
+HansenT.H. LombiE. FitzgeraldM. LaursenK.H. FrydenvangJ. HustedS. BoualaphanhP. ResurreccionA. HowardD.L. de JongeM.D. Losses of essential mineral nutrients by polishing of rice differ among genotypes due to contrasting grain hardness and mineral distributionJ. Cereal Sci.20125630731510.1016/j.jcs.2012.07.002
+
+Losses of essential mineral nutrients by polishing of rice differ among genotypes due to contrasting grain hardness and mineral distribution
+
+ChengZ. QiaoD. ZhaoS. ZhangB. LinQ. XieF. Whole grain rice: Updated understanding of starch digestibility and the regulation of glucose and lipid metabolismCompr. Rev. Food Sci. Food Saf.2022213244327310.1111/1541-4337.1298535686475
+
+Whole grain rice: Updated understanding of starch digestibility and the regulation of glucose and lipid metabolism
+
+EnglystH.N. KingmanS.M. CummingsJ.H. Classification and measurement of nutritionally important starch fractionsEur. J. Clin. Nutr.199246S33S501330528
+
+Classification and measurement of nutritionally important starch fractions
+
+EnglystK.N. EnglystH.N. HudsonG.J. ColeT.J. CummingsJ.H. Rapidly available glucose in foods: An in vitro measurement that reflects the glycemic responseAm. J. Clin. Nutr.19996944845410.1093/ajcn/69.3.44810075329
+
+Rapidly available glucose in foods: An in vitro measurement that reflects the glycemic response
+
+SakaS.O. SalisuY.Y. SahabiH.U.M. SanusiK.O. IbrahimK.G. AbubakarM.B. ImamM.U. Nutrigenomic effects of white rice and brown rice on the pathogenesis of metabolic disorders in a fruit fly modelMolecules20232853210.3390/molecules2802053236677591PMC9865196
+
+Nutrigenomic effects of white rice and brown rice on the pathogenesis of metabolic disorders in a fruit fly model
+
+AbubakarB. YakasaiH.M. ZawawiN. IsmailM. Compositional analyses of white, brown and germinated forms of popular Malaysian rice to offer insight into the growing diet-related diseasesJ. Food Drug Anal.20182670671510.1016/j.jfda.2017.06.01029567241PMC9322204
+
+Compositional analyses of white, brown and germinated forms of popular Malaysian rice to offer insight into the growing diet-related diseases
+
+ImamM.U. MusaS.N.A. AzmiN.H. IsmailM. Effects of white rice, brown rice and germinated brown rice on antioxidant status of type 2 diabetic ratsInt. J. Mol. Sci.201213129521296910.3390/ijms13101295223202932PMC3497306
+
+Effects of white rice, brown rice and germinated brown rice on antioxidant status of type 2 diabetic rats
+
+ItoY. MizukuchiA. KiseM. AotoH. YamamotoS. YoshiharaR. YokoyamaJ. Postprandial blood glucose and insulin responses to pre-germinated brown rice in healthy subjectsJ. Med. Investig.20055215916410.2152/jmi.52.15916167533
+
+Postprandial blood glucose and insulin responses to pre-germinated brown rice in healthy subjects
+
+Nyambe-SilavweH. Villa-RodriguezJ.A. IfieI. HolmesM. AydinE. JensenJ.M. WilliamsonG. Inhibition of human α-amylase by dietary polyphenolsJ. Funct. Foods20151972373210.1016/j.jff.2015.10.003
+
+Inhibition of human α-amylase by dietary polyphenols

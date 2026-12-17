@@ -1,0 +1,529 @@
+Effectiveness of Dietary Intervention with Iron and Vitamin C Administered Separately in Improving Iron Status in Young Women
+
+In order to maintain an adequate iron status in young women, effective dietary interventions should provide sufficient amounts of iron in everyday meals and improve the bioavailability of non-heme iron by providing vitamin C. While some intervention studies administering products rich in vitamin C in conjunction with iron sources showed improved iron status, it is unknown whether a separate administration of products rich in iron and vitamin C may be a successful strategy as well. The aim of this study was to assess the effectiveness of dietary intervention with iron and vitamin C administered separately in improving iron status in young women to prevent iron deficiency anemia. The study was conducted in a group of 29 women aged 18–30, and an 8-week dietary intervention was performed. Study participants with an adequate iron status received 50 g of iron-fortified oat flakes (as a source of non-heme iron) with breakfast and 200 mL of orange juice (as a source of vitamin C) in the second part of the day. Iron status was analyzed based on red blood cells, hemoglobin, hematocrit, serum ferritin, and serum iron, and it was assessed at baseline, after 4 weeks, and after 8 weeks of the intervention. The intakes of iron, vitamin C, and folate were controlled throughout the study period, and menstrual blood loss was estimated. After 8 weeks of intervention, statistically significant differences compared with baseline were observed only for hematocrit, as its level after 8 weeks of intervention was higher than the baseline (p = 0.0491). Comparing subsamples within the dietary intervention considered effective and ineffective for red blood cell levels, it was indicated that lower baseline vitamin C intake may result in a more effective dietary intervention (p = 0.0231). Comparing subsamples within the dietary intervention considered effective and ineffective for hemoglobin, hematocrit, iron, and serum ferritin levels, it was indicated that higher baseline levels of hemoglobin (p = 0.0143), hematocrit (p = 0.0497), iron (p = 0.0101), and serum ferritin (p = 0.0343) respectively may result in a more effective dietary intervention. It was concluded that dietary intervention with iron and vitamin C administered separately may be effective in improving iron status in young women to prevent iron deficiency anemia. It may be concluded that in the studied group, a better baseline iron status and lower baseline vitamin C intake may result in a more effective dietary intervention with iron and vitamin C administered separately to improve iron status in young women.
+
+1. Introduction
+
+Anemia has been recognized by the World Health Organization (WHO) as a global health problem occurring both in developing and developed countries, which has many serious health consequences [1]. WHO estimates that anemia affects nearly two billion people worldwide [2], and it is the most frequent hematological disorder [3]. Some population groups are particularly vulnerable to its development, including infants, children under 5 years of age, and women of childbearing age [4]. Despite the multifactorial pathophysiology of anemia, the most common cause is micronutrient deficiency, with iron deficiency being the most prevalent [5]. Another possible contributor to anemia development may be gene polymorphisms [6].
+
+Dietary iron occurs in food products in two forms, which differ in their chemical form and bioavailability: heme iron and non-heme iron [7]. Heme iron is present only in hemoglobin and myoglobin derived from animal products [8], while non-heme iron is found both in animal and plant products [9]. The bioavailability of these two forms of iron is diverse, as heme iron may be absorbed up to 30% in the human body, while the absorption of the non-heme form is influenced by other nutrients and ranges from 1% to 10% [10]. However, a predominant form of iron in an omnivorous diet is non-heme iron, which makes up 85–90% of total iron intake [11].
+
+Women of reproductive age are at higher risk of anemia compared to men due to the increased requirement for iron, resulting from regular blood loss during menstruation [12,13], as well their specific dietary habits, namely their lower intake of meat compared to men [14]. Therefore, it is indicated that the main risk factors for anemia development in women are an improperly balanced diet and high blood loss during menstruation [15]. On this account, providing sufficient amounts of iron in everyday meals and improving the bioavailability of non-heme iron is a matter of great importance in this population group [16].
+
+There are various studies describing the results of dietary interventions using meat in women with diagnosed anemia or low iron stores which aimed to improve their hematological parameters [17,18]. However, females display lower preference towards meat compared to males [19]. Moreover, as found in some studies, women are more conscious about the negative influence of meat on the environment [20] and therefore, they are more likely than men to reduce their meat intake [21]. It appears that plant-based dietary interventions may be a more acceptable approach for patients in improving iron status in young women, being consistent with the current dietary trends of sustainable food consumption urging reduced meat intake [22].
+
+As ascorbic acid is a potent enhancer of non-heme iron absorption [23], some intervention studies administering products rich in vitamin C in conjunction with iron sources showed improved iron status [24,25]. This results from the fact that while iron and vitamin C are present in the small intestine simultaneously for interaction, ascorbic acid facilitates iron absorption by forming a chelate with ferric iron at acid pH that remains soluble at the alkaline pH of the duodenum [26]. However, for the time being, it is unknown whether iron and vitamin C administered separately will still be present in the small intestine simultaneously for the interaction to be effective. Taking this into account, the aim of this intervention study was to assess the effectiveness of a dietary intervention with iron and vitamin C administered separately in improving iron status in young women to prevent iron deficiency anemia.
+
+2. Materials and Methods
+
+2.1. Ethical Statement and Study Design
+
+The present study was carried out at the Department of Dietetics of the Institute of Human Nutrition Sciences at Warsaw University of Life Sciences, Poland. The study was performed according to the guidelines laid down in the Declaration of Helsinki, and all procedures related to human subjects were approved by the Ethics Committee of the Faculty of Human Nutrition and Consumer Sciences of the Warsaw University of Life Sciences (no. 32/2020). All participants provided written informed consent prior to the study.
+
+The present intervention study lasted for 8 weeks and participants received a daily supply of 50 g of iron-fortified oat flakes (as a source of iron) to be consumed with breakfast and 200 mL of orange juice (as a source of vitamin C) to be consumed separately in the second part of the day. At baseline, after 4 weeks of intervention, and after 8 weeks of intervention, parameters of iron status were controlled to assess the effectiveness of the applied intervention.
+
+2.2. Studied Population
+
+Prior to recruitment, a sample size calculation was performed. The number of women living in Warsaw or surrounding counties, according to the Polish Central Statistical Office, is 177,437 [27]. However, the population proportion was determined as 80%, given the fact than anemia prevalence in Polish women of reproductive age is approximately 20% [28]; therefore, the share of women without anemia in the general Polish population is 80% (such women were only included in the study). The confidence level was set as 90%, while the margin of error was set as 15%. Therefore, the minimum number of participants required for the present study was 19.
+
+The study was conducted in a group of 29 women of childbearing age, aged 18–30 years. Females were recruited using a convenience sampling procedure, with the snowball effect in the period from December 2020 to January 2021. Information regarding the study was also announced via the social media of Warsaw University of Life Sciences.
+
+The inclusion criteria were determined as follows:−Women aged 18–30.−Living in Warsaw or its surrounding areas (due to the necessity of regular visits to the Department of Dietetics to collect food products provided in the dietary intervention).−Providing written informed consent to participate in the study.
+
+Women aged 18–30.
+
+Living in Warsaw or its surrounding areas (due to the necessity of regular visits to the Department of Dietetics to collect food products provided in the dietary intervention).
+
+Providing written informed consent to participate in the study.
+
+The exclusion criteria were determined as follows: −Iron deficiency anemia (diagnosed based on serum hemoglobin level <12 g/Dl, according to the WHO criteria [29]).−Allergy or intolerance to any food products applied in the dietary intervention.−The occurrence of diseases associated with malabsorption of nutrients, including celiac disease, inflammatory bowel diseases, and short bowel syndrome.−The occurrence of acute and chronic bleedings, including those in the course of gastric and duodenal ulcer disease, hemophilia, esophageal varices, or pulmonary tuberculosis.−Reaching menopause or the appearance of menopausal symptoms.−Pregnancy or lactation.−Applying iron supplementation.
+
+Iron deficiency anemia (diagnosed based on serum hemoglobin level <12 g/Dl, according to the WHO criteria [29]).
+
+Allergy or intolerance to any food products applied in the dietary intervention.
+
+The occurrence of diseases associated with malabsorption of nutrients, including celiac disease, inflammatory bowel diseases, and short bowel syndrome.
+
+The occurrence of acute and chronic bleedings, including those in the course of gastric and duodenal ulcer disease, hemophilia, esophageal varices, or pulmonary tuberculosis.
+
+Reaching menopause or the appearance of menopausal symptoms.
+
+Pregnancy or lactation.
+
+Applying iron supplementation.
+
+2.3. Study Intervention
+
+At the beginning of the study, participants were informed about the scope and the aim of the research and that their participation is voluntary. Study participants were provided with a daily supply of 50 g of iron-fortified oat flakes and 200 mL of orange juice to be consumed separately every day. Iron-fortified oat flakes were recommended to be consumed for breakfast and they contained 7.1 mg of iron and 18.5 mg of vitamin C per serving (50 g). Orange juice was recommended to be consumed in the second part of the day, separately from iron-fortified oat flakes, and it contained 31 mg of vitamin C per serving (200 mL). Participants were allowed to add any other habitually consumed food products to the products applied within the intervention. The intervention lasted for 8 weeks, and during it, apart from intervention products, the study group was requested to maintain regular eating habits as much as possible. Iron-fortified oat flakes were packed in 50 g portions, while orange juice was packed in 200 mL portions. Every two weeks, participants were given a supply of products for 14 days (14 × 50 g of iron-fortified oat flakes, 14 × 200 mL of orange juice).
+
+The products used in the study were selected to represent a possible dietary intervention that could be applied to the general Polish population. Cereals and cereal products, as staple foods, are commonly consumed in Poland [30]. Moreover, as iron fortification of food is rather infrequent in Poland, primarily cereal products are fortified with iron [31], and in our previous study, we found that cereal products contribute to 28% of total daily iron intake in an average diet of young females [32]. Moreover, a portion of 50 g of oat flakes is a commonly consumed serving size among females [33]. Orange juice is a good source of vitamin C [34], which is a powerful enhancer of non-heme iron absorption [35], and simultaneously, it contains less fiber than whole orange [36], as fiber decreases iron absorption from food [37]. Additionally, the amount of orange juice consumed within this intervention was consistent with Polish recommendations [38], indicating the possibility of including one glass of fruit juice (200 mL) as one portion of fruit.
+
+Iron-fortified oat flakes used in the study were provided by Nestlé S.A. and orange juice was provided by Tymbark–MWS by Maspex. The amount of iron and vitamin C provided in oat flakes and orange juice seemed to be effective to improve iron status, as was shown in another intervention study [39]. All products applied in the intervention in all participants were derived from the same batches. Prior to the intervention, iron-fortified oat flakes and orange juice were analyzed by one of the leading accredited food laboratories in Poland, ALAB PLUS Ltd., in terms of iron and vitamin C content. Iron content in products was determined using inductively coupled plasma mass spectrometry, and vitamin C content was determined using ultrahigh-performance liquid chromatography [40]. The mean content of iron in iron-fortified oat flakes was 14.2 ± 2.2 mg/100 g, while in orange juice, it was 0.12 ± 0.02 mg/100 mL. The average vitamin C content in iron-fortified oat flakes was 37.0 ± 4.0 mg/100 g, while in orange juice, it was 15.5 ± 2.0 mg/100 mL.
+
+2.4. Measurements
+
+2.4.1. Anthropometric Measurements and Body Composition
+
+At baseline, anthropometric measurements, including body mass and height, were conducted for every participant. Body mass was determined using a calibrated weight scale with an accuracy of ±0.1 kg, and body height was determined using a stadiometer with an accuracy of ±0.5 cm. The measurements were performed by a professional dietitian, in compliance with recommended procedures [41]. Then, the BMI was calculated using the Quetelet equation [42].
+
+At baseline, the body composition of participants was assessed using bioelectrical impedance analysis. In order to provide reliable measurements, each participant was informed about proper preparation for the study. Women were told to avoid coffee and other caffeine beverages, avoid any alcoholic beverages, avoid any physical training the day before the measurement, and to be in a fasting state, so measurements were conducted in the morning, according to a commonly applied protocol [43]. The measurement was conducted while the participant was in a standing position, using the BC-418 MA (Tanita, Tokyo, Japan) device, according to the principles set by Kyle et al. [44]. The device measured resistance and reactance, and based on these data, fat mass, total body water, and muscle mass were calculated using GMON software version 3.2.7 (Medizin & Sevice GmbH., Chemnitz, Germany) dedicated to the analyzer.
+
+2.4.2. Iron Status
+
+Iron status was evaluated based on red blood cells, hemoglobin, hematocrit, iron, and ferritin levels. Other hematological parameters, i.e., mean corpuscular volume (MCV), mean corpuscular hemoglobin (MCH), mean corpuscular hemoglobin concentration (MCHC), platelets, and white blood cells, were assessed with a standard complete blood count at baseline, after 4 weeks of the dietary intervention, and after 8 weeks of the dietary intervention. These parameters are commonly used in intervention studies where iron status is assessed [45,46]. At baseline, each participant had a complete blood count performed. The participant was qualified for the study if her hemoglobin level was 12.0–16.0 g/dL, interpreted as a normal value [47].
+
+Venous blood samples were collected by a qualified nurse at a medical center in Warsaw, Poland, while participants were in a fasting state. Each blood sample was analyzed by the same person, using the same methodology, equipment, and in the same conditions. The following iron status parameters were interpreted as normal:−Red blood cell level—3.5–5.5 × 1012/l [47].−Hemoglobin level—12.0–16.0 g/dL [47].−Hematocrit level—36–46% [47].−Iron level—40–175 µg/dL [48].−Ferritin level—13–150 ng/mL [49].
+
+Red blood cell level—3.5–5.5 × 1012/l [47].
+
+Hemoglobin level—12.0–16.0 g/dL [47].
+
+Hematocrit level—36–46% [47].
+
+Iron level—40–175 µg/dL [48].
+
+Ferritin level—13–150 ng/mL [49].
+
+2.4.3. Nutrients Intake
+
+The intervention study involved daily consumption of iron-fortified oat flakes as a source of iron and orange juice as a source of vitamin C. Prior to the intervention, after 4 weeks of the intervention, and after 8 weeks of the intervention, participants’ iron and vitamin C intakes were controlled. Additionally, folate intake was controlled, as folate is the other nutrient associated with the risk of anemia [50]. Therefore, all participants were asked at that time to fill out the dedicated questionnaires assessing iron, vitamin C, and folate intakes. The data regarding iron, vitamin C, and folate intakes after 4 and 8 weeks of intervention were used to control whether, apart from the applied intervention, the intakes of the above-mentioned nutrients did not significantly change, as participants were recommended to maintain their habitual diet.
+
+The data regarding iron intake were obtained using the previously validated IRON Intake Calculation—Food Frequency Questionnaire (IRONIC-FFQ) [51], and recalculated into iron intake using developed formulas [48] based on the information from Polish food composition tables [52]. As a result, information regarding total iron, heme-iron, non-heme iron, iron derived from animal products, and iron derived from plant products was gathered, as described in the previous study [32].
+
+The data regarding vitamin C intake were obtained using the vitamin C-specific food frequency questionnaire comprising questions about food items rich in vitamin C (fruits, vegetables, fruit and vegetable juices, potatoes, ketchup and tomato concentrate, meat organs), included from the validated food frequency questionnaires, Ironic-FFQ [51], Iodine-FFQ [53], and Mg-FFQ [54], and recalculated into vitamin C intake using developed formulas [51,53,54] based on the information from Polish food composition tables [52].
+
+The data regarding folate intake were obtained using the previously validated Folate-Intake Calculation—Food Frequency Questionnaire (Fol-IC-FFQ) [55], and recalculated into folate intake using developed formulas [55] based on the information from Polish food composition tables [52].
+
+The Polish Recommended Dietary Allowance (RDA) values for women aged 18–30 were used as follows: iron, 18 mg/day; vitamin C, 75 mg/day; folate, 400 µg/day, as the study was treated as a model of intervention for individuals at risk of insufficient intake [56].
+
+2.4.4. Menstrual Blood Loss
+
+Average menstrual blood loss during typical menstruation was evaluated based on the menstrual pictogram developed and validated by Wyatt et al. [57], being an easy-to-use, semiquantitative tool to assess typical blood loss during menstruation. Participants were given menstrual pictograms and they were informed of how to complete it to define their average menstrual blood loos. The menstrual pictogram is a tool that contains pictorial representations of graded staining from slight to severely stained tampons and sanitary napkins. Besides scoring each sanitary item, participants were also asked to determine whether it was napkin used for daytime or nighttime and whether the tampon was regular, super, or super plus, all of which are characterized by different absorption capacities. Icons representing blood lost as clots and that lost when changing tampons and napkins were also included in the menstrual pictogram. Extraneous blood loss was determined using three pictogram representations of slight, moderate, and severe blood loss while changing hygiene products. Participants were asked to note down their average blood loss each time they changed their tampon or napkin. None of the participants declared using a menstrual cup.
+
+Each degree of staining has a different score, from 0.5 to 15.0, which corresponds to ml of lost blood during menstruation. By summing all points derived from used sanitary products, the total amount of blood lost during menstruation was calculated. The results were interpreted based on a common assumption, that normal menstrual bleeding is when blood loss per one cycle is <80 mL, while heavy menstrual bleeding is when blood loss per one cycle is ≥80 mL [58].
+
+2.5. Statistical Analysis
+
+The study participants were compared in the subsamples, stratified based on the effectiveness of the applied dietary intervention after 4 and 8 weeks, assessed for red blood cells, hemoglobin, hematocrit, iron, and ferritin levels separately.
+
+After 4 weeks of intervention, the intervention was classified as (1) effective if after 4 weeks (in the middle of the intervention), the level of the specific parameter of iron status was not lower than the baseline level (conducted for red blood cells, hemoglobin, hematocrit, iron, and ferritin levels separately), or (2) ineffective if after 4 weeks, the level of the specific parameter of iron status was lower than the baseline level.
+
+After 8 weeks of intervention, the intervention was classified as (1) effective if after 8 weeks (after intervention), the level of the specific parameter of iron status was not lower than the baseline level (conducted for red blood cells, hemoglobin, hematocrit, iron, and ferritin levels separately), or (2) ineffective if after 8 weeks, the level of the specific parameter of iron status was lower than the baseline level.
+
+The normality of distribution was determined using a Shapiro–Wilk test. The comparison of the subsamples was performed using Student’s t-test or the Mann–Whitney U test (depending on distribution). For paired comparisons, we used the t-test for dependent samples or the Wilcoxon signed-rank test (depending on distribution).
+
+The statistical significance was set at the level of p ≤ 0.05. The statistical analysis was conducted using Statistica version 13.3 (StatSoft Inc., Tulsa, OK, USA).
+
+3. Results
+
+The baseline characteristics of the participants of the study are presented in Table 1. The participants of the study were aged 21–29 years. Their mean BMI was 22.0 ± 2.5 kg/m2, and there were underweight individuals (n = 4), normal body mass individuals (n = 23), and overweight individuals (n = 2). Their median menstrual blood loss was 48.5 mL and it ranged from 16.0 mL to 112.0 mL, and there were individuals with normal bleeding (n = 22) and heavy bleeding (n = 7).
+
+The baseline dietary intake of the participants of the study is presented in Table 2. The mean daily iron intake of the participants of the study was 11.49 ± 4.72 mg. In comparison with the RDA value, there were individuals of inadequate iron intake (n = 27) and adequate iron intake (n = 2) in the studied group. The median daily vitamin C intake of the participants of the study was 77.50 mg and it ranged from 32.86 mg to 240.71 mg. In comparison with the RDA value, there were individuals of inadequate vitamin C intake (n = 14) and adequate vitamin C intake (n = 15) in the studied group. The median of daily folate intake of the participants was 214.99 µg and it ranged from 100.28 µg to 635.73 µg. In comparison with the RDA value, there were individuals of inadequate folate intake (n = 25) and adequate folate intake (n = 4) in the studied group.
+
+The iron status of the participants and the other hematological parameters throughout the study period are presented in Table 3. Comparing the results after 4 weeks of intervention with the results at baseline, red blood cell levels (p = 0.0299) and serum ferritin (p = 0.0128) decreased. However, comparing the results after 8 weeks of intervention with the results after 4 weeks of intervention, serum ferritin increased (p = 0.0189); consequently, serum ferritin results after 8 weeks of intervention did not differ from baseline (p > 0.05). After 8 weeks of intervention, statistically significant differences compared with baseline were only observed for hematocrit, as its level after 8 weeks of intervention was higher than for the baseline (p = 0.0491).
+
+The comparison of the baseline characteristics of the subsamples (red blood cells level, dietary intake, and menstrual blood loss) in subsamples stratified by the effectiveness of dietary intervention assessed for red blood cell levels after 4 and 8 weeks is presented in Table 4. Comparing subsamples with dietary interventions considered effective and ineffective for red blood cell levels, the difference in baseline vitamin C intake was revealed, and it may be indicated that lower baseline vitamin C intake may result in a more effective dietary intervention (p = 0.0231).
+
+The comparison of the baseline characteristics of the subsamples (hemoglobin level, dietary intake, and menstrual blood loss) in subsamples stratified by the effectiveness of dietary intervention assessed for hemoglobin levels after 4 and 8 weeks is presented in Table 5. Comparing subsamples with dietary interventions considered effective and ineffective for hemoglobin levels, the difference in baseline hemoglobin level was revealed, and it may be indicated that a higher hemoglobin level may result in a more effective dietary intervention (p = 0.0143).
+
+The comparison of the baseline characteristics of the subsamples (hematocrit level, dietary intake, and menstrual blood loss) in subsamples stratified by the effectiveness of dietary intervention assessed for hematocrit levels after 4 and 8 weeks is presented in Table 6. Comparing subsamples with dietary interventions considered effective and ineffective for hematocrit level, the difference in baseline hematocrit levels was revealed, and it may be indicated that a higher hematocrit level may result in a more effective dietary intervention (p = 0.0497).
+
+The comparison of the baseline characteristics of the subsamples (iron level, dietary intake, and menstrual blood loss) in subsamples stratified by the effectiveness of dietary intervention assessed for serum iron level after 4 and 8 weeks is presented in Table 7. Comparing subsamples with dietary interventions considered effective and ineffective for iron levels, the difference in baseline iron level was revealed, and it may be indicated that a higher serum iron level may result in a more effective dietary intervention (p = 0.0101).
+
+The comparison of the baseline characteristics of the subsamples (serum ferritin level, dietary intake, and menstrual blood loss) in subsamples stratified by the effectiveness of dietary intervention assessed for serum ferritin level after 4 and 8 weeks is presented in Table 8. Comparing subsamples with dietary interventions considered effective and ineffective for serum ferritin levels, the difference in baseline serum ferritin level was revealed, and it may be indicated that a higher serum ferritin level may result in a more effective dietary intervention (p = 0.0343).
+
+4. Discussion
+
+Ascorbic acid effectively increases the absorption of ferrous ions (Fe3+) and ferric ions (Fe2+) [59]. It results from the reducing properties of vitamin C which make the iron soluble in a wide range of pH levels and allows iron to be absorbed through iron transporters in the small intestine [21]. According to the National Institutes of Health, the Recommended Dietary Allowance (RDA) for nonpregnant women over 19 years old is 75 mg/day [60]. However, it is indicated that increased vitamin C intake higher than the RDA has beneficial effects for long-term health outcomes, including lower risk of cardiovascular diseases [61,62]. Vitamin C intakes ranging from 100 to 200 mg/day will maintain blood concentration at adequate to saturating status (50–75 µmol/L) [63]. In low- and middle-income countries, vitamin C hypovitaminosis and deficiency is common, but in high-income settings, it is infrequent [63].
+
+In the present study, 51.7% of study participants were characterized by adequate vitamin C intake, while 48.9% of the sample had inadequate vitamin C intake. In this study, vitamin C intake was assessed based on a dedicated Food Frequency Questionnaire (FFQ), and it should be noted that FFQs have a tendency to overestimate the intake of food products in general, and as a result, also overestimate the intake of specific nutrients [64]. Therefore, it may be supposed that the actual share of participants with inadequate vitamin C intake in the study group may have been even higher, as in the national study of Waśkiewicz et al. [65], it was indicated that 30.1% of Polish women did not consume recommended amounts of vitamin C.
+
+However, assessing the effectiveness of dietary intervention with iron and vitamin C administered separately on red blood cells level, it was shown that the baseline vitamin C status may be a determinant of effectiveness. It was found that in women with lower baseline vitamin C intake, the dietary intervention with iron and vitamin C administered separately may be effective in improving iron status, but not in women with an adequate vitamin C status. This may stem from the fact that participants with lower baseline vitamin C intake presumably may have had vitamin C deficiency, so therefore, each intervention increasing the overall intake of vitamin C will be beneficial in improving their iron status. It is known that the potential effectiveness of vitamin C in intervention studies is associated with individuals’ vitamin C status at the beginning of the study, and people without some degree of inadequacy/deficiency of vitamin C are rather unlikely to benefit from intake or supplementation [66]. In previously conducted intervention studies in anemic women, it was revealed that the amount of vitamin C which is effective in improving iron status was 164 mg of ascorbic acid in the intervention meal [25] or 174.6 mg as a daily intake [24]. However, as the present study sample consisted of non-anemic women, it is presumed that lower doses of vitamin C would be effective in improving women’s iron status.
+
+After 8 weeks of intervention, statistically significant differences compared to baseline were found only for hematocrit, as its level after 8 weeks of intervention was higher than the baseline. At the same time, the ferritin level after 4 weeks of intervention was significantly lower compared to baseline, but after 8 weeks of intervention, it was significantly higher than after 4 weeks of intervention. Such results indicate that the applied intervention may be effective in maintaining and even improving iron status, even if dietary intervention with iron and vitamin C administered separately is applied. Despite the fact that food products are most likely to influence iron absorption when consumed simultaneously [10], in the present study, it was shown that separate administration of products in some cases may be effective, as well.
+
+Moreover, it was revealed that in order to effectively improve iron status, namely hematocrit and ferritin levels, long-lasting dietary interventions are needed, as increased hematocrit and ferritin levels were observed after 8 weeks of intervention, as was observed in other studies [67]. A shorter intervention period may be not only ineffective, but may also decrease iron status, as seen in the conducted study for ferritin level after 4 weeks of intervention. Serum ferritin shows the level of iron stores in the body [68]. Apart from iron deficiency, only two conditions are known to lower serum ferritin levels—hypothyroidism and vitamin C deficiency [69]. As the present study was conducted in a group of non-anemic women, one of the possible explanations for the decreased level of ferritin after 4 weeks of the dietary intervention is that the study participants may have been vitamin C-deficient, and after 8 weeks, they reached an appropriate vitamin C status, which resulted in an increase in serum ferritin level.
+
+It may be noticed that apparently all studies that use products rich in iron and vitamin C to improve women’s iron status administered them in the same meal [24,25,70]. To our knowledge, the present study is the first where food products containing iron and vitamin C are applied separately. It may be supposed that vitamin C, even if applied separately with a product rich in iron, facilitates its mobilization from storage sites and improves iron status [71], and it was observed that it may increase the fraction of RBC with normal Hb content [72]. It also seems that in the case of women with lower intake of vitamin C, the total amount of vitamin C may be a more important factor influencing the effectiveness of applied dietary intervention than the time in which vitamin C and iron are consumed. In the typical Polish diet, fruits and vegetables are main sources of vitamin C [73,74]. In the study of Górska-Warsewicz et al. [73], it was found that vegetables and vegetable products are the main contributors to vitamin C supply (37.7% of daily supply), while in another Polish study by Rejman et al. [74], fruits and fruit products provided 23.7% of total dietary intake of vitamin C. However, it should be noted that potatoes, as one of the staple foods for the Polish population, also provide a considerable amount of vitamin C in the Polish diet (14.1% of daily supply [73]). Taking this into account, efforts should be put into increasing the overall intake of fruits and vegetables, as well as their preserves, because as shown in the studies, young Polish adults are characterized by the inadequate intake of fruits and vegetables [75].
+
+Finally, in the conducted study, comparing subsamples with dietary interventions considered effective and ineffective for hemoglobin, hematocrit, iron, and serum ferritin levels, it was indicated that higher baseline levels of hemoglobin, hematocrit, iron, and serum ferritin may result in a more effective dietary intervention. Taking this into account, it may be indicated that a better baseline iron status within the studied group promoted a more effective dietary intervention. It should be noted that women with better baseline iron status did not have significantly higher iron intake compared to participants with worse baseline iron status. Therefore, it may be supposed that women with better baseline iron status which promoted a more effective dietary intervention may have a more efficient mechanism of iron absorption. It is indicated that there are wide intra- and inter-individual variations in iron absorption [76]. In the study of Olszon et al. [77] conducted in a homogenous group of anemic men, there were pronounced individual differences in iron absorption from food, ranging from 1.9 to 5.0 mg. Individual day-to-day differences in iron absorption also contributes to deviations [78]. However, the exact mechanisms underlying these variations in iron absorption are not fully understood, and further investigation is needed.
+
+It should be noted that some variables may affect iron status in women of reproductive age, including heme and non-heme iron intake. In the study of Young et al. [11], it was revealed that both heme and non-heme iron were positively correlated with serum ferritin, and the heme form was found to be a stronger predictor than the non-heme form. A large cohort study by Reeves et al. [79] conducted among Australian women showed that intake of heme iron was a statistically significant predictor of iron deficiency. However, in the majority of studies that analyzed the influence of total iron intake on iron status, no association was found [80,81,82]. It appears that the type of iron (heme vs. non-heme) may be a more important determinant of iron status than total iron intake [10].
+
+Although ascorbic acid is a powerful enhancer of non-heme iron absorption, a number of studies did not confirm any correlation between total daily vitamin C intake and iron status, which may have resulted from various interfering factors [81,83,84]. Moreover, a study of Cade et al. [85] carried out in a group of females aged 35–69 showed a negative association between fruit juice intake and iron status, but a positive association between vitamin C intake and iron status.
+
+One of the factors that contributes to a negative iron balance in women of childbearing age is menstruation. In the study of Blanco-Rojo et al. [80], it was stated that levels of iron biomarkers, such as hemoglobin, hematocrit, ferritin, MCV, serum iron, and transferrin saturation, were significantly lower in individuals with a higher menstrual blood loss coefficient. Another study of Moschonis et al. [86] carried out on a group of pubertal girls indicated that girls with menses were 2.57 times more likely to be iron-depleted (assessed based on serum ferritin) compared to girls with no menstruation. Therefore, identifying women with high menstrual losses should be a key component of a strategy aiming at anemia and iron deficiency prevention [87].
+
+Another important factor influencing the iron status of participants in the present study may be the place of residence (urban environment). In the study of Okafor et al. [88] conducted in pregnant women, it was found that the prevalence of iron deficiency anemia, iron depletion, and iron deficiency were significantly higher among women from rural communities compared to those from urban communities. Similar results obtained by Tesfaye et al. [89] also confirmed that iron status, namely anemia prevalence assessed based on hemoglobin level, was higher in adults living in rural areas compared to residents of urban areas.
+
+Although the present study indicated some interesting observations that are important in terms of improving women’s iron status, its limitations must also be mentioned. First of all, the gathered sample size was relatively small, and the biological variability may have also influenced the results; therefore, they cannot be extrapolated to the general population of women. Secondly, the applied dietary intervention lasted only 8 weeks. The other issue results from the fact that within the conducted study, a placebo sub-group was not planned—a placebo-controlled trial would have allowed us to obtain more valid observations. Finally, other factors which could have possibly influenced menstrual blood loss in women such as oral contraceptive pills or intrauterine device usage were not assessed. It may be concluded that more reliable intervention studies taking into account different confounding factors, such as baseline nutritional status and menstrual patterns, are needed to effectively improve iron status in a group of women of childbearing age.
+
+5. Conclusions
+
+We concluded that dietary intervention with iron and vitamin C administered separately may be effective in improving iron status in young women to prevent iron deficiency anemia. It may be concluded that a better baseline iron status and lower baseline vitamin C intake may promote a more effective dietary intervention of iron and vitamin C administered separately in improving iron status in young women.
+
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+Author Contributions
+
+D.S. and D.G. developed the study conception and design; D.S. and D.G. performed the research; D.S. and D.G. analyzed the data; D.S. and D.G. interpreted the data; D.S. and D.G. wrote the paper. All authors have read and agreed to the published version of the manuscript.
+
+Institutional Review Board Statement
+
+The study was carried out in accordance with the guidelines laid down in the Declaration of Helsinki, and all procedures involving human subjects received the approval of the Ethics Committee of the Faculty of Human Nutrition and Consumer Sciences of the Warsaw University of Life Sciences (no. 32/2020).
+
+Informed Consent Statement
+
+Informed consent was obtained from all subjects involved in the study.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest.
+
+References
+
+World Health Organization Focusing on Anaemia: Towards an Integrated Approach for Effective Anaemia ControlWorld Health OrganizationGenevea, Switzerland2004
+
+World Health Organization Worldwide Prevalence of Anaemia 1993–2005WHO Global Database of Anaemia De BenoistB. McLeanE. EgliI. CogswellM. World Health OrganizationGeneva, Switzerland2008
+
+Worldwide Prevalence of Anaemia 1993–2005
+
+BadireddyM. BaradhiK.M. Chronic Anemia. [Updated 2021 Aug 11]StatPearlsStatPearls PublishingTreasure Island, FL, USA2021Available online: https://www.ncbi.nlm.nih.gov/books/NBK534803/(accessed on 27 July 2022)
+
+Chronic Anemia. [Updated 2021 Aug 11]
+
+ChaparroC.M. SuchdevP.S. Anemia epidemiology, pathophysiology, and etiology in low-and middle-income countriesAnn. N. Y. Acad. Sci.201914501510.1111/nyas.1409231008520PMC6697587
+
+Anemia epidemiology, pathophysiology, and etiology in low-and middle-income countries
+
+WarnerM.J. KamranM.T. Iron deficiency anemia [Updated 2021 Aug 11]StatPearlsStatPearls PublishingTreasure Island, FL, USA2021Available online: https://www.ncbi.nlm.nih.gov/books/NBK448065/(accessed on 27 July 2022)
+
+Iron deficiency anemia [Updated 2021 Aug 11]
+
+MohamedA.H. AlKhafajiR.S. Al-SaadiA.H. Association between Vitamin D Deficiency and Vitamin D Receptor Gene Polymorphism (FokI-rs2228570) among Men with Anemia in Babylon Province, IraqArch. Razi Inst.2022771693169810.22092/ARI.2022.357805.2102PMC1013360037123164
+
+Association between Vitamin D Deficiency and Vitamin D Receptor Gene Polymorphism (FokI-rs2228570) among Men with Anemia in Babylon Province, Iraq
+
+WeinbornV. PizarroF. OlivaresM. BritoA. ArredondoM. FloresS. ValenzuelaC. The effect of plant proteins derived from cereals and legumes on heme iron absorptionNutrients201578977898610.3390/nu711544626529009PMC4663574
+
+The effect of plant proteins derived from cereals and legumes on heme iron absorption
+
+AbbaspourN. HurrellR. KelishadiR. Review on iron and its importance for human healthJ. Res. Med. Sci.20141916424778671PMC3999603
+
+Review on iron and its importance for human health
+
+MoustarahF. MohiuddinS.S. Dietary Iron. [Updated 2021 Apr 28]StatPearlsStatPearls PublishingTreasure Island, FL, USA2021Available online: https://www.ncbi.nlm.nih.gov/books/NBK540969/(accessed on 27 July 2022)
+
+Dietary Iron. [Updated 2021 Apr 28]
+
+BeckK.L. ConlonC.A. KrugerR. CoadJ. Dietary determinants of and possible solutions to iron deficiency for young women living in industrialized countries: A reviewNutrients201463747377610.3390/nu609374725244367PMC4179187
+
+Dietary determinants of and possible solutions to iron deficiency for young women living in industrialized countries: A review
+
+YoungI. ParkerH.M. RanganA. PrvanT. CookR.L. DongesC.E. SteinbeckK.S. O’DwyerN.J. ChengH.L. FranklinJ.L. Association between Haem and Non-Haem Iron Intake and Serum Ferritin in Healthy Young WomenNutrients2018108110.3390/nu1001008129329258PMC5793309
+
+Association between Haem and Non-Haem Iron Intake and Serum Ferritin in Healthy Young Women
+
+KinyokiD. Osgood-ZimmermanA.E. BhattacharjeeN.V. KassebaumN.J. HayS.I. Anemia prevalence in women of reproductive age in low-and middle-income countries between 2000 and 2018Nat. Med.2021271761178210.1038/s41591-021-01498-034642490PMC8516651
+
+Anemia prevalence in women of reproductive age in low-and middle-income countries between 2000 and 2018
+
+MansyurM. KhoeL.C. KarmanM.M. IlyasM. Improving workplace-based intervention in Indonesia to prevent and control anemiaJ. Prim. Care Community Health201910215013271985491710.1177/215013271985491731221044PMC6589957
+
+Improving workplace-based intervention in Indonesia to prevent and control anemia
+
+RosenfeldD.L. TomiyamaA.J. Gender differences in meat consumption and openness to vegetarianismAppetite202116610547510.1016/j.appet.2021.10547534166748
+
+Gender differences in meat consumption and openness to vegetarianism
+
+SekharD.L. Murray-KolbL.E. KunselmanA.R. WeismanC.S. PaulI.M. Differences in risk factors for anemia between adolescent and adult womenJ. Womens Health20162550551310.1089/jwh.2015.5449PMC487653926835887
+
+Differences in risk factors for anemia between adolescent and adult women
+
+PrenticeA.M. MendozaY.A. PereiraD. CeramiC. WegmullerR. ConstableA. SpieldennerJ. Dietary strategies for improving iron status: Balancing safety and efficacyNutr. Rev.201775496010.1093/nutrit/nuw055PMC515561627974599
+
+Dietary strategies for improving iron status: Balancing safety and efficacy
+
+TetensI. BendtsenK.M. HenriksenM. ErsbøllA.K. MilmanN. The impact of a meat-versus a vegetable-based diet on iron status in women of childbearing age with small iron storesEur. J. Nutr.20074643944510.1007/s00394-007-0683-617982706
+
+The impact of a meat-versus a vegetable-based diet on iron status in women of childbearing age with small iron stores
+
+Navas-CarreteroS. Pérez-GranadosA.M. SchoppenS. SarriaB. CarbajalA. VaqueroM.P. Iron status biomarkers in iron deficient women consuming oily fish versus red meat dietJ. Physiol. Biochem.20096516517410.1007/BF0317906719886395
+
+Iron status biomarkers in iron deficient women consuming oily fish versus red meat diet
+
+LoveH.J. SulikowskiD. Of meat and men: Sex differences in implicit and explicit attitudes toward meatFront. Psychol.2018955910.3389/fpsyg.2018.0055929731733PMC5920154
+
+Of meat and men: Sex differences in implicit and explicit attitudes toward meat
+
+PohjolainenP. TapioP. VinnariM. JokinenP. RäsänenP. Consumer consciousness on meat and the environment—Exploring differencesAppetite2016101374510.1016/j.appet.2016.02.01226873454
+
+Consumer consciousness on meat and the environment—Exploring differences
+
+Sanchez-SabateR. SabatéJ. Consumer attitudes towards environmental concerns of meat consumption: A systematic reviewInt. J. Environ. Res. Public Health201916122010.3390/ijerph16071220PMC647955630959755
+
+Consumer attitudes towards environmental concerns of meat consumption: A systematic review
+
+StewartC. PiernasC. CookB. JebbS.A. Trends in UK meat consumption: Analysis of data from years 1–11 (2008–09 to 2018–19) of the National Diet and Nutrition Survey rolling programmeLancet Planet20215e699e70810.1016/S2542-5196(21)00228-XPMC851551434627474
+
+Trends in UK meat consumption: Analysis of data from years 1–11 (2008–09 to 2018–19) of the National Diet and Nutrition Survey rolling programme
+
+MilmanN.T. A review of nutrients and compounds, which promote or inhibit intestinal iron absorption: Making a platform for dietary measures that can reduce iron uptake in patients with genetic haemochromatosisJ. Nutr. Metab.20202020737349810.1155/2020/737349833005455PMC7509542
+
+A review of nutrients and compounds, which promote or inhibit intestinal iron absorption: Making a platform for dietary measures that can reduce iron uptake in patients with genetic haemochromatosis
+
+PattersonA.J. BrownW.J. RobertsD.C. SeldonM.R. Dietary treatment of iron deficiency in women of childbearing ageAm. J. Clin. Nutr.20017465065610.1093/ajcn/74.5.65011684534
+
+Dietary treatment of iron deficiency in women of childbearing age
+
+BeckK. ConlonC.A. KrugerR. CoadJ. StonehouseW. Gold kiwifruit consumed with an iron-fortified breakfast cereal meal improves iron status in women with low iron stores: A 16-week randomised controlled trialBr. J. Nutr.201110510110910.1017/S000711451000314420727238
+
+Gold kiwifruit consumed with an iron-fortified breakfast cereal meal improves iron status in women with low iron stores: A 16-week randomised controlled trial
+
+LynchS.R. CookJ.D. Interaction of vitamin C and ironAnn. N. Y. Acad. Sci.1980355324410.1111/j.1749-6632.1980.tb21325.x6940487
+
+Interaction of vitamin C and iron
+
+Central Statistical OfficeAvailable online: https://demografia.stat.gov.pl/bazademografia/Tables.aspx(accessed on 8 September 2022)
+
+Central Statistical Office
+
+KassebaumN.J. GBD 2013 Anemia Collaborators The global burden of anemiaHematol. Oncol. Clin. North Am.20163024730810.1016/j.hoc.2015.11.00227040955
+
+The global burden of anemia
+
+World Health Organization Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of SeverityAvailable online: https://www.who.int/vmnis/indicators/haemoglobin.pdf(accessed on 6 December 2021)
+
+Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity
+
+LaskowskiW. Górska-WarsewiczH. RejmanK. CzeczotkoM. ZwolińskaJ. How Important are Cereals and Cereal Products in the Average Polish Diet?Nutrients20191167910.3390/nu11030679PMC647055430901972
+
+How Important are Cereals and Cereal Products in the Average Polish Diet?
+
+ŻukE. SkrypnikK. SuliburskaJ. The analysis of selected group of products fortified with ironForum Zaburzeń Metabolicznych20189103111(In Polish)
+
+The analysis of selected group of products fortified with iron
+
+SkolmowskaD. GłąbskaD. Analysis of Heme and Non-Heme Iron Intake and Iron Dietary Sources in Adolescent Menstruating Females in a National Polish SampleNutrients201911104910.3390/nu11051049PMC656786931083370
+
+Analysis of Heme and Non-Heme Iron Intake and Iron Dietary Sources in Adolescent Menstruating Females in a National Polish Sample
+
+ZhengM. WuJ.H. LouieJ.C.Y. FloodV.M. GillT. ThomasB. CleanthousX. NealB. RanganA. Typical food portion sizes consumed by Australian adults: Results from the 2011–12 Australian National Nutrition and Physical Activity SurveySci. Rep.201661910.1038/srep1959626786684PMC4726402
+
+Typical food portion sizes consumed by Australian adults: Results from the 2011–12 Australian National Nutrition and Physical Activity Survey
+
+Sánchez-MorenoC. CanoM.P. de AncosB. PlazaL. OlmedillaB. GranadoF. MartínA. Effect of orange juice intake on vitamin C concentrations and biomarkers of antioxidant status in humansAm. J. Clin. Nutr.20037845446010.1093/ajcn/78.3.45412936929
+
+Effect of orange juice intake on vitamin C concentrations and biomarkers of antioxidant status in humans
+
+LaneD.J. RichardsonD.R. The active role of vitamin C in mammalian iron metabolism: Much more than just enhanced iron absorption!Free Radic. Biol. Med.201475698310.1016/j.freeradbiomed.2014.07.00725048971
+
+The active role of vitamin C in mammalian iron metabolism: Much more than just enhanced iron absorption!
+
+ClemensR. DrewnowskiA. FerruzziM.G. TonerC.D. WellandD. Squeezing fact from fiction about 100% fruit juiceAdv. Nutr.20156236S243S10.3945/an.114.00732825770266PMC4352186
+
+Squeezing fact from fiction about 100% fruit juice
+
+SinghA. BainsK. KaurH. Relationship of dietary factors with dialyzable iron and in vitro iron bioavailability in the meals of farm womenJ. Food Sci. Technol.2016532001200810.1007/s13197-015-2153-027413227PMC4926909
+
+Relationship of dietary factors with dialyzable iron and in vitro iron bioavailability in the meals of farm women
+
+National Center for Nutrition EducationAvailable online: https://ncez.pzh.gov.pl/abc-zywienia/sok-a-owoc-porownanie-na-przykladzie-soku-pomaranczowego/(accessed on 6 December 2021)(In Polish)
+
+National Center for Nutrition Education
+
+Wijaya-ErhardtM. MuslimatunS. ErhardtJ.G. Fermented soyabean and vitamin C-rich fruit: A possibility to circumvent the further decrease of iron status among iron-deficient pregnant women in IndonesiaPublic Health Nutr.2011142185219610.1017/S136898001100095421729487
+
+Fermented soyabean and vitamin C-rich fruit: A possibility to circumvent the further decrease of iron status among iron-deficient pregnant women in Indonesia
+
+BartzattR. MartinezC. Instrumental Analysis of Foods: Inductively Coupled Plasma Mass Spectrometry for Determination of Metals in Cereals and Fast Ion Chromatography Analysis for Minerals in Sport DrinksAdv. Res.2015335736510.9734/AIR/2015/13579
+
+Instrumental Analysis of Foods: Inductively Coupled Plasma Mass Spectrometry for Determination of Metals in Cereals and Fast Ion Chromatography Analysis for Minerals in Sport Drinks
+
+International Society for Advancement of Kinanthropometry International Standards for Anthropometric AssessmentInternational Society for the Advancement of KinanthropometryPotchefstroom, South Africa2001
+
+World Health Organization (WHO) Body Mass Index—BMIAvailable online: https://www.euro.who.int/en/health-topics/disease-prevention/nutrition/a-healthy-lifestyle/body-mass-index-bmi(accessed on 22 July 2022)
+
+World Health Organization (WHO) Body Mass Index—BMI
+
+CáceresD.I. Sartor-MessagiM. RodríguezD.A. EscaladaF. GeaJ. Orozco-LeviM. MarcoE. Variability in bioelectrical impedance assessment of body composition depending on measurement conditions: Influence of fast and restNutr. Hosp.20143013591365(In Spanish)10.3305/nh.2014.30.6.793425433119
+
+Variability in bioelectrical impedance assessment of body composition depending on measurement conditions: Influence of fast and rest
+
+KyleU.G. BosaeusI. de LorenzoA.D. DeurenbergP. EliaM. GomezJ.M. HeitmannB.L. Kent-SmithL. MelchiorJ.-C. PirlichM. Bioelectrical impedance analysis? Part I: Review of principles and methodsClin. Nutr.2004231226124310.1016/j.clnu.2004.06.00415380917
+
+Bioelectrical impedance analysis? Part I: Review of principles and methods
+
+Blanco-RojoR. Pérez-GranadosA.M. ToxquiL. ZazoP. de la PiedraC. VaqueroM.P. Relationship between vitamin D deficiency, bone remodelling and iron status in iron-deficient young women consuming an iron-fortified foodEur. J. Nutr.20135269570310.1007/s00394-012-0375-822618893
+
+Relationship between vitamin D deficiency, bone remodelling and iron status in iron-deficient young women consuming an iron-fortified food
+
+ToxquiL. Pérez-GranadosA.M. Blanco-RojoR. WrightI. González-VizcaynoC. VaqueroM.P. Effects of an iron or iron and vitamin D-fortified flavored skim milk on iron metabolism: A randomized controlled double-blind trial in iron-deficient womenJ. Am. Coll. Nutr.20133231232010.1080/07315724.2013.82611624219374
+
+Effects of an iron or iron and vitamin D-fortified flavored skim milk on iron metabolism: A randomized controlled double-blind trial in iron-deficient women
+
+DeanL. Blood Groups and Red Cell Antigens [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2005. Table 1, Complete blood countAvailable online: https://www.ncbi.nlm.nih.gov/books/NBK2263/table/ch1.T1/(accessed on 27 July 2022)
+
+Blood Groups and Red Cell Antigens [Internet]. Bethesda (MD): National Center for Biotechnology Information (US); 2005. Table 1, Complete blood count
+
+Centers for Disease Control and Prevention Laboratory Procedure Manual — Iron and TIBCAvailable online: https://www.cdc.gov/nchs/data/nhanes/nhanes_01_02/l40fe_b_met_iron_tibc_alpkem.pdf(accessed on 27 July 2022)
+
+Laboratory Procedure Manual — Iron and TIBC
+
+Centers for Disease Control and Prevention Laboratory Procedure Manual — FerritinAvailable online: https://www.cdc.gov/nchs/data/nhanes/nhanes_09_10/FERTIN_F_met_ferritin.pdf(accessed on 27 July 2022)
+
+Laboratory Procedure Manual — Ferritin
+
+MerrellB.J. McMurryJ.P. Folic AcidStatPearlsStatPearls PublishingTreasure Island, FL, USA2022Available online: https://www.ncbi.nlm.nih.gov/books/NBK554487/(accessed on 27 July 2022)
+
+Folic Acid
+
+GłabskaD. GuzekD. ŚlązakJ. WłodarekD. Assessing the validity and reproducibility of an iron dietary intake questionnaire conducted in a group of young Polish womenNutrients2017919910.3390/nu9030199PMC537286228264423
+
+Assessing the validity and reproducibility of an iron dietary intake questionnaire conducted in a group of young Polish women
+
+KunachowiczH. NadolnaJ. PrzygodaB. IwanowK. Food Composition TablesPZWL Medical Publishing GroupWarsaw, Poland2005(In Polish)
+
+GłąbskaD. MalowaniecE. GuzekD. Validity and Reproducibility of the Iodine Dietary Intake Questionnaire Assessment Conducted for Young Polish WomenInt. J. Environ. Res. Public Health20171470010.3390/ijerph14070700PMC555113828661461
+
+Validity and Reproducibility of the Iodine Dietary Intake Questionnaire Assessment Conducted for Young Polish Women
+
+GłąbskaD. WojtasM. GuzekD. Development and validation of the semi-quantitative brief food frequency questionnaire to assess the magnesium intake in young womenNutr. Diet.20207727428210.1111/1747-0080.1259431793188
+
+Development and validation of the semi-quantitative brief food frequency questionnaire to assess the magnesium intake in young women
+
+GłąbskaD. KsiążekA. GuzekD. Development and Validation of the Brief Folate-Specific Food Frequency Questionnaire for Young Women’s Diet AssessmentInt. J. Environ. Res. Public Health201714157410.3390/ijerph14121574PMC575099229240683
+
+Development and Validation of the Brief Folate-Specific Food Frequency Questionnaire for Young Women’s Diet Assessment
+
+JaroszM. RychlikE. StośK. CharzewskaJ. Human Nutrition Recommendations for Polish PopulationNational Institute of Public Health–National Institute of HygieneWarsaw, Poland2020(In Polish)
+
+WyattK.M. DimmockP.W. WalkerT.J. O’BrienP.S. Determination of total menstrual blood lossFertil. Steril.20017612513110.1016/S0015-0282(01)01847-711438330
+
+Determination of total menstrual blood loss
+
+DuckittK. MenorrhagiaBMJ Clin. Evid.201520150805PMC457468826382038
+
+Menorrhagia
+
+SabatierM. RytzA. HusnyJ. DubascouxS. NicolasM. DaveA. SinghH. BodisM. GlahnR.P. Impact of Ascorbic Acid on the In Vitro Iron Bioavailability of a Casein-Based Iron FortificantNutrients202012277610.3390/nu12092776PMC755199032932834
+
+Impact of Ascorbic Acid on the In Vitro Iron Bioavailability of a Casein-Based Iron Fortificant
+
+National Institutes of Health Vitamin CAvailable online: https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/#h2(accessed on 21 July 2022)
+
+Vitamin C
+
+CarrA.C. FreiB. Toward a new recommended dietary allowance for vitamin C based on antioxidant and health effects in humansAm. J. Clin. Nutr.1999691086110710.1093/ajcn/69.6.108610357726
+
+Toward a new recommended dietary allowance for vitamin C based on antioxidant and health effects in humans
+
+LykkesfeldtJ. Vitamin CAdv. Nutr.20145161810.3945/an.113.00515724425716PMC3884093
+
+Vitamin C
+
+RoweS. CarrA.C. Global vitamin C status and prevalence of deficiency: A cause for concern?Nutrients202012200810.3390/nu12072008PMC740081032640674
+
+Global vitamin C status and prevalence of deficiency: A cause for concern?
+
+SteinemannN. GrizeL. ZiesemerK. KaufP. Probst-HenschN. BrombachC. Relative validation of a food frequency questionnaire to estimate food intake in an adult populationFood Nutr. Res.20176110.1080/16546628.2017.1305193PMC540441928469546
+
+Relative validation of a food frequency questionnaire to estimate food intake in an adult population
+
+WaśkiewiczA. SzcześniewskaD. Szostak-WęgierekD. KwaśniewskaM. PająkA. StepaniakU. KozakiewiczK. TykarskiA. ZdrojewskiT. ZujkoM.E. Are dietary habits of the Polish population consistent with the recommendations for prevention of cardiovascular disease?—WOBASZ II projectKardiol. Pol.20167496997710.5603/KP.a2016.000326779852
+
+Are dietary habits of the Polish population consistent with the recommendations for prevention of cardiovascular disease?—WOBASZ II project
+
+LykkesfeldtJ. On the effect of vitamin C intake on human health. How to (mis)interprete the clinical evidenceRedox Biol.20203410153210.1016/j.redox.2020.10153232535545PMC7296342
+
+On the effect of vitamin C intake on human health. How to (mis)interprete the clinical evidence
+
+MakolaD. AshD.M. TatalaS.R. LathamM.C. NdossiG. MehanshoH. A micronutrient-fortified beverage prevents iron deficiency, reduces anemia and improves the hemoglobin concentration of pregnant Tanzanian womenJ. Nutr.20031331339134610.1093/jn/133.5.133912730420
+
+A micronutrient-fortified beverage prevents iron deficiency, reduces anemia and improves the hemoglobin concentration of pregnant Tanzanian women
+
+BarneyJ. MoosaviL. Iron [Updated 2022 Jul 11]StatPearlsStatPearls PublishingTreasure Island, FL, USA2022Available online: https://www.ncbi.nlm.nih.gov/books/NBK542171/(accessed on 27 July 2022)
+
+Iron [Updated 2022 Jul 11]
+
+KnovichM.A. StoreyJ.A. CoffmanL.G. TortiS.V. TortiF.M. Ferritin for the clinicianBlood Rev.2009239510410.1016/j.blre.2008.08.00118835072PMC2717717
+
+Ferritin for the clinician
+
+HeathA.L. SkeaffC.M. O’BrienS.M. WilliamsS.M. GibsonR.S. Can dietary treatment of non-anemic iron deficiency improve iron status?J. Am. Coll. Nutr.20012047748410.1080/07315724.2001.1071905611601562
+
+Can dietary treatment of non-anemic iron deficiency improve iron status?
+
+ReddyN.J. LewisL.D. Anemias and cytopeniasPharmacology and Therapeutics. Principles to Practice1st ed. WaldmanS.A. TerzicA. SaundersLondon, UK2009895908
+
+Anemias and cytopenias
+
+SeibertE. RichterA. KuhlmannM.K. WangS. LevinN.W. KotankoP. HandelmanG.J. Plasma vitamin C levels in ESRD patients and occurrence of hypochromic erythrocytesHemodial. Int.20172125025510.1111/hdi.1246727619554
+
+Plasma vitamin C levels in ESRD patients and occurrence of hypochromic erythrocytes
+
+Górska-WarsewiczH. RejmanK. KaczorowskaJ. LaskowskiW. Vegetables, Potatoes and Their Products as Sources of Energy and Nutrients to the Average Diet in PolandInt. J. Environ. Res. Public Health202118321710.3390/ijerph1806321733804597PMC8003722
+
+Vegetables, Potatoes and Their Products as Sources of Energy and Nutrients to the Average Diet in Poland
+
+RejmanK. Górska-WarsewiczH. KaczorowskaJ. LaskowskiW. Nutritional Significance of Fruit and Fruit Products in the Average Polish DietNutrients202113207910.3390/nu1306207934204541PMC8235518
+
+Nutritional Significance of Fruit and Fruit Products in the Average Polish Diet
+
+MaciejewskaD. CzerwińskaM. BanaszczakM. RyterskaK. ŁukomskaA. BudrewiczS. SkowronekM. StachowskiA. StachowskaE. Fruit and vegetable consumption among the young Polish populationPomeranian J. Life Sci.201662576110.21164/pomjlifesci.18429537767
+
+Fruit and vegetable consumption among the young Polish population
+
+JacksonM. LoweN. Advances in Isotope Methods for the Analysis of Trace Elements in ManCRC PressBoca Raton, FL, USA2000
+
+OlszonE. IsakssonB. NorrbyA. SölvellL. Food iron absorption in iron deficiencyAm. J. Clin. Nutr.19783110611110.1093/ajcn/31.1.106619597
+
+Food iron absorption in iron deficiency
+
+HoppeM.R. Iron Absorption in Man–Diet Modification and FortificationAvailable online: https://gupea.ub.gu.se/bitstream/handle/2077/10151/Ram%20slutgiltig.pdf?sequence=1&isAllowed=y(accessed on 31 July 2022)
+
+Iron Absorption in Man–Diet Modification and Fortification
+
+ReevesA.J. McEvoyM.A. MacDonald-WicksL.K. BarkerD. AttiaJ. HodgeA.M. PattersonA.J. Calculation of haem iron intake and its role in the development of iron deficiency in young women from the Australian longitudinal study on women’s healthNutrients2017951510.3390/nu9050515PMC545224528534830
+
+Calculation of haem iron intake and its role in the development of iron deficiency in young women from the Australian longitudinal study on women’s health
+
+Blanco-RojoR. ToxquiL. López-ParraA.M. Baeza-RicherC. Pérez-GranadosA.M. Arroyo-PardoE. VaqueroM.P. Influence of diet, menstruation and genetic factors on iron status: A cross-sectional study in Spanish women of childbearing ageInt. J. Mol. Sci.2014154077408710.3390/ijms1503407724663082PMC3975385
+
+Influence of diet, menstruation and genetic factors on iron status: A cross-sectional study in Spanish women of childbearing age
+
+LeonardA.J. ChalmersK.A. CollinsC.E. PattersonA.J. The effect of nutrition knowledge and dietary iron intake on iron status in young womenAppetite20148122523110.1016/j.appet.2014.06.02124972132
+
+The effect of nutrition knowledge and dietary iron intake on iron status in young women
+
+BoothA.O. LimK. CapperH. IrvingD. FisherJ. McNaughtonS.A. RiddellL. KellerA. NowsonC.A. Iron status and dietary iron intake of female blood donorsTransfusion201454(Pt 2)77077410.1111/trf.1234723876010
+
+Iron status and dietary iron intake of female blood donors
+
+SafwanA. AsarF. Association between hemoglobin status with vitamin C intakeAdv. Obes. Weight Manag. Control201761410.15406/aowmc.2017.06.00145
+
+Association between hemoglobin status with vitamin C intake
+
+PynaertI. de BacquerD. MatthysC. DelanpheJ. TemmermanM. de BackerG. de HenauwS. Determinants of ferritin and soluble transferrin receptors as iron status parameters in young adult womenPublic Health Nutr.2009121775178210.1017/S136898000800436919105865
+
+Determinants of ferritin and soluble transferrin receptors as iron status parameters in young adult women
+
+CadeJ.E. MoretonJ.A. O’HaraB. GreenwoodD.C. MoorJ. BurleyV.J. KukalizchK. BishopD.T. WorwordM. Diet and genetic factors associated with iron status in middle-aged womenAm. J. Clin. Nutr.20058281382010.1093/ajcn/82.4.81316210711
+
+Diet and genetic factors associated with iron status in middle-aged women
+
+MoschonisG. PapandreouD. MavrogianniC. GiannopoulouA. DamianidiL. MalindretosP. LionisC. ChrousosG. ManiosY. Association of iron depletion with menstruation and dietary intake indices in pubertal girls: The healthy growth studyBiomed. Res. Int.2013201342326310.1155/2013/42326324455693PMC3885188
+
+Association of iron depletion with menstruation and dietary intake indices in pubertal girls: The healthy growth study
+
+HarveyL.J. ArmahC.N. DaintyJ.R. FoxallR.J. LewisD.J. LangfordN.J. Fairweather-TaitS.J. Impact of menstrual blood loss and diet on iron deficiency among women in the UKBr. J. Nutr.20059455756410.1079/BJN2005149316197581
+
+Impact of menstrual blood loss and diet on iron deficiency among women in the UK
+
+OkaforI.M. OkpokamD.C. AntaiA.B. UsangaE.A. Iron status of pregnant women in rural and urban communities of Cross River State, South-South NigeriaNiger J. Physiol. Sci.20163112112528262847
+
+Iron status of pregnant women in rural and urban communities of Cross River State, South-South Nigeria
+
+TesfayeT.S. TessemaF. JarsoH. Prevalence of anemia and associated factors among “apparently healthy” urban and rural residents in Ethiopia: A comparative cross-sectional studyJ. Blood Med.2020118910.2147/JBM.S23998832210654PMC7073428
+
+Prevalence of anemia and associated factors among “apparently healthy” urban and rural residents in Ethiopia: A comparative cross-sectional study

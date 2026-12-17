@@ -1,0 +1,2311 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ijfo8231866" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Int J Food Sci</journal-id><journal-id journal-id-type="iso-abbrev">Int J Food Sci</journal-id><journal-id journal-id-type="pmc-domain-id">2916</journal-id><journal-id journal-id-type="pmc-domain">intjfoodsci</journal-id><journal-id journal-id-type="nlm-id">101627297</journal-id><journal-id journal-id-type="publisher-id">IJFO</journal-id><journal-title-group><journal-title>International Journal of Food Science</journal-title></journal-title-group><issn pub-type="epub">2314-5765</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13443118</article-id><article-id pub-id-type="pmcid-ver">PMC13443118.1</article-id><article-id pub-id-type="pmcaid">13443118</article-id><article-id pub-id-type="pmcaiid">13443118</article-id><article-id pub-id-type="pmid">42564435</article-id><article-id pub-id-type="doi">10.1155/ijfo/8231866</article-id><article-id pub-id-type="publisher-id">IJFO8231866</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Germinated Brown Rice: A Natural Source of Bioactive Compounds Boosting Human Health</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Bosco</surname><given-names initials="G">Georgiana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-0777-2686</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Taverniti</surname><given-names initials="V">Valentina</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4468-7839</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Pino</surname><given-names initials="A">Alessandra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8246-106X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Caggia</surname><given-names initials="C">Cinzia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2688-9536</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Stadnicka</surname><given-names initials="K">Katarzyna</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2349-7203</contrib-id><xref rid="aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Randazzo</surname><given-names initials="CL">Cinzia L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1243-5357</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>cinzia.randazzo@unict.it</email></address></contrib></contrib-group><contrib-group><contrib id="cr-0007" contrib-type="editor"><name name-style="western"><surname>Routray</surname><given-names initials="W">Winny</given-names></name><address><email>routrayw@nitrkl.ac.in</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Agriculture</named-content>, <named-content content-type="organisation-division">Food and Environment (Di3A)</named-content>, <named-content content-type="organisation-division">Università di Catania</named-content>, <city>Catania</city>, <country>Italy</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://unict.it" ext-link-type="uri">unict.it</ext-link>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Sacco S.R.L.</named-content>, <city>Cadorago</city>, <country>Italy</country>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">ProBioEtna srl</named-content>, <institution>Spin-off of University of Catania</institution>, <city>Catania</city>, <country>Italy</country>
+</aff><aff id="aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Health Sciences</named-content>, <named-content content-type="organisation-division">Collegium Medicum</named-content>, <institution>Nicolaus Copernicus University</institution>, <city>Bydgoszcz</city>, <country>Poland</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://umk.pl" ext-link-type="uri">umk.pl</ext-link>
+</aff><pub-date pub-type="epub"><day>05</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503605</issue-id><elocation-id>8231866</elocation-id><history><date date-type="rev-recd"><day>15</day><month>7</month><year>2026</year></date><date date-type="received"><day>25</day><month>2</month><year>2026</year></date><date date-type="accepted"><day>20</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>07</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 15:55:50.817"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Georgiana Bosco et al. International Journal of Food Science published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="IJFO-2026-8231866.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:IJFO-2026-8231866.pdf"/><abstract><p>Germinated brown rice (GBR) has gained considerable attention as a functional food due to both nutritional and bioactive profiles as well as health‐promoting properties. The present narrative review is aimed at summarizing and discussing available research on GBR, focusing on bioactive composition and potential to support human well‐being. Based on available data, the germination process of brown rice enhances the bioavailability of key bioactive compounds, including polyphenols, <italic toggle="yes">γ</italic>‐aminobutyric acid, <italic toggle="yes">γ</italic>‐oryzanol, vitamins, and dietary fibers. Additionally, a substantial body of evidence supports the ability of GBR to exert beneficial physiological effects on the host, such as modulation of lipid and glucose metabolism, antioxidant and anti‐inflammatory activities, and positive influences on gut microbiota composition. The use of GBR in formulating functional foods and nutraceutical supplements further highlights its versatility as a promising strategy in supporting human well‐being.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">bioactive compounds</kwd><kwd id="kwd-0002">functional foods</kwd><kwd id="kwd-0003">germination</kwd><kwd id="kwd-0004">health benefits</kwd><kwd id="kwd-0005">nutraceutical applications</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Universita degli Studi di Catania</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>CRUI-CARE</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="2"/><ref-count count="96"/><page-count count="12"/><word-count count="6957"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.4 mode:remove_FC converted:06.08.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ijfo8231866-cit-2001">
+<string-name name-style="western">
+<surname>Bosco</surname>, <given-names>Georgiana</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Taverniti</surname>, <given-names>Valentina</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pino</surname>, <given-names>Alessandra</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caggia</surname>, <given-names>Cinzia</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stadnicka</surname>, <given-names>Katarzyna</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Randazzo</surname>, <given-names>Cinzia L.</given-names>
+</string-name>, 
+<article-title>Germinated Brown Rice: A Natural Source of Bioactive Compounds Boosting Human Health</article-title>, 
+<source>International Journal of Food Science</source>, <volume>2026</volume>, <elocation-id>8231866</elocation-id>, 12 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/ijfo/8231866</pub-id>
+<pub-id pub-id-type="pmcid">PMC13443118</pub-id><pub-id pub-id-type="pmid">42564435</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Winny Routray</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Rice (<italic toggle="yes">Oryza sativa</italic> L.) is one of the most widely consumed cereals worldwide, and based on postharvest processing, it is mainly classified into brown rice (BR) and white rice (WR). Depending on rice genotype, growing environment, and geographical origin, BR is generally characterized by higher concentrations of dietary fibers (DFs) and bioactive compounds compared to WR, as the bran and embryo are preserved during milling. These include functional lipids, amino acids, vitamins, phenolic compounds, <italic toggle="yes">γ</italic>‐aminobutyric acid (GABA), phytosterols, and minerals [<xref rid="bib-0001" ref-type="bibr">1</xref>].</p><p>Germinated brown rice (GBR) is produced by soaking the BR grain in water and has been investigated as a potential functional food due to the enhanced nutritional profile. Although depending on genotype, germination conditions, and analytical methodology, the germination of BR grains has been associated with increasing content of bioactive compounds, such as polyphenols, vitamins, inositol, GABA, and <italic toggle="yes">γ</italic>‐oryzanol, whereas for minerals, the primary reported effect is an improvement in bioavailability [<xref rid="bib-0002" ref-type="bibr">2</xref>]. GBR also contains fermentable DF, suitable as a substrate for the growth of beneficial gut microorganisms. Accumulating evidence, mainly derived from in vitro studies and animal models, suggests that GBR may be associated with various physiological benefits, including modulation of lipid metabolism, blood pressure regulation, glycemic control, and reduced risk of cardiovascular and metabolic disorders as well as potential antiproliferative effects [<xref rid="bib-0002" ref-type="bibr">2</xref>, <xref rid="bib-0003" ref-type="bibr">3</xref>]. GBR has also been used to produce several value‐added foods, including beverages, bread, noodles, fermented products, and probiotic‐enriched foods [<xref rid="bib-0004" ref-type="bibr">4</xref>–<xref rid="bib-0009" ref-type="bibr">9</xref>].</p><p>The aim of the present narrative review is to summarize and critically discuss recent advances in research on GBR, with a focus on bioactive composition, potential health benefits, and current applications, while acknowledging the strengths and the limitations of the available scientific evidence.</p></sec><sec id="sec-0002"><title>2. Review Structure</title><p>This article reviewed the scientific literature on GBR, with a particular focus on nutritional composition, profile of bioactive compounds, and potential health benefits, as well as possible applications for the formulation of functional foods and dietary supplements. A comprehensive search of the electronic databases PubMed, Scopus, and Web of Science was conducted, and scientific research published from 2015 to 2025 relevant to the scope of the review was selected. Search terms included “brown rice,” “germinated brown rice,” “sprouted brown rice,” and “pre‐germinated brown rice” in combination with keywords such as “germination,” “bioactive compounds,” “nutritional composition,” “dietary fiber,” “GABA,” “gamma‐oryzanol,” “gut microbiota,” “functional foods,” and “health benefits.”</p></sec><sec id="sec-0003"><title>3. GBR</title><p>GBR, also known as sprouted BR, derives from the soaking and sprouting of BR grains in water, a process that significantly enhances the bioavailability of nutrients by neutralizing phytic acid (PA) [<xref rid="bib-0002" ref-type="bibr">2</xref>]. GBR is obtained through a biological process initiated by water absorption. As schematized in Figure <xref rid="fig-0001" ref-type="fig">1</xref>, although the duration of each phase varies depending on rice genotype, water temperature, and soaking conditions, the germination process could be divided into three main phases: (i) imbibition, (ii) activation/lag phase, and (iii) germination [<xref rid="bib-0010" ref-type="bibr">10</xref>]. During the imbibition phase, which typically occurs within the first 0–18 h of germination [<xref rid="bib-0011" ref-type="bibr">11</xref>], the grain rapidly absorbs water, causing the embryo to swell and brighten. Usually, after 18–32 h during the activation/lag phase, endogenous enzymes, responsible for the metabolic processes, are activated. Among these, the <italic toggle="yes">α</italic>‐amylase plays a key role in breaking starch, while <italic toggle="yes">β</italic>‐amylase further degrades it, producing maltose [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Other enzymes involved include protease, which hydrolyses storage proteins into amino acids; RNase, which degrades RNA, supporting nucleic acid turnover; phytase, which releases phosphate from phytate, improving mineral availability; and glutamate decarboxylase (GAD), which converts glutamate to GABA [<xref rid="bib-0010" ref-type="bibr">10</xref>]. These enzymes primarily facilitate the mobilization of stored nutrients and the synthesis of bioactive compounds. As germination progresses (from 32 to 96 h), the coleoptile begins to emerge from the embryo. The seedling length and moisture content increase steadily during this stage; the radicle breaks the seed coat and starts to emerge, marking the visible completion of germination [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0013" ref-type="bibr">13</xref>]. Due to the activation of hydrolytic enzymes, germination induces significant changes in biochemical, nutritional, and sensory characteristics, enhancing the bioavailability of nutrients and making the GBR a functional food with a valuable content of health‐promoting molecules [<xref rid="bib-0014" ref-type="bibr">14</xref>]. Table <xref rid="tbl-0001" ref-type="table">1</xref> summarizes nutrients and bioactive compounds affected by germination. In addition, quantitative changes between BR and GBR, as well as health‐promoting features, are reported. Carbohydrates are substantially affected by germination since the hydrolytic enzymes are the first to be activated in response to germination conditions. Among these, <italic toggle="yes">α</italic>‐amylase is responsible for the fragmentation of starch stored in grains, converting it to maltose. At the same time, pullulanase is responsible for the production of glucose monomers used in cellular respiration and energy production [<xref rid="bib-0015" ref-type="bibr">15</xref>]. According to that, germination is an effective process that increases the digestibility of both fast‐digesting and slow‐digesting starch, suggesting a loosening of the starch–protein and starch–lipid complexes [<xref rid="bib-0016" ref-type="bibr">16</xref>]. Concerning proteins, during the first stage of germination, free amino acids may increase due to the hydrolytic activity of proteases, which break down storage proteins into smaller peptides and free amino acids. The observed accumulation largely reflects protein mobilization rather than de novo synthesis [<xref rid="bib-0017" ref-type="bibr">17</xref>]. The amount of certain essential amino acids, such as leucine, lysine, and tryptophan, mainly increases during the early stages of germination [<xref rid="bib-0018" ref-type="bibr">18</xref>]. For some substances, such as PA, the germination of rice grains is effective in reducing their presence. Germination also acts on the lipidic fraction, as reserved lipids are degraded by the action of lipolytic enzymes and oxidation reactions to generate energy by <italic toggle="yes">β</italic>‐oxidation and the glyoxylate pathway [<xref rid="bib-0019" ref-type="bibr">19</xref>]. By comparing the profile of metabolites in rice grains (white, black, and red) before and after germination, an increase in fatty acid content, mainly <italic toggle="yes">α</italic>‐linolenic acid, was revealed [<xref rid="bib-0020" ref-type="bibr">20</xref>]. This increase has been attributed to the hydrolytic activity of endogenous lipases activated during germination, which degrade stored lipids, releasing free fatty acids [<xref rid="bib-0002" ref-type="bibr">2</xref>]. Additionally, among bioactive compounds, GABA shows the most consistent and well‐documented increase following germination, primarily due to the activation of GAD, which catalyzes the decarboxylation of L‐glutamate to GABA [<xref rid="bib-0010" ref-type="bibr">10</xref>]. GAD activity is promoted by intracellular acidification and by increased Ca<sup>2+</sup>/calmodulin signaling during germination [<xref rid="bib-0010" ref-type="bibr">10</xref>]. Changes in other compounds, including tocopherols, tocotrienols, and <italic toggle="yes">γ</italic>‐oryzanol, have also been reported [<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0021" ref-type="bibr">21</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>].</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Germination process of brown rice grains in water.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="IJFO-2026-8231866-g001.jpg"/></fig><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Macro‐ and micronutrients, as well as bioactive compounds in brown rice (BR) before and after germination (GBR), along with associated key functions in health maintenance.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Nutrient</th><th align="center" rowspan="1" colspan="1">Compound</th><th align="center" rowspan="1" colspan="1">BR</th><th align="center" rowspan="1" colspan="1">GBR</th><th align="center" rowspan="1" colspan="1">Key function and health benefit</th><th align="center" rowspan="1" colspan="1">References</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Total carbohydrates (g/100 g)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">72–76</td><td align="center" rowspan="1" colspan="1">64–72</td><td align="center" rowspan="1" colspan="1">Main energy source</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0023" ref-type="bibr">23</xref>–<xref rid="bib-0027" ref-type="bibr">27</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">Protein (g/100 g)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">8.2–11.1</td><td align="center" rowspan="1" colspan="1">9.9–15</td><td align="center" rowspan="1" colspan="1">Essential for tissue structure, muscle maintenance, and immune function</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0027" ref-type="bibr">27</xref>–<xref rid="bib-0030" ref-type="bibr">30</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">Fat (g/100 g)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">2.8</td><td align="center" rowspan="1" colspan="1">2.6</td><td align="center" rowspan="1" colspan="1">Heart, brain, and immune health support</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0030" ref-type="bibr">30</xref>–<xref rid="bib-0032" ref-type="bibr">32</xref>]</td></tr><tr><td align="left" rowspan="1" colspan="1">Dietary fiber (g/100 g)</td><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">2.5–8.3</td><td align="center" rowspan="1" colspan="1">1.3–9.3</td><td align="center" rowspan="1" colspan="1">Modulation of gut microbiota, reduces risk of obesity, diabetes, and cardiovascular disease</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0027" ref-type="bibr">27</xref>, <xref rid="bib-0030" ref-type="bibr">30</xref>, <xref rid="bib-0033" ref-type="bibr">33</xref>, <xref rid="bib-0034" ref-type="bibr">34</xref>]</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="4" align="left" colspan="1">Amino acids, branched‐chain amino acids (BCAAs), and derivatives (mg/100 g)</td><td align="center" rowspan="1" colspan="1">GABA</td><td align="center" rowspan="1" colspan="1">0.6–7.1</td><td align="center" rowspan="1" colspan="1">2.1–253.4</td><td align="center" rowspan="1" colspan="1">Neuroprotection, antistress, and improved metabolism</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0001" ref-type="bibr">1</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>, <xref rid="bib-0035" ref-type="bibr">35</xref>–<xref rid="bib-0037" ref-type="bibr">37</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Leucine</td><td align="center" rowspan="1" colspan="1">103</td><td align="center" rowspan="1" colspan="1">114</td><td rowspan="3" align="center" colspan="1">Reduced muscle soreness, maintenance of muscle mass, and improved recovery</td><td rowspan="3" align="center" colspan="1">[<xref rid="bib-0038" ref-type="bibr">38</xref>–<xref rid="bib-0041" ref-type="bibr">41</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Isoleucine</td><td align="center" rowspan="1" colspan="1">48</td><td align="center" rowspan="1" colspan="1">54</td></tr><tr><td align="center" rowspan="1" colspan="1">Valine</td><td align="center" rowspan="1" colspan="1">67</td><td align="center" rowspan="1" colspan="1">75</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="2" align="left" colspan="1">Vitamins (mg/100 g)</td><td align="center" rowspan="1" colspan="1">Vitamin E</td><td align="center" rowspan="1" colspan="1">1.38</td><td align="center" rowspan="1" colspan="1">1.89–2</td><td rowspan="2" align="center" colspan="1">Antioxidant and metabolic support</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0042" ref-type="bibr">42</xref>–<xref rid="bib-0044" ref-type="bibr">44</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Vitamin B (B2, B6, and B9)</td><td align="center" rowspan="1" colspan="1">0.68–1.66</td><td align="center" rowspan="1" colspan="1">0.33–3.63</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="4" align="left" colspan="1">Minerals (mg/100 g)</td><td align="center" rowspan="1" colspan="1">Calcium</td><td align="center" rowspan="1" colspan="1">106</td><td align="center" rowspan="1" colspan="1">100–290</td><td rowspan="4" align="center" colspan="1">Essential for various physiological functions</td><td rowspan="4" align="center" colspan="1">[<xref rid="bib-0043" ref-type="bibr">43</xref>, <xref rid="bib-0045" ref-type="bibr">45</xref>, <xref rid="bib-0046" ref-type="bibr">46</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Iron</td><td align="center" rowspan="1" colspan="1">4.65</td><td align="center" rowspan="1" colspan="1">2.02–9.43</td></tr><tr><td align="center" rowspan="1" colspan="1">Zinc</td><td align="center" rowspan="1" colspan="1">1.70</td><td align="center" rowspan="1" colspan="1">1.74–2.23</td></tr><tr><td align="center" rowspan="1" colspan="1">Selenium</td><td align="center" rowspan="1" colspan="1">82.20 (<italic toggle="yes">μ</italic>g/100 g)</td><td align="center" rowspan="1" colspan="1">58.6–90 (<italic toggle="yes">μ</italic>g/100 g)</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">Total phenolic compounds (GAE)/g</td><td align="center" rowspan="1" colspan="1">Ferulic acid, coumaric acid, cinnamic acid, syringic acid, caffeic acid, sinapinic acid, tricin, and anthocyanins</td><td align="center" rowspan="1" colspan="1">1.0–1.01</td><td align="center" rowspan="1" colspan="1">1.31–19.5</td><td align="center" rowspan="1" colspan="1">Antioxidant, anti‐inflammatory, and anticancer properties</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0047" ref-type="bibr">47</xref>–<xref rid="bib-0051" ref-type="bibr">51</xref>]</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">γ</italic>‐Oryzanol (mg/100 g)</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">γ</italic>‐Oryzanol</td><td align="center" rowspan="1" colspan="1">34.7</td><td align="center" rowspan="1" colspan="1">52.73</td><td align="center" rowspan="1" colspan="1">Cholesterol‐lowering property and antioxidant activity</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0052" ref-type="bibr">52</xref>–<xref rid="bib-0054" ref-type="bibr">54</xref>]</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="6" rowspan="1">  </td></tr><tr><td rowspan="2" align="left" colspan="1">Other secondary metabolites (mg/100 g)</td><td align="center" rowspan="1" colspan="1">Momilactones (A and B)</td><td align="center" rowspan="1" colspan="1">0–2</td><td align="center" rowspan="1" colspan="1">1.89–4.10</td><td align="center" rowspan="1" colspan="1">Antimicrobial and anti‐inflammatory activities</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0055" ref-type="bibr">55</xref>–<xref rid="bib-0057" ref-type="bibr">57</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Phytic acid</td><td align="center" rowspan="1" colspan="1">820–2620</td><td align="center" rowspan="1" colspan="1">230–1000</td><td align="center" rowspan="1" colspan="1">Antinutrient</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0058" ref-type="bibr">58</xref>, <xref rid="bib-0059" ref-type="bibr">59</xref>]</td></tr></tbody></table></table-wrap></sec><sec id="sec-0004"><title>4. Potential Health Benefits of the Main GBR Compounds</title><sec id="sec-0005"><title>4.1. DF</title><p>DF exerts well‐documented health‐promoting effects. In fact, DF cannot be digested and absorbed in the small intestine [<xref rid="bib-0060" ref-type="bibr">60</xref>]. However, microorganisms present in the gut microbiota can ferment DF, promoting the growth of beneficial bacteria and the production of metabolites with positive health effects [<xref rid="bib-0061" ref-type="bibr">61</xref>]. More broadly, DF intake has been associated with several health benefits, including reduced cardiovascular risk [<xref rid="bib-0062" ref-type="bibr">62</xref>], lower incidence of obesity and Type II diabetes [<xref rid="bib-0063" ref-type="bibr">63</xref>], and reduction of the glycemic index after meals [<xref rid="bib-0064" ref-type="bibr">64</xref>].</p><p>The germination of BR leads to changes in both the total amount and the composition of DF, including both the soluble dietary fiber (SDF) and insoluble dietary fiber (IDF) fractions, although the magnitude of these changes varies depending on rice variety and germination conditions [<xref rid="bib-0043" ref-type="bibr">43</xref>]. Specifically, <italic toggle="yes">α</italic>‐amylase activation leads to starch hydrolysis, releasing simple sugars that are redirected toward the biosynthesis of new structural cell wall polymers, including cellulose, hemicellulose, and lignin, directly increasing the DF content [<xref rid="bib-0007" ref-type="bibr">7</xref>, <xref rid="bib-0065" ref-type="bibr">65</xref>]. Additionally, starch depletion determines a relative increase in the proportion of nondigestible carbohydrates in the grain dry matter [<xref rid="bib-0002" ref-type="bibr">2</xref>].</p><p>The potential prebiotic role of GBR‐derived DF has been investigated in a limited number of studies. Ren et al. [<xref rid="bib-0066" ref-type="bibr">66</xref>] evaluated the hypolipidemic potential of GBR and germinated black‐pigmented BR in a rat model. The authors revealed that the dietary intervention contributed to the remission of hyperlipidemia by alleviating the dysbiosis of gut microbiota. In particular, a decrease in the <italic toggle="yes">Firmicutes</italic>/<italic toggle="yes">Bacteroidetes</italic> ratio was observed. At the genus level, some differential microbial genera relating to lipid metabolism were also determined, such as <italic toggle="yes">Lachnospira</italic>, <italic toggle="yes">Ruminococcus</italic>, <italic toggle="yes">Phascolarctobacterium</italic>, <italic toggle="yes">Dorea</italic>, <italic toggle="yes">Turicibacter</italic>, and <italic toggle="yes">Escherichia–Shigella.</italic> The same author conducted a 3‐month dietary intervention on patients with hyperlipidemia, receiving GBR and polished rice. Analyses of the gut microbiota at the genus level revealed that GBR supplementation determined the increase of <italic toggle="yes">Bacteroides</italic>, <italic toggle="yes">Faecalibacterium</italic>, <italic toggle="yes">Dialister</italic>, <italic toggle="yes">Prevotella</italic>, and <italic toggle="yes">Bifidobacterium</italic>, while <italic toggle="yes">Escherichia–Shigella</italic>, <italic toggle="yes">Blautia</italic>, <italic toggle="yes">Romboutsia</italic>, and <italic toggle="yes">Turicibacter</italic> were decreased [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Similarly, Zhao et al. [<xref rid="bib-0067" ref-type="bibr">67</xref>] investigated, in high‐fat diet‐fed mice, the effects of BR and GBR supplementation on fecal short‐chain fatty acids (SCFAs), gut microbiota, metabolism, and inflammation. Results revealed a distinct profile of both SCFAs and gut microbiota. Based on these findings, the increases in SCFAs in the feces of treated mice were associated with improvements in gut microbiome and metabolic and inflammatory profiles, contributing to antidiabetic and anti‐inflammatory effects.</p></sec><sec id="sec-0006"><title>4.2. Amino Acids and Derivatives</title><p>Compared to non‐GBR, the GBR is characterized by increased levels of amino acids, including lysine, methionine, leucine, isoleucine, threonine, phenylalanine, and valine. Notably, the intake of amino acids is positively correlated with various health benefits, including improvement in metabolic health, maintenance of muscle mass, and a potential role in disease prevention. In particular, branched‐chain amino acids (BCAAs), including valine, leucine, and isoleucine, were reported to directly stimulate the release of insulin. Accordingly, Wan et al. [<xref rid="bib-0041" ref-type="bibr">41</xref>] conducted a randomized controlled trial with the aim of addressing the relationship between GBR and BCAA metabolism in Type II diabetes mellitus patients. Results revealed that the consumption of GBR (100 g/day for 3 months) improved fasting blood glucose and insulin resistance. Although requiring further validation, one of the possible mechanisms proposed by the authors involves an increased mRNA expression of two catabolic enzymes related to BCAA catabolism, namely, branched‐chain aminotransferase and branched‐chain keto acid dehydrogenase, which could accelerate BCAA degradation.</p><p>Among amino acids, GBR is rich in GABA, a four‐carbon nonprotein amino acid acting as an inhibitory neurotransmitter in the mammalian cortex, whose production and biological functions have been extensively investigated [<xref rid="bib-0001" ref-type="bibr">1</xref>]. The effect of GBR on vascular cognitive impairment and glutamate‐induced toxicity was evaluated and compared with that of pure GABA in mice with mild cerebral hypoperfusion [<xref rid="bib-0036" ref-type="bibr">36</xref>]. By using a mouse model of modified bilateral common carotid artery occlusion (BCCAo) and glutamate‐induced HT22 cell death, the authors highlighted that the treatment with GBR protected against cell damage in the brain and attenuated cerebral ischemia–induced learning and memory deficits. Moreover, a more pronounced protective capability against glutamate‐mediated neuronal toxicity in HT22 murine hippocampal neuronal cells was associated with GBR than pure GABA [<xref rid="bib-0036" ref-type="bibr">36</xref>]. The protective effects of GBR via suppression of glutamate‐induced oxidative stress in hippocampal neuronal HT22 cells may be a promising strategy for use as a nutraceutical for neurodegenerative diseases, both therapeutically and prophylactically. According to that, Promtang et al. [<xref rid="bib-0037" ref-type="bibr">37</xref>] demonstrated that GBR (100 <italic toggle="yes">μ</italic>g/mL) can exert neuroprotective and antiapoptotic properties against glutamate toxicity, induced in differentiated HT22 cells, through the GABA<sub>A</sub> receptor. Interestingly, the GBR exhibited a better neuroprotective effect than a pure commercial GABA compound (0.115 <italic toggle="yes">μ</italic>M). Beyond neuroprotection, GBR is also able to exert systemic antioxidant effects, as evidenced by studies showing reductions in oxidative stress markers and improvements in inflammatory profiles in both in vitro and animal models [<xref rid="bib-0058" ref-type="bibr">58</xref>].</p></sec><sec id="sec-0007"><title>4.3. Vitamins</title><p>Vitamin E, especially <italic toggle="yes">α</italic>‐tocopherol, <italic toggle="yes">α</italic>‐tocotrienol, and <italic toggle="yes">β</italic>‐tocopherol, exerts antioxidant, antiatherosclerosis, and hepatoprotective effects [<xref rid="bib-0042" ref-type="bibr">42</xref>]. It has been demonstrated that, at the cellular level, <italic toggle="yes">α</italic>‐tocopherol reduces lipid hydroperoxide formation and stabilizes polyunsaturated fatty acids (PUFAs) in biological membranes, thus preserving membrane integrity [<xref rid="bib-0068" ref-type="bibr">68</xref>]. Moreover, a randomized clinical trial demonstrated that <italic toggle="yes">α</italic>‐tocopherol supplementation significantly reduced serum TNF‐<italic toggle="yes">α</italic> and C‐reactive protein in adults with metabolic syndrome, suggesting that supplementation with vitamin E can attenuate markers of systemic inflammation [<xref rid="bib-0069" ref-type="bibr">69</xref>]. Furthermore, studies have shown that vitamin E may improve serum lipid profile by reducing oxidative stress and inflammation [<xref rid="bib-0070" ref-type="bibr">70</xref>].</p><p>Notably, GBR exhibits a richer vitamin profile compared to non‐GBR or WR [<xref rid="bib-0071" ref-type="bibr">71</xref>]. It has been demonstrated that, in GBR, changes in vitamin E content are correlated with rice variety and germination time. A study investigating four BR cultivars (Guanghei1, Guichao2, Guanghong6, and Xiangyaxiangzhan) revealed that the total vitamin E content increased during the germination process in all cultivars. This increase was attributed to the upregulation of MPBQ/MT2, <italic toggle="yes">γ</italic>‐TMT, and TC genes, which are responsible for the enhanced accumulation of <italic toggle="yes">α</italic>‐tocopherol, <italic toggle="yes">α</italic>‐tocotrienol, and <italic toggle="yes">β</italic>‐tocopherol [<xref rid="bib-0044" ref-type="bibr">44</xref>]. However, <italic toggle="yes">γ</italic>‐tocopherol content decreased significantly across all cultivars, and several isomers, including <italic toggle="yes">δ</italic>‐tocopherol/tocotrienol and <italic toggle="yes">β</italic>‐tocotrienol, were below the detectable limit [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Among vitamins, GBR shows a significant content in vitamin B, particularly vitamin B2 (riboflavin), which exerts antioxidant activity, stimulates the immune system, and prevents some chronic diseases [<xref rid="bib-0072" ref-type="bibr">72</xref>]. In a study by Ukpong et al. [<xref rid="bib-0043" ref-type="bibr">43</xref>], the content of vitamin B in BR, milled rice (MR), and GBR was evaluated. The researchers observed that the levels of vitamins B1, B2, B3, and B6 in MR were significantly lower than those in BR. Furthermore, vitamins B2 and B3 were significantly higher in GBR, while vitamins B1 and B6 showed no significant differences between BR and GBR, indicating that germination had no significant impact on these two specific compounds.</p></sec><sec id="sec-0008"><title>4.4. Minerals</title><p>Minerals play a crucial role in general health, contributing to tissue maintenance and bone and tooth health, regulating and coordinating body functions, and acting as cofactors for various enzyme systems [<xref rid="bib-0045" ref-type="bibr">45</xref>]. The effect of soaking and germination on the mineral content of BR has been investigated in several studies, although the available health‐related evidence is limited. As highlighted in a recent comprehensive review, germination does not result in meaningful changes in mineral levels in BR [<xref rid="bib-0058" ref-type="bibr">58</xref>]. Differently, Omohimi et al. [<xref rid="bib-0049" ref-type="bibr">49</xref>], evaluating the effect of germination on nutritional composition and technofunctional qualities of three BR varieties (<italic toggle="yes">Ofada</italic>, FARO 44, and Igbemo), observed the enhancement of all minerals analyzed. Germination can also affect the content of potentially toxic microelements. In this context, a reduction of lithium, aluminum, arsenic, cadmium, lead, and mercury was observed in Longjing 21 BR throughout germination. Additionally, changes in the content of essential microelements (e.g., boron, manganese, iron, cobalt, copper, zinc, and selenium) were associated with germination [<xref rid="bib-0046" ref-type="bibr">46</xref>]. The reduction of toxic elements may be partially explained by the release of water‐soluble metals into the soaking medium and their diffusion during repeated washing and water replacement. Although soaking, washing, and cooking can significantly reduce the concentration of potentially toxic microelements (e.g., arsenic, cadmium, and lead), the extent of removal is influenced by several parameters such as soaking time, temperature, water composition, and processing conditions. Furthermore, germination‐induced metabolic and structural changes within the grain may alter metal distribution and extractability, although direct evidence for these mechanisms in GBR is still limited [<xref rid="bib-0073" ref-type="bibr">73</xref>–<xref rid="bib-0075" ref-type="bibr">75</xref>].</p></sec><sec id="sec-0009"><title>4.5. Phenolic Compounds</title><p>Phenolic compounds are a diverse group of phytochemicals naturally found in plant‐based foods. They play a key role in human health due to their antioxidant, anti‐inflammatory, and antimicrobial properties [<xref rid="bib-0048" ref-type="bibr">48</xref>]. Bound phenols can have beneficial effects throughout the digestive tract and help protect cells from DNA damage and lipid peroxidation [<xref rid="bib-0050" ref-type="bibr">50</xref>]. Phenolic acids are extensively reported across many cereals, although their content can vary considerably among cultivars. The rice bran contains high amounts of phenolic compounds, and the germination of BR induces a significant increase in the content of free phenolic acids and insoluble‐bound phenolic compounds [<xref rid="bib-0058" ref-type="bibr">58</xref>]. This increase has been mainly attributed to the activation of hydrolytic enzymes during germination, such as esterases, cellulases, and xylanases, which promote cell wall degradation and the release of phenolic acids previously bound to structural polysaccharides. In addition, germination may stimulate the phenylpropanoid pathway, leading to de novo synthesis of phenolic compounds, while structural modifications of the cell wall can increase the extractability of both free and bound phenolic fractions [<xref rid="bib-0076" ref-type="bibr">76</xref>–<xref rid="bib-0079" ref-type="bibr">79</xref>]. Particularly, ferulic acid, p‐coumaric acid, and caffeic acid are among the most extensively investigated phenolic acids because of their potential health‐promoting properties in preventing the risk of liver cirrhosis and cancer. Specifically, simple phenols (i.e., ferulic acid and caffeic acid) extracted from light BR were associated with potential chemopreventive effects [<xref rid="bib-0079" ref-type="bibr">79</xref>]. Additionally, in animal feeding studies, supplementation with the cell wall–bound fraction of rice bran resulted in the reduction of hypertension, hyperlipidemia, and hyperglycemia [<xref rid="bib-0058" ref-type="bibr">58</xref>].</p></sec><sec id="sec-0010"><title>4.6. <italic toggle="yes">γ</italic>‐Oryzanol</title><p>
+<italic toggle="yes">γ</italic>‐Oryzanol is a complex mixture of ferulic acid esters of phytosterols and triterpene alcohols predominantly found in rice bran. Recently, <italic toggle="yes">γ</italic>‐oryzanol has gained increasing attention for its biological activities, including antioxidant, anti‐inflammatory, and lipid‐lowering effects, as well as the ability to modulate cellular metabolic pathways in both in vitro and in vivo models [<xref rid="bib-0052" ref-type="bibr">52</xref>]. <italic toggle="yes">γ</italic>‐Oryzanol is abundant in the bran layer of BR, and although both composition and concentration vary significantly among rice varieties and are influenced by genetic, environmental, and technological factors, its content is preserved or increased in GBR [<xref rid="bib-0058" ref-type="bibr">58</xref>]. Clinical observation in obese, prediabetic men revealed that daily intake of BR was associated with attenuation of bodyweight gain, improvement in impaired glucose tolerance and insulin resistance, and reduced preference for fatty foods [<xref rid="bib-0080" ref-type="bibr">80</xref>]. Additionally, a study conducted on mice showed that <italic toggle="yes">γ</italic>‐oryzanol in BR can cross the blood–brain barrier, reducing the preference for high‐fat diets, suggesting that <italic toggle="yes">γ</italic>‐oryzanol may contribute to ameliorating metabolic dysregulation associated with feeding behavior [<xref rid="bib-0080" ref-type="bibr">80</xref>]. Similarly, pre‐GBR containing <italic toggle="yes">γ</italic>‐oryzanol, GABA, flavonoids, and anthocyanidin inhibits high‐fat diet‐induced metabolic syndrome in mice by reducing body and liver weight gain and improving glucose tolerance and insulin sensitivity [<xref rid="bib-0081" ref-type="bibr">81</xref>]. As recently reported, <italic toggle="yes">γ</italic>‐oryzanol might play a crucial role in managing menopause‐related symptoms and complications. The administration of <italic toggle="yes">γ</italic>‐oryzanol for 20 days in ovariectomized mice (a model of menopause) attenuated depressive‐like behavior through upregulation of ER<italic toggle="yes">β</italic>‐mediated hippocampal neuronal nitric oxide synthase expression and activation of ERK‐CREB‐BDNF signaling pathways. These findings suggest that <italic toggle="yes">γ</italic>‐oryzanol may mimic some of the neuroprotective actions of estrogen and contribute to attenuating menopausal depression [<xref rid="bib-0082" ref-type="bibr">82</xref>].</p></sec><sec id="sec-0011"><title>4.7. Other Secondary Metabolites</title><p>Among the secondary metabolites, momilactones can be naturally found in rice (<italic toggle="yes">Oryza</italic> lineage) and enhanced through germination. As reported in the <italic toggle="yes">Koshihikari</italic> variety, increasing salinity and prolonging germination for 4 days led to an increase in both Momilactone A (MA) and Momilactone B (MB) [<xref rid="bib-0056" ref-type="bibr">56</xref>]. Momilactones are bioactive diterpenoids, and although primarily known for their allelopathic properties, MA and MB have been associated with health‐promoting properties [<xref rid="bib-0054" ref-type="bibr">54</xref>]. In this context, Quan et al. [<xref rid="bib-0083" ref-type="bibr">83</xref>], by in vitro testing both MA and MB from rice bran, demonstrated inhibitory activities on pancreatic <italic toggle="yes">α</italic>‐amylase and <italic toggle="yes">α</italic>‐glucosidase, which were significantly higher than <italic toggle="yes">γ</italic>‐oryzanol, a well‐known diabetes inhibitor. Another class of secondary metabolites of interest in GBR is PA. PA can bind essential dietary minerals (e.g., iron, zinc, calcium, and magnesium), forming insoluble complexes which are poorly absorbed in the human gastrointestinal tract [<xref rid="bib-0084" ref-type="bibr">84</xref>]. Additionally, PA can form stable complexes with proteins, which may result in decreased protein solubility, enzymatic activity, and proteolytic digestibility [<xref rid="bib-0058" ref-type="bibr">58</xref>]. Through the germination process, phytase enzymes are activated, which decompose PA, releasing <italic toggle="yes">myo</italic>‐inositol and inorganic phosphate, improving the bioavailability of minerals and the nutritional profile of GBR. In particular, <italic toggle="yes">myo</italic>‐inositol has been reported to exert several beneficial effects on humans, such as the modulation of serotonin pathways, reducing symptoms of depression and panic disorder [<xref rid="bib-0085" ref-type="bibr">85</xref>–<xref rid="bib-0087" ref-type="bibr">87</xref>], and its supplementation can be used in subfertile women with and without polycystic ovary syndrome (PCOS) [<xref rid="bib-0088" ref-type="bibr">88</xref>]. However, evidence of beneficial effects of <italic toggle="yes">myo</italic>‐inositol derived from GBR is currently lacking and warrants further investigation.</p></sec></sec><sec id="sec-0012"><title>5. Use of GBR for the Formulation of Functional Foods</title><p>As summarized in Table <xref rid="tbl-0002" ref-type="table">2</xref>, GBR has been evaluated as a suitable ingredient for the formulation of functional foods, such as beverages, bread, noodles, fermented foods, and snacks. In this context, Jabeen et al. [<xref rid="bib-0008" ref-type="bibr">8</xref>] developed a novel GABA‐rich functional beverage using GBR from the Jhelum rice variety with the addition of powdered sugar, chocolate powder, sodium carboxymethyl cellulose, dairy whitener, and essence. Data on the total GABA content revealed a concentration of GABA (42.12 mg/100 g) corresponding to 14% of the recommended daily intake (300 mg/day) according to FAO/WHO guidelines, highlighting the potential contribution of a GABA‐enriched beverage as a functional food. The suitability of GBR to produce probiotic fermented products was investigated by Pino et al. [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Four different fermented products were formulated, and microbiological and chemical profiles, presence of bioactive compounds, antioxidant activity, sensory attributes, and shelf life during refrigerated storage were monitored. The authors highlighted that the fermentation process increased the GABA content (359 <italic toggle="yes">μ</italic>g/mL) and oryzanol (96.3 <italic toggle="yes">μ</italic>g/mL) compared to the unfermented beverage (178.7 and 44.80 <italic toggle="yes">μ</italic>g/mL, respectively) [<xref rid="bib-0006" ref-type="bibr">6</xref>]. Beyond beverages, GBR has also been applied in the formulation of value‐added cereal products. In the study conducted by Chen et al. [<xref rid="bib-0007" ref-type="bibr">7</xref>], the impact of BR germination on cooking, textural, sensory, and nutritional properties of BR noodles was investigated in comparison to ungerminated BR noodles. Overall, data showed that germination improved cooking and textural properties as well as sensory quality. In particular, the content of GABA, free phenolic acid, and bound phenolic acid increased by 53.43%, 21.71%, and 7.14%, respectively, while the content of resistant starch decreased by 21.55% compared to ungerminated BR noodles. This evidence suggests that sprouting is a promising strategy for improving the edible quality and nutritional properties of BR noodles [<xref rid="bib-0007" ref-type="bibr">7</xref>]. Recently, a sourdough bread formulated with <italic toggle="yes">Latilactobacillus sakei</italic> and GBR was developed and characterized. Compared to the control bread, the use of sourdough containing <italic toggle="yes">L. sakei</italic> resulted in a bread with higher content of phenolic compounds and in vitro antioxidant activity, demonstrating the technological suitability of integrating GBR with lactic acid bacteria in bread making [<xref rid="bib-0009" ref-type="bibr">9</xref>]. The versatility of GBR extends further, as recent studies have evaluated the nutritional profile of WR‐ and GBR‐based snacks, revealing a higher content of rapidly digestible starch and a lower content of slowly digestible starch in the two products, respectively [<xref rid="bib-0089" ref-type="bibr">89</xref>]. Moreover, the feasibility of producing ice cream using GBR flour (KDML105 variety) as a prebiotic source for the probiotic strain <italic toggle="yes">Latilactobacillus acidophilus</italic> LA‐5 was also examined. Four different concentrations of GBR and corn flour were used at different ratios. Although physicochemical and microbiological analyses showed that all formulations met legislative requirements and exhibited good sensory acceptability, the formulation with equal percentages of GBR flour and corn flour showed greater viability of the probiotic strain after 30 days of storage at controlled temperatures [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Collectively, these studies indicate that GBR represents a versatile and technologically suitable ingredient for the development of value‐added food products. However, clinical or intervention studies directly demonstrating health effects following consumption of these specific products are currently lacking.</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Summary of studies on the use of germinated brown rice (GBR) in functional foods, dietary supplements, and other applications.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Aim</th><th align="center" rowspan="1" colspan="1">Main outcomes</th><th align="center" rowspan="1" colspan="1">Reference</th></tr></thead><tbody><tr><td rowspan="20" align="left" colspan="1">Functional foods</td><td rowspan="6" align="center" colspan="1">GABA‐enriched GBR beverage</td><td rowspan="6" align="center" colspan="1">Develop a GBR‐based functional beverage enriched in GABA</td><td align="center" rowspan="1" colspan="1">↑ <italic toggle="yes">γ</italic>‐Oryzanol</td><td rowspan="6" align="center" colspan="1">[<xref rid="bib-0008" ref-type="bibr">8</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Phenolic compounds</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Niacin</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ GABA</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Antioxidant activity</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Good sensory acceptability</td></tr><tr><td rowspan="2" align="center" colspan="1">Probiotic‐fermented GBR products</td><td rowspan="2" align="center" colspan="1">Evaluate GBR suitability for fermented probiotic foods</td><td align="center" rowspan="1" colspan="1">↑ <italic toggle="yes">γ</italic>‐Oryzanol</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0006" ref-type="bibr">6</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Phytic acid; probiotic survival &gt; 9 log CFU during storage, good shelf‐life stability</td></tr><tr><td rowspan="6" align="center" colspan="1">GBR noodles</td><td rowspan="6" align="center" colspan="1">Investigate the effect of germination on noodle quality</td><td align="center" rowspan="1" colspan="1">↑ GABA</td><td rowspan="6" align="center" colspan="1">[<xref rid="bib-0007" ref-type="bibr">7</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Phenolic acids</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Resistant starch</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Cooking time</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Cooking losses</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Bitterness</td></tr><tr><td rowspan="2" align="center" colspan="1">Sourdough bread with GBR and <italic toggle="yes">Latilactobacillus sakei</italic>
+</td><td rowspan="2" align="center" colspan="1">Evaluate technological suitability of GBR in breadmaking</td><td align="center" rowspan="1" colspan="1">↑ Phenolic compounds</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0009" ref-type="bibr">9</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Antioxidant activity</td></tr><tr><td rowspan="2" align="center" colspan="1">WR‐ and GBR‐based snacks</td><td rowspan="2" align="center" colspan="1">Evaluate nutritional profile of GBR snacks</td><td align="center" rowspan="1" colspan="1">↑ Digestible starch</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0089" ref-type="bibr">89</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↓ Undigestible starch</td></tr><tr><td rowspan="2" align="center" colspan="1">Ice cream supplemented with GBR flour</td><td rowspan="2" align="center" colspan="1">Evaluate GBR flour as a prebiotic ingredient for probiotic ice cream</td><td align="center" rowspan="1" colspan="1">↑ Sensory properties</td><td rowspan="2" align="center" colspan="1">[<xref rid="bib-0004" ref-type="bibr">4</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Probiotic viability during storage</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="5" rowspan="1">  </td></tr><tr><td rowspan="5" align="left" colspan="1">Dietary supplements</td><td align="center" rowspan="1" colspan="1">Thai GBR beverage powder extract</td><td align="center" rowspan="1" colspan="1">Investigate bioactive composition and antitumor activity</td><td align="center" rowspan="1" colspan="1">Inhibition of tumor cell growth, cell cycle arrest, and reduced migration in cholangiocarcinoma cells</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0090" ref-type="bibr">90</xref>]</td></tr><tr><td rowspan="4" align="center" colspan="1">Synbiotic formulation based on GBR and probiotics</td><td rowspan="4" align="center" colspan="1">Evaluate functional properties of a GBR‐based synbiotic</td><td align="center" rowspan="1" colspan="1">↑ Antioxidant</td><td rowspan="4" align="center" colspan="1">[<xref rid="bib-0091" ref-type="bibr">91</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Anti‐inflammatory</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Glycogen release</td></tr><tr><td align="center" rowspan="1" colspan="1">↑ Cell proliferation; support of probiotic growth and functionality</td></tr><tr style="border-bottom:solid 1px #000000"><td colspan="5" rowspan="1">  </td></tr><tr><td rowspan="3" align="left" colspan="1">Other applications</td><td align="center" rowspan="1" colspan="1">GBR liquid crystal cosmetic cream</td><td align="center" rowspan="1" colspan="1">Develop and characterize a GBR‐based moisturizing cosmetic cream</td><td align="center" rowspan="1" colspan="1">Good stability, moisturizing effect, and suitability for commercial cosmetic applications</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0092" ref-type="bibr">92</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Brown rice in animal feed</td><td align="center" rowspan="1" colspan="1">Evaluate rice‐based ingredients as feed supplements</td><td align="center" rowspan="1" colspan="1">No impairment of pig growth or meat quality</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0093" ref-type="bibr">93</xref>]</td></tr><tr><td align="center" rowspan="1" colspan="1">Brown rice in aquaculture feed</td><td align="center" rowspan="1" colspan="1">Investigate rice as an alternative carbohydrate source in aquaculture</td><td align="center" rowspan="1" colspan="1">Potential reduction in feed costs and improved protein efficiency in fish</td><td align="center" rowspan="1" colspan="1">[<xref rid="bib-0079" ref-type="bibr">79</xref>]</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>↑ indicates an increase or improvement; ↓ indicates a decrease or reduction.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0013"><title>6. Use of GBR for the Formulation of Dietary Supplements</title><p>Recently, GBR has received increasing scientific interest as a natural ingredient in the formulation of nutraceuticals and dietary supplements (Table <xref rid="tbl-0002" ref-type="table">2</xref>). However, scientific evidence in this field remains preliminary since most studies are based on in vitro models and data on both efficacy and stability of GBR‐based supplements at a larger scale are still scarce. In this context, Dangmanee [<xref rid="bib-0094" ref-type="bibr">94</xref>] investigated the prebiotic properties of different concentrations of germinated <italic toggle="yes">Sang Yod</italic> BR (1%, 3%, and 5%), reporting that the concentration of 3% was the best in supporting, in vitro, the growth of <italic toggle="yes">Lactiplantibacillus pentosus</italic> GP6. Dokduang et al. [<xref rid="bib-0090" ref-type="bibr">90</xref>] investigated the bioactive compound profile of water extracts from powdered germinated Thai rice and assessed its in vitro antitumor properties on cholangiocarcinoma cell lines. The results revealed inhibition of tumor cell growth, cell cycle arrest, and suppression of cell migration, representing preliminary indications of potential antiproliferative activity. Recently, Bosco et al. [<xref rid="bib-0091" ref-type="bibr">91</xref>] developed a synbiotic formulation based on GBR and probiotics, investigating its antioxidant, anti‐inflammatory, glycogen release, and cell proliferation properties as well as the ability of GBR to support the growth and functional features of four selected probiotics. Based on preliminary in vitro evidence, the authors suggested that the synbiotic formulation may represent a promising phytotherapeutic strategy in promoting vaginal health and mitigating menopause‐associated dysbiosis, although clinical validation is needed to support any therapeutic claim.</p></sec><sec id="sec-0014"><title>7. Other Applications and Future Perspectives</title><p>Beyond its established relevance in food and nutraceutical applications, the cosmetic sector may represent a promising area of application for GBR. To date, BR is widely used in formulations for skin improvement [<xref rid="bib-0095" ref-type="bibr">95</xref>], due to its content in phenolic compounds and antioxidant activity. To our knowledge, GBR suitability for cosmetic applications is still limited to the study of Jarupinthusophon et al. [<xref rid="bib-0092" ref-type="bibr">92</xref>], in which the authors developed an innovative cosmetic cream based on liquid crystals containing GBR or biological cosmetic active ingredients (Table <xref rid="tbl-0002" ref-type="table">2</xref>). The authors studied its efficacy on hydrating and moisturizing effects; identified the active ingredient content, such as GABA and phenolic content; and evaluated the physical properties and stability of the product. The work suggested that liquid crystal creams containing GBR extract may have potential for use in commercial products, although these findings are based on a single early‐stage formulation study.</p><p>In parallel with its emerging potential in cosmetics, rice‐based ingredients have also been investigated in animal feed as a promising feed ingredient or dietary supplement due to the high level of amylopectin, crude protein, calcium, and phosphorus, as well as amino acids [<xref rid="bib-0096" ref-type="bibr">96</xref>]. Some studies demonstrated that the use of BR does not compromise the growth or meat quality of pigs (Table <xref rid="tbl-0002" ref-type="table">2</xref>) [<xref rid="bib-0093" ref-type="bibr">93</xref>]. Moreover, BR can also be used in aquaculture as an alternative source of carbohydrates to reduce feed costs and improve protein efficiency in fish (Table <xref rid="tbl-0002" ref-type="table">2</xref>) [<xref rid="bib-0079" ref-type="bibr">79</xref>]. However, although the use of BR in animal feed has been widely explored, studies using GBR as a substitute or supplement in animal diets are limited to date.</p></sec><sec id="sec-0015"><title>8. Conclusions and Final Remarks</title><p>Cereals or cereal‐derived ingredients, like GBR, have long been staple foods worldwide, and only in recent years has scientific attention shifted toward their health‐promoting potential and the role in disease prevention and well‐being. In particular, the rich nutritional profile of GBR, including DF, polyphenols, minerals, vitamins, inositol, GABA, and <italic toggle="yes">γ</italic>‐oryzanol, contributes to a wide range of beneficial physiological effects, such as antioxidant and anti‐inflammatory activities, antidiabetic, lipid‐lowering, and neuroprotective properties. Beyond its nutritional value, GBR represents an environmentally friendly alternative, promoting a decrease in potentially harmful substances, such as heavy metals and antinutritional factors. Moreover, the prebiotic substances of GBR, which are indigestible in the human colon, may serve as substrates for beneficial gut microorganisms, including lactic acid bacteria, improving the composition of the intestinal microbiota, whose balance has been associated with general well‐being. Although mainly used in functional food formulations, such as beverages, breads, noodles, snacks, and ice cream, GBR may meet different applications beyond food, including nutraceutical supplements, animal feed, and even emerging use in the cosmetics field. However, well‐designed human intervention trials and in‐depth studies are required to reveal the physiological relevance of GBR bioactive compounds and applicability in innovative nutraceuticals tailored to humans’ well‐being.</p></sec><sec id="sec-0016"><title>Author Contributions</title><p>
+<bold>Georgiana Bosco:</bold> writing – original draft, investigation, data curation. <bold>Valentina Taverniti:</bold> writing – review and editing, visualization, validation, supervision. <bold>Alessandra Pino:</bold> writing – original draft, writing – review and editing, visualization, validation. <bold>Cinzia Caggia:</bold> writing – review and editing, visualization, validation. <bold>Katarzyna Stadnicka:</bold> writing – review and editing, visualization, validation. <bold>Cinzia L. Randazzo:</bold> writing – review and editing, conceptualization, project administration, supervision.</p></sec><sec id="sec-0017"><title>Funding</title><p>This research did not receive any specific grant from funding agencies in the public, commercial, or not‐for‐profit sectors. Open access publishing facilitated by Universita degli Studi di Catania, as part of the Wiley ‐ CRUI‐CARE agreement.</p></sec><sec id="sec-0018"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec id="sec-0019"><title>Consent</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="sec-0020"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0022"><title>Data Availability Statement</title><p>Data sharing is not applicable to this article as no datasets were generated or analyzed during the current study.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>D. H.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Lim</surname>
+<given-names>S. T.</given-names>
+</string-name>, <article-title>Germinated Brown Rice and Its Bio-Functional Compounds</article-title>, <source>Food Chemistry</source>. (<year>2016</year>) <volume>196</volume>, <fpage>259</fpage>–<lpage>271</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2015.09.025</pub-id>, 26593491.<pub-id pub-id-type="pmid">26593491</pub-id>
+</mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Chinma</surname>
+<given-names>C. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adedeji</surname>
+<given-names>O. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jolayemi</surname>
+<given-names>O. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ezeocha</surname>
+<given-names>V. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ilowefah</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rosell</surname>
+<given-names>C. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adebo</surname>
+<given-names>O. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilkin</surname>
+<given-names>J. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Adebo</surname>
+<given-names>O. A.</given-names>
+</string-name>, <article-title>Impact of Germination on the Techno-Functional Properties, Nutritional Composition, and Health-Promoting Compounds of Brown Rice and Its Products: A Review</article-title>, <source>Journal of Food Science</source>. (<year>2024</year>) <volume>89</volume>, no. 1, <fpage>8</fpage>–<lpage>32</lpage>, <pub-id pub-id-type="doi">10.1111/1750-3841.16832</pub-id>, 37997506.<pub-id pub-id-type="pmid">37997506</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hong</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shan</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Autoclaving-Treated Germinated Brown Rice Relieves Hyperlipidemia by Modulating Gut Microbiota in Humans</article-title>, <source>Frontiers in Nutrition</source>. (<year>2024</year>) <volume>11</volume>, no. 2024, <elocation-id>1403200</elocation-id>, <pub-id pub-id-type="doi">10.3389/fnut.2024.1403200</pub-id>, 38826585.<pub-id pub-id-type="pmid">38826585</pub-id>
+<pub-id pub-id-type="pmcid">PMC11140153</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Thaochalee</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amornsin</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Itsaranuwat</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Synbiotic Ice Cream Containing Germinated KDML105 Rice Flour and Lactobacillus acidophilus LA-5: Physicochemical, Probiotic Viability and Sensory Evaluation</article-title>, <source>International Journal of Agricultural Technology</source>. (<year>2018</year>) <volume>14</volume>, <fpage>933</fpage>–<lpage>948</lpage>.</mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Beaulieu</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reed</surname>
+<given-names>S. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Obando-Ulloa</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boue</surname>
+<given-names>S. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cole</surname>
+<given-names>M. R.</given-names>
+</string-name>, <article-title>Green Processing, Germinating and Wet Milling Brown Rice (Oryza sativa) for Beverages: Physicochemical Effects</article-title>, <source>Foods</source>. (<year>2020</year>) <volume>9</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/foods9081016</pub-id>, 32751212.<pub-id pub-id-type="pmcid">PMC7466225</pub-id><pub-id pub-id-type="pmid">32751212</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Pino</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nicosia</surname>
+<given-names>F. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Agolino</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Timpanaro</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barbagallo</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ronsisvalle</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Randazzo</surname>
+<given-names>C. L.</given-names>
+</string-name>, <article-title>Formulation of Germinated Brown Rice Fermented Products Functionalized by Probiotics</article-title>, <source>Innovative Food Science and Emerging Technologies</source>. (<year>2022</year>) <volume>80</volume>, <elocation-id>103076</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ifset.2022.103076</pub-id>.</mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dai</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Impact of Germination on the Edible Quality and Nutritional Properties of Brown Rice Noodles</article-title>, <source>Foods</source>. (<year>2024</year>) <volume>13</volume>, no. 13, <pub-id pub-id-type="doi">10.3390/foods13132152</pub-id>, 38998657.<pub-id pub-id-type="pmcid">PMC11241835</pub-id><pub-id pub-id-type="pmid">38998657</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Jabeen</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jan</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Naseer</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sarangi</surname>
+<given-names>P. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sridhar</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dikkala</surname>
+<given-names>P. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bhaswant</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hussain</surname>
+<given-names>S. Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Inbaraj</surname>
+<given-names>B. S.</given-names>
+</string-name>, <article-title>Development of Germinated-Brown-Rice-Based Novel Functional Beverage Enriched With <italic toggle="yes">γ</italic>-Aminobutyric Acid: Nutritional and Bio-Functional Characterization</article-title>, <source>Foods</source>. (<year>2024</year>) <volume>13</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/foods13081282</pub-id>, 38672954.<pub-id pub-id-type="pmcid">PMC11048985</pub-id><pub-id pub-id-type="pmid">38672954</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Sobhanian</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Saremnezhad</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Soltani</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Development of Functional Sourdough Bread Using Lactobacillus sakei and Germinated Brown Rice: Evaluation of Phenolic Compounds, Antioxidant Capacity, Gamma-Amino Butyric Acid (GABA) Content, and Sensory Characteristics</article-title>, <source>Food Science &amp; Nutrition</source>. (<year>2025</year>) <volume>13</volume>, no. 3, <elocation-id>e70047</elocation-id>, <pub-id pub-id-type="doi">10.1002/fsn3.70047</pub-id>, 40008235.<pub-id pub-id-type="pmid">40008235</pub-id>
+<pub-id pub-id-type="pmcid">PMC11848395</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Sajeev</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Koornneef</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bentsink</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>A Commitment for <italic toggle="yes">Life</italic>: Decades of Unraveling the Molecular Mechanisms Behind Seed Dormancy and Germination</article-title>, <source>Plant Cell</source>. (<year>2024</year>) <volume>36</volume>, <fpage>1358</fpage>–<lpage>1376</lpage>, <pub-id pub-id-type="doi">10.1093/plcell/koad328</pub-id>.<pub-id pub-id-type="pmid">38215009</pub-id>
+<pub-id pub-id-type="pmcid">PMC11062444</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Chao</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Fukai</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Factors Determining Genotypic Variation in the Speed of Rice Germination</article-title>, <source>Agronomy</source>. (<year>2021</year>) <volume>11</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/agronomy11081614</pub-id>.</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Damaris</surname>
+<given-names>R. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>The Rice Alpha-Amylase, Conserved Regulator of Seed Maturation and Germination</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2019</year>) <volume>20</volume>, no. 2, <pub-id pub-id-type="doi">10.3390/ijms20020450</pub-id>, 30669630.<pub-id pub-id-type="pmcid">PMC6359163</pub-id><pub-id pub-id-type="pmid">30669630</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahn</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oh</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Metabolomic Analysis of Germinated Brown Rice at Different Germination Stages</article-title>, <source>Foods</source>. (<year>2020</year>) <volume>9</volume>, no. 8, <pub-id pub-id-type="doi">10.3390/foods9081130</pub-id>, 32824423.<pub-id pub-id-type="pmcid">PMC7491196</pub-id><pub-id pub-id-type="pmid">32824423</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>Y. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pao</surname>
+<given-names>C. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>S. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chang</surname>
+<given-names>C. Y.</given-names>
+</string-name>, <article-title>Effect of Different Germination Conditions on Antioxidative Properties and Bioactive Compounds of Germinated Brown Rice</article-title>, <source>BioMed Research International</source>. (<year>2015</year>) <volume>2015</volume>, <elocation-id>608761</elocation-id>, <pub-id pub-id-type="doi">10.1155/2015/608761</pub-id>, 25861637.<pub-id pub-id-type="pmid">25861637</pub-id>
+<pub-id pub-id-type="pmcid">PMC4377434</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>McKie</surname>
+<given-names>V. A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>McCleary</surname>
+<given-names>B. V.</given-names>
+</string-name>, <article-title>A Rapid, Automated Method for Measuring <italic toggle="yes">α</italic>-Amylase in Pre-Harvest Sprouted (Sprout Damaged) Wheat</article-title>, <source>Journal of Cereal Science</source>. (<year>2015</year>) <volume>64</volume>, <fpage>70</fpage>–<lpage>75</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcs.2015.04.009</pub-id>.</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>You</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oh</surname>
+<given-names>S. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jun</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hong</surname>
+<given-names>Y. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chung</surname>
+<given-names>H. J.</given-names>
+</string-name>, <article-title>Impact of Germination on the Structures and In Vitro Digestibility of Starch From Waxy Brown Rice</article-title>, <source>International Journal of Biological Macromolecules</source>. (<year>2016</year>) <volume>82</volume>, <fpage>863</fpage>–<lpage>870</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2015.11.023</pub-id>, 26582341.<pub-id pub-id-type="pmid">26582341</pub-id>
+</mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chai</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bao</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>The Effect of Anaerobic Treatment on Polyphenols, Antioxidant Properties, Tocols and Free Amino Acids in White, Red, and Black Germinated Rice (Oryza sativa L.)</article-title>, <source>Journal of Functional Foods</source>. (<year>2015</year>) <volume>19</volume>, <fpage>641</fpage>–<lpage>648</lpage>, <pub-id pub-id-type="doi">10.1016/j.jff.2015.09.057</pub-id>.</mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Kamjijam</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bednarz</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Suwannaporn</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jom</surname>
+<given-names>K. N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Niehaus</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Localization of Amino Acids in Germinated Rice Grain: Gamma-Aminobutyric Acid and Essential Amino Acids Production Approach</article-title>, <source>Journal of Cereal Science</source>. (<year>2020</year>) <volume>93</volume>, <elocation-id>102958</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jcs.2020.102958</pub-id>.</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>F. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Durrani</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huan</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>The Lid Domain in Lipases: Structural and Functional Determinant of Enzymatic Properties</article-title>, <source>Frontiers in Bioengineering and Biotechnology</source>. (<year>2017</year>) <volume>5</volume>, <elocation-id>20175</elocation-id>, <pub-id pub-id-type="doi">10.3389/fbioe.2017.00016</pub-id>, 28337436.<pub-id pub-id-type="pmcid">PMC5343024</pub-id><pub-id pub-id-type="pmid">28337436</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Pramai</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hamid</surname>
+<given-names>N. A. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mediani</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maulidiani</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abas</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jiamyangyuen</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Metabolite Profiling, Antioxidant, and <italic toggle="yes">α</italic>-Glucosidase Inhibitory Activities of Germinated Rice: Nuclear-Magnetic-Resonance-Based Metabolomics Study</article-title>, <source>Journal of Food and Drug Analysis</source>. (<year>2018</year>) <volume>26</volume>, no. 1, <fpage>47</fpage>–<lpage>57</lpage>, <pub-id pub-id-type="doi">10.1016/j.jfda.2016.11.023</pub-id>, 29389588.<pub-id pub-id-type="pmid">29389588</pub-id>
+<pub-id pub-id-type="pmcid">PMC9332653</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>H. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>P. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>H. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hao</surname>
+<given-names>C. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ke</surname>
+<given-names>L. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chou</surname>
+<given-names>H. Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>K. P.</given-names>
+</string-name>, <article-title>Extract of Pre-Germinated Brown Rice Protects Against Cardiovascular Dysfunction by Reducing Levels of Inflammation and Free Radicals in a Rat Model of Type II Diabetes</article-title>, <source>Journal of Functional Foods</source>. (<year>2020</year>) <volume>75</volume>, <elocation-id>104218</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jff.2020.104218</pub-id>.</mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>M. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jang</surname>
+<given-names>G. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>Y. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>H. S.</given-names>
+</string-name>, <article-title>Changes of Phenolic-Acids and Vitamin E Profiles on Germinated Rough Rice (Oryza sativa L.) Treated by High Hydrostatic Pressure</article-title>, <source>Food Chemistry</source>. (<year>2017</year>) <volume>217</volume>, <fpage>106</fpage>–<lpage>111</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2016.08.069</pub-id>, 27664614.<pub-id pub-id-type="pmid">27664614</pub-id>
+</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Arshad</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maqsood</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Altalhi</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shamlan</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmed</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ikram</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Abdullahi</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Role of Dietary Carbohydrates in Cognitive Function: A Review</article-title>, <source>Food Science &amp; Nutrition</source>. (<year>2025</year>) <volume>13</volume>, no. 7, <elocation-id>e70516</elocation-id>, <pub-id pub-id-type="doi">10.1002/fsn3.70516</pub-id>, 40599356.<pub-id pub-id-type="pmid">40599356</pub-id>
+<pub-id pub-id-type="pmcid">PMC12209867</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Clemente-Suárez</surname>
+<given-names>V. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mielgo-Ayuso</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martín-Rodríguez</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ramos-Campo</surname>
+<given-names>D. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Redondo-Flórez</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tornero-Aguilera</surname>
+<given-names>J. F.</given-names>
+</string-name>, <article-title>The Burden of Carbohydrates in Health and Disease</article-title>, <source>Nutrients</source>. (<year>2022</year>) <volume>14</volume>, no. 18, <pub-id pub-id-type="doi">10.3390/nu14183809</pub-id>, 36145184.<pub-id pub-id-type="pmcid">PMC9505863</pub-id><pub-id pub-id-type="pmid">36145184</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Miyamoto</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hasegawa</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kasubuchi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ichimura</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakajima</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kimura</surname>
+<given-names>I.</given-names>
+</string-name>, <article-title>Nutritional Signaling via Free Fatty Acid Receptors</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2016</year>) <volume>17</volume>, no. 4, <pub-id pub-id-type="doi">10.3390/ijms17040450</pub-id>, 27023530.<pub-id pub-id-type="pmcid">PMC4848906</pub-id><pub-id pub-id-type="pmid">27023530</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Summpunn</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Deh-ae</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Panpipat</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Manurakchinakorn</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bhoopong</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Donlao</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rawdkuen</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shetty</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chaijan</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Nutritional Profiles of Yoom Noon Rice From Royal Initiative of Southern Thailand: A Comparison of White Rice, Brown Rice, and Germinated Brown Rice</article-title>, <source>Foods</source>. (<year>2023</year>) <volume>12</volume>, no. 15, <pub-id pub-id-type="doi">10.3390/foods12152952</pub-id>, 37569220.<pub-id pub-id-type="pmcid">PMC10418706</pub-id><pub-id pub-id-type="pmid">37569220</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Ukpong</surname>
+<given-names>E. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onyeka</surname>
+<given-names>E. U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Omeire</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ogueke</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Farro 57 Rice Cultivar: A Comparative Study of the Nutritional Composition of Its Parboiled Milled Rice, Brown Rice and Germinated Brown Rice</article-title>, <source>Asian Food Science Journal</source>. (<year>2021</year>) <volume>20</volume>, <fpage>52</fpage>–<lpage>60</lpage>, <pub-id pub-id-type="doi">10.9734/afsj/2021/v20i330278</pub-id>.</mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Ajomiwe</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boland</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Phongthai</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bagiyal</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kaur</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Protein Nutrition: Understanding Structure, Digestibility, and Bioavailability for Optimal Health</article-title>, <source>Foods</source>. (<year>2024</year>) <volume>13</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/foods13111771</pub-id>, 38890999.<pub-id pub-id-type="pmcid">PMC11171741</pub-id><pub-id pub-id-type="pmid">38890999</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Maleky</surname>
+<given-names>F.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Ahmadi</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Adhering to Recommended Dietary Protein Intake for Optimizing Human Health Benefits Versus Exceeding Levels</article-title>, <source>RSC Advances</source>. (<year>2025</year>) <volume>15</volume>, no. 12, <fpage>9230</fpage>–<lpage>9242</lpage>, <pub-id pub-id-type="doi">10.1039/D4RA08221D</pub-id>, 40134674.<pub-id pub-id-type="pmid">40134674</pub-id>
+<pub-id pub-id-type="pmcid">PMC11936105</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Sood</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bandral</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Salgotra</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Effect of Germination on Functional and Nutritional Quality Characteristics of Brown Rice</article-title>, <source>International Journal of Advanced Biochemistry Research</source>. (<year>2024</year>) <volume>8</volume>, <fpage>555</fpage>–<lpage>559</lpage>, <pub-id pub-id-type="doi">10.33545/26174693.2024.v8.i6Sg.1376</pub-id>.</mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Mititelu</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lupuliasa</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Neac?u</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olteanu</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Busnatu</surname>
+<given-names>?. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mihai</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Popovici</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Măru</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boroghină</surname>
+<given-names>S. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mihai</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ioni?ă-Mîndrican</surname>
+<given-names>C.-B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Scafa-Udri?te</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Polyunsaturated Fatty Acids and Human Health: A Key to Modern Nutritional Balance in Association With Polyphenolic Compounds From Food Sources</article-title>, <source>Foods</source>. (<year>2024</year>) <volume>14</volume>, no. 1, <pub-id pub-id-type="doi">10.3390/foods14010046</pub-id>, 39796335.<pub-id pub-id-type="pmcid">PMC11719865</pub-id><pub-id pub-id-type="pmid">39796335</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Kapoor</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kapoor</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gautam</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bhardwaj</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Dietary Polyunsaturated Fatty Acids (PUFAs): Uses and Potential Health Benefits</article-title>, <source>Current Nutrition Reports</source>. (<year>2021</year>) <volume>10</volume>, no. 3, <fpage>232</fpage>–<lpage>242</lpage>, <pub-id pub-id-type="doi">10.1007/s13668-021-00363-3</pub-id>, 34255301.<pub-id pub-id-type="pmid">34255301</pub-id>
+</mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Barber</surname>
+<given-names>T. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kabisch</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pfeiffer</surname>
+<given-names>A. F. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Weickert</surname>
+<given-names>M. O.</given-names>
+</string-name>, <article-title>The Health Benefits of Dietary Fibre</article-title>, <source>Nutrients</source>. (<year>2020</year>) <volume>12</volume>, no. 10, <pub-id pub-id-type="doi">10.3390/nu12103209</pub-id>, 33096647.<pub-id pub-id-type="pmcid">PMC7589116</pub-id><pub-id pub-id-type="pmid">33096647</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wen</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Effects of Dietary Fiber on Human Health</article-title>, <source>Food Science and Human Wellness</source>. (<year>2022</year>) <volume>11</volume>, no. 1, <fpage>1</fpage>–<lpage>10</lpage>, <pub-id pub-id-type="doi">10.1016/j.fshw.2021.07.001</pub-id>.</mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bian</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Effects of Germination Time on the Structural, Physicochemical and Functional Properties of Brown Rice</article-title>, <source>International Journal of Food Science and Technology</source>. (<year>2022</year>) <volume>57</volume>, no. 4, <fpage>1902</fpage>–<lpage>1910</lpage>, <pub-id pub-id-type="doi">10.1111/ijfs.15118</pub-id>.</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Oo</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ruamyod</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khowawisetsut</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Turbpaiboon</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chaisuksunt</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uawithya</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pholphana</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rangkadilok</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chompoopong</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Germinated Brown Rice Attenuates Cell Death in Vascular Cognitive Impaired Mice and Glutamate-Induced Toxicity in HT22 Cells</article-title>, <source>Journal of Agricultural and Food Chemistry</source>. (<year>2020</year>) <volume>68</volume>, no. 18, <fpage>5093</fpage>–<lpage>5106</lpage>, <pub-id pub-id-type="doi">10.1021/acs.jafc.9b07957</pub-id>, 32275827.<pub-id pub-id-type="pmid">32275827</pub-id>
+</mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Promtang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Turbpaiboon</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oo</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khowawisetsut</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uawithya</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chompoopong</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Germinated Brown Rice Protects Against Glutamate Toxicity in HT22 Hippocampal Neurons Through the JNK-Mediated Apoptotic Pathway via the GABA<sub>A</sub> Receptor</article-title>, <source>IBRO Neuroscience Reports</source>. (<year>2023</year>) <volume>14</volume>, <fpage>38</fpage>–<lpage>49</lpage>, <pub-id pub-id-type="doi">10.1016/j.ibneur.2022.12.004</pub-id>, 36590249.<pub-id pub-id-type="pmid">36590249</pub-id>
+<pub-id pub-id-type="pmcid">PMC9800259</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>D. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>H. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>I. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adhikari</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>J. H.</given-names>
+</string-name>, <article-title>Effect of Illite Pretreatment on Germinated Brown Rice With Special Reference to Amino Acids, Antioxidants, Texture, and Mineral Elements</article-title>, <source>Heliyon</source>. (<year>2024</year>) <volume>10</volume>, no. 8, <elocation-id>e28843</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.heliyon.2024.e28843</pub-id>, 38665585.<pub-id pub-id-type="pmid">38665585</pub-id>
+<pub-id pub-id-type="pmcid">PMC11043867</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Muscella</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Felline</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Marsigliante</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Sex-Based Effects of Branched-Chain Amino Acids on Strength Training Performance and Body Composition</article-title>, <source>Sports</source>. (<year>2024</year>) <volume>12</volume>, no. 10, <pub-id pub-id-type="doi">10.3390/sports12100275</pub-id>, 39453241.<pub-id pub-id-type="pmcid">PMC11510782</pub-id><pub-id pub-id-type="pmid">39453241</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Sunsandee</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thimachai</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Satirapoj</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Supasyndh</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>Anti-Sarcopenic Effect of Leucine-Enriched Branched-Chain Amino Acid Supplementation Among Elderly Chronic Kidney Disease Patients: A Double-Blinded Randomized Controlled Trial</article-title>, <source>International Urology and Nephrology</source>. (<year>2025</year>) <volume>57</volume>, no. 11, <fpage>3811</fpage>–<lpage>3819</lpage>, <pub-id pub-id-type="doi">10.1007/s11255-025-04560-9</pub-id>, 40381110.<pub-id pub-id-type="pmid">40381110</pub-id>
+</mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Wan</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shan</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Branched Chain Amino Acids, New Target of Germinated Brown Rice Against Type 2 Diabetes Mellitus: A Randomized Controlled Trial</article-title>, <source>Molecular Nutrition &amp; Food Research</source>. (<year>2023</year>) <volume>67</volume>, no. 4, <elocation-id>e2200481</elocation-id>, <pub-id pub-id-type="doi">10.1002/mnfr.202200481</pub-id>, 36564930.<pub-id pub-id-type="pmid">36564930</pub-id>
+</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Fatima</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dzupina</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahdi</surname>
+<given-names>A. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fedacko</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Magomedova</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yousif</surname>
+<given-names>N. G.</given-names>
+</string-name>, <article-title>Role of Vitamin E as a Vital Nutrient in Health and Diseases</article-title>, <source>Indian Journal of Clinical Biochemistry</source>. (<year>2026</year>) <volume>41</volume>, no. 3, <fpage>310</fpage>–<lpage>323</lpage>, <pub-id pub-id-type="doi">10.1007/s12291-025-01309-0</pub-id>, 42205212.<pub-id pub-id-type="pmid">42205212</pub-id>
+<pub-id pub-id-type="pmcid">PMC13201839</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Ukpong</surname>
+<given-names>E. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okpalanma</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Attaugwu</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oladeji</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Onyeukwu</surname>
+<given-names>C.</given-names>
+</string-name>, <article-title>Effects of Milling, Germination Temperature and Time on Nutrients, Bioactive Compounds and Pasting Properties of FARO 44 Brown Rice</article-title>, <source>Journal of Food Chemistry &amp; Nanotechnology</source>. (<year>2023</year>) <volume>9</volume>, no. 2, <fpage>78</fpage>–<lpage>87</lpage>, <pub-id pub-id-type="doi">10.17756/jfcn.2023-153</pub-id>.</mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Kong</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ashraf</surname>
+<given-names>U.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bai</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Dynamic Changes in Vitamin E Biosynthesis During Germination in Brown Rice (Oryza sativa L.)</article-title>, <source>Foods</source>. (<year>2022</year>) <volume>11</volume>, no. 20, <pub-id pub-id-type="doi">10.3390/foods11203200</pub-id>, 37430949.<pub-id pub-id-type="pmcid">PMC9601386</pub-id><pub-id pub-id-type="pmid">37430949</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Awuchi</surname>
+<given-names>C. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Igwe</surname>
+<given-names>V. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amagwula</surname>
+<given-names>I. O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Echeta</surname>
+<given-names>C. K.</given-names>
+</string-name>, <article-title>Health Benefits of Micronutrients (Vitamins and Minerals) and Their Associated Deficiency Diseases: A Systematic Review</article-title>, <source>International Journal of Food Science</source>. (<year>2020</year>) <volume>3</volume>, <fpage>1</fpage>–<lpage>32</lpage>, <pub-id pub-id-type="doi">10.47604/ijf.1024</pub-id>.</mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bian</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Effect of Germination on Mineral Content Changes in Brown Rice (Oryza sativa L.)</article-title>, <source>Biological Trace Element Research</source>. (<year>2025</year>) <volume>203</volume>, no. 1, <fpage>535</fpage>–<lpage>543</lpage>, <pub-id pub-id-type="doi">10.1007/s12011-024-04147-y</pub-id>, 38472512.<pub-id pub-id-type="pmid">38472512</pub-id>
+</mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Boz</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Ferulic Acid in Cereals — A Review</article-title>, <source>Czech Journal of Food Sciences</source>. (<year>2015</year>) <volume>33</volume>, no. 1, <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.17221/401/2014-CJFS</pub-id>.</mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="book" id="cit-0048">
+<string-name name-style="western">
+<surname>Bhuyan</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Basu</surname>
+<given-names>A.</given-names>
+</string-name>, <part-title>Phenolic Compounds: Potential Health Benefits and Toxicity</part-title>, <source>Utilisation of Bioactive Compounds From Agricultural and Food Waste</source>, <year>2017</year>, <publisher-name>Taylor and Francis</publisher-name>, <fpage>27</fpage>–<lpage>34</lpage>, <pub-id pub-id-type="doi">10.1201/9781315151540-3</pub-id>.</mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Omohimi</surname>
+<given-names>C. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adegoke</surname>
+<given-names>A. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Olowu</surname>
+<given-names>A. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onabegun</surname>
+<given-names>R. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ayeni</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morenikeji</surname>
+<given-names>O. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oke</surname>
+<given-names>K. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Adebayo</surname>
+<given-names>A. O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sanni</surname>
+<given-names>L. O.</given-names>
+</string-name>, <article-title>Evaluation of Brown Rice’s Nutritional, Functional and Pasting Qualities in Relation to Variety and Germination Time</article-title>, <source>Journal of Agriculture, Food and Environment</source>. (<year>2025</year>) <volume>6</volume>, <fpage>44</fpage>–<lpage>52</lpage>, <pub-id pub-id-type="doi">10.47440/jafe.2025.6206</pub-id>.</mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Cáceres</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Peñas</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Martínez-Villaluenga</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amigo</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Frías</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Enhancement of Biologically Active Compounds in Germinated Brown Rice and the Effect of Sun-Drying</article-title>, <source>Journal of Cereal Science</source>. (<year>2017</year>) <volume>73</volume>, <fpage>1</fpage>–<lpage>9</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcs.2016.11.001</pub-id>.</mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ding</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Comparison of Chemical and Functional Components of Different Indica Brown and Germinated Rice</article-title>, <source>Food Science and Technology</source>. (<year>2022</year>) <volume>42</volume>, <elocation-id>e19122</elocation-id>, <pub-id pub-id-type="doi">10.1590/fst.19122</pub-id>.</mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cit-0052">
+<string-name name-style="western">
+<surname>Juricic</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cuccioloni</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bonfili</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Angeletti</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Uberti</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Eleuteri</surname>
+<given-names>A. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cecarini</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Biochemical, Biological, and Clinical Properties of <italic toggle="yes">γ</italic>-Oryzanol</article-title>, <source>Antioxidants</source>. (<year>2025</year>) <volume>14</volume>, no. 9, <pub-id pub-id-type="doi">10.3390/antiox14091099</pub-id>, 41009004.<pub-id pub-id-type="pmcid">PMC12466495</pub-id><pub-id pub-id-type="pmid">41009004</pub-id></mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Sitanggang</surname>
+<given-names>A. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Joshua</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Munarko</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kusnandar</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Budijanto</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Increased <italic toggle="yes">γ</italic>-Aminobutyric Acid Content of Germinated Brown Rice Produced in Membrane Reactor</article-title>, <source>Food Technology and Biotechnology</source>. (<year>2021</year>) <volume>59</volume>, no. 3, <fpage>295</fpage>–<lpage>305</lpage>, <pub-id pub-id-type="doi">10.17113/ftb.59.03.21.6846</pub-id>, 34759761.<pub-id pub-id-type="pmid">34759761</pub-id>
+<pub-id pub-id-type="pmcid">PMC8542178</pub-id></mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Yodpitak</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahatheeranont</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boonyawan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sookwong</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roytrakul</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Norkaew</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>Cold Plasma Treatment to Improve Germination and Enhance the Bioactive Phytochemical Content of Germinated Brown Rice</article-title>, <source>Food Chemistry</source>. (<year>2019</year>) <volume>289</volume>, <fpage>328</fpage>–<lpage>339</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2019.03.061</pub-id>, 30955620.<pub-id pub-id-type="pmid">30955620</pub-id>
+</mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cit-0055">
+<string-name name-style="western">
+<surname>Anh</surname>
+<given-names>L. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khanh</surname>
+<given-names>T. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xuan</surname>
+<given-names>T. D.</given-names>
+</string-name>, <article-title>Biological Roles of Momilactones: Achievements, Challenges, and Promising Approaches to Exploit Their Beneficial Properties</article-title>, <source>Frontiers in Natural Products</source>. (<year>2023</year>) <volume>2</volume>, <elocation-id>1245869</elocation-id>, <pub-id pub-id-type="doi">10.3389/fntpr.2023.1245869</pub-id>.</mixed-citation></ref><ref id="bib-0056"><label>56</label><mixed-citation publication-type="journal" id="cit-0056">
+<string-name name-style="western">
+<surname>Hasan</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Quan</surname>
+<given-names>N. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anh</surname>
+<given-names>L. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khanh</surname>
+<given-names>T. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xuan</surname>
+<given-names>T. D.</given-names>
+</string-name>, <article-title>Salinity Treatments Promote the Accumulations of Momilactones and Phenolic Compounds in Germinated Brown Rice</article-title>, <source>Foods</source>. (<year>2023</year>) <volume>12</volume>, no. 13, <pub-id pub-id-type="doi">10.3390/foods12132501</pub-id>, 37444239.<pub-id pub-id-type="pmcid">PMC10340199</pub-id><pub-id pub-id-type="pmid">37444239</pub-id></mixed-citation></ref><ref id="bib-0057"><label>57</label><mixed-citation publication-type="journal" id="cit-0057">
+<string-name name-style="western">
+<surname>Rayee</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Anh</surname>
+<given-names>L. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khanh</surname>
+<given-names>T. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xuan</surname>
+<given-names>T. D.</given-names>
+</string-name>, <article-title>Potential Momilactones in Rice Stress Tolerance and Health Advantages</article-title>, <source>Agronomy</source>. (<year>2024</year>) <volume>14</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/agronomy14030405</pub-id>.</mixed-citation></ref><ref id="bib-0058"><label>58</label><mixed-citation publication-type="journal" id="cit-0058">
+<string-name name-style="western">
+<surname>Beaulieu</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Boué</surname>
+<given-names>S. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Goufo</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Health-Promoting Germinated Rice and Value-Added Foods: A Comprehensive and Systematic Review of Germination Effects on Brown Rice</article-title>, <source>Critical Reviews in Food Science and Nutrition</source>. (<year>2023</year>) <volume>63</volume>, no. 33, <fpage>11570</fpage>–<lpage>11603</lpage>, <pub-id pub-id-type="doi">10.1080/10408398.2022.2094887</pub-id>, 35816149.<pub-id pub-id-type="pmid">35816149</pub-id>
+</mixed-citation></ref><ref id="bib-0059"><label>59</label><mixed-citation publication-type="journal" id="cit-0059">
+<string-name name-style="western">
+<surname>Chima</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Fasuan</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>Symbiotic and Adverse Interplay of Hypogeal Germination Periods on Brown Rice (Oryza sativa): Nutrient and Non-Nutrient Characteristics</article-title>, <source>Processing and Nutrition</source>. (<year>2021</year>) <volume>3</volume>, no. 1, <fpage>1</fpage>–<lpage>19</lpage>, <pub-id pub-id-type="doi">10.1186/s43014-021-00078-6</pub-id>.</mixed-citation></ref><ref id="bib-0060"><label>60</label><mixed-citation publication-type="journal" id="cit-0060">
+<string-name name-style="western">
+<surname>Cai</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Folkerts</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Folkerts</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maurer</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Braber</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Microbiota-Dependent and -Independent Effects of Dietary Fibre on Human Health</article-title>, <source>British Journal of Pharmacology</source>. (<year>2020</year>) <volume>177</volume>, no. 6, <fpage>1363</fpage>–<lpage>1381</lpage>, <pub-id pub-id-type="doi">10.1111/bph.14871</pub-id>, 31663129.<pub-id pub-id-type="pmid">31663129</pub-id>
+<pub-id pub-id-type="pmcid">PMC7056464</pub-id></mixed-citation></ref><ref id="bib-0061"><label>61</label><mixed-citation publication-type="journal" id="cit-0061">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Z. Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhai</surname>
+<given-names>X. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Structural, Physicochemical and Functional Properties of Dietary Fiber From Brown Rice Products Treated by Different Processing Techniques</article-title>, <source>LWT</source>. (<year>2023</year>) <volume>182</volume>, <elocation-id>114789</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.lwt.2023.114789</pub-id>.</mixed-citation></ref><ref id="bib-0062"><label>62</label><mixed-citation publication-type="journal" id="cit-0062">
+<string-name name-style="western">
+<surname>Reynolds</surname>
+<given-names>A. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Akerman</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pham</surname>
+<given-names>H. T. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coffey</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mann</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Dietary Fibre in Hypertension and Cardiovascular Disease Management: Systematic Review and Meta-Analyses</article-title>, <source>BMC Medicine</source>. (<year>2022</year>) <volume>20</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12916-022-02328-x</pub-id>, 35449060.<pub-id pub-id-type="pmcid">PMC9027105</pub-id><pub-id pub-id-type="pmid">35449060</pub-id></mixed-citation></ref><ref id="bib-0063"><label>63</label><mixed-citation publication-type="journal" id="cit-0063">
+<string-name name-style="western">
+<surname>McRae</surname>
+<given-names>M. P.</given-names>
+</string-name>, <article-title>Dietary Fiber Intake and Type 2 Diabetes Mellitus: An Umbrella Review of Meta-Analyses</article-title>, <source>Journal of Chiropractic Medicine</source>. (<year>2018</year>) <volume>17</volume>, no. 1, <fpage>44</fpage>–<lpage>53</lpage>, <pub-id pub-id-type="doi">10.1016/j.jcm.2017.11.002</pub-id>, 29628808.<pub-id pub-id-type="pmid">29628808</pub-id>
+<pub-id pub-id-type="pmcid">PMC5883628</pub-id></mixed-citation></ref><ref id="bib-0064"><label>64</label><mixed-citation publication-type="journal" id="cit-0064">
+<string-name name-style="western">
+<surname>Tsitsou</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Athanasaki</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dimitriadis</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Papakonstantinou</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Acute Effects of Dietary Fiber in Starchy Foods on Glycemic and Insulinemic Responses: A Systematic Review of Randomized Controlled Crossover Trials</article-title>, <source>Nutrients</source>. (<year>2023</year>) <volume>15</volume>, no. 10, <pub-id pub-id-type="doi">10.3390/nu15102383</pub-id>, 37242267.<pub-id pub-id-type="pmcid">PMC10223420</pub-id><pub-id pub-id-type="pmid">37242267</pub-id></mixed-citation></ref><ref id="bib-0065"><label>65</label><mixed-citation publication-type="journal" id="cit-0065">
+<string-name name-style="western">
+<surname>Oliveira</surname>
+<given-names>M. E. A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Coimbra</surname>
+<given-names>P. P. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Galdeano</surname>
+<given-names>M. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Carvalho</surname>
+<given-names>C. W. P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Takeiti</surname>
+<given-names>C. Y.</given-names>
+</string-name>, <article-title>How Does Germinated Rice Impact Starch Structure, Products and Nutrional Evidences? – A Review</article-title>, <source>Trends in Food Science &amp; Technology</source>. (<year>2022</year>) <volume>122</volume>, <fpage>13</fpage>–<lpage>23</lpage>, <pub-id pub-id-type="doi">10.1016/j.tifs.2022.02.015</pub-id>.</mixed-citation></ref><ref id="bib-0066"><label>66</label><mixed-citation publication-type="journal" id="cit-0066">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hong</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guan</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sha</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ji</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Germinated Brown Rice Relieves Hyperlipidemia by Alleviating Gut Microbiota Dysbiosis</article-title>, <source>Journal of Integrative Agriculture</source>. (<year>2023</year>) <volume>22</volume>, no. 3, <fpage>945</fpage>–<lpage>957</lpage>, <pub-id pub-id-type="doi">10.1016/j.jia.2023.02.015</pub-id>.</mixed-citation></ref><ref id="bib-0067"><label>67</label><mixed-citation publication-type="journal" id="cit-0067">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fajardo</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>G. X.</given-names>
+</string-name>, <article-title>Influence of Brown or Germinated Brown Rice Supplementation on Fecal Short-Chain Fatty Acids and Microbiome in Diet-Induced Insulin-Resistant Mice</article-title>, <source>Microorganisms</source>. (<year>2023</year>) <volume>11</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/microorganisms11112629</pub-id>, 38004641.<pub-id pub-id-type="pmcid">PMC10673137</pub-id><pub-id pub-id-type="pmid">38004641</pub-id></mixed-citation></ref><ref id="bib-0068"><label>68</label><mixed-citation publication-type="journal" id="cit-0068">
+<string-name name-style="western">
+<surname>Zingg</surname>
+<given-names>J. M.</given-names>
+</string-name>, <article-title>Vitamin E: Regulatory Role on Signal Transduction</article-title>, <source>IUBMB Life</source>. (<year>2019</year>) <volume>71</volume>, no. 4, <fpage>456</fpage>–<lpage>478</lpage>, <pub-id pub-id-type="doi">10.1002/iub.1986</pub-id>, 30556637.<pub-id pub-id-type="pmid">30556637</pub-id>
+</mixed-citation></ref><ref id="bib-0069"><label>69</label><mixed-citation publication-type="journal" id="cit-0069">
+<string-name name-style="western">
+<surname>Asbaghi</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sadeghian</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nazarian</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sarreshtedari</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mozaffari-Khosravi</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maleki</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alizadeh</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shokri</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sadeghi</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>The Effect of Vitamin E Supplementation on Selected Inflammatory Biomarkers in Adults: A Systematic Review and Meta-Analysis of Randomized Clinical Trials</article-title>, <source>Scientific Reports</source>. (<year>2020</year>) <volume>10</volume>, no. 1, <elocation-id>17234</elocation-id>, <pub-id pub-id-type="doi">10.1038/s41598-020-73741-6</pub-id>, 33057114.<pub-id pub-id-type="pmid">33057114</pub-id>
+<pub-id pub-id-type="pmcid">PMC7560744</pub-id></mixed-citation></ref><ref id="bib-0070"><label>70</label><mixed-citation publication-type="journal" id="cit-0070">
+<string-name name-style="western">
+<surname>Karimi</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Karimi</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fayedeh</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ziyafati Kafi</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kazemi</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jahangiri</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Asbaghi</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>Effects of Vitamin E Administration on Serum Lipid Profile in Diabetic Patients: A Grade-Assessed Systematic Review and Dose–Response Meta-Analysis of RCTs</article-title>, <source>Diabetology &amp; Metabolic Syndrome</source>. (<year>2025</year>) <volume>17</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s13098-025-01833-2</pub-id>, 40682150.<pub-id pub-id-type="pmcid">PMC12275415</pub-id><pub-id pub-id-type="pmid">40682150</pub-id></mixed-citation></ref><ref id="bib-0071"><label>71</label><mixed-citation publication-type="journal" id="cit-0071">
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Touré</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>Z.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>Germinated Brown Rice and Its Role in Human Health</article-title>, <source>Critical Reviews in Food Science and Nutrition</source>. (<year>2013</year>) <volume>53</volume>, no. 1, <fpage>451</fpage>–<lpage>463</lpage>, <pub-id pub-id-type="doi">10.1080/10408398.2010.542259</pub-id>, 23391013.<pub-id pub-id-type="pmid">23391013</pub-id>
+</mixed-citation></ref><ref id="bib-0072"><label>72</label><mixed-citation publication-type="journal" id="cit-0072">
+<string-name name-style="western">
+<surname>Suwannasom</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kao</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pruß</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Georgieva</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bäumler</surname>
+<given-names>H.</given-names>
+</string-name>, <article-title>Riboflavin: The Health Benefits of a Forgotten Natural Vitamin</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2020</year>) <volume>21</volume>, no. 3, <pub-id pub-id-type="doi">10.3390/ijms21030950</pub-id>, 32023913.<pub-id pub-id-type="pmcid">PMC7037471</pub-id><pub-id pub-id-type="pmid">32023913</pub-id></mixed-citation></ref><ref id="bib-0073"><label>73</label><mixed-citation publication-type="journal" id="cit-0073">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>Effects of Washing, Soaking and Domestic Cooking on Cadmium, Arsenic and Lead Bioaccessibilities in Rice</article-title>, <source>Journal of the Science of Food and Agriculture</source>. (<year>2018</year>) <volume>98</volume>, no. 10, <fpage>3829</fpage>–<lpage>3835</lpage>, <pub-id pub-id-type="doi">10.1002/jsfa.8897</pub-id>, 29363749.<pub-id pub-id-type="pmid">29363749</pub-id>
+</mixed-citation></ref><ref id="bib-0074"><label>74</label><mixed-citation publication-type="journal" id="cit-0074">
+<string-name name-style="western">
+<surname>Al-Naimi</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Al-Ghouti</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>Effects of Soaking, Acidity and Temperature on Cadmium and Lead Removal From Rice</article-title>, <source>Food Chemistry</source>. (<year>2020</year>) <volume>310</volume>, <elocation-id>125591</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2019.125591</pub-id>, 31837531.<pub-id pub-id-type="pmid">31837531</pub-id>
+</mixed-citation></ref><ref id="bib-0075"><label>75</label><mixed-citation publication-type="journal" id="cit-0075">
+<string-name name-style="western">
+<surname>Sharafi</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yunesian</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nodehi</surname>
+<given-names>R. N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mahvi</surname>
+<given-names>A. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pirsaheb</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nazmara</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>The Reduction of Toxic Metals of Various Rice Types by Different Preparation and Cooking Processes: Human Health Risk Assessment in Tehran Households, Iran</article-title>, <source>Food Chemistry</source>. (<year>2019</year>) <volume>280</volume>, <fpage>294</fpage>–<lpage>302</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2018.12.060</pub-id>, 30642500.<pub-id pub-id-type="pmid">30642500</pub-id>
+</mixed-citation></ref><ref id="bib-0076"><label>76</label><mixed-citation publication-type="journal" id="cit-0076">
+<string-name name-style="western">
+<surname>Acosta-Estrada</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gutiérrez-Uribe</surname>
+<given-names>J. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Serna-Saldívar</surname>
+<given-names>S. O.</given-names>
+</string-name>, <article-title>Bound Phenolics in Foods: A Review</article-title>, <source>Food Chemistry</source>. (<year>2014</year>) <volume>152</volume>, <fpage>46</fpage>–<lpage>55</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2013.11.093</pub-id>, 24444905.<pub-id pub-id-type="pmid">24444905</pub-id>
+</mixed-citation></ref><ref id="bib-0077"><label>77</label><mixed-citation publication-type="journal" id="cit-0077">
+<string-name name-style="western">
+<surname>Khatun</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Mollah</surname>
+<given-names>M. M. I.</given-names>
+</string-name>, <article-title>The Development of Value-Added Yogurt Based on Pumpkin Peel Powder as a Bioactive Powder</article-title>, <source>Journal of Agriculture and Food Research</source>. (<year>2024</year>) <volume>16</volume>, <elocation-id>101098</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jafr.2024.101098</pub-id>.</mixed-citation></ref><ref id="bib-0078"><label>78</label><mixed-citation publication-type="journal" id="cit-0078">
+<string-name name-style="western">
+<surname>Ti</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Deng</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Y.</given-names>
+</string-name>, <article-title>Dynamic Changes in the Free and Bound Phenolic Compounds and Antioxidant Activity of Brown Rice at Different Germination Stages</article-title>, <source>Food Chemistry</source>. (<year>2014</year>) <volume>161</volume>, <fpage>337</fpage>–<lpage>344</lpage>, <pub-id pub-id-type="doi">10.1016/j.foodchem.2014.04.024</pub-id>, 24837960.<pub-id pub-id-type="pmid">24837960</pub-id>
+</mixed-citation></ref><ref id="bib-0079"><label>79</label><mixed-citation publication-type="journal" id="cit-0079">
+<string-name name-style="western">
+<surname>Kiokias</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Oreopoulou</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>A Review of the Health Protective Effects of Phenolic Acids Against a Range of Severe Pathologic Conditions (Including Coronavirus-Based Infections)</article-title>, <source>Molecules</source>. (<year>2021</year>) <volume>26</volume>, no. 17, <pub-id pub-id-type="doi">10.3390/molecules26175405</pub-id>, 34500838.<pub-id pub-id-type="pmcid">PMC8433690</pub-id><pub-id pub-id-type="pmid">34500838</pub-id></mixed-citation></ref><ref id="bib-0080"><label>80</label><mixed-citation publication-type="journal" id="cit-0080">
+<string-name name-style="western">
+<surname>Masuzaki</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kozuka</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Okamoto</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yonamine</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tanaka</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shimabukuro</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Brown Rice-Specific <italic toggle="yes">γ</italic>-Oryzanol as a Promising Prophylactic Avenue to Protect Against Diabetes Mellitus and Obesity in Humans</article-title>, <source>Journal of Diabetes Investigation</source>. (<year>2019</year>) <volume>10</volume>, no. 1, <fpage>18</fpage>–<lpage>25</lpage>, <pub-id pub-id-type="doi">10.1111/jdi.12892</pub-id>, 29978570.<pub-id pub-id-type="pmid">29978570</pub-id>
+<pub-id pub-id-type="pmcid">PMC6319487</pub-id></mixed-citation></ref><ref id="bib-0081"><label>81</label><mixed-citation publication-type="journal" id="cit-0081">
+<string-name name-style="western">
+<surname>Hao</surname>
+<given-names>C. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>H. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ke</surname>
+<given-names>L. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yen</surname>
+<given-names>H. W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>K. P.</given-names>
+</string-name>, <article-title>Pre-Germinated Brown Rice Extract Ameliorates High-Fat Diet-Induced Metabolic Syndrome</article-title>, <source>Journal of Food Biochemistry</source>. (<year>2019</year>) <volume>43</volume>, <elocation-id>e12769</elocation-id>, <pub-id pub-id-type="doi">10.1111/jfbc.12769</pub-id>.<pub-id pub-id-type="pmid">31353547</pub-id>
+</mixed-citation></ref><ref id="bib-0082"><label>82</label><mixed-citation publication-type="journal" id="cit-0082">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yoon</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Um</surname>
+<given-names>M. Y.</given-names>
+</string-name>, <article-title>
+<italic toggle="yes">γ</italic>-Oryzanol Ameliorates Depressive Behavior in Ovariectomized Mice by Regulating Hippocampal Nitric Oxide Synthase: A Potential Therapy for Menopausal Depression</article-title>, <source>Molecular Nutrition &amp; Food Research</source>. (<year>2024</year>) <volume>68</volume>, no. 3, <elocation-id>e2300253</elocation-id>, <pub-id pub-id-type="doi">10.1002/mnfr.202300253</pub-id>, 38054627.<pub-id pub-id-type="pmid">38054627</pub-id>
+</mixed-citation></ref><ref id="bib-0083"><label>83</label><mixed-citation publication-type="journal" id="cit-0083">
+<string-name name-style="western">
+<surname>Quan</surname>
+<given-names>N. V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Xuan</surname>
+<given-names>T. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tran</surname>
+<given-names>H.-D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khanh</surname>
+<given-names>T. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dat</surname>
+<given-names>T. D.</given-names>
+</string-name>, <article-title>Contribution of Momilactones A and B to Diabetes Inhibitory Potential of Rice Bran: Evidence From In Vitro Assays</article-title>, <source>Saudi Pharmaceutical Journal</source>. (<year>2019</year>) <volume>27</volume>, no. 5, <fpage>643</fpage>–<lpage>649</lpage>, <pub-id pub-id-type="doi">10.1016/j.jsps.2019.03.006</pub-id>, 31297018.<pub-id pub-id-type="pmid">31297018</pub-id>
+<pub-id pub-id-type="pmcid">PMC6598221</pub-id></mixed-citation></ref><ref id="bib-0084"><label>84</label><mixed-citation publication-type="journal" id="cit-0084">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>W.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Phytic Acid and Its Interactions in Food Components, Health Benefits, and Applications: A Comprehensive Review</article-title>, <source>Trends in Food Science &amp; Technology</source>. (<year>2023</year>) <volume>141</volume>, <elocation-id>104201</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.tifs.2023.104201</pub-id>.</mixed-citation></ref><ref id="bib-0085"><label>85</label><mixed-citation publication-type="journal" id="cit-0085">
+<string-name name-style="western">
+<surname>Dinicola</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Unfer</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Facchinetti</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soulage</surname>
+<given-names>C. O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Greene</surname>
+<given-names>N. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bizzarri</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Laganà</surname>
+<given-names>A. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chan</surname>
+<given-names>S. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bevilacqua</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pkhaladze</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Benvenga</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stringaro</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barbaro</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Appetecchia</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aragona</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Espinola</surname>
+<given-names>M. S. B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cantelmi</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cavalli</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chiu</surname>
+<given-names>T. T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Copp</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>D′Anna</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dewailly</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Di Lorenzo</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Diamanti-Kandarakis</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marín</surname>
+<given-names>I. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hod</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kamenov</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kandaraki</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Monastra</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oliva</surname>
+<given-names>M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nestler</surname>
+<given-names>J. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nordio</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ozay</surname>
+<given-names>A. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Papalou</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Porcaro</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Prapas</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Roseff</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vazquez-Levin</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vucenik</surname>
+<given-names>I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wdowiak</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Inositols: From Established Knowledge to Novel Approaches</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2021</year>) <volume>22</volume>, no. 19, <elocation-id>10575</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms221910575</pub-id>, 34638926.<pub-id pub-id-type="pmid">34638926</pub-id>
+<pub-id pub-id-type="pmcid">PMC8508595</pub-id></mixed-citation></ref><ref id="bib-0086"><label>86</label><mixed-citation publication-type="journal" id="cit-0086">
+<string-name name-style="western">
+<surname>Baldassarre</surname>
+<given-names>M. P. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Di Tomo</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Centorame</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pandolfi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Di Pietro</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Consoli</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Formoso</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Myoinositol Reduces Inflammation and Oxidative Stress in Human Endothelial Cells Exposed In Vivo to Chronic Hyperglycemia</article-title>, <source>Nutrients</source>. (<year>2021</year>) <volume>13</volume>, no. 7, <pub-id pub-id-type="doi">10.3390/nu13072210</pub-id>, 34199095.<pub-id pub-id-type="pmcid">PMC8308270</pub-id><pub-id pub-id-type="pmid">34199095</pub-id></mixed-citation></ref><ref id="bib-0087"><label>87</label><mixed-citation publication-type="journal" id="cit-0087">
+<string-name name-style="western">
+<surname>Fijałek</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Karczmarz</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paprocka</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gutowska</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kosińska</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Świrk</surname>
+<given-names>U.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Orzechowska</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Inositol–Multidimensional Support for Metabolic and Mental Health</article-title>, <source>Medical Sciences</source>. (<year>2025</year>) <volume>29</volume>, <elocation-id>e23ms3530</elocation-id>, <pub-id pub-id-type="doi">10.54905/disssi.v29i156.e23ms3530</pub-id>.</mixed-citation></ref><ref id="bib-0088"><label>88</label><mixed-citation publication-type="journal" id="cit-0088">
+<string-name name-style="western">
+<surname>Greff</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Juhász</surname>
+<given-names>A. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Váncsa</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Váradi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sipos</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Szinte</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Horváth</surname>
+<given-names>E. M.</given-names>
+</string-name>, <article-title>Inositol Is an Effective and Safe Treatment in Polycystic Ovary Syndrome: A Systematic Review and Meta-Analysis of Randomized Controlled Trials</article-title>, <source>Reproductive Biology and Endocrinology</source>. (<year>2023</year>) <volume>21</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12958-023-01055-z</pub-id>, 36703143.<pub-id pub-id-type="pmcid">PMC9878965</pub-id><pub-id pub-id-type="pmid">36703143</pub-id></mixed-citation></ref><ref id="bib-0089"><label>89</label><mixed-citation publication-type="journal" id="cit-0089">
+<string-name name-style="western">
+<surname>Adedeji</surname>
+<given-names>O.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nathan</surname>
+<given-names>B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sunday</surname>
+<given-names>G.</given-names>
+</string-name>, <article-title>Production of a Functional Snack From Germinated Brown Rice Fermented With Baobab Pulp (Adansonia digitata L.) as a Starter</article-title>, <source>Cereal Chemistry</source>. (<year>2024</year>) <volume>101</volume>, no. 6, <fpage>1238</fpage>–<lpage>1245</lpage>, <pub-id pub-id-type="doi">10.1002/cche.10822</pub-id>.</mixed-citation></ref><ref id="bib-0090"><label>90</label><mixed-citation publication-type="journal" id="cit-0090">
+<string-name name-style="western">
+<surname>Dokduang</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Katenak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kittirat</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tomacha</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Promraksa</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Taing</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakorn</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klanrit</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Namwat</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Titapun</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Loilome</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>Chemical Composition and Anticancer Potential of Water Extracts Derived From Ground Powder of Thai Germinated Brown Rice (Oryza sativa L.)</article-title>, <source>Natural Product Research</source>. (<year>2026</year>) <volume>40</volume>, no. 8, <fpage>2152</fpage>–<lpage>2159</lpage>, <pub-id pub-id-type="doi">10.1080/14786419.2025.2457017</pub-id>, 39862045.<pub-id pub-id-type="pmid">39862045</pub-id>
+</mixed-citation></ref><ref id="bib-0091"><label>91</label><mixed-citation publication-type="journal" id="cit-0091">
+<string-name name-style="western">
+<surname>Bosco</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Consoli</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pino</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vaccalluzzo</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Caggia</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sorrenti</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Randazzo</surname>
+<given-names>C. L.</given-names>
+</string-name>, <article-title>Development of a Synbiotic Formulation Based on Germinated Brown Rice and Probiotics Suitable to Support Women’s Well-Being</article-title>, <source>Food Bioscience</source>. (<year>2025</year>) <volume>74</volume>, <elocation-id>108006</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.fbio.2025.108006</pub-id>.</mixed-citation></ref><ref id="bib-0092"><label>92</label><mixed-citation publication-type="journal" id="cit-0092">
+<string-name name-style="western">
+<surname>Jarupinthusophon</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Preechataninrat</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Anurukvorakun</surname>
+<given-names>O.</given-names>
+</string-name>, <article-title>Development of Liquid Crystal Cream Containing Germinated Brown Rice</article-title>, <source>Applied Sciences</source>. (<year>2022</year>) <volume>12</volume>, no. 21, <elocation-id>11113</elocation-id>, <pub-id pub-id-type="doi">10.3390/app122111113</pub-id>.</mixed-citation></ref><ref id="bib-0093"><label>93</label><mixed-citation publication-type="journal" id="cit-0093">
+<string-name name-style="western">
+<surname>He</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Evaluation of the Available Energy Value and Amino Acid Digestibility of Brown Rice Stored for 6 Years and Its Application in Pig Diets</article-title>, <source>Animals</source>. (<year>2023</year>) <volume>13</volume>, no. 21, <pub-id pub-id-type="doi">10.3390/ani13213381</pub-id>, 37958136.<pub-id pub-id-type="pmcid">PMC10649413</pub-id><pub-id pub-id-type="pmid">37958136</pub-id></mixed-citation></ref><ref id="bib-0094"><label>94</label><mixed-citation publication-type="journal" id="cit-0094">
+<string-name name-style="western">
+<surname>Dangmanee</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Germinated Sang Yod Brown Rice as a Novel Prebiotic for Synbiotic Dietary Supplement Development</article-title>, <source>ASEAN Journal of Scientific and Technological Reports</source>. (<year>2023</year>) <volume>27</volume>, no. 1, <fpage>37</fpage>–<lpage>43</lpage>, <pub-id pub-id-type="doi">10.55164/ajstr.v27i1.249850</pub-id>.</mixed-citation></ref><ref id="bib-0095"><label>95</label><mixed-citation publication-type="journal" id="cit-0095">
+<string-name name-style="western">
+<surname>Zakaria</surname>
+<given-names>N. N. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Desa</surname>
+<given-names>N. N. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mohamad</surname>
+<given-names>A. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jamal</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Haris</surname>
+<given-names>N. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jaafar</surname>
+<given-names>N. I. N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Daud</surname>
+<given-names>M. F.</given-names>
+</string-name>, <article-title>Antioxidant and Phytochemical Content of Commercial Brown Rice (Ecobrown) and White Rice (Jasmine, Jati Super Special and Manggo Thai) for Potential Cosmetic Rice Powder Raw Materials</article-title>, <source>Journal of Tropical Resources and Sustainable Science</source>. (<year>2020</year>) <volume>8</volume>, no. 2, <fpage>114</fpage>–<lpage>118</lpage>, <pub-id pub-id-type="doi">10.47253/jtrss.v8i2.632</pub-id>.</mixed-citation></ref><ref id="bib-0096"><label>96</label><mixed-citation publication-type="journal" id="cit-0096">
+<string-name name-style="western">
+<surname>Chai</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qi</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shan</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>X.</given-names>
+</string-name>, <article-title>Food Security: Nutritional Characteristics, Feed Utilization Status and Limiting Factors of Aged Brown Rice</article-title>, <source>Agriculture</source>. (<year>2024</year>) <volume>14</volume>, no. 6, <pub-id pub-id-type="doi">10.3390/agriculture14060858</pub-id>.</mixed-citation></ref></ref-list></back></article>

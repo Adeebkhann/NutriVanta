@@ -1,0 +1,44 @@
+{
+  "verified_open_sources": [
+    {
+      "id": "wikibooks_cookbook",
+      "publisher": "Wikibooks Cookbook",
+      "url": "https://en.wikibooks.org/wiki/Cookbook",
+      "licence": "CC BY-SA 4.0",
+      "reuse_conditions": "Attribution + ShareAlike",
+      "cuisines": ["Indian", "International"],
+      "candidates": [
+        "Cookbook:Baingan Bartha (South Indian Eggplant with Coconut and Chili) I",
+        "Cookbook:Baingan Bartha (South Indian Eggplant with Chili) II",
+        "Cookbook:Dahi Baingana (Fried Eggplant in Yogurt)",
+        "Cookbook:Gobi Bhagi (Spiced Cauliflower Stew)",
+        "Cookbook:Cauliflower Rice",
+        "Cookbook:Paneer Butter Masala",
+        "Cookbook:Matar Paneer",
+        "Cookbook:Homemade Paneer"
+      ]
+    },
+    {
+      "id": "open_recipe_data",
+      "publisher": "jakevdp/open-recipe-data (GitHub)",
+      "url": "https://github.com/jakevdp/open-recipe-data",
+      "licence": "CC BY 3.0",
+      "reuse_conditions": "Attribution",
+      "cuisines": ["International", "Mixed"],
+      "limitations": "Requires unit-to-gram parsing and Composition matching"
+    },
+    {
+      "id": "josephrmartinez_recipe_dataset",
+      "publisher": "josephrmartinez/recipe-dataset (GitHub)",
+      "url": "https://github.com/josephrmartinez/recipe-dataset",
+      "licence": "CC BY-SA 3.0",
+      "reuse_conditions": "Attribution + ShareAlike",
+      "cuisines": ["International", "Mixed"],
+      "limitations": "Requires unit-to-gram parsing and Composition matching"
+    }
+  ],
+  "excluded_sources": [
+    {"name": "RecipeNLG", "reason": "Mixed/unclear per-recipe provenance and non-commercial constraints"},
+    {"name": "Copyrighted food blogs / paywalled sites", "reason": "No open redistribution licence"}
+  ]
+}

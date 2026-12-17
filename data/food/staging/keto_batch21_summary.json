@@ -1,0 +1,10 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 21: Nutrition Calculation Engine & Multi-Source Integration",
+  "date": "2026-12-17",
+  "open_recipe_corpus": {
+    "records_inspected": 3013,
+    "eligibility_status": "unmapped_ingredient",
+    "exact_reason": "data/recipes.jsonl stores only {qty, unit} in ingredients without ingredient names; names reside separately in data/text/en/."
+  },
+  "staged_keto_count": 0
+}

@@ -1,0 +1,162 @@
+{
+ "recipe_id": "NV-REC-006",
+ "recipe_name": "Chana masala",
+ "recipe_source": "original_demonstration",
+ "recipe_source_id": null,
+ "licence": "NutriVanta project content; no third-party recipe copied. Ingredient data: see food records (CoFID OGL v3.0 / USDA CC0).",
+ "recipe_version": "0.1",
+ "ingredients": [
+  "Chickpeas, Kabuli, whole, dried, raw",
+  "Onion, red, raw",
+  "Tomato, raw",
+  "Ginger root, raw",
+  "Garlic, raw",
+  "Cumin seed",
+  "Turmeric, ground",
+  "Salt, table",
+  "Sunflower oil (linoleic approx. 65%)"
+ ],
+ "ingredient_food_ids": [
+  "NV-FOOD-014",
+  "NV-FOOD-020",
+  "NV-FOOD-021",
+  "NV-FOOD-055",
+  "NV-FOOD-056",
+  "NV-FOOD-051",
+  "NV-FOOD-052",
+  "NV-FOOD-050",
+  "NV-FOOD-047"
+ ],
+ "ingredient_quantities": [
+  200,
+  100,
+  150,
+  8,
+  8,
+  3,
+  2,
+  6,
+  15
+ ],
+ "quantity_units": [
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g"
+ ],
+ "raw_edible_weight": {
+  "total_g": 492,
+  "note": "Authored input weights of the edible part. Excludes water. Not weighed in a kitchen."
+ },
+ "preparation_method": "Soak chickpeas; cook fully in water. Simmer with fried onion, tomato and spices.",
+ "cooking_notes": "Not cooked or tested.",
+ "water_added": {
+  "ml": 800,
+  "measured": false
+ },
+ "oil_added": {
+  "g": 15
+ },
+ "salt_added": {
+  "g": 6
+ },
+ "final_yield_if_measured": null,
+ "serving_definition": "1 of 4 equal shares of the batch (authored; no gram portion or household measure claimed)",
+ "dietary_tags": [
+  "vegetarian",
+  "vegan"
+ ],
+ "allergen_status": {
+  "gluten": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "milk": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "peanut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "tree_nut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "soy": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "sesame": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "mustard": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-014",
+    "NV-FOOD-051",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  }
+ },
+ "missing_data_status": [
+  "cooked yield not measured",
+  "no nutrient retention factors",
+  "cross-contact not assessed",
+  "onion/garlic and other observance rules not assessed"
+ ],
+ "author": "Original demonstration recipe drafted by Claude Code (AI) for NutriVanta, 2026-12-14",
+ "independent_checker": null,
+ "review_status": "candidate_not_checked"
+}

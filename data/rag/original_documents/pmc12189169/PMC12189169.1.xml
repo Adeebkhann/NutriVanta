@@ -1,0 +1,759 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="mnfr70096" xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Nutr Food Res</journal-id><journal-id journal-id-type="iso-abbrev">Mol Nutr Food Res</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101231818</journal-id><journal-id journal-id-type="publisher-id">MNFR</journal-id><journal-title-group><journal-title>Molecular Nutrition &amp; Food Research</journal-title></journal-title-group><issn pub-type="ppub">1613-4125</issn><issn pub-type="epub">1613-4133</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12189169</article-id><article-id pub-id-type="pmcid-ver">PMC12189169.1</article-id><article-id pub-id-type="pmcaid">12189169</article-id><article-id pub-id-type="pmcaiid">12189169</article-id><article-id pub-id-type="pmid">40320969</article-id><article-id pub-id-type="doi">10.1002/mnfr.70096</article-id><article-id pub-id-type="publisher-id">MNFR70096</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Short Communication</subject></subj-group><subj-group subj-group-type="heading"><subject>Short Communication</subject></subj-group></article-categories><title-group><article-title>Dietary Adaptation of Non‐Heme Iron Absorption in Vegans: A Controlled Trial</article-title></title-group><contrib-group><contrib id="mnfr70096-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>López‐Moreno</surname><given-names initials="M">Miguel</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0553-6210</contrib-id><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mnfr70096-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>miguel.lopez@ufv.es</email></address></contrib><contrib id="mnfr70096-cr-0002" contrib-type="author"><name name-style="western"><surname>Viña</surname><given-names initials="I">Isabel</given-names></name><xref rid="mnfr70096-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mnfr70096-cr-0003" contrib-type="author"><name name-style="western"><surname>Marrero‐Fernández</surname><given-names initials="P">Paula</given-names></name><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mnfr70096-cr-0004" contrib-type="author"><name name-style="western"><surname>Galiana</surname><given-names initials="C">Carla</given-names></name><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="mnfr70096-cr-0005" contrib-type="author"><name name-style="western"><surname>Bertotti</surname><given-names initials="G">Gabriele</given-names></name><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mnfr70096-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mnfr70096-cr-0006" contrib-type="author"><name name-style="western"><surname>Roldán‐Ruiz</surname><given-names initials="A">Alberto</given-names></name><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mnfr70096-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mnfr70096-cr-0007" contrib-type="author"><name name-style="western"><surname>Garcés‐Rimón</surname><given-names initials="M">Marta</given-names></name><xref rid="mnfr70096-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mnfr70096-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="mnfr70096-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Diet</named-content>
+<named-content content-type="organisation-division">Planetary Health and Performance</named-content>
+<named-content content-type="organisation-division">Faculty of Health Sciences</named-content>
+<institution>Universidad Francisco de Vitoria</institution>
+<city>Pozuelo de Alarcón</city>
+<country country="ES">Spain</country>
+</aff><aff id="mnfr70096-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Physiotherapy</named-content>
+<named-content content-type="organisation-division">Faculty of Health Sciences</named-content>
+<institution>Universidad Francisco de Vitoria</institution>
+<city>Pozuelo de Alarcón</city>
+<country country="ES">Spain</country>
+</aff><aff id="mnfr70096-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>IVB Wellness Lab</institution>
+<city>Valencia</city>
+<country country="ES">Spain</country>
+</aff><aff id="mnfr70096-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Grupo de Investigación en Biotecnología Alimentaria</named-content>
+<institution>Universidad Francisco de Vitoria</institution>
+<city>Pozuelo de Alarcón</city>
+<country country="ES">Spain</country>
+</aff><pub-date pub-type="epub"><day>05</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>6</month><year>2025</year></pub-date><volume>69</volume><issue seq="60">12</issue><issue-id pub-id-type="pmc-issue-id">491328</issue-id><issue-id pub-id-type="doi">10.1002/mnfr.v69.12</issue-id><elocation-id>e70096</elocation-id><history><date date-type="rev-recd"><day>27</day><month>3</month><year>2025</year></date><date date-type="received"><day>18</day><month>1</month><year>2025</year></date><date date-type="accepted"><day>17</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>06</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>26</day><month>06</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-06-26 10:25:14.670"><day>26</day><month>06</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Molecular Nutrition &amp; Food Research</italic> published by Wiley‐VCH GmbH</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MNFR-69-e70096.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MNFR-69-e70096.pdf"/><abstract><title>ABSTRACT</title><p>Non‐heme iron, mainly from plant foods, is theoretically less bioavailable than heme iron from animal food, which might increase the risk of iron deficiency in vegans. This study aimed to evaluate acute changes in plasma iron levels following non‐heme iron intake in vegans compared with omnivores and to explore the mechanisms regulating these changes. Twenty‐seven participants (18–30 years old) were divided into vegans and omnivores. After baseline measurements (body composition, blood pressure, and blood biomarkers), the participants consumed 150 g of pistachios. Blood samples were taken at baseline, 120 and 150 min after consumption to measure serum iron. The main outcome was the area under the curve (AUC) of serum iron The AUC for serum iron was significantly higher in vegans (1002.8 ± 143.9 µmol/L/h) compared to omnivores (853 ± 268.2 µmol/L/h) (<italic toggle="yes">p</italic> = 0.04; ES: 0.68). Multivariate regression analysis identified significant associations with hepcidin levels (<italic toggle="yes">β</italic> = −0.5, <italic toggle="yes">p</italic> = 0.03) and basal iron levels in the vegan group. This study demonstrates higher non‐heme iron absorption in vegans compared to omnivores, highlighting the physiological adaptations involved in iron metabolism in plant‐based diets. Larger longitudinal studies are needed to confirm these findings and assess plant‐based diets' long‐term effects on iron metabolism.</p></abstract><abstract id="mnfr70096-abs-0001" abstract-type="graphical"><p>This study investigated how non‐heme iron from plant foods is absorbed in vegans compared to omnivores. After consuming pistachios, vegans showed a greater increase in blood iron levels. This may reflect physiological adaptations in iron metabolism, including lower hepcidin levels that promote iron absorption. The findings suggest that plant‐based diets can support efficient iron regulation.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MNFR-69-e70096-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mnfr70096-kwd-0001">hepcidin</kwd><kwd id="mnfr70096-kwd-0002">iron absorption</kwd><kwd id="mnfr70096-kwd-0003">non‐heme iron</kwd><kwd id="mnfr70096-kwd-0004">plant‐based diets</kwd><kwd id="mnfr70096-kwd-0005">vegan diet</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Francisco Vitoria University (UFV)</funding-source></award-group></funding-group><counts><fig-count count="2"/><table-count count="4"/><page-count count="8"/><word-count count="6439"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.7 mode:remove_FC converted:25.06.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mnfr70096-cit-0001">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>López‐Moreno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Viña</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Marrero‐Fernández</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Galiana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bertotti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Roldán‐Ruiz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Garcés‐Rimón</surname>
+</string-name>, <article-title>Dietary Adaptation of Non‐Heme Iron Absorption in Vegans: A Controlled Trial</article-title>. <source>Mol. Nutr. Food Res.</source>
+<year>2025</year>, <volume>69</volume>, <elocation-id>e70096</elocation-id>. <pub-id pub-id-type="doi">10.1002/mnfr.70096</pub-id>
+<pub-id pub-id-type="pmid">40320969</pub-id>
+<pub-id pub-id-type="pmcid">PMC12189169</pub-id></mixed-citation>
+</p><fn-group><fn id="mnfr70096-note-0001"><p>
+<bold>Funding</bold>: This work was supported by Francisco Vitoria University (UFV) under the AGL‐2024‐46 project.</p></fn><fn id="mnfr70096-note-0002"><p>[Correction added on 8 May 2025 after first online publication: Correction in Table 1 asterisks have been removed]</p></fn></fn-group></notes></front><body><sec id="mnfr70096-sec-0010"><label>1</label><title>Introduction</title><p>Plant‐based diets have received increasing attention due to their potential benefits for both health and environmental sustainability [<xref rid="mnfr70096-bib-0001" ref-type="bibr">1</xref>, <xref rid="mnfr70096-bib-0002" ref-type="bibr">2</xref>]. These dietary patterns are characterized by prioritizing the consumption of plant‐based foods and include different approaches, such as the vegetarian diet, which excludes meat and fish but often includes dairy products and eggs; and the vegan diet, which excludes all animal products, including meat, dairy products, eggs and honey [<xref rid="mnfr70096-bib-0003" ref-type="bibr">3</xref>]. Iron is found among the critical nutrients in these diets, which is primarily found as non‐heme iron [<xref rid="mnfr70096-bib-0004" ref-type="bibr">4</xref>, <xref rid="mnfr70096-bib-0005" ref-type="bibr">5</xref>]. As a result, individuals who follow vegetarian or vegan diets might face an increased risk of iron deficiency [<xref rid="mnfr70096-bib-0006" ref-type="bibr">6</xref>]. However, iron intake is often higher in vegetarians, as legumes, nuts, and whole grains are rich sources of iron. Despite the lower bioavailability of non‐heme iron, this higher intake may help mitigate the risk of iron deficiency [<xref rid="mnfr70096-bib-0007" ref-type="bibr">7</xref>]. In fact, the European Food Safety Authority (EFSA) does not establish separate dietary reference values for vegetarians, as the overall bioavailability of iron from vegetarian diets is not considered substantially different [<xref rid="mnfr70096-bib-0008" ref-type="bibr">8</xref>, <xref rid="mnfr70096-bib-0009" ref-type="bibr">9</xref>]. This risk is particularly associated when dietary iron requirements are not adequately met, beyond the source of dietary iron, which can lead to iron deficiency anemia, the most advanced stage of iron deficiency [<xref rid="mnfr70096-bib-0010" ref-type="bibr">10</xref>].</p><p>The bioavailability of iron in plant sources is generally lower than animal sources, largely due to the presence of certain compounds, often called “anti‐nutrients,” such as phytates, oxalic acid, and other dietary factors as polyphenols [<xref rid="mnfr70096-bib-0011" ref-type="bibr">11</xref>, <xref rid="mnfr70096-bib-0012" ref-type="bibr">12</xref>]. These compounds can bind to iron, forming complexes that reduce its intestinal absorption [<xref rid="mnfr70096-bib-0013" ref-type="bibr">13</xref>]. However, the interaction between these compounds and iron metabolism is complex. For instance, phytates have been shown to induce physiological adaptations that enhance intestinal iron absorption, partially compensating their inhibitory effects on bioavailability [<xref rid="mnfr70096-bib-0014" ref-type="bibr">14</xref>]. One of these adaptations may involve lower levels of hepcidin, a hormone synthesized and secreted by hepatocytes that plays a central role in iron homeostasis.  Hepcidin regulation is particularly significant in states of increased iron demand [<xref rid="mnfr70096-bib-0015" ref-type="bibr">15</xref>]. Hepcidin is a key regulator of iron homeostasis. It primarily functions by binding to ferroportin, an iron export protein found on the surface of enterocytes and macrophages, triggering its internalization into the cell [<xref rid="mnfr70096-bib-0016" ref-type="bibr">16</xref>]. Increased iron stores and inflammation enhance hepcidin expression, while reduced iron stores, hypoxia, and hormonal factors (such as testosterone) lower its expression [<xref rid="mnfr70096-bib-0017" ref-type="bibr">17</xref>]. For example, during pregnancy, plasma hepcidin levels naturally decrease, promoting higher intestinal iron absorption and greater mobilization of stored iron, as reflected by changes in ferritin levels [<xref rid="mnfr70096-bib-0018" ref-type="bibr">18</xref>]. The absorption mechanisms of heme and non‐heme iron differ, as heme iron is more efficiently absorbed through the heme carrier protein (HCP1), whereas non‐heme iron must be reduced to its ferrous form before being absorbed via the divalent metal transporter 1 (DMT1) [<xref rid="mnfr70096-bib-0019" ref-type="bibr">19</xref>], In addition, plant‐based foods often contain higher levels of vitamin C, a compound that can increase the absorption of non‐heme iron by 8%–20% [<xref rid="mnfr70096-bib-0020" ref-type="bibr">20</xref>]. The regulation of these transporters, along with hepcidin's role in modulating ferroportin, represents a key mechanism likely influenced by dietary habits and the resulting availability of iron in the diet.</p><p>Previous studies have evaluated iron absorption in individuals following diets with low iron bioavailability [<xref rid="mnfr70096-bib-0021" ref-type="bibr">21</xref>], such as lacto‐ovo‐vegetarian diets [<xref rid="mnfr70096-bib-0022" ref-type="bibr">22</xref>]. However, in these cases, the participants were not previously vegetarian or vegan, making it difficult to identify potential long‐term physiological adaptations. To the authors' knowledge, to date no clinical trial has evaluated acute changes in plasma iron levels following the intake of non‐heme iron in individuals who were already vegan, compared to omnivores. The main objective of this study was to evaluate acute changes in plasma iron levels in response to non‐heme iron intake in vegans compared to omnivores and to explore the physiological mechanisms underlying their regulation.</p></sec><sec id="mnfr70096-sec-0020"><label>2</label><title>Participants and Methods</title><p>Participants aged 18–30 years were recruited during September and October 2024 through public announcements and flyers located on the university campus (Universidad Francisco de Vitoria, Madrid). The sample size was estimated with the G*Power software (3.1.9.7; Heinrich Heine University of Düsseldorf, Germany), assuming a medium effect size, a statistical power of 90% and an <italic toggle="yes">α</italic> error probability of 0.05, which indicated that at least 26 participants needed to be included [<xref rid="mnfr70096-bib-0021" ref-type="bibr">21</xref>]. Vegan participants were required to have adhered to a diet free of animal‐derived foods, including meat, fish, dairy, eggs, and other animal‐based products, over the past 6 months. In contrast, omnivorous participants were required to have consistently followed a diet that included both animal and plant‐based foods during the same period. Adherence was verified through dietary records and participant interviews to ensure consistency in following either the vegan or omnivorous diet. Additional inclusion criteria applied to both groups were non‐smoking status and low alcohol consumption (less than 10 g of alcohol per day). Exclusion criteria included pregnancy or breastfeeding, blood donation within the past 6 months, use of medications or supplements known to interfere with iron absorption in the past 6 months (e.g., antacids, proton pump inhibitors, calcium or zinc supplements, antibiotics), consumption of iron supplements in the past 6 months, any gastrointestinal condition that could affect dietary iron absorption (including celiac disease, inflammatory bowel disease [IBD], gastric bypass surgery, and chronic gastritis), or any known allergy to soy or nuts. Participant eligibility was assessed through an ad hoc pre‐participation questionnaire and screening. Prior to enrollment, eligible participants were thoroughly informed about the potential risks and possible discomforts associated with the research protocol. Subsequently, they were asked to provide written informed consent to participate in the study. The study protocol and design were approved from the Ethics Committee of the University Francisco de Vitoria (32/2024) and fully adhered to the ethical principles outlined in the 1964 Declaration of Helsinki, including its most recent revision (2013).</p><sec id="mnfr70096-sec-0030"><label>2.1</label><title>Study Protocol</title><p>The study consisted of a single visit to the Exercise Physiology Research Laboratory at Francisco de Vitoria University. Initially, participants completed a validated 93‐item food frequency questionnaire to confirm their dietary patterns and ensure compliance with the study's inclusion criteria [<xref rid="mnfr70096-bib-0023" ref-type="bibr">23</xref>]. Thereafter, blood pressure measurements, body composition analysis, and baseline blood sample collection were performed. Body mass, body fat mass, body fat percentage, and musculoskeletal mass were measured using electrical bioimpedance analysis (Inbody Co., Ltd., Seoul, Korea) with manufacturer‐specific predictive equations. To ensure accurate and reliable measurements, participants adhered to specific conditions, including overnight fasting, refraining from strenuous activity, and avoiding alcohol and caffeine intake for 24 h before testing. All measurements were conducted in a controlled environment. Systolic blood pressure (SBP), diastolic blood pressure (DBP), and resting heart rate were then measured in triplicate using a digital sphygmomanometer (Omron, Japan). Anthropometric assessments by bioimpedance followed previously described standards [<xref rid="mnfr70096-bib-0024" ref-type="bibr">24</xref>]. Body height was measured with the participant standing fully erect, feet together, and head aligned in the Frankfort plane, and arms hanging naturally, and was recorded with millimeter accuracy (0.1 cm). Body mass index (BMI) was calculated using the formula weight (kg)/[height (m)<sup>2</sup>]. A basal blood sample was also collected before the administration of the test meal.</p><p>Following these measurements, participants consumed 150 g of pistachios (approximately 79 g of edible portion) as a dietary source of non‐heme iron [<xref rid="mnfr70096-bib-0025" ref-type="bibr">25</xref>]. The edible portion was calculated by subtracting the remaining pistachios after consumption from the total amount served to the participants. The iron content of the test meal was calculated to be 5.7 mg (± 0.6 mg/100 g), previously quantified by a certified laboratory (Laboratorio KUDAM S.L., Valencia). Subsequently, blood samples were collected 120 and 150 min after ingestion of the test meal. During this period, participants remained at rest in the laboratory and were not allowed to consume any food or drink other than water. Participants were also instructed to avoid physical activity before and during the testing session to ensure standardized conditions for measuring changes in plasma iron levels.</p></sec><sec id="mnfr70096-sec-0040"><label>2.2</label><title>Blood Sample Analysis</title><p>The analysis of the biomarkers was carried out by authorized personnel at a certified clinical laboratory in Madrid, Spain (Megalab S.L.), using fasting venous blood samples. The following baseline parameters were determined: erythrocytes (10<sup>6</sup>/µL), hemoglobin (g/dL), hematocrit (%), mean corpuscular volume (MCV, fL), mean corpuscular hemoglobin (MCH, pg), mean corpuscular hemoglobin concentration (MCHC, g/dL), red cell distribution width (RDW, %), and ferritin (ng/mL). Iron levels (µg/dL) were measured at 0, 120, and 150 min. Blood samples for hepcidin and soluble transferrin receptor (sTfR) measurements were centrifuged, and the resulting serum was aliquoted into microcentrifuge tubes and stored at −20°C until analysis. Hepcidin and sTfR levels were quantified using enzyme‐linked immunosorbent assay (ELISA) kits obtained from Elabscience Biotechnology Co., Ltd. (Wuhan, China). The hepcidin kit had a measurement range of 0.78–50 ng/mL, with a sensitivity of 0.32 ng/mL, and a coefficient of variation under 10%. Similarly, the sTfR kit had a measurement range of 6.25–400 ng/mL, a sensitivity of 3.75 ng/mL, and a coefficient of variation of less than 10%. All procedures were performed according to the manufacturer's instructions. Measurement of hepcidin and sTfR were performed spectrophotometrically at a wavelength of 450 nm using a multimode plate reader (Biotek HT Sinergy, Vermont, VT, USA). This procedure was carried out in the Biochemistry Laboratory of the Francisco de Vitoria University.</p></sec><sec id="mnfr70096-sec-0050"><label>2.3</label><title>Statistical Analysis</title><p>The statistical analysis was performed using GraphPad Prism 6 (GraphPad Software, Inc.) and IBM Statistical Package for the Social Sciences (SPSS) version 22.0 (IBM, Chicago, IL, USA). Continuous variables are presented as mean ± standard deviation (SD). The normality of the data for each variable was assessed using the Shapiro‐Wilk test. Baseline characteristics were compared by Student's <italic toggle="yes">t</italic> test or Mann–Whitney <italic toggle="yes">U</italic> test, depending on the distribution of the variables. Univariate regression models were used to examine the potential influence of clinical, anthropometric, dietary, and biochemical variables on the area under the curve (AUC) of serum iron. Variables that showed a significant relationship were included in a multivariate regression model, adjusted for potential confounders such as age, sex, and BMI. The results were presented as the unstandardized regression coefficient (<italic toggle="yes">B</italic>) in the univariate model, the standardized regression coefficient (<italic toggle="yes">β</italic>) in the multivariate model, together with the corresponding 95% confidence interval (CI), and the change in the <italic toggle="yes">R</italic>‐squared coefficient of determination after inclusion of each variable. The models were calculated separately for the entire group of participants and for the vegan and omnivore subgroups.</p><p>Effect size (ES) was assessed using Cohen's <italic toggle="yes">d</italic> for normally distributed variables, with the following interpretation criteria: trivial (0–0.19), small (0.20–0.49), medium (0.50–0.79), and large (≥0.80) [<xref rid="mnfr70096-bib-0026" ref-type="bibr">26</xref>]. For non‐normally distributed variables, the effect size was assessed by the probability of superiority (PS), with the following criteria: no effect (PS &lt; 0.56), small effect (PS ≥ 0.56), medium effect (PS ≥ 0.64), and large effect (PS ≥ 0.71) [<xref rid="mnfr70096-bib-0027" ref-type="bibr">27</xref>]. Statistical significance was set at <italic toggle="yes">p</italic> ≤ 0.05.</p></sec></sec><sec id="mnfr70096-sec-0060"><label>3</label><title>Results</title><p>Of the 65 individuals who underwent the initial screening, 38 did not meet the inclusion criteria. Exclusions were mainly due to scheduling conflicts that prevented attendance at the tests (<italic toggle="yes">n</italic> = 10), following a vegetarian diet (<italic toggle="yes">n</italic> = 8), taking iron supplements (<italic toggle="yes">n</italic> = 6), having gastrointestinal conditions that could affect dietary iron absorption (<italic toggle="yes">n</italic> = 6), undergoing a blood transfusion in the past 6 months (<italic toggle="yes">n</italic> = 4), being smokers (<italic toggle="yes">n</italic> = 2), and having a peanut allergy (<italic toggle="yes">n</italic> = 2). Consequently, a total of 27 subjects were enrolled in the study. Regarding sex, there was a similar distribution between the individuals in the omnivorous group (71% female) and those in the vegan group (69% female). Table <xref rid="mnfr70096-tbl-0001" ref-type="table">1</xref> presents the age, anthropometric data, and laboratory measurements of the study participants at baseline. No significant differences were observed between the groups for any of the baseline analyzed parameters, except for hepcidin levels, which were significantly lower in the vegan participants (<italic toggle="yes">p</italic> = 0.02; PS = 0.58).</p><table-wrap position="float" id="mnfr70096-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline characteristics of participants including demographic, anthropometric, hematological, and biochemical parameters.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">Omnivorous (<italic toggle="yes">n</italic> = 14; 10 F, 4 M)</th><th align="center" rowspan="1" colspan="1">Vegan (<italic toggle="yes">n</italic> = 13; 9 F, 4 M)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">26.6 ± 3.70</td><td align="center" rowspan="1" colspan="1">28.0 ± 4.69</td><td align="center" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight (kg)</td><td align="center" rowspan="1" colspan="1">66.9 ± 15.5</td><td align="center" rowspan="1" colspan="1">66.1 ± 9.86</td><td align="center" rowspan="1" colspan="1">0.88</td></tr><tr><td align="left" rowspan="1" colspan="1">BMI</td><td align="center" rowspan="1" colspan="1">22.7 ± 2.65</td><td align="center" rowspan="1" colspan="1">22.3 ±2.30</td><td align="center" rowspan="1" colspan="1">0.68</td></tr><tr><td align="left" rowspan="1" colspan="1">Musculoskeletal mass (kg)</td><td align="center" rowspan="1" colspan="1">29.6 ± 8.95</td><td align="center" rowspan="1" colspan="1">30.6 ± 5.70</td><td align="center" rowspan="1" colspan="1">0.73</td></tr><tr><td align="left" rowspan="1" colspan="1">Body fat (kg)</td><td align="center" rowspan="1" colspan="1">13.7 ± 3.93</td><td align="center" rowspan="1" colspan="1">11.2 ± 4.65</td><td align="center" rowspan="1" colspan="1">0.15</td></tr><tr><td align="left" rowspan="1" colspan="1">Body fat (%)</td><td align="center" rowspan="1" colspan="1">20.9 ± 5.7</td><td align="center" rowspan="1" colspan="1">16.9 ± 6.24</td><td align="center" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">SBP (mmHg)</td><td align="center" rowspan="1" colspan="1">126.9 ± 19.8</td><td align="center" rowspan="1" colspan="1">120.3 ± 14.2</td><td align="center" rowspan="1" colspan="1">0.33</td></tr><tr><td align="left" rowspan="1" colspan="1">DBP (mmHg)</td><td align="center" rowspan="1" colspan="1">73.9 ± 9.36</td><td align="center" rowspan="1" colspan="1">70.4 ± 11.2</td><td align="center" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">Heart rate (bpm)</td><td align="center" rowspan="1" colspan="1">67.7 ± 15.5</td><td align="center" rowspan="1" colspan="1">61.4 ± 5.5</td><td align="center" rowspan="1" colspan="1">0.17</td></tr><tr><td align="left" rowspan="1" colspan="1">Erythrocytes (10<sup>6</sup>/µL)</td><td align="center" rowspan="1" colspan="1">4.59 ± 0.31</td><td align="center" rowspan="1" colspan="1">4.67 ± 0.39</td><td align="center" rowspan="1" colspan="1">0.56</td></tr><tr><td align="left" rowspan="1" colspan="1">Hemoglobin (g/dL)</td><td align="center" rowspan="1" colspan="1">13.8 ± 1.01</td><td align="center" rowspan="1" colspan="1">14.3 ± 1.32</td><td align="center" rowspan="1" colspan="1">0.29</td></tr><tr><td align="left" rowspan="1" colspan="1">Hematocrit (%)</td><td align="center" rowspan="1" colspan="1">41.0 ± 2.57</td><td align="center" rowspan="1" colspan="1">42.0 ± 3.68</td><td align="center" rowspan="1" colspan="1">0.44</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">89.2 ± 3.78</td><td align="center" rowspan="1" colspan="1">90.2 ± 8.56</td><td align="center" rowspan="1" colspan="1">0.06</td></tr><tr><td align="left" rowspan="1" colspan="1">MCH (pg)</td><td align="center" rowspan="1" colspan="1">30.1 ± 1.63</td><td align="center" rowspan="1" colspan="1">30.7 ± 3.02</td><td align="center" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">33.6 ± 0.63</td><td align="center" rowspan="1" colspan="1">34.0 ± 0.57</td><td align="center" rowspan="1" colspan="1">0.10</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW (%)</td><td align="center" rowspan="1" colspan="1">13.5 ± 0.73</td><td align="center" rowspan="1" colspan="1">13.1 ± 0.89</td><td align="center" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" rowspan="1" colspan="1">Ferritin (ng/mL)</td><td align="center" rowspan="1" colspan="1">70.4 ± 61.2</td><td align="center" rowspan="1" colspan="1">99.2 ± 102.7</td><td align="center" rowspan="1" colspan="1">0.35</td></tr><tr><td align="left" rowspan="1" colspan="1">Hepcidin (ng/mL)</td><td align="center" rowspan="1" colspan="1">24.3 ± 9.0</td><td align="center" rowspan="1" colspan="1">13.6 ± 8.0</td><td align="center" rowspan="1" colspan="1">0.02</td></tr><tr><td align="left" rowspan="1" colspan="1">sTRF (mg/L)</td><td align="center" rowspan="1" colspan="1">2.0 ± 2.5</td><td align="center" rowspan="1" colspan="1">3.8 ± 1.5</td><td align="center" rowspan="1" colspan="1">0.24</td></tr></tbody></table><table-wrap-foot><fn id="mnfr70096-tbl1-note-0001"><p>
+<italic toggle="yes">Note</italic>: Mean ± standard deviation (SD).</p></fn><fn id="mnfr70096-tbl1-note-0002"><p>Abbreviations: BMI, body mass index; DBP, diastolic blood pressure; F, female; M, male; MCH, mean corpuscular hemoglobin; MCHC, mean corpuscular hemoglobin concentration; MCV, mean corpuscular volume; RDW, red cell distribution width; SBP, systolic blood pressure; sTfR, soluble transferrin receptor.</p></fn><fn id="mnfr70096-tbl1-note-0003"><p>*Significant differences using Student's <italic toggle="yes">t</italic>‐test, <italic toggle="yes">p</italic> &lt; 0.05.</p></fn><fn id="mnfr70096-tbl1-note-0004"><p>**Significant differences using the Mann–Whitney <italic toggle="yes">U</italic> test, <italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>Figure <xref rid="mnfr70096-fig-0001" ref-type="fig">1</xref> illustrates the serum iron curves for the vegan and omnivorous groups at baseline and after the test meal. Baseline iron levels, as well as levels measured at 120 and 150 min after consumption of the test meal, did not differ between groups (<italic toggle="yes">p</italic> &gt; 0.05) (Table <xref rid="mnfr70096-tbl-0002" ref-type="table">2</xref>). The increase in iron levels at 120 min after the test meal consumption was higher in vegan participants (17.3 µg/dL ± 9.9) compared to omnivorous participants (7.4 µg/dL ± 6.8) (<italic toggle="yes">p</italic> = 0.03; ES: 0.39). However, no differences between groups were observed in the increase of iron levels 150 min after the test meal consumption (<italic toggle="yes">p</italic> &gt; 0.05). The AUC for serum iron was significantly higher in vegan participants (1002.8 ± 143.9 µmol/L/h) compared to omnivorous participants (853 ± 268.2 µmol/L/h) (<italic toggle="yes">p</italic> = 0.04; ES: 0.68).</p><fig position="float" fig-type="FIGURE" id="mnfr70096-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Iron blood levels after the consumption of a test meal in omnivorous (<italic toggle="yes">n</italic> = 13) and vegans (<italic toggle="yes">n</italic> = 14) groups. The Values representing biological replicates are expressed as means ± standard deviation (SD). Significant differences using Student's <italic toggle="yes">t</italic>‐test, <italic toggle="yes">p</italic> &lt; 0.05.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MNFR-69-e70096-g001.jpg"/></fig><table-wrap position="float" id="mnfr70096-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Baseline and post‐meal iron levels, iron changes, and AUC for serum iron.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">
+<p>Omnivorous (<italic toggle="yes">n</italic> = 14)</p>
+<p>Mean ± SD</p>
+</th><th align="center" rowspan="1" colspan="1">
+<p>Vegan (<italic toggle="yes">n</italic> = 13)</p>
+<p>Mean ± SD</p>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" rowspan="1" colspan="1">ES</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Basal iron</td><td align="center" rowspan="1" colspan="1">80.8 ± 25.8</td><td align="center" rowspan="1" colspan="1">87.4 ± 11.9</td><td align="center" rowspan="1" colspan="1">0.39</td><td align="center" rowspan="1" colspan="1">0.32</td></tr><tr><td align="left" rowspan="1" colspan="1">Iron (120 min)</td><td align="center" rowspan="1" colspan="1">87.8 ± 29.6</td><td align="center" rowspan="1" colspan="1">105.0 ± 17.8</td><td align="center" rowspan="1" colspan="1">0.08</td><td align="center" rowspan="1" colspan="1">0.70</td></tr><tr><td align="left" rowspan="1" colspan="1">Δ Iron (120 min)</td><td align="center" rowspan="1" colspan="1">7.4 ± 6.8</td><td align="center" rowspan="1" colspan="1">17.3 ± 9.9</td><td align="center" rowspan="1" colspan="1">0.03*</td><td align="center" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">Iron (150 min)</td><td align="center" rowspan="1" colspan="1">82.1 ± 28.6</td><td align="center" rowspan="1" colspan="1">98.2 ± 18.5</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">0.66</td></tr><tr><td align="left" rowspan="1" colspan="1">Δ Iron (150 min)</td><td align="center" rowspan="1" colspan="1">5.4 ± 6.7</td><td align="center" rowspan="1" colspan="1">6.8 ± 7.9</td><td align="center" rowspan="1" colspan="1">0.40</td><td align="center" rowspan="1" colspan="1">0.16</td></tr><tr><td align="left" rowspan="1" colspan="1">iAUC (µmol/L/h)</td><td align="center" rowspan="1" colspan="1">853.9 ± 268.2</td><td align="center" rowspan="1" colspan="1">1002.8 ± 143.9</td><td align="center" rowspan="1" colspan="1">0.04*</td><td align="center" rowspan="1" colspan="1">0.68</td></tr></tbody></table><table-wrap-foot><fn id="mnfr70096-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: Mean (µg/dL) ± standard deviation (SD).</p></fn><fn id="mnfr70096-tbl2-note-0002"><p>Abbreviations: ES, effect size; iAUC, area under curve for serum iron.</p></fn><fn id="mnfr70096-tbl2-note-0003"><p>*Significant differences using Student's <italic toggle="yes">t</italic>‐test, <italic toggle="yes">p</italic> &lt; 0.05.</p></fn><fn id="mnfr70096-tbl2-note-0004"><p>**Significant differences using the Mann–Whitney <italic toggle="yes">U</italic> test, <italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>In univariate regression analyses including all participants, a higher AUC for serum iron values was associated with lower levels of hemoglobin (<italic toggle="yes">B</italic> = −64.5, <italic toggle="yes">p</italic> = 0.01), MCHC (<italic toggle="yes">B</italic> = −264.3, <italic toggle="yes">p</italic> = 0.02), RDW (<italic toggle="yes">B</italic> = −24.7, <italic toggle="yes">p</italic> = 0.01), ferritin (<italic toggle="yes">B</italic> = −38.5, <italic toggle="yes">p</italic> = 0.02), and basal iron (<italic toggle="yes">B</italic> = −9.7, <italic toggle="yes">p</italic> &lt; 0.01). In omnivorous participants, the AUC for serum iron values was related to MCV (<italic toggle="yes">B</italic> = 46.5, <italic toggle="yes">p</italic> &lt; 0.01), lower levels of RDW (<italic toggle="yes">B</italic> = −57.2, <italic toggle="yes">p</italic> &lt; 0.01), and basal iron (<italic toggle="yes">B</italic> = −9.3, <italic toggle="yes">p</italic> &lt; 0.01). Among vegan participants, the AUC for serum iron values was inversely correlated with the levels of hemoglobin (<italic toggle="yes">B</italic> = −95.4, <italic toggle="yes">p</italic> &lt; 0.01), MCH (<italic toggle="yes">B</italic> = −116.4, <italic toggle="yes">p</italic> = 0.03), MCHC (<italic toggle="yes">B</italic> = −163.3, <italic toggle="yes">p</italic> = 0.02), hepdicin (<italic toggle="yes">B</italic> = −13.9, <italic toggle="yes">p</italic> = 0.03), and positively correlated with basal iron (<italic toggle="yes">B</italic> = 8.8, <italic toggle="yes">p</italic> &lt; 0.01) (Table <xref rid="mnfr70096-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="mnfr70096-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Univariate regression of AUC for serum iron with demographics and iron status markers in the whole group (<italic toggle="yes">n</italic> = 27), omnivorous (<italic toggle="yes">n</italic> = 13), and vegans (<italic toggle="yes">n</italic> = 14) subgroups.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">All participants</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Omnivorous</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Vegans</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic> (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic> (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic> (95% CI)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">12.1 (−7.07; 31.3)</td><td align="center" rowspan="1" colspan="1">0.20</td><td align="center" rowspan="1" colspan="1">12.2 (−31.0; 55.4)</td><td align="center" rowspan="1" colspan="1">0.55</td><td align="center" rowspan="1" colspan="1">−1.2 (−21.6; 19.1)</td><td align="center" rowspan="1" colspan="1">0.89</td></tr><tr><td align="left" rowspan="1" colspan="1">Sex</td><td align="center" rowspan="1" colspan="1">150.4 (−22.0; 322.9)</td><td align="center" rowspan="1" colspan="1">0.08</td><td align="center" rowspan="1" colspan="1">243.1 (−68.9; 555.0)</td><td align="center" rowspan="1" colspan="1">0.11</td><td align="center" rowspan="1" colspan="1">−24.1 (−212.1; 163.8)</td><td align="center" rowspan="1" colspan="1">0.78</td></tr><tr><td align="left" rowspan="1" colspan="1">BMI</td><td align="center" rowspan="1" colspan="1">−4.5 (−42.9; 33.2)</td><td align="center" rowspan="1" colspan="1">0.81</td><td align="center" rowspan="1" colspan="1">13.7 (−47.0; 74.5)</td><td align="center" rowspan="1" colspan="1">0.63</td><td align="center" rowspan="1" colspan="1">−23.5 (−61.8; 14.8)</td><td align="center" rowspan="1" colspan="1">0.20</td></tr><tr><td align="left" rowspan="1" colspan="1">Red blood cells (10<sup>6</sup>/µL)</td><td align="center" rowspan="1" colspan="1">10.2 (−254.3; 274.8)</td><td align="center" rowspan="1" colspan="1">0.93</td><td align="center" rowspan="1" colspan="1">−187.6 (−695.6; 320.6)</td><td align="center" rowspan="1" colspan="1">0.43</td><td align="center" rowspan="1" colspan="1">94.2 (−138.4; 326.7)</td><td align="center" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">Hemoglobin (g/dL)</td><td align="center" rowspan="1" colspan="1">−64.5 (−139.3; −10.3)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">−23.2 (−93.8; 47.5)</td><td align="center" rowspan="1" colspan="1">0.48</td><td align="center" rowspan="1" colspan="1">−95.4 (−146.5; −55.7)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Hematocrit (%)</td><td align="center" rowspan="1" colspan="1">18.7 (−9.8; 47.3)</td><td align="center" rowspan="1" colspan="1">0.19</td><td align="center" rowspan="1" colspan="1">24.2 (−37.3; 85.7)</td><td align="center" rowspan="1" colspan="1">0.41</td><td align="center" rowspan="1" colspan="1">9.7 (−15.4; 34.8)</td><td align="center" rowspan="1" colspan="1">0.41</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">8.7 (−5.2; 22.8)</td><td align="center" rowspan="1" colspan="1">0.21</td><td align="center" rowspan="1" colspan="1">46.5 (14.9; 78.0)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">−0.4 (−11.5; 10.8)</td><td align="center" rowspan="1" colspan="1">0.94</td></tr><tr><td align="left" rowspan="1" colspan="1">MCH (pg)</td><td align="center" rowspan="1" colspan="1">−130.7 (−160.1; 37.5)</td><td align="center" rowspan="1" colspan="1">0.09</td><td align="center" rowspan="1" colspan="1">−2.48 (−34.0; 29.0)</td><td align="center" rowspan="1" colspan="1">0.88</td><td align="center" rowspan="1" colspan="1">−116.4 (−184.0; −48.9)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">−264.3 (−463.7; −64.7)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td><td align="center" rowspan="1" colspan="1">−41.2 (−206.4; 123.8)</td><td align="center" rowspan="1" colspan="1">0.59</td><td align="center" rowspan="1" colspan="1">−163.3 (−296.9; −29.7)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW (%)</td><td align="center" rowspan="1" colspan="1">−24.7 (−27.8; −2.8)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">−57.2 (−97.4; −10.8)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">0.10 (−106.6; 106.8)</td><td align="center" rowspan="1" colspan="1">0.99</td></tr><tr><td align="left" rowspan="1" colspan="1">Ferritin (ng/mL)</td><td align="center" rowspan="1" colspan="1">−38.5 (−60.8; −15.7)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.02</bold>
+</td><td align="center" rowspan="1" colspan="1">−35.5 (−29.5; 6.0)</td><td align="center" rowspan="1" colspan="1">0.20</td><td align="center" rowspan="1" colspan="1">−17.7 (−19.0; 17.5)</td><td align="center" rowspan="1" colspan="1">0.69</td></tr><tr><td align="left" rowspan="1" colspan="1">Hepcidin (ng/mL)</td><td align="center" rowspan="1" colspan="1">−3.78 (−12.7; 3.1)</td><td align="center" rowspan="1" colspan="1">0.36</td><td align="center" rowspan="1" colspan="1">6.70 (−12.4; 25.8)</td><td align="center" rowspan="1" colspan="1">0.46</td><td align="center" rowspan="1" colspan="1">−13.9 (−21.5; −4.7)</td><td align="center" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">sTfR (mg/L)</td><td align="center" rowspan="1" colspan="1">26.3 (−14.2; 66.8)</td><td align="center" rowspan="1" colspan="1">0.19</td><td align="center" rowspan="1" colspan="1">12.7 (−29.5; 94.8)</td><td align="center" rowspan="1" colspan="1">0.28</td><td align="center" rowspan="1" colspan="1">31.7 (−13.8; 47.2)</td><td align="center" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">Basal iron (µg/dL)</td><td align="center" rowspan="1" colspan="1">−9.7 (−11.9; −7.5)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">−9.3 (−11.7; −6.9)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">8.8 (−14.3; −3.4)</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt;0.01</bold>
+</td></tr></tbody></table><table-wrap-foot><fn id="mnfr70096-tbl3-note-0001"><p>Abbreviations: B, regression coefficient; CI, confidence interval; BMI, body mass index; MCH, mean corpuscular hemoglobin; MCHC, mean corpuscular hemoglobin concentration; MCV, mean corpuscular volume; RDW, red cell distribution width; sTfR, soluble transferrin receptor.</p></fn><fn id="mnfr70096-tbl3-note-0002"><p>Bold values indicate statistically significant results (<italic toggle="yes">p</italic> &lt; 0.05). </p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>In the multivariate regression model including all participants, the AUC for serum iron values was significantly associated with higher values of hemoglobin (<italic toggle="yes">β</italic> = −0.3, <italic toggle="yes">p</italic> = 0.04) and basal iron (<italic toggle="yes">β</italic> = −0.9, <italic toggle="yes">p</italic> = 0.01) (Table <xref rid="mnfr70096-tbl-0004" ref-type="table">4</xref>). Among omnivorous participants, the AUC for serum iron values was positively related to basal iron (<italic toggle="yes">β</italic> = 1.1, <italic toggle="yes">p</italic> = 0.01). In vegans, the AUC for serum iron values was positively associated with hepcidin values (<italic toggle="yes">β</italic> = −0.5, <italic toggle="yes">p</italic> = 0.03) and inversely associated with basal iron (<italic toggle="yes">β</italic> = −0.6, <italic toggle="yes">p</italic> = 0.01). The <italic toggle="yes">R</italic>‐squared was 80.2% for the entire sample, 36.6% for omnivorous participants, and 85.6% for vegans.</p><table-wrap position="float" id="mnfr70096-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Multivariate regression of AUC for serum iron values with iron status markers in the whole group (<italic toggle="yes">n</italic> = 27), omnivorous (<italic toggle="yes">n</italic> = 13), and vegans (<italic toggle="yes">n</italic> = 14) subgroups (adjusted for age, sex, and BMI).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr><th align="left" rowspan="1" colspan="1"/><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">All participants</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Omnivorous</th><th colspan="2" style="border-bottom:solid 1px #000000" align="center" rowspan="1">Vegans</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">β</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">β</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">β</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Hemoglobin (g/dL)</td><td align="center" rowspan="1" colspan="1">−0.3</td><td align="center" rowspan="1" colspan="1">
+<bold>0.04</bold>
+</td><td align="center" rowspan="1" colspan="1">0.3</td><td align="center" rowspan="1" colspan="1">0.31</td><td align="center" rowspan="1" colspan="1">0.2</td><td align="center" rowspan="1" colspan="1">0.62</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">5.4</td><td align="center" rowspan="1" colspan="1">0.31</td><td align="center" rowspan="1" colspan="1">2.7</td><td align="center" rowspan="1" colspan="1">0.60</td><td align="center" rowspan="1" colspan="1">0.1</td><td align="center" rowspan="1" colspan="1">0.93</td></tr><tr><td align="left" rowspan="1" colspan="1">MCH (pg)</td><td align="center" rowspan="1" colspan="1">−6.6</td><td align="center" rowspan="1" colspan="1">0.27</td><td align="center" rowspan="1" colspan="1">−3.9</td><td align="center" rowspan="1" colspan="1">0.53</td><td align="center" rowspan="1" colspan="1">0.3</td><td align="center" rowspan="1" colspan="1">0.78</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">1.6</td><td align="center" rowspan="1" colspan="1">0.25</td><td align="center" rowspan="1" colspan="1">1.4</td><td align="center" rowspan="1" colspan="1">0.55</td><td align="center" rowspan="1" colspan="1">0.4</td><td align="center" rowspan="1" colspan="1">0.56</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW (%)</td><td align="center" rowspan="1" colspan="1">−0.9</td><td align="center" rowspan="1" colspan="1">0.59</td><td align="center" rowspan="1" colspan="1">−0.005</td><td align="center" rowspan="1" colspan="1">0.98</td><td align="center" rowspan="1" colspan="1">0.7</td><td align="center" rowspan="1" colspan="1">0.64</td></tr><tr><td align="left" rowspan="1" colspan="1">Ferritin (ng/mL)</td><td align="center" rowspan="1" colspan="1">−0.3</td><td align="center" rowspan="1" colspan="1">0.14</td><td align="center" rowspan="1" colspan="1">−0.08</td><td align="center" rowspan="1" colspan="1">0.92</td><td align="center" rowspan="1" colspan="1">−0.4</td><td align="center" rowspan="1" colspan="1">0.42</td></tr><tr><td align="left" rowspan="1" colspan="1">Hepcidin (ng/mL)</td><td align="center" rowspan="1" colspan="1">−0.1</td><td align="center" rowspan="1" colspan="1">0.30</td><td align="center" rowspan="1" colspan="1">0.2</td><td align="center" rowspan="1" colspan="1">0.80</td><td align="center" rowspan="1" colspan="1">−0.5</td><td align="center" rowspan="1" colspan="1">
+<bold>0.03</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Basal iron (µg/dL)</td><td align="center" rowspan="1" colspan="1">−0.9</td><td align="center" rowspan="1" colspan="1">
+<bold>0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">1.1</td><td align="center" rowspan="1" colspan="1">
+<bold>0.01</bold>
+</td><td align="center" rowspan="1" colspan="1">−0.6</td><td align="center" rowspan="1" colspan="1">
+<bold>0.01</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">R</italic>
+<sup>2</sup> (%)</td><td align="center" rowspan="1" colspan="1">80.2</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">36.6</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">85.6</td><td align="center" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="mnfr70096-tbl4-note-0001"><p>Abbreviations: MCH, mean corpuscular hemoglobin; MCHC, mean corpuscular hemoglobin concentration; MCV, mean corpuscular volume; RDW, red cell distribution width.</p></fn><fn id="mnfr70096-tbl4-note-0002"><p>Bold values indicate statistically significant results (p &lt; 0.05).</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="mnfr70096-sec-0070"><label>4</label><title>Discussion</title><p>The present study evaluated changes in plasma iron levels after acute non‐heme iron intake in vegans compared to omnivorous individuals, as well as predictive factors influencing this response. The increase in serum iron at 120 min and the change in the AUC for serum iron were significantly higher in vegans, suggesting a potentially enhanced acute iron absorption response in this group. Among the main markers of iron status, basal hemoglobin and iron levels predicted the AUC for serum iron in the overall sample, whereas baseline hepcidin and iron levels influenced the AUC results for serum iron in vegan participants.</p><p>Our study provides insights into the dietary adaptation of non‐heme iron absorption in vegan participants compared to omnivorous. The AUC for serum iron after acute non‐heme iron intake was significantly higher in participants following a vegan diet, suggesting greater efficiency of dietary iron absorption compared with those following an omnivorous diet. Previous studies have evaluated the adaptation of iron absorption in response to diets with higher versus lower iron bioavailability. Dietary iron bioavailability tends to adjust to either increase or decrease to maintain iron homeostasis. For instance, in men with normal iron stores, the proportion of non‐heme iron absorption decreased when consuming a diet with high iron bioavailability and increased when following a diet with low iron bioavailability [<xref rid="mnfr70096-bib-0028" ref-type="bibr">28</xref>]. In women with suboptimal iron stores, a higher dietary non‐heme iron absorption was observed after 10 weeks on a diet high in phytates—present in plant‐based foods—even though they acutely inhibit dietary iron absorption [<xref rid="mnfr70096-bib-0021" ref-type="bibr">21</xref>]. However, lower non‐heme iron absorption has also been reported in healthy individuals following a vegetarian diet compared to an omnivorous diet for 8 weeks [<xref rid="mnfr70096-bib-0022" ref-type="bibr">22</xref>]. This may be due to the fact that potential adaptations to non‐heme iron intake in a diet with low iron bioavailability are not immediately apparent, and their effects may take longer to become evident, depending on the duration and specific composition of the diet, as well as the individual's iron status [<xref rid="mnfr70096-bib-0029" ref-type="bibr">29</xref>].</p><p>In our study, participants following a vegan diet had adhered to this dietary pattern for at least the past 6 months, which suggests a sufficient period for these potential adaptations to become established, thereby promoting a better absorption of non‐heme iron. Thus, it can be hypothesized that, as dietary iron bioavailability gradually influences body iron stores, the efficiency of iron absorption subsequently adjusts to compensate for these changes, and the body aims to maintain its homeostatic balance or biological set point for iron levels [<xref rid="mnfr70096-bib-0030" ref-type="bibr">30</xref>, <xref rid="mnfr70096-bib-0031" ref-type="bibr">31</xref>]. This is corroborated by the present study, in which participants following a vegan diet showed no significant differences compared to those on an omnivorous diet in several markers of iron status, such as plasma hemoglobin, hematocrit, MCV, and ferritin levels.</p><p>The greater increase in serum iron in vegans suggests that vegans may exhibit physiological mechanisms that compensate for the lower bioavailability of dietary iron. This could be attributed to the upregulation of iron absorption pathways due to sustained dietary exposure to plant‐based sources of non‐heme iron. The regression analyses provided further context for these findings. In vegans, the significant associations between the AUC for serum iron and hepcidin, as well as basal iron levels, suggest key underlying adaptive mechanisms. Hepcidin is a central regulator of iron homeostasis, controlling iron absorption by binding to ferroportin, the iron exporter located in basolateral membrane of enterocyte, and reducing its activity by internalization and degradation (ubiquititation) [<xref rid="mnfr70096-bib-0032" ref-type="bibr">32</xref>, <xref rid="mnfr70096-bib-0033" ref-type="bibr">33</xref>]. This regulation helps balance iron levels by limiting the release of iron from stores and decreasing absorption from the diet [<xref rid="mnfr70096-bib-0034" ref-type="bibr">34</xref>]. In contrast, a vegan diet, which is rich in non‐heme iron, may benefit from reduced hepcidin levels, as this could facilitate greater iron absorption from the intestines to compensate for dietary limitations. In fact, lower hepcidin levels have also been observed in children following a vegetarian diet when compared to omnivores [<xref rid="mnfr70096-bib-0035" ref-type="bibr">35</xref>]. Therefore, lower hepcidin could enhance the mobilization of iron stores or improve the efficiency of non‐heme iron uptake, thus helping to maintain adequate iron homeostasis despite the lower bioavailability of dietary iron. In vegetarian children, a slight increase in sTfR has been observed, suggesting homeostatic changes that enhance iron utilization and absorption in diets with less bioavailable iron [<xref rid="mnfr70096-bib-0036" ref-type="bibr">36</xref>]. Increased sTfR indicates higher expression of TfR in erythrocyte precursors, promoting more efficient iron uptake even with lower plasma iron levels [<xref rid="mnfr70096-bib-0037" ref-type="bibr">37</xref>]. However, in our study we did not observe different levels of sTfR, which rules out this mechanism as one of the factors involved in the increased absorption reported in vegan participants. Additionally, the gut microbiota may also play a role in iron absorption regulation [<xref rid="mnfr70096-bib-0038" ref-type="bibr">38</xref>]. Indeed, it can adjust its iron metabolism based on iron availability through the ferric‐uptake regulator protein (Fur), conserved in both Gram‐negative and Gram‐positive bacteria, which influences the expression of genes involved in iron transport [<xref rid="mnfr70096-bib-0039" ref-type="bibr">39</xref>]. This regulatory process could also contribute to improved iron absorption in individuals with plant‐based diets.</p><p>These findings may have implications for setting iron recommendations and requirements in vegans, given the differences in iron absorption efficiency compared to omnivores. This suggests that the theoretical bioavailability rates used to establish these recommendations may vary between populations and that the bioavailability of non‐heme iron could be underestimated in populations following plant‐based diets, with significant variations observed among studies [<xref rid="mnfr70096-bib-0040" ref-type="bibr">40</xref>, <xref rid="mnfr70096-bib-0041" ref-type="bibr">41</xref>]. Heme iron is absorbed directly through the intestinal wall, independently of the body's iron requirements [<xref rid="mnfr70096-bib-0042" ref-type="bibr">42</xref>, <xref rid="mnfr70096-bib-0043" ref-type="bibr">43</xref>]. In contrast, non‐heme iron absorption is more tightly regulated, with increasing uptake when the body requires iron—an adaptive mechanism that helps prevent iron overload [<xref rid="mnfr70096-bib-0044" ref-type="bibr">44</xref>]. Although iron is essential for health, excessive levels can have deleterious effects by inducing oxidative stress via the Fenton reaction, which generates highly reactive free radicals [<xref rid="mnfr70096-bib-0045" ref-type="bibr">45</xref>, <xref rid="mnfr70096-bib-0046" ref-type="bibr">46</xref>]. This process has been associated with cellular damage, lipid peroxidation, and ferroptosis—an iron‐dependent cell death mechanism potentially implicated in neurological disorders [<xref rid="mnfr70096-bib-0047" ref-type="bibr">47</xref>]. Furthermore, elevated heme iron intake has been linked to an increased risk of certain cancers, including colon and breast cancer, underscoring the importance of achieving a proper balance in dietary iron management [<xref rid="mnfr70096-bib-0048" ref-type="bibr">48</xref>, <xref rid="mnfr70096-bib-0049" ref-type="bibr">49</xref>, <xref rid="mnfr70096-bib-0050" ref-type="bibr">50</xref>, <xref rid="mnfr70096-bib-0051" ref-type="bibr">51</xref>].</p><p>One of the main strengths of our study is the controlled design, which allows a direct comparison of dietary iron adaptation between vegans and omnivores. Additionally, the use of AUC for serum iron as an integrative measure of postprandial iron response enhances the robustness of our findings. Moreover, the vegan participants in our study had been following a plant‐based diet for at least the past 6 months, ensuring that any observed adaptations in iron absorption and metabolism are not merely short‐term responses, but represent sustained physiological adjustments. However, the present study has several limitations. The relatively small sample size and the lack of long‐term follow‐up may limit the generalizability of the results. Future research involving larger cohorts is recommended to enhance the robustness of the findings. Furthermore, although our study provides valuable insights into on the mechanisms of iron absorption, the influence of individual variability in dietary patterns, genetic polymorphisms affecting hepcidin expression, and gut microbiota composition on iron absorption requires further investigation [<xref rid="mnfr70096-bib-0052" ref-type="bibr">52</xref>, <xref rid="mnfr70096-bib-0053" ref-type="bibr">53</xref>]. Additionally, longer‐term studies are needed to assess how these physiological adaptations may influence iron stores over time. These factors could play an important role in iron homeostasis, and a more comprehensive understanding could provide a broader perspective on how different dietary groups, including vegans and omnivores, adapt to variations in iron bioavailability. Additionally, the limited blood sampling time points may have restricted the ability to fully capture the absorption curve, and future studies could benefit from more frequent sampling to better assess the kinetics of iron absorption.</p></sec><sec id="mnfr70096-sec-0080"><label>5</label><title>Conclusion</title><p>This study highlights the dynamic interaction between diet and iron absorption, as vegan participants demonstrate enhanced non‐heme iron absorption as reflected by higher AUC values for serum iron. These results contribute to a greater understanding of dietary adaptations to the plant‐based diet and their implications for iron homeostasis and overall health. Future studies with larger, longitudinal cohorts are needed to confirm these findings and explore the long‐term effects of plant‐based diets on iron metabolism, and investigate the role of gut microbiota in iron absorption. Furthermore, it would be valuable to investigate whether enhanced absorption mechanisms persist over different durations of plant‐based diets, as this could yield valuable insights in this matter. Including assessments of iron balance, such as iron excretion rates, would also provide a more comprehensive understanding of iron homeostasis in plant‐based diets.</p></sec><sec sec-type="COI-statement" id="mnfr70096-sec-0100"><title>Conflicts of Interest</title><p>IV is employed by <italic toggle="yes">IVB Wellness Lab</italic>. The other authors declare that there is no conflict of interest about the content of the present study.</p></sec><sec sec-type="peer-review" id="mnfr70096-sec-0130"><title>Peer Review</title><p>The peer review history for this article is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://publons.com/publon/10.1002/mnfr.70096" ext-link-type="uri">https://publons.com/publon/10.1002/mnfr.70096</ext-link>.</p></sec></body><back><ack id="mnfr70096-sec-0090"><title>Acknowledgments</title><p>We would like to express our sincere gratitude to all the participants who took part in this study.</p></ack><sec sec-type="data-availability" id="mnfr70096-sec-0120"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="mnfr70096-bibl-0001"><title>References</title><ref id="mnfr70096-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0001">
+<string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Craig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Mangels</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Fresán</surname>
+</string-name>, et al., “<article-title>The Safe and Effective Use of Plant‐Based Diets With Guidelines for Health Professionals</article-title>,” <source>Nutrients</source>
+<volume>2021</volume> (<year>2021</year>): <fpage>4144</fpage>, <pub-id pub-id-type="doi">10.3390/NU13114144</pub-id>.<pub-id pub-id-type="pmcid">PMC8623061</pub-id><pub-id pub-id-type="pmid">34836399</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0002">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>López‐Moreno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Fresán</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Del Coso</surname>
+</string-name>, et al., “<article-title>The OMNIVEG STUDY: Health Outcomes of Shifting From a Traditional to a Vegan Mediterranean Diet in Healthy Men. A Controlled Crossover Trial</article-title>,” <source>Nutrition, Metabolism and Cardiovascular Diseases</source>
+<volume>34</volume>, no. <issue>12</issue> (<year>2024</year>): <fpage>2680</fpage>–<lpage>2689</lpage>, <pub-id pub-id-type="doi">10.1016/J.NUMECD.2024.08.008</pub-id>.<pub-id pub-id-type="pmid">39358106</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0003">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Hargreaves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Rosenfeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V. B.</given-names>
+<surname>Moreira</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Zandonadi</surname>
+</string-name>, “<article-title>Plant‐Based and Vegetarian Diets: An Overview and Definition of these Dietary Patterns</article-title>,” <source>European Journal of Nutrition</source>
+<volume>62</volume> (<year>2023</year>): <fpage>1109</fpage>–<lpage>1121</lpage>, <pub-id pub-id-type="doi">10.1007/s00394-023-03086-z</pub-id>.<pub-id pub-id-type="pmid">36681744</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0004">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Saunders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Craig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Baines</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Posen</surname>
+</string-name>, “<article-title>Iron and Vegetarian Diets</article-title>,” <source>Medical Journal of Australia</source>
+<volume>199</volume> (<year>2013</year>): <fpage>S11</fpage>–<lpage>S16</lpage>, <pub-id pub-id-type="doi">10.5694/MJA11.11494</pub-id>.<pub-id pub-id-type="pmid">25369923</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0005">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hallberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hultén</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Gramatkovski</surname>
+</string-name>, “<article-title>Iron Absorption From the Whole Diet in Men: How Effective Is the Regulation of Iron Absorption?</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>66</volume> (<year>1997</year>): <fpage>347</fpage>–<lpage>356</lpage>, <pub-id pub-id-type="doi">10.1093/AJCN/66.2.347</pub-id>.<pub-id pub-id-type="pmid">9250114</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0006">
+<string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Haider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Schwingshackl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Hoffmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ekmekcioglu</surname>
+</string-name>, “<article-title>The Effect of Vegetarian Diets on Iron Status in Adults: A Systematic Review and Meta‐Analysis</article-title>,” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>58</volume> (<year>2018</year>): <fpage>1359</fpage>–<lpage>1374</lpage>, <pub-id pub-id-type="doi">10.1080/10408398.2016.1259210</pub-id>.<pub-id pub-id-type="pmid">27880062</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0007">
+<string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Craig</surname>
+</string-name>, “<article-title>Nutrition Concerns and Health Effects of Vegetarian Diets</article-title>,” <source>Nutrition in Clinical Practice</source>
+<volume>25</volume> (<year>2010</year>): <fpage>613</fpage>–<lpage>620</lpage>, <pub-id pub-id-type="doi">10.1177/0884533610385707</pub-id>.<pub-id pub-id-type="pmid">21139125</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0008">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Bresson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Burlingame</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Dean</surname>
+</string-name>, et al., “<article-title>Scientific Opinion on Dietary Reference Values for Iron</article-title>,” <source>EFSA Journal</source>
+<volume>13</volume> (<year>2015</year>): <elocation-id>4254</elocation-id>, <pub-id pub-id-type="doi">10.2903/J.EFSA.2015.4254</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0009">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>van Wonderen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Melse‐Boonstra</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Gerdessen</surname>
+</string-name>, “<article-title>Iron Bioavailability Should be Considered When Modeling Omnivorous, Vegetarian, and Vegan Diets</article-title>,” <source>Journal of Nutrition</source>
+<volume>153</volume> (<year>2023</year>): <fpage>2125</fpage>–<lpage>2132</lpage>, <pub-id pub-id-type="doi">10.1016/J.TJNUT.2023.05.011</pub-id>.<pub-id pub-id-type="pmid">37182693</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0010">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pawlak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Berger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Hines</surname>
+</string-name>, “<article-title>Iron Status of Vegetarian Adults: A Review of Literature</article-title>,” <source>American Journal of Lifestyle Medicine</source>
+<volume>12</volume> (<year>2016</year>): <fpage>486</fpage>, <pub-id pub-id-type="doi">10.1177/1559827616682933</pub-id>.<pub-id pub-id-type="pmid">30783404</pub-id>
+<pub-id pub-id-type="pmcid">PMC6367879</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0011">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Petry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Egli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zeder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Walczyk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hurrell</surname>
+</string-name>, “<article-title>Polyphenols and Phytic Acid Contribute to the Low Iron Bioavailability From Common Beans in Young Women</article-title>,” <source>Journal of Nutrition</source>
+<volume>140</volume> (<year>2010</year>): <fpage>1977</fpage>–<lpage>1982</lpage>, <pub-id pub-id-type="doi">10.3945/jn.110.125369</pub-id>.<pub-id pub-id-type="pmid">20861210</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0012">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>López‐Moreno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Garcés‐Rimón</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Miguel</surname>
+</string-name>, “<article-title>Antinutrients: Lectins, Goitrogens, Phytates and Oxalates, Friends or Foe?</article-title>,” <source>Journal of Functional Foods</source>
+<volume>89</volume> (<year>2022</year>): <elocation-id>104938</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jff.2022.104938</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0013">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Piskin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cianciosi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gulec</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tomas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Capanoglu</surname>
+</string-name>, “<article-title>Iron Absorption: Factors, Limitations, and Improvement Methods</article-title>,” <source>ACS Omega</source>
+<volume>7</volume> (<year>2022</year>): <fpage>20441</fpage>–<lpage>20456</lpage>, <pub-id pub-id-type="doi">10.1021/acsomega.2c01833</pub-id>.<pub-id pub-id-type="pmid">35755397</pub-id>
+<pub-id pub-id-type="pmcid">PMC9219084</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0014">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hunt</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z. K.</given-names>
+<surname>Roughead</surname>
+</string-name>, “<article-title>Adaptation of Iron Absorption in Men Consuming Diets With High or Low Iron Bioavailability</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>71</volume> (<year>2000</year>): <fpage>94</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.1093/ajcn/71.1.94</pub-id>.<pub-id pub-id-type="pmid">10617952</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0015">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Sangkhae</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name>, “<article-title>Regulation of the Iron Homeostatic Hormone Hepcidin</article-title>,” <source>Advances in Nutrition</source>
+<volume>8</volume> (<year>2017</year>): <fpage>126</fpage>–<lpage>136</lpage>, <pub-id pub-id-type="doi">10.3945/an.116.013961</pub-id>.<pub-id pub-id-type="pmid">28096133</pub-id>
+<pub-id pub-id-type="pmcid">PMC5227985</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0016"><label>16</label><mixed-citation publication-type="book" id="mnfr70096-cite-0016">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Chambers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Ashraf</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sharma</surname>
+</string-name>, <source>Physiology, Hepcidin</source> (<publisher-name>StatPearls</publisher-name>, <year>2023</year>).<pub-id pub-id-type="pmid">30855845</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0017">
+<string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Anderson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Frazer</surname>
+</string-name>, “<article-title>Current Understanding of Iron Homeostasis</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>106</volume> (<year>2017</year>): <elocation-id>1559S</elocation-id>, <pub-id pub-id-type="doi">10.3945/AJCN.117.155804</pub-id>.<pub-id pub-id-type="pmid">29070551</pub-id>
+<pub-id pub-id-type="pmcid">PMC5701707</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0018">
+<string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Fisher</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name>, “<article-title>Iron Homeostasis During Pregnancy</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>106</volume> (<year>2017</year>): <fpage>1567S</fpage>–<lpage>1574S</lpage>, <pub-id pub-id-type="doi">10.3945/ajcn.117.155812</pub-id>.<pub-id pub-id-type="pmid">29070542</pub-id>
+<pub-id pub-id-type="pmcid">PMC5701706</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0019">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Rolić</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Yazdani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mandić</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Distante</surname>
+</string-name>, “<article-title>Iron Metabolism, Calcium, Magnesium and Trace Elements: A Review</article-title>,” <source>Biological Trace Element Research</source>
+<volume>203</volume> (<year>2024</year>): <fpage>2216</fpage>–<lpage>2225</lpage>, <pub-id pub-id-type="doi">10.1007/S12011-024-04289-Z/FIGURES/1</pub-id>.<pub-id pub-id-type="pmid">38969940</pub-id>
+<pub-id pub-id-type="pmcid">PMC11920315</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0020">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hallberg</surname>
+</string-name>, “<article-title>Iron Requirements and Bioavailability of Dietary Iron</article-title>,” <source>Experientia Supplementum</source>
+<volume>44</volume> (<year>1983</year>): <fpage>223</fpage>–<lpage>244</lpage>, <pub-id pub-id-type="doi">10.1007/978-3-0348-6540-1_13</pub-id>.<pub-id pub-id-type="pmid">6315480</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0021">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Armah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Boy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Candal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Reddy</surname>
+</string-name>, “<article-title>Regular Consumption of a High‐Phytate Diet Reduces the Inhibitory Effect of Phytate on Nonheme‐Iron Absorption in Women With Suboptimal Iron Stores</article-title>,” <source>Journal of Nutrition</source>
+<volume>145</volume> (<year>2015</year>): <fpage>1735</fpage>–<lpage>1739</lpage>, <pub-id pub-id-type="doi">10.3945/jn.114.209957</pub-id>.<pub-id pub-id-type="pmid">26041677</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0022">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hunt</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z. K.</given-names>
+<surname>Roughead</surname>
+</string-name>, “<article-title>Nonheme‐Iron Absorption, Fecal Ferritin Excretion, and Blood Indexes of Iron Status in Women Consuming Controlled Lactoovovegetarian Diets for 8 Wk</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>69</volume> (<year>1999</year>): <fpage>944</fpage>–<lpage>952</lpage>, <pub-id pub-id-type="doi">10.1093/AJCN/69.5.944</pub-id>.<pub-id pub-id-type="pmid">10232635</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0023">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Vioque</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Gonzalez</surname>
+</string-name>, “<article-title>Validity of a Food Frequency Questionnaire (preliminary results)</article-title>,” <source>European Journal of Cancer Prevention</source>
+<volume>1</volume> (<year>1991</year>): <fpage>19</fpage>.</mixed-citation></ref><ref id="mnfr70096-bib-0024"><label>24</label><mixed-citation publication-type="book" id="mnfr70096-cite-0024">
+<string-name name-style="western">
+<given-names>V. H.</given-names>
+<surname>Heyward</surname>
+</string-name> and <string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Wagner</surname>
+</string-name>, <source>Applied Body Composition Assessment</source> (<publisher-name>Human Kinetics</publisher-name>, <year>2004</year>).</mixed-citation></ref><ref id="mnfr70096-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0025">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mandalari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Barreca</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gervasi</surname>
+</string-name>, et al., “<article-title>Pistachio Nuts (<italic toggle="yes">Pistacia vera</italic> L.): Production, Nutrients, Bioactives and Novel Health Effects</article-title>,” <source>Plants</source>
+<volume>11</volume> (<year>2021</year>): <fpage>18</fpage>, <pub-id pub-id-type="doi">10.3390/PLANTS11010018</pub-id>.<pub-id pub-id-type="pmid">35009022</pub-id>
+<pub-id pub-id-type="pmcid">PMC8747606</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0026"><label>26</label><mixed-citation publication-type="book" id="mnfr70096-cite-0026">
+<string-name name-style="western">
+<given-names>J</given-names>
+<surname>Cohen</surname>
+</string-name>, <source>Statistical Power Analysis for the Behavioral Sciences</source> (<publisher-name>Routledge</publisher-name>, <year>2013</year>), <pub-id pub-id-type="doi">10.4324/9780203771587</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0027">
+<string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Grissom</surname>
+</string-name>, “<article-title>Probability of the Superior Outcome of One Treatment Over Another</article-title>,” <source>Journal of Applied Psychology</source>
+<volume>79</volume> (<year>1994</year>): <fpage>314</fpage>–<lpage>316</lpage>, <pub-id pub-id-type="doi">10.1037/0021-9010.79.2.314</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0028">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hunt</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z. K.</given-names>
+<surname>Roughead</surname>
+</string-name>, “<article-title>Adaptation of Iron Absorption in Men Consuming Diets With High or Low Iron Bioavailability</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>71</volume> (<year>2000</year>): <fpage>94</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.1093/ajcn/71.1.94</pub-id>.<pub-id pub-id-type="pmid">10617952</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0029">
+<string-name name-style="western">
+<given-names>B. S. A. V.</given-names>
+<surname>Saunders</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dietitian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>Craig</surname>
+</string-name>, et al., “<article-title>Iron and Vegetarian Diets</article-title>,” <source>Medical Journal of Australia</source>
+<volume>199</volume> (<year>2013</year>): <fpage>S11</fpage>–<lpage>S16</lpage>, <pub-id pub-id-type="doi">10.5694/MJA11.11494</pub-id>.<pub-id pub-id-type="pmid">25369923</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0030">
+<string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Gavin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>McCarthy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Garry</surname>
+</string-name>, “<article-title>Evidence That Iron Stores Regulate Iron Absorption—A Setpoint Theory</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>59</volume> (<year>1994</year>): <fpage>1376</fpage>–<lpage>1380</lpage>, <pub-id pub-id-type="doi">10.1093/AJCN/59.6.1376</pub-id>.<pub-id pub-id-type="pmid">8198063</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0031">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Piskin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Cianciosi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gulec</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tomas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Capanoglu</surname>
+</string-name>, “<article-title>Iron Absorption: Factors, Limitations, and Improvement Methods</article-title>,” <source>ACS Omega</source>
+<volume>7</volume> (<year>2022</year>): <fpage>20441</fpage>–<lpage>20456</lpage>, <pub-id pub-id-type="doi">10.1021/acsomega.2c01833</pub-id>.<pub-id pub-id-type="pmid">35755397</pub-id>
+<pub-id pub-id-type="pmcid">PMC9219084</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0032">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Roemhild</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>von Maltzahn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Weiskirchen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Knüchel</surname>
+</string-name>, “<article-title>Iron Metabolism: Pathophysiology and Pharmacology</article-title>,” <source>Trends in Pharmacological Sciences</source>
+<volume>42</volume> (<year>2021</year>): <fpage>640</fpage>–<lpage>656</lpage>, <pub-id pub-id-type="doi">10.1016/j.tips.2021.05.001</pub-id>.<pub-id pub-id-type="pmid">34090703</pub-id>
+<pub-id pub-id-type="pmcid">PMC7611894</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0033">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lal</surname>
+</string-name>, “<article-title>Iron in Health and Disease: An Update</article-title>,” <source>Indian Journal of Pediatrics</source>
+<volume>87</volume> (<year>2020</year>): <fpage>58</fpage>–<lpage>65</lpage>, <pub-id pub-id-type="doi">10.1007/S12098-019-03054-8/METRICS</pub-id>.<pub-id pub-id-type="pmid">31520313</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0034">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ganz</surname>
+</string-name>, “<article-title>Hepcidin and Iron in Health and Disease</article-title>,” <source>Annual Review of Medicine</source>
+<volume>74</volume> (<year>2022</year>): <fpage>261</fpage>, <pub-id pub-id-type="doi">10.1146/ANNUREV-MED-043021-032816</pub-id>.<pub-id pub-id-type="pmcid">PMC9943683</pub-id><pub-id pub-id-type="pmid">35905974</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0035">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ambroszkiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Klemarczyk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mazur</surname>
+</string-name>, et al., “<article-title>Serum Hepcidin and Soluble Transferrin Receptor in the Assessment of Iron Metabolism in Children on a Vegetarian Diet</article-title>,” <source>Biological Trace Element Research</source>
+<volume>180</volume> (<year>2017</year>): <fpage>182</fpage>–<lpage>190</lpage>, <pub-id pub-id-type="doi">10.1007/s12011-017-1003-5</pub-id>.<pub-id pub-id-type="pmid">28342014</pub-id>
+<pub-id pub-id-type="pmcid">PMC5662660</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0036">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kawabata</surname>
+</string-name>, “<article-title>Transferrin and Transferrin Receptors Update</article-title>,” <source>Free Radical Biology and Medicine</source>
+<volume>133</volume> (<year>2019</year>): <fpage>46</fpage>–<lpage>54</lpage>, <pub-id pub-id-type="doi">10.1016/J.FREERADBIOMED.2018.06.037</pub-id>.<pub-id pub-id-type="pmid">29969719</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0037">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Rzymski</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ganz</surname>
+</string-name>, “<article-title>Comment on ″Serum Hepcidin and Soluble Transferrin Receptor in the Assessment of Iron Metabolism in Children on a Vegetarian Diet</article-title>,” <source>Biological Trace Element Research</source>
+<volume>185</volume> (<year>2018</year>): <fpage>252</fpage>–<lpage>254</lpage>, <pub-id pub-id-type="doi">10.1007/S12011-018-1241-1/METRICS</pub-id>.<pub-id pub-id-type="pmid">29322429</pub-id>
+<pub-id pub-id-type="pmcid">PMC6097060</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0038">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Seyoum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Baye</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Humblot</surname>
+</string-name>, “<article-title>Iron Homeostasis in Host and Gut Bacteria—A Complex Interrelationship</article-title>,” <source>Gut Microbes</source>
+<volume>13</volume> (<year>2021</year>): <elocation-id>1874855</elocation-id>, <pub-id pub-id-type="doi">10.1080/19490976.2021.1874855</pub-id>.<pub-id pub-id-type="pmid">33541211</pub-id>
+<pub-id pub-id-type="pmcid">PMC7872071</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0039">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Chung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. T.</given-names>
+<surname>Kang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Kim</surname>
+</string-name>, “<article-title>Structural Perspectives on Metal Dependent Roles of Ferric Uptake Regulator (Fur)</article-title>,” <source>Biomolecules</source>
+<volume>14</volume> (<year>2024</year>): <fpage>981</fpage>, <pub-id pub-id-type="doi">10.3390/BIOM14080981</pub-id>.<pub-id pub-id-type="pmid">39199369</pub-id>
+<pub-id pub-id-type="pmcid">PMC11353095</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0040">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Collings</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Harvey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hooper</surname>
+</string-name>, et al., “<article-title>The Absorption of Iron From Whole Diets: A Systematic Review</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>98</volume> (<year>2013</year>): <fpage>65</fpage>–<lpage>81</lpage>, <pub-id pub-id-type="doi">10.3945/AJCN.112.050609</pub-id>.<pub-id pub-id-type="pmid">23719560</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0041">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Beard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. E.</given-names>
+<surname>Murray‐Kolb</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Haas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lawrence</surname>
+</string-name>, “<article-title>Iron Absorption Prediction Equations Lack Agreement and Underestimate Iron Absorption</article-title>,” <source>Journal of Nutrition</source>
+<volume>137</volume> (<year>2007</year>): <fpage>1741</fpage>–<lpage>1746</lpage>, <pub-id pub-id-type="doi">10.1093/JN/137.7.1741</pub-id>.<pub-id pub-id-type="pmid">17585024</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0042">
+<string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Malhotra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Roy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sontakke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Choudhary</surname>
+</string-name>, “<article-title>A Recent Paradigm on Iron Absorption, Prevalence, and Emerging Dietary Approaches to Eradicate Iron Deficiency</article-title>,” <source>Food Bioengineering</source>
+<volume>2</volume> (<year>2023</year>): <fpage>53</fpage>–<lpage>63</lpage>, <pub-id pub-id-type="doi">10.1002/FBE2.12042</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0043">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hurrell</surname>
+</string-name> and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Egli</surname>
+</string-name>, “<article-title>Iron Bioavailability and Dietary Reference Values</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>91</volume> (<year>2010</year>): <fpage>1461S</fpage>–<lpage>1467S</lpage>, <pub-id pub-id-type="doi">10.3945/AJCN.2010.28674F</pub-id>.<pub-id pub-id-type="pmid">20200263</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0044">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hunt</surname>
+</string-name>, “<article-title>Bioavailability of Iron, Zinc, and Other Trace Minerals From Vegetarian Diets</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>78</volume> (<year>2003</year>): <fpage>633S</fpage>–<lpage>639S</lpage>, <pub-id pub-id-type="doi">10.1093/AJCN/78.3.633S</pub-id>.<pub-id pub-id-type="pmid">12936958</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0045">
+<string-name name-style="western">
+<given-names>H. J. H.</given-names>
+<surname>Fenton</surname>
+</string-name>, “<article-title>LXXIII.—LXXIII.—Oxidation of Tartaric Acid in Presence of Iron</article-title>,” <source>Journal of the Chemical Society, Transactions</source>
+<volume>65</volume> (<year>1894</year>): <fpage>899</fpage>–<lpage>910</lpage>, <pub-id pub-id-type="doi">10.1039/CT8946500899</pub-id>.</mixed-citation></ref><ref id="mnfr70096-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0046">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Weiland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wu</surname>
+</string-name>, et al., “<article-title>Ferroptosis and Its Role in Diverse Brain Diseases</article-title>,” <source>Molecular Neurobiology</source>
+<volume>56</volume> (<year>2019</year>): <fpage>4880</fpage>–<lpage>4893</lpage>, <pub-id pub-id-type="doi">10.1007/s12035-018-1403-3</pub-id>.<pub-id pub-id-type="pmid">30406908</pub-id>
+<pub-id pub-id-type="pmcid">PMC6506411</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0047">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Jomova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Raptova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Alomar</surname>
+</string-name>, et al., “<article-title>Reactive Oxygen Species, Toxicity, Oxidative Stress, and Antioxidants: Chronic Diseases and Aging</article-title>,” <source>Archives of Toxicology</source>
+<volume>97</volume> (<year>2023</year>): <fpage>2499</fpage>–<lpage>2574</lpage>, <pub-id pub-id-type="doi">10.1007/s00204-023-03562-9</pub-id>.<pub-id pub-id-type="pmid">37597078</pub-id>
+<pub-id pub-id-type="pmcid">PMC10475008</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0048">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Inoue‐Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sinha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. L.</given-names>
+<surname>Gierach</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Ward</surname>
+</string-name>, “<article-title>Red and Processed Meat, Nitrite, and Heme Iron Intakes and Postmenopausal Breast Cancer Risk in the NIH‐AARPDiet and Health Study</article-title>,” <source>International Journal of Cancer</source>
+<volume>138</volume> (<year>2016</year>): <fpage>1609</fpage>–<lpage>1618</lpage>, <pub-id pub-id-type="doi">10.1002/ijc.29901</pub-id>.<pub-id pub-id-type="pmid">26505173</pub-id>
+<pub-id pub-id-type="pmcid">PMC4724256</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0049">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Genkinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Friberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Goldbohm</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Wolk</surname>
+</string-name>, “<article-title>Long‐Term Dietary Heme Iron and Red Meat Intake in Relation to Endometrial Cancer Risk</article-title>,” <source>American Journal of Clinical Nutrition</source>
+<volume>96</volume> (<year>2012</year>): <fpage>848</fpage>–<lpage>854</lpage>, <pub-id pub-id-type="doi">10.3945/ajcn.112.039537</pub-id>.<pub-id pub-id-type="pmid">22952183</pub-id>
+</mixed-citation></ref><ref id="mnfr70096-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0050">
+<string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Ward</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Whitman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Muller</surname>
+</string-name>, et al., “<article-title>Haem Iron Intake and Risk of Lung Cancer in the European Prospective Investigation into Cancer and Nutrition (EPIC) Cohort</article-title>,” <source>European Journal of Clinical Nutrition</source>
+<volume>73</volume> (<year>2019</year>): <fpage>1122</fpage>–<lpage>1132</lpage>, <pub-id pub-id-type="doi">10.1038/s41430-018-0271-2</pub-id>.<pub-id pub-id-type="pmid">30337714</pub-id>
+<pub-id pub-id-type="pmcid">PMC6372073</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0051">
+<string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Aglago</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Cross</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Riboli</surname>
+</string-name>, et al., “<article-title>Dietary Intake of Total, Heme and Non‐Heme Iron and the Risk of Colorectal Cancer in a European Prospective Cohort Study</article-title>,” <source>British Journal of Cancer</source>
+<volume>128</volume> (<year>2023</year>): <fpage>1529</fpage>, <pub-id pub-id-type="doi">10.1038/S41416-023-02164-7</pub-id>.<pub-id pub-id-type="pmid">36759722</pub-id>
+<pub-id pub-id-type="pmcid">PMC10070394</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0052">
+<string-name name-style="western">
+<given-names>A. Z.</given-names>
+<surname>Khan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Badar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. M.</given-names>
+<surname>O'Callaghan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zlotkin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Roth</surname>
+</string-name>, “<article-title>Fecal Iron Measurement in Studies of the Human Intestinal Microbiome</article-title>,” <source>Current Developments in Nutrition</source>
+<volume>6</volume> (<year>2022</year>): <elocation-id>nzac143</elocation-id>, <pub-id pub-id-type="doi">10.1093/CDN/NZAC143</pub-id>.<pub-id pub-id-type="pmid">36475017</pub-id>
+<pub-id pub-id-type="pmcid">PMC9718653</pub-id></mixed-citation></ref><ref id="mnfr70096-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="mnfr70096-cite-0053">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Yilmaz</surname>
+</string-name> and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Gut Microbiota and Iron: The Crucial Actors in Health and Disease</article-title>,” <source>Pharmaceuticals</source>
+<volume>11</volume> (<year>2018</year>): <fpage>98</fpage>, <pub-id pub-id-type="doi">10.3390/PH11040098</pub-id>.<pub-id pub-id-type="pmid">30301142</pub-id>
+<pub-id pub-id-type="pmcid">PMC6315993</pub-id></mixed-citation></ref></ref-list></back></article>

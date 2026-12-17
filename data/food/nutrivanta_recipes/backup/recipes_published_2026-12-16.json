@@ -1,0 +1,3929 @@
+[
+ {
+  "id": "NV-001",
+  "title": "Paneer bhurji with capsicum",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "200 g paneer"
+   },
+   {
+    "text": "80 g green capsicum"
+   },
+   {
+    "text": "40 g onion"
+   },
+   {
+    "text": "60 g tomato"
+   },
+   {
+    "text": "15 g ghee"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "5 g coriander leaves"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "200 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 200
+   },
+   {
+    "ingredient": "80 g green capsicum",
+    "food": "Peppers, sweet, green, raw",
+    "grams": 80
+   },
+   {
+    "ingredient": "40 g onion",
+    "food": "Onions, raw",
+    "grams": 40
+   },
+   {
+    "ingredient": "60 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60
+   },
+   {
+    "ingredient": "15 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "5 g coriander leaves",
+    "food": "Coriander (cilantro) leaves, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Heat the ghee and let the cumin seeds sizzle.",
+   "Cook the onion and chilli until soft, then add the capsicum and tomato.",
+   "Stir in the turmeric, chilli powder, salt and crumbled paneer. Cook for 3 to 4 minutes.",
+   "Finish with coriander."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Breakfast",
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Status 401",
+   "credit": "Own work",
+   "name": "File:Homemade Paneer Bhurji cooked in pan India.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+   "file": "nv000.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Paneer bhurji with capsicum",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-002",
+  "title": "Palak paneer",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "400 g spinach"
+   },
+   {
+    "text": "250 g paneer"
+   },
+   {
+    "text": "50 g onion"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "20 g ghee"
+   },
+   {
+    "text": "30 g heavy cream"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "400 g spinach",
+    "food": "Spinach, raw",
+    "grams": 400
+   },
+   {
+    "ingredient": "250 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 250
+   },
+   {
+    "ingredient": "50 g onion",
+    "food": "Onions, raw",
+    "grams": 50
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "20 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 20
+   },
+   {
+    "ingredient": "30 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 30
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Blanch the spinach for 2 minutes, drain and blend to a purée.",
+   "Fry the cumin, onion, garlic, ginger and chilli in the ghee.",
+   "Add the spices and purée and simmer for 5 minutes.",
+   "Add cubed paneer and the cream and warm through."
+  ],
+  "time_text": "35 minutes",
+  "total_minutes": 35,
+  "servings": "3",
+  "cuisines": [
+   "Indian",
+   "North Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses leafy greens",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Koshur",
+   "credit": "Own work",
+   "name": "File:Palak Paneer at WCI 2023.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_at_WCI_2023.jpg",
+   "file": "nv001.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Palak paneer",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-003",
+  "title": "Paneer tikka with curd marinade",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "250 g paneer"
+   },
+   {
+    "text": "80 g plain whole-milk yogurt (curd)"
+   },
+   {
+    "text": "100 g green capsicum"
+   },
+   {
+    "text": "50 g onion"
+   },
+   {
+    "text": "10 g mustard oil"
+   },
+   {
+    "text": "10 g lemon juice"
+   },
+   {
+    "text": "5 g ginger"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "250 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 250
+   },
+   {
+    "ingredient": "80 g plain whole-milk yogurt (curd)",
+    "food": "Yogurt, plain, whole milk",
+    "grams": 80
+   },
+   {
+    "ingredient": "100 g green capsicum",
+    "food": "Peppers, sweet, green, raw",
+    "grams": 100
+   },
+   {
+    "ingredient": "50 g onion",
+    "food": "Onions, raw",
+    "grams": 50
+   },
+   {
+    "ingredient": "10 g mustard oil",
+    "food": "Oil, mustard",
+    "grams": 10
+   },
+   {
+    "ingredient": "10 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "5 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Mix the curd, oil, lemon juice, ginger, garlic and spices.",
+   "Coat the paneer and vegetables and marinate for 30 minutes.",
+   "Cook on a hot griddle or under a grill, turning, until lightly charred."
+  ],
+  "time_text": "25 minutes, plus: marinate for 30 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Snack",
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses vegetables",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "milk",
+   "mustard"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "PallaviKhale",
+   "credit": "Own work",
+   "name": "File:Malai Paneer Tikka, PK 007.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Malai_Paneer_Tikka,_PK_007.jpg",
+   "file": "nv002.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Paneer tikka with curd marinade",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-004",
+  "title": "Cauliflower rice with paneer and coriander",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "350 g cauliflower"
+   },
+   {
+    "text": "180 g paneer"
+   },
+   {
+    "text": "15 g ghee"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "10 g coriander leaves"
+   },
+   {
+    "text": "10 g lemon juice"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "350 g cauliflower",
+    "food": "Cauliflower, raw",
+    "grams": 350
+   },
+   {
+    "ingredient": "180 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 180
+   },
+   {
+    "ingredient": "15 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "10 g coriander leaves",
+    "food": "Coriander (cilantro) leaves, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "10 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Grate the cauliflower into rice-sized pieces.",
+   "Fry the cumin and chilli in the ghee, add the paneer and brown lightly.",
+   "Add the cauliflower and spices and cook for 6 to 8 minutes.",
+   "Finish with lemon juice and coriander."
+  ],
+  "time_text": "25 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses vegetables",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Cauliflower rice with paneer and coriander",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-005",
+  "title": "Tofu and capsicum stir-fry",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g firm tofu"
+   },
+   {
+    "text": "120 g green capsicum"
+   },
+   {
+    "text": "100 g mushrooms"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "20 g coconut oil"
+   },
+   {
+    "text": "10 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g firm tofu",
+    "food": "Tofu, raw, firm, prepared with calcium sulfate",
+    "grams": 300
+   },
+   {
+    "ingredient": "120 g green capsicum",
+    "food": "Peppers, sweet, green, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "100 g mushrooms",
+    "food": "Mushrooms, white, raw",
+    "grams": 100
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "20 g coconut oil",
+    "food": "Oil, coconut",
+    "grams": 20
+   },
+   {
+    "ingredient": "10 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Press the tofu dry and cube it.",
+   "Brown it in the oil and set aside.",
+   "Stir-fry the garlic, ginger, mushrooms and capsicum.",
+   "Return the tofu, season and finish with lemon juice."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses vegetables",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "creator": "Rene Cunningham from Australia",
+   "credit": "Sunday night dinner",
+   "name": "File:Stir fry.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Stir_fry.jpg",
+   "file": "nv003.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Tofu and capsicum stir-fry",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-006",
+  "title": "Mushroom paneer masala",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "250 g mushrooms"
+   },
+   {
+    "text": "200 g paneer"
+   },
+   {
+    "text": "100 g tomato"
+   },
+   {
+    "text": "50 g onion"
+   },
+   {
+    "text": "20 g ghee"
+   },
+   {
+    "text": "40 g heavy cream"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "6 g curry powder"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "250 g mushrooms",
+    "food": "Mushrooms, white, raw",
+    "grams": 250
+   },
+   {
+    "ingredient": "200 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 200
+   },
+   {
+    "ingredient": "100 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 100
+   },
+   {
+    "ingredient": "50 g onion",
+    "food": "Onions, raw",
+    "grams": 50
+   },
+   {
+    "ingredient": "20 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 20
+   },
+   {
+    "ingredient": "40 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 40
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "6 g curry powder",
+    "food": "Spices, curry powder",
+    "grams": 6
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Fry the onion, garlic and ginger in the ghee.",
+   "Add the tomato and curry powder and cook until soft.",
+   "Add the mushrooms and cook until their water has gone.",
+   "Add paneer and cream and simmer for 3 minutes."
+  ],
+  "time_text": "30 minutes",
+  "total_minutes": 30,
+  "servings": "3",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [
+   "curry powder"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Mushroom paneer masala",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-007",
+  "title": "Zucchini noodles with walnut basil sauce",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "400 g zucchini"
+   },
+   {
+    "text": "40 g walnuts"
+   },
+   {
+    "text": "15 g fresh basil"
+   },
+   {
+    "text": "30 g olive oil"
+   },
+   {
+    "text": "60 g feta"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "400 g zucchini",
+    "food": "Squash, summer, zucchini, includes skin, raw",
+    "grams": 400
+   },
+   {
+    "ingredient": "40 g walnuts",
+    "food": "Nuts, walnuts, english",
+    "grams": 40
+   },
+   {
+    "ingredient": "15 g fresh basil",
+    "food": "Basil, fresh",
+    "grams": 15
+   },
+   {
+    "ingredient": "30 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 30
+   },
+   {
+    "ingredient": "60 g feta",
+    "food": "Cheese, feta",
+    "grams": 60
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Cut the zucchini into ribbons or noodles.",
+   "Crush or blend the walnuts, basil, garlic, olive oil and lemon juice.",
+   "Warm the zucchini for 2 minutes, toss with the sauce and crumble the feta over."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses walnuts"
+  ],
+  "allergens": [
+   "milk",
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Zucchini noodles with walnut basil sauce",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-008",
+  "title": "Avocado walnut salad",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "200 g avocado, flesh only"
+   },
+   {
+    "text": "120 g cucumber"
+   },
+   {
+    "text": "120 g romaine lettuce"
+   },
+   {
+    "text": "30 g walnuts"
+   },
+   {
+    "text": "15 g olive oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "200 g avocado, flesh only",
+    "food": "Avocados, raw, all commercial varieties",
+    "grams": 200
+   },
+   {
+    "ingredient": "120 g cucumber",
+    "food": "Cucumber, with peel, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "120 g romaine lettuce",
+    "food": "Lettuce, cos or romaine, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "30 g walnuts",
+    "food": "Nuts, walnuts, english",
+    "grams": 30
+   },
+   {
+    "ingredient": "15 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 15
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Slice the avocado, cucumber and lettuce.",
+   "Whisk the oil, lemon juice, salt and pepper.",
+   "Toss and scatter the walnuts over."
+  ],
+  "time_text": "10 minutes",
+  "total_minutes": 10,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Salad"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses avocado",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses walnuts"
+  ],
+  "allergens": [
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "creator": "Lablascovegmenu from London",
+   "credit": "Red Cabbage, Walnuts and Avocado / Ensalada de aguacate, nueces y col lombarda.",
+   "name": "File:Red Cabbage, Walnuts and Avocado - Ensalada de aguacate, nueces y col lombarda (6680698251).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Red_Cabbage,_Walnuts_and_Avocado_-_Ensalada_de_aguacate,_nueces_y_col_lombarda_(6680698251).jpg",
+   "file": "nv004.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Avocado walnut salad",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-009",
+  "title": "Chia coconut pudding with raspberries",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "30 g chia seeds"
+   },
+   {
+    "text": "200 g canned coconut milk"
+   },
+   {
+    "text": "60 g raspberries"
+   },
+   {
+    "text": "15 g almonds"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "30 g chia seeds",
+    "food": "Seeds, chia seeds, dried",
+    "grams": 30
+   },
+   {
+    "ingredient": "200 g canned coconut milk",
+    "food": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "grams": 200
+   },
+   {
+    "ingredient": "60 g raspberries",
+    "food": "Raspberries, raw",
+    "grams": 60
+   },
+   {
+    "ingredient": "15 g almonds",
+    "food": "Nuts, almonds",
+    "grams": 15
+   }
+  ],
+  "steps": [
+   "Stir the chia seeds into the coconut milk.",
+   "Chill for at least 4 hours, stirring once after 15 minutes.",
+   "Top with raspberries and chopped almonds."
+  ],
+  "time_text": "10 minutes, plus: chill for 4 hours",
+  "total_minutes": 10,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Breakfast"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses nuts or seeds",
+   "Uses berries",
+   "Uses almonds"
+  ],
+  "allergens": [
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Daniela Eftimova",
+   "credit": "Own work",
+   "name": "File:Чиа пудинг со овошје.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%B0_%D0%BF%D1%83%D0%B4%D0%B8%D0%BD%D0%B3_%D1%81%D0%BE_%D0%BE%D0%B2%D0%BE%D1%88%D1%98%D0%B5.jpg",
+   "file": "nv005.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Chia coconut pudding with raspberries",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-010",
+  "title": "Paneer, avocado and lettuce salad",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "180 g paneer"
+   },
+   {
+    "text": "150 g avocado, flesh only"
+   },
+   {
+    "text": "120 g romaine lettuce"
+   },
+   {
+    "text": "60 g tomato"
+   },
+   {
+    "text": "20 g pumpkin seed kernels"
+   },
+   {
+    "text": "15 g olive oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "180 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 180
+   },
+   {
+    "ingredient": "150 g avocado, flesh only",
+    "food": "Avocados, raw, all commercial varieties",
+    "grams": 150
+   },
+   {
+    "ingredient": "120 g romaine lettuce",
+    "food": "Lettuce, cos or romaine, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "60 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60
+   },
+   {
+    "ingredient": "20 g pumpkin seed kernels",
+    "food": "Seeds, pumpkin and squash seed kernels, dried",
+    "grams": 20
+   },
+   {
+    "ingredient": "15 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 15
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Brown the paneer cubes in a little of the oil.",
+   "Arrange the lettuce, tomato and avocado.",
+   "Add the paneer and seeds and dress with the rest of the oil and the lemon juice."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Salad",
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses leafy greens",
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses avocado",
+   "Uses olive oil",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Paneer, avocado and lettuce salad",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-011",
+  "title": "Palak tofu",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g spinach"
+   },
+   {
+    "text": "250 g firm tofu"
+   },
+   {
+    "text": "40 g onion"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "20 g coconut oil"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g spinach",
+    "food": "Spinach, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "250 g firm tofu",
+    "food": "Tofu, raw, firm, prepared with calcium sulfate",
+    "grams": 250
+   },
+   {
+    "ingredient": "40 g onion",
+    "food": "Onions, raw",
+    "grams": 40
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "20 g coconut oil",
+    "food": "Oil, coconut",
+    "grams": 20
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Blanch and blend the spinach.",
+   "Fry the cumin, onion, garlic and ginger in the oil.",
+   "Add the spices, purée and cubed tofu and simmer for 8 minutes."
+  ],
+  "time_text": "30 minutes",
+  "total_minutes": 30,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses leafy greens",
+   "Uses vegetables",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Palak tofu",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-012",
+  "title": "Cabbage and paneer stir-fry",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g cabbage"
+   },
+   {
+    "text": "150 g paneer"
+   },
+   {
+    "text": "15 g mustard oil"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "5 g coriander leaves"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g cabbage",
+    "food": "Cabbage, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "150 g paneer",
+    "food": "Cheese, Paneer",
+    "grams": 150
+   },
+   {
+    "ingredient": "15 g mustard oil",
+    "food": "Oil, mustard",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "5 g coriander leaves",
+    "food": "Coriander (cilantro) leaves, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Heat the oil until it shimmers and add the cumin and chilli.",
+   "Cook the shredded cabbage with the spices until just tender.",
+   "Fold in crumbled paneer and coriander."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish",
+   "Side dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses leafy greens",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk",
+   "mustard"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Cabbage and paneer stir-fry",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-013",
+  "title": "Spinach almond soup",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "250 g spinach"
+   },
+   {
+    "text": "30 g almonds"
+   },
+   {
+    "text": "30 g onion"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "15 g unsalted butter"
+   },
+   {
+    "text": "40 g heavy cream"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "250 g spinach",
+    "food": "Spinach, raw",
+    "grams": 250
+   },
+   {
+    "ingredient": "30 g almonds",
+    "food": "Nuts, almonds",
+    "grams": 30
+   },
+   {
+    "ingredient": "30 g onion",
+    "food": "Onions, raw",
+    "grams": 30
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "15 g unsalted butter",
+    "food": "Butter, without salt",
+    "grams": 15
+   },
+   {
+    "ingredient": "40 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 40
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Soften the onion and garlic in the butter.",
+   "Add the spinach and 500 ml water and simmer for 5 minutes.",
+   "Blend with the almonds until smooth, stir in the cream and season."
+  ],
+  "time_text": "25 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Soup"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses almonds"
+  ],
+  "allergens": [
+   "milk",
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Spinach almond soup",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-014",
+  "title": "Curd bowl with almonds and strawberries",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "100 g plain whole-milk yogurt (curd)"
+   },
+   {
+    "text": "30 g heavy cream"
+   },
+   {
+    "text": "20 g almonds"
+   },
+   {
+    "text": "40 g strawberries"
+   },
+   {
+    "text": "8 g chia seeds"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "100 g plain whole-milk yogurt (curd)",
+    "food": "Yogurt, plain, whole milk",
+    "grams": 100
+   },
+   {
+    "ingredient": "30 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 30
+   },
+   {
+    "ingredient": "20 g almonds",
+    "food": "Nuts, almonds",
+    "grams": 20
+   },
+   {
+    "ingredient": "40 g strawberries",
+    "food": "Strawberries, raw",
+    "grams": 40
+   },
+   {
+    "ingredient": "8 g chia seeds",
+    "food": "Seeds, chia seeds, dried",
+    "grams": 8
+   }
+  ],
+  "steps": [
+   "Stir the cream into the curd.",
+   "Top with almonds, chia seeds and sliced strawberries."
+  ],
+  "time_text": "5 minutes",
+  "total_minutes": 5,
+  "servings": "1",
+  "cuisines": [],
+  "meals": [
+   "Breakfast",
+   "Snack"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses nuts or seeds",
+   "Uses berries",
+   "Uses fruit",
+   "Uses almonds"
+  ],
+  "allergens": [
+   "milk",
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Curd bowl with almonds and strawberries",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-015",
+  "title": "Broccoli and mozzarella bake",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g broccoli"
+   },
+   {
+    "text": "120 g whole-milk mozzarella"
+   },
+   {
+    "text": "60 g heavy cream"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "10 g unsalted butter"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g broccoli",
+    "food": "Broccoli, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "120 g whole-milk mozzarella",
+    "food": "Cheese, mozzarella, whole milk",
+    "grams": 120
+   },
+   {
+    "ingredient": "60 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 60
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "10 g unsalted butter",
+    "food": "Butter, without salt",
+    "grams": 10
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Heat the oven to 200 °C.",
+   "Steam the broccoli for 3 minutes and put it in a buttered dish with the garlic.",
+   "Pour over the cream, add the cheese and bake for 15 minutes."
+  ],
+  "time_text": "30 minutes",
+  "total_minutes": 30,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Main dish",
+   "Side dish"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Broccoli and mozzarella bake",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-016",
+  "title": "Green beans with coconut",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g green beans"
+   },
+   {
+    "text": "30 g unsweetened desiccated coconut"
+   },
+   {
+    "text": "20 g coconut oil"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "1 g ground turmeric"
+   },
+   {
+    "text": "3 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g green beans",
+    "food": "Beans, snap, green, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "30 g unsweetened desiccated coconut",
+    "food": "Nuts, coconut meat, dried (desiccated), not sweetened",
+    "grams": 30
+   },
+   {
+    "ingredient": "20 g coconut oil",
+    "food": "Oil, coconut",
+    "grams": 20
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "1 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 1
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   }
+  ],
+  "steps": [
+   "Heat the oil and add the cumin and chilli.",
+   "Add the chopped beans, turmeric, salt and a splash of water; cover until tender.",
+   "Stir the coconut through."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "3",
+  "cuisines": [
+   "Indian",
+   "South Indian"
+  ],
+  "meals": [
+   "Side dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses pulses or legumes",
+   "Uses fruit"
+  ],
+  "allergens": [],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "creator": "Ramesh NG",
+   "credit": "originally posted to Flickr as Kerala Beans thoran curry",
+   "name": "File:Kerala Beans thoran curry.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kerala_Beans_thoran_curry.jpg",
+   "file": "nv006.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Green beans with coconut",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-017",
+  "title": "Egg bhurji",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "200 g eggs, without shell"
+   },
+   {
+    "text": "40 g onion"
+   },
+   {
+    "text": "60 g tomato"
+   },
+   {
+    "text": "5 g green chilli"
+   },
+   {
+    "text": "15 g ghee"
+   },
+   {
+    "text": "5 g coriander leaves"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "200 g eggs, without shell",
+    "food": "Egg, whole, raw, fresh",
+    "grams": 200
+   },
+   {
+    "ingredient": "40 g onion",
+    "food": "Onions, raw",
+    "grams": 40
+   },
+   {
+    "ingredient": "60 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60
+   },
+   {
+    "ingredient": "5 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "15 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g coriander leaves",
+    "food": "Coriander (cilantro) leaves, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Cook the onion, chilli and tomato in the ghee.",
+   "Add the spices and beaten eggs.",
+   "Stir until set and add coriander."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "2",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Breakfast",
+   "Main dish"
+  ],
+  "diet": [
+   "Contains egg"
+  ],
+  "animal": [
+   "egg"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses eggs"
+  ],
+  "allergens": [
+   "milk",
+   "egg"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Sannidhishetty",
+   "credit": "Own work",
+   "name": "File:Egg Bhurji.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Egg_Bhurji.jpg",
+   "file": "nv007.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Egg bhurji",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-018",
+  "title": "Masala omelette with spinach",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "150 g eggs, without shell"
+   },
+   {
+    "text": "50 g spinach"
+   },
+   {
+    "text": "20 g onion"
+   },
+   {
+    "text": "3 g green chilli"
+   },
+   {
+    "text": "10 g unsalted butter"
+   },
+   {
+    "text": "1 g ground turmeric"
+   },
+   {
+    "text": "2 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "150 g eggs, without shell",
+    "food": "Egg, whole, raw, fresh",
+    "grams": 150
+   },
+   {
+    "ingredient": "50 g spinach",
+    "food": "Spinach, raw",
+    "grams": 50
+   },
+   {
+    "ingredient": "20 g onion",
+    "food": "Onions, raw",
+    "grams": 20
+   },
+   {
+    "ingredient": "3 g green chilli",
+    "food": "Peppers, hot chili, green, raw",
+    "grams": 3
+   },
+   {
+    "ingredient": "10 g unsalted butter",
+    "food": "Butter, without salt",
+    "grams": 10
+   },
+   {
+    "ingredient": "1 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 1
+   },
+   {
+    "ingredient": "2 g salt",
+    "food": "Salt, table",
+    "grams": 2
+   }
+  ],
+  "steps": [
+   "Beat the eggs with the chopped spinach, onion, chilli, turmeric and salt.",
+   "Melt the butter and pour in the mixture.",
+   "Cook until the base is set, fold, and cook until the egg is set through."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "1",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Breakfast"
+  ],
+  "diet": [
+   "Contains egg"
+  ],
+  "animal": [
+   "egg"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses vegetables",
+   "Uses eggs"
+  ],
+  "allergens": [
+   "milk",
+   "egg"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "creator": "Andy Li",
+   "credit": "Own work",
+   "name": "File:Spanish Spinach Omelette - Tivoli Cafe 2025-09-17.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Spanish_Spinach_Omelette_-_Tivoli_Cafe_2025-09-17.jpg",
+   "file": "nv008.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Masala omelette with spinach",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-019",
+  "title": "Egg and avocado salad",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "200 g eggs, without shell"
+   },
+   {
+    "text": "140 g avocado, flesh only"
+   },
+   {
+    "text": "100 g romaine lettuce"
+   },
+   {
+    "text": "10 g olive oil"
+   },
+   {
+    "text": "10 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "200 g eggs, without shell",
+    "food": "Egg, whole, raw, fresh",
+    "grams": 200
+   },
+   {
+    "ingredient": "140 g avocado, flesh only",
+    "food": "Avocados, raw, all commercial varieties",
+    "grams": 140
+   },
+   {
+    "ingredient": "100 g romaine lettuce",
+    "food": "Lettuce, cos or romaine, raw",
+    "grams": 100
+   },
+   {
+    "ingredient": "10 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 10
+   },
+   {
+    "ingredient": "10 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Hard-boil the eggs for 10 minutes, cool and peel.",
+   "Chop with the avocado.",
+   "Dress with oil and lemon juice and serve on the lettuce."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Salad",
+   "Breakfast"
+  ],
+  "diet": [
+   "Contains egg"
+  ],
+  "animal": [
+   "egg"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses vegetables",
+   "Uses avocado",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses eggs"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Egg and avocado salad",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-020",
+  "title": "Egg curry with coconut milk",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g eggs, without shell"
+   },
+   {
+    "text": "200 g canned coconut milk"
+   },
+   {
+    "text": "60 g onion"
+   },
+   {
+    "text": "80 g tomato"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "15 g coconut oil"
+   },
+   {
+    "text": "8 g curry powder"
+   },
+   {
+    "text": "5 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g eggs, without shell",
+    "food": "Egg, whole, raw, fresh",
+    "grams": 300
+   },
+   {
+    "ingredient": "200 g canned coconut milk",
+    "food": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "grams": 200
+   },
+   {
+    "ingredient": "60 g onion",
+    "food": "Onions, raw",
+    "grams": 60
+   },
+   {
+    "ingredient": "80 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 80
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "15 g coconut oil",
+    "food": "Oil, coconut",
+    "grams": 15
+   },
+   {
+    "ingredient": "8 g curry powder",
+    "food": "Spices, curry powder",
+    "grams": 8
+   },
+   {
+    "ingredient": "5 g salt",
+    "food": "Salt, table",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Hard-boil, peel and halve the eggs.",
+   "Fry the onion, garlic and ginger in the oil.",
+   "Add the tomato and curry powder, then the coconut milk, and simmer for 8 minutes.",
+   "Add the eggs and warm through."
+  ],
+  "time_text": "35 minutes",
+  "total_minutes": 35,
+  "servings": "3",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Contains egg"
+  ],
+  "animal": [
+   "egg"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses fruit",
+   "Uses eggs"
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "unknown_contents": [
+   "curry powder"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "https://onlybestrecipes.com/egg-curry-recipeegg-curry-recipe/",
+   "credit": "Own work",
+   "name": "File:Spicy Anda Curry.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Spicy_Anda_Curry.jpg",
+   "file": "nv009.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Egg curry with coconut milk",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-021",
+  "title": "Tandoori-style chicken tikka",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "450 g boneless skinless chicken breast"
+   },
+   {
+    "text": "100 g plain whole-milk yogurt (curd)"
+   },
+   {
+    "text": "15 g mustard oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "450 g boneless skinless chicken breast",
+    "food": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 450
+   },
+   {
+    "ingredient": "100 g plain whole-milk yogurt (curd)",
+    "food": "Yogurt, plain, whole milk",
+    "grams": 100
+   },
+   {
+    "ingredient": "15 g mustard oil",
+    "food": "Oil, mustard",
+    "grams": 15
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Mix the curd, oil, lemon juice, ginger, garlic and spices.",
+   "Coat the chicken pieces and marinate in the fridge for 4 hours.",
+   "Grill or bake at 220 °C until cooked through with no pink inside."
+  ],
+  "time_text": "30 minutes, plus: marinate for 4 hours",
+  "total_minutes": 30,
+  "servings": "3",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Snack",
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "chicken"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses fruit",
+   "Uses chicken"
+  ],
+  "allergens": [
+   "milk",
+   "mustard"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Tandoori-style chicken tikka",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-022",
+  "title": "Creamy chicken curry",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "450 g boneless chicken thigh"
+   },
+   {
+    "text": "80 g heavy cream"
+   },
+   {
+    "text": "60 g onion"
+   },
+   {
+    "text": "100 g tomato"
+   },
+   {
+    "text": "20 g ghee"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "8 g curry powder"
+   },
+   {
+    "text": "5 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "450 g boneless chicken thigh",
+    "food": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+    "grams": 450
+   },
+   {
+    "ingredient": "80 g heavy cream",
+    "food": "Cream, fluid, heavy whipping",
+    "grams": 80
+   },
+   {
+    "ingredient": "60 g onion",
+    "food": "Onions, raw",
+    "grams": 60
+   },
+   {
+    "ingredient": "100 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 100
+   },
+   {
+    "ingredient": "20 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 20
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g curry powder",
+    "food": "Spices, curry powder",
+    "grams": 8
+   },
+   {
+    "ingredient": "5 g salt",
+    "food": "Salt, table",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Brown the onion, garlic and ginger in the ghee.",
+   "Add the chicken and curry powder and sear.",
+   "Add the tomato, cover and cook until the chicken is cooked through.",
+   "Stir in the cream and simmer for 3 minutes."
+  ],
+  "time_text": "40 minutes",
+  "total_minutes": 40,
+  "servings": "3",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "chicken"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses chicken"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [
+   "curry powder"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Tushareats",
+   "credit": "Own work",
+   "name": "File:The quick instant curry for everyone called Lababdar Chicken!.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:The_quick_instant_curry_for_everyone_called_Lababdar_Chicken!.jpg",
+   "file": "nv010.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Creamy chicken curry",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-023",
+  "title": "Grilled salmon avocado salad",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g salmon fillet"
+   },
+   {
+    "text": "150 g avocado, flesh only"
+   },
+   {
+    "text": "120 g romaine lettuce"
+   },
+   {
+    "text": "100 g cucumber"
+   },
+   {
+    "text": "15 g olive oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g salmon fillet",
+    "food": "Fish, salmon, Atlantic, farmed, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "150 g avocado, flesh only",
+    "food": "Avocados, raw, all commercial varieties",
+    "grams": 150
+   },
+   {
+    "ingredient": "120 g romaine lettuce",
+    "food": "Lettuce, cos or romaine, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "100 g cucumber",
+    "food": "Cucumber, with peel, raw",
+    "grams": 100
+   },
+   {
+    "ingredient": "15 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 15
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Season the salmon and grill for about 4 minutes a side, until it flakes.",
+   "Arrange the salad vegetables and avocado.",
+   "Add the salmon and dress with oil and lemon juice."
+  ],
+  "time_text": "25 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Salad",
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "fish"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses vegetables",
+   "Uses avocado",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses fish",
+   "Uses salmon"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "creator": "Dale Cruse - 10M views from San Francisco, CA, USA",
+   "credit": "Portugal salad",
+   "name": "File:Portugal salad (54788213790).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Portugal_salad_(54788213790).jpg",
+   "file": "nv011.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Grilled salmon avocado salad",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-024",
+  "title": "Mustard-oil fish fry",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "350 g cod fillet"
+   },
+   {
+    "text": "30 g mustard oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "5 g ginger"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "350 g cod fillet",
+    "food": "Fish, cod, Atlantic, raw",
+    "grams": 350
+   },
+   {
+    "ingredient": "30 g mustard oil",
+    "food": "Oil, mustard",
+    "grams": 30
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Rub the fish with the lemon juice, ginger, garlic and spices and marinate for 30 minutes.",
+   "Shallow-cook in the hot mustard oil for 3 to 4 minutes a side, until the fish flakes."
+  ],
+  "time_text": "20 minutes, plus: marinate for 30 minutes",
+  "total_minutes": 20,
+  "servings": "2",
+  "cuisines": [
+   "Indian",
+   "Bengali"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "fish"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses fruit",
+   "Uses fish"
+  ],
+  "allergens": [
+   "mustard",
+   "fish"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Mustard-oil fish fry",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-025",
+  "title": "Garlic butter prawns",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g peeled prawns"
+   },
+   {
+    "text": "25 g unsalted butter"
+   },
+   {
+    "text": "10 g garlic"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "5 g coriander leaves"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g peeled prawns",
+    "food": "Crustaceans, shrimp, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "25 g unsalted butter",
+    "food": "Butter, without salt",
+    "grams": 25
+   },
+   {
+    "ingredient": "10 g garlic",
+    "food": "Garlic, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "5 g coriander leaves",
+    "food": "Coriander (cilantro) leaves, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Melt the butter and soften the garlic.",
+   "Add the prawns and cook until pink and opaque.",
+   "Finish with lemon juice and coriander."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Main dish",
+   "Snack"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "seafood"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses fruit",
+   "Uses seafood"
+  ],
+  "allergens": [
+   "milk",
+   "shellfish"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Garlic butter prawns",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-026",
+  "title": "Chicken palak",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "400 g boneless skinless chicken breast"
+   },
+   {
+    "text": "350 g spinach"
+   },
+   {
+    "text": "50 g onion"
+   },
+   {
+    "text": "25 g ghee"
+   },
+   {
+    "text": "10 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "2 g ground turmeric"
+   },
+   {
+    "text": "2 g chilli powder"
+   },
+   {
+    "text": "2 g cumin seeds"
+   },
+   {
+    "text": "4 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "400 g boneless skinless chicken breast",
+    "food": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 400
+   },
+   {
+    "ingredient": "350 g spinach",
+    "food": "Spinach, raw",
+    "grams": 350
+   },
+   {
+    "ingredient": "50 g onion",
+    "food": "Onions, raw",
+    "grams": 50
+   },
+   {
+    "ingredient": "25 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 25
+   },
+   {
+    "ingredient": "10 g garlic",
+    "food": "Garlic, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "2 g ground turmeric",
+    "food": "Spices, turmeric, ground",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g chilli powder",
+    "food": "Spices, chili powder",
+    "grams": 2
+   },
+   {
+    "ingredient": "2 g cumin seeds",
+    "food": "Spices, cumin seed",
+    "grams": 2
+   },
+   {
+    "ingredient": "4 g salt",
+    "food": "Salt, table",
+    "grams": 4
+   }
+  ],
+  "steps": [
+   "Blanch and blend the spinach.",
+   "Fry the cumin, onion, garlic and ginger in the ghee.",
+   "Add the chicken and spices and sear.",
+   "Add the purée, cover and simmer until the chicken is cooked through."
+  ],
+  "time_text": "40 minutes",
+  "total_minutes": 40,
+  "servings": "3",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "chicken"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses vegetables",
+   "Uses chicken"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "creator": "David Pursehouse from Kawasaki, Japan",
+   "credit": "Chicken Palak",
+   "name": "File:Chicken Palak (3789087992).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Palak_(3789087992).jpg",
+   "file": "nv012.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Chicken palak",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-027",
+  "title": "Lamb keema with capsicum",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "450 g minced lamb"
+   },
+   {
+    "text": "150 g green capsicum"
+   },
+   {
+    "text": "60 g onion"
+   },
+   {
+    "text": "80 g tomato"
+   },
+   {
+    "text": "10 g ghee"
+   },
+   {
+    "text": "10 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "8 g curry powder"
+   },
+   {
+    "text": "5 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "450 g minced lamb",
+    "food": "Lamb, ground, raw",
+    "grams": 450
+   },
+   {
+    "ingredient": "150 g green capsicum",
+    "food": "Peppers, sweet, green, raw",
+    "grams": 150
+   },
+   {
+    "ingredient": "60 g onion",
+    "food": "Onions, raw",
+    "grams": 60
+   },
+   {
+    "ingredient": "80 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 80
+   },
+   {
+    "ingredient": "10 g ghee",
+    "food": "Butter, Clarified butter (ghee)",
+    "grams": 10
+   },
+   {
+    "ingredient": "10 g garlic",
+    "food": "Garlic, raw",
+    "grams": 10
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g curry powder",
+    "food": "Spices, curry powder",
+    "grams": 8
+   },
+   {
+    "ingredient": "5 g salt",
+    "food": "Salt, table",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Fry the onion, garlic and ginger in the ghee.",
+   "Add the lamb and brown it, breaking it up.",
+   "Add the curry powder and tomato and cook for 15 minutes.",
+   "Add the capsicum and cook until just tender."
+  ],
+  "time_text": "40 minutes",
+  "total_minutes": 40,
+  "servings": "4",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "red meat"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses red meat"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [
+   "curry powder"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "creator": "pelican from Tokyo, Japan",
+   "credit": "Keema curry",
+   "name": "File:Keema curry (4233582292).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Keema_curry_(4233582292).jpg",
+   "file": "nv013.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Lamb keema with capsicum",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-028",
+  "title": "Chicken and avocado salad",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g boneless skinless chicken breast"
+   },
+   {
+    "text": "150 g avocado, flesh only"
+   },
+   {
+    "text": "120 g romaine lettuce"
+   },
+   {
+    "text": "60 g tomato"
+   },
+   {
+    "text": "20 g walnuts"
+   },
+   {
+    "text": "20 g olive oil"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g boneless skinless chicken breast",
+    "food": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "150 g avocado, flesh only",
+    "food": "Avocados, raw, all commercial varieties",
+    "grams": 150
+   },
+   {
+    "ingredient": "120 g romaine lettuce",
+    "food": "Lettuce, cos or romaine, raw",
+    "grams": 120
+   },
+   {
+    "ingredient": "60 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 60
+   },
+   {
+    "ingredient": "20 g walnuts",
+    "food": "Nuts, walnuts, english",
+    "grams": 20
+   },
+   {
+    "ingredient": "20 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 20
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Season and cook the chicken in a little oil until no pink remains, then slice.",
+   "Arrange the salad and avocado.",
+   "Add the chicken and walnuts and dress with the rest of the oil and lemon juice."
+  ],
+  "time_text": "25 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Salad",
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "chicken"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses leafy greens",
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses avocado",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses chicken",
+   "Uses walnuts"
+  ],
+  "allergens": [
+   "tree nuts"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Chicken and avocado salad",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-029",
+  "title": "Salmon with broccoli and almonds",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "300 g salmon fillet"
+   },
+   {
+    "text": "250 g broccoli"
+   },
+   {
+    "text": "20 g almonds"
+   },
+   {
+    "text": "20 g olive oil"
+   },
+   {
+    "text": "5 g garlic"
+   },
+   {
+    "text": "15 g lemon juice"
+   },
+   {
+    "text": "3 g salt"
+   },
+   {
+    "text": "1 g black pepper"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "300 g salmon fillet",
+    "food": "Fish, salmon, Atlantic, farmed, raw",
+    "grams": 300
+   },
+   {
+    "ingredient": "250 g broccoli",
+    "food": "Broccoli, raw",
+    "grams": 250
+   },
+   {
+    "ingredient": "20 g almonds",
+    "food": "Nuts, almonds",
+    "grams": 20
+   },
+   {
+    "ingredient": "20 g olive oil",
+    "food": "Oil, olive, salad or cooking",
+    "grams": 20
+   },
+   {
+    "ingredient": "5 g garlic",
+    "food": "Garlic, raw",
+    "grams": 5
+   },
+   {
+    "ingredient": "15 g lemon juice",
+    "food": "Lemon juice, raw",
+    "grams": 15
+   },
+   {
+    "ingredient": "3 g salt",
+    "food": "Salt, table",
+    "grams": 3
+   },
+   {
+    "ingredient": "1 g black pepper",
+    "food": "Spices, pepper, black",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Heat the oven to 200 °C.",
+   "Toss the broccoli with the oil and garlic on a tray and add the salmon.",
+   "Bake for 15 minutes and finish with lemon juice and almonds."
+  ],
+  "time_text": "25 minutes",
+  "total_minutes": 25,
+  "servings": "2",
+  "cuisines": [],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "fish"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses nuts or seeds",
+   "Uses vegetables",
+   "Uses olive oil",
+   "Uses fruit",
+   "Uses fish",
+   "Uses salmon",
+   "Uses almonds"
+  ],
+  "allergens": [
+   "tree nuts",
+   "fish"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Salmon with broccoli and almonds",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ },
+ {
+  "id": "NV-030",
+  "title": "Prawn coconut curry",
+  "description": "A NutriVanta recipe with weighed ingredients, written for this demo and not yet cooked or tested.",
+  "ingredients": [
+   {
+    "text": "400 g peeled prawns"
+   },
+   {
+    "text": "250 g canned coconut milk"
+   },
+   {
+    "text": "60 g onion"
+   },
+   {
+    "text": "80 g tomato"
+   },
+   {
+    "text": "15 g coconut oil"
+   },
+   {
+    "text": "8 g garlic"
+   },
+   {
+    "text": "8 g ginger"
+   },
+   {
+    "text": "8 g curry powder"
+   },
+   {
+    "text": "5 g salt"
+   }
+  ],
+  "weighed": [
+   {
+    "ingredient": "400 g peeled prawns",
+    "food": "Crustaceans, shrimp, raw",
+    "grams": 400
+   },
+   {
+    "ingredient": "250 g canned coconut milk",
+    "food": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+    "grams": 250
+   },
+   {
+    "ingredient": "60 g onion",
+    "food": "Onions, raw",
+    "grams": 60
+   },
+   {
+    "ingredient": "80 g tomato",
+    "food": "Tomatoes, red, ripe, raw, year round average",
+    "grams": 80
+   },
+   {
+    "ingredient": "15 g coconut oil",
+    "food": "Oil, coconut",
+    "grams": 15
+   },
+   {
+    "ingredient": "8 g garlic",
+    "food": "Garlic, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g ginger",
+    "food": "Ginger root, raw",
+    "grams": 8
+   },
+   {
+    "ingredient": "8 g curry powder",
+    "food": "Spices, curry powder",
+    "grams": 8
+   },
+   {
+    "ingredient": "5 g salt",
+    "food": "Salt, table",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Fry the onion, garlic and ginger in the oil.",
+   "Add the curry powder and tomato and cook until soft.",
+   "Add the coconut milk and simmer for 5 minutes.",
+   "Add the prawns and cook until pink and opaque."
+  ],
+  "time_text": "30 minutes",
+  "total_minutes": 30,
+  "servings": "3",
+  "cuisines": [
+   "Indian",
+   "South Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Non-vegetarian"
+  ],
+  "animal": [
+   "seafood"
+  ],
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables",
+   "Uses fruit",
+   "Uses seafood"
+  ],
+  "allergens": [
+   "shellfish"
+  ],
+  "unknown_contents": [
+   "curry powder"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": {
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Sannidhishetty",
+   "credit": "Own work",
+   "name": "File:Yeti Gassi (Coastal Coconut Prawn Curry).jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yeti_Gassi_(Coastal_Coconut_Prawn_Curry).jpg",
+   "file": "nv014.jpg",
+   "retrieved": "2026-12-16",
+   "shows": "this kind of dish, not this recipe as cooked"
+  },
+  "source": {
+   "name": "NutriVanta keto collection",
+   "page_title": "Prawn coconut curry",
+   "url": "",
+   "history_url": "",
+   "revision": 1,
+   "revised": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "authors": "Written by an AI model for NutriVanta; not cooked, tasted or professionally reviewed",
+   "licence": "Part of this demo",
+   "licence_url": "",
+   "changes": "Original text."
+  }
+ }
+]

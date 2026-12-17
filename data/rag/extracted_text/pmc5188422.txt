@@ -1,0 +1,957 @@
+Vitamin B12 among Vegetarians: Status, Assessment and Supplementation
+
+Cobalamin is an essential molecule for humans. It acts as a cofactor in one-carbon transfers through methylation and molecular rearrangement. These functions take place in fatty acid, amino acid and nucleic acid metabolic pathways. The deficiency of vitamin B12 is clinically manifested in the blood and nervous system where the cobalamin plays a key role in cell replication and in fatty acid metabolism. Hypovitaminosis arises from inadequate absorption, from genetic defects that alter transport through the body, or from inadequate intake as a result of diet. With the growing adoption of vegetarian eating styles in Western countries, there is growing focus on whether diets that exclude animal foods are adequate. Since food availability in these countries is not a problem, and therefore plant foods are sufficiently adequate, the most delicate issue remains the contribution of cobalamin, which is poorly represented in plants. In this review, we will discuss the status of vitamin B12 among vegetarians, the diagnostic markers for the detection of cobalamin deficiency and appropriate sources for sufficient intake, through the description of the features and functions of vitamin B12 and its absorption mechanism.
+
+1. Introduction
+
+Recently, the vegetarian eating style has increased in popularity, with 10% of the population opting to exclude animal foods from their diet [1]. The decision to undertake such a choice depends primarily on ethical and ecological aspects, but also on health reasons. However, when the reasons are ethical, this may result in a reduced interest in the knowledge of the nutritional aspects of such a choice [2]. The scientific literature shows that the reduction or exclusion of animal foods may reduce the risk of Coronary Heart Disease (CHD) and Type 2 Diabetes (T2D) through modifiable factors such as body mass, serum glucose, blood pressure and serum lipid profile. These disorders contribute to a high mortality rate in Western countries [3,4,5,6,7]. Nevertheless, the risk of possible nutritional deficiencies in a non-balanced vegetarian diet, due to the absence of nutrients that can nullify these health benefits [8], should not be underestimated. In the European Prospective Investigation into Cancer and Nutrition-Oxford (EPIC-Oxford) cohort study, all-cause mortality among vegetarians in comparison with non-vegetarians was not significantly different [9]. In five prospective study analyses of 24,000 vegetarians among a total of 76,000 men and women, mortality from ischemic heart disease was lower in lacto-ovo-vegetarians than in vegans [10].
+
+In the 2010 American Dietary Guidelines, the United States Department of Agriculture (USDA) proposed vegetarian adaptation patterns, including proposals for a balanced vegan diet [11]. Since 1988, and recently with the position paper of 2009, the American Dietetic Association has established that vegetarian diets are sustainable and safe for all age groups and in all physiological conditions, from childhood to old age, in athletes, and during pregnancy and lactation [12,13]. Sustainability relates to vegetarian diets that do not exclude dairy and eggs, as well as a vegan diet. However, it should be focused on proper planning and supplementation.
+
+Vitamin B12, also called cobalamin (Cbl), is a water-soluble vitamin found in substantial quantities only in animal foods. If the consumption of animal foods is very low or absent, its scarce presence in plant foods makes its introduction essential, either through supplements or fortified foods. This deficiency is common among vegetarians and is the result of a very low intake [14]. Lower Cbl blood concentration can promote hematological shortages, resulting in increased mean corpuscular red cell volume (MCV) and anemia through the alteration of erythropoiesis [15]. Cbl also plays a key role in neuronal health, and a severe deficiency would inhibit the physiological formation of the myelin sheath, altering correct nerve transmission [15]. The slowing down of the degradation pathway of odd-chain fatty acids leads to an unusual incorporation of large quantities of C15 and C17 fatty acids in the nerve sheaths. This is due to an alteration of glial cell synthesis resulting in myelin modification [16].
+
+There is no shared diagnostic consensus for Cbl deficiency, and blood Cbl cutoffs vary from one group to another. In addition, the concentration of Cbl in the blood may not be sensitive enough to detect early signs of a deficiency and should be accompanied by other markers in order to reach a correct diagnosis.
+
+2. Background
+
+Among vegetarians, there are differing styles that are categorized according to the level of animal food exclusion. Vegetarianism can be classified into different plant-based subgroups: lacto-ovo-vegetarian (LOV) which excludes animal flesh but includes eggs and dairy products; ovo-vegetarian (OV), similar to LOV but excluding dairy products; lacto-vegetarian (LV), similar to LOV but excluding eggs; or vegan (VN), which excludes all animal foods, dairy products and eggs. In common language, the term vegetarian is interpreted differently depending on the country (i.e., LOV in Italy or LV in India).
+
+Unbalanced vegetarian diets could be lacking in nutrients that are poorly represented in vegetal foodstuffs or with a low bioavailability (e.g., iron, zinc, vitamin D, ω3 polyunsaturated fatty acids) [17]. However, only Cbl seems to be virtually absent in vegetables and its shortage can have serious implications.
+
+A common mistake is to think that the presence of dairy products and eggs in the diet, as in LOV, can still ensure a proper intake of Cbl, despite excluding animal flesh. In reality, consumption of such foods, despite containing significant amounts of Cbl, would be sufficient neither on a daily basis nor in order to meet vitamin requirements [18]. A Dietary Reference Intake (DRI) of 2.4 μg/day for Cbl in adults is a common chosen value [19,20]. Such an amount is apparently exceeded by American adults, with a mean intake ranging from 4.6 to 6.3 μg/day [21]. However, it is not uncommon to see a moderate deficiency among omnivores in Western countries [22,23]. A recent report by the European Food Safety Authority (EFSA) Panel on Dietetic Products, Nutrition and Allergies established an Adequate Intake (AI) of 4 μg/day for adults, with a mean intake in European countries ranging between 4.2 and 8.6 μg/day [24].
+
+The main source of consumption in the general population comes from animal foods with a significant contribution from milk and dairy products [25]. Losses of up to 50% can occur through food processing which involves cooking, pasteurization and exposure to fluorescent light. This limits its availability, together with a drop in absorption capacity and an increase in Cbl concentration in food [26]. Some researchers claim that the currently recommended intake levels may not be sufficient for an adequate daily intake, with particular regard to aging and the physiological reduction in absorptive capacity [27]. With senescence, the epithelial cells of the stomach reduce their ability to biosynthesize the transporter proteins of Cbl. The gastric secretion ability is necessary both for the dissociation of Cbl from foods and for the binding to the carriers [28]. For these reasons, the American Institute of Medicine recommends a supplementation of Cbl for people of 50 years of age and older [19]. The development of blood and cognitive disorders are rather common aspects found among the elderly population [29].
+
+In the vegetarian diet, there are few sources of Cbl, whilst supplement use is frequently resisted.
+
+Although some plant foods seem to represent a significant source of Cbl [30,31], data in the literature are still insufficient to determine whether Cbl is found in the active form, and whether regular consumption of these foods can be sustainable when the variability in the production processes is taken into account.
+
+3. Chemical Properties of Cobalamin and Vitamin Activity
+
+The synthesis of Cbl is a prerogative of some bacteria and archaea [32]. Its presence in animal foodstuffs depends on the process of biomagnification through food chains [30]. Small quantities found in plants and derived from biofilms bound by Cbl cannot be synthesized by either animals or plants [33]. Cbl is the vitamin with the largest steric hindrance (1355.4 Da) [34]. It consists of a tetrapyrrolic corrin ring core with a central cobalt atom, grouped with four nitrogen, one nucleotide base group and one upper ligand. The cobalt atom accepts different ligands on the upper surface: hydroxyl (Hydroxycobalamin-H-Cbl), deoxy-5′-adenosine (Deoxy-5′-adenosylcobalamin-Ado-Cbl), metyl (methylcobalamin-Me-Cbl), cyanide (Cyanocobalamin Cn-Cbl). Me-Cbl and Ado-Cbl are the active forms of vitamins used as coenzymes in the cell [35,36]. On the lower surface of the ring, the cobalt atom binds a 5,6-dimethylimidazole nucleotide base (DMB). Naturally occurring corrinoids without vitamin activity bind lower ligands different from DMB such as 2-methyladenylcobamide, methylmercaptoadenylcobamide-2,5-methoxybenzimidazolylcobamide, benzimidazolylcobamide, 5-hydroxybenzimidazolylcobamide, p-cresolylcobamide [30].
+
+Me-Cbl is the cofactor of the enzyme methionine synthase participating in the metabolic homocysteine pathway (HCY), which is processed into methionine with the involvement of vitamin B6 and folate [37]. The reaction takes place in the cytosolic environment and the deficiency of vitamin cofactors leads to an increase in HCY blood concentration [38]. This pathway is critical in the regeneration of the methyl donor S-adenosylmethionine (SAM) and its dysfunction creates a shortage, affecting DNA synthesis and the physiological processes that require intense cell replication, such as hematopoietic process of the erythrocytes. Ado-Cbl is the vitamin cofactor of the methylmalonyl-CoA mutase enzyme. It works within the mitochondria, in the metabolism of branched-chain amino acids and fatty acid with an odd number of carbon atoms. These atoms are not subject to degradation by a beta-oxidation pathway accepting only two carbon units [39,40]. The shortage of Ado-Cbl leads to an accumulation of methylmalonic acid (MMA), an intermediate molecule of this pathway. A deficiency of this vitamin form is due primarily to neurological effects. The myelin sheaths of neurons are highly dependent on fatty acid metabolism and the low bioavailability of Ado-Cbl in neurons leads to the depletion of the myelin layer with dysfunctional nerve transmission. The role of Cbl in neuropathological lesions seems to be due to interactions with neurotrophic molecules such as Myelinolytic Tumor Necrosis Factor α (TNF-α), Epidermal Grow Factor (EGF) and Interleukin-6 (IL6) [41]. HCY itself appears to show a neurotoxic effect on synaptic receptors [42].
+
+Cn-Cbl and H-Cbl are provitamin forms that require activation in cofactors Me-Cbl or Ado-Cbl to be utilized by the cells. Cn-Cbl is the form of Cbl first isolated and, although an artifact, it was initially identified as an anti-pernicious anemia factor [43]. Cobalamin performs a secondary function, that of removing potentially harmful molecules from the body. As a result, a small amount of Cbl in the blood stream is present in the Cn-Cbl form that binds cyanide residues. Cyanide is normally present in trace amounts in foods such as cassava, bitter almonds and apricot kernels (responsible for the bitter taste) [44]. H-Cbl is a form of cobalamin highly represented as a physiological intermediate [35]. Other corrinoids are non-vitamin analogs which are capable of engaging the carriers. These become less available to bind the vitamin forms, with an overall antinutrient outcome [45].
+
+In the cell, the Cbl isoforms are metabolized inside the peroxisome by the reactions of dealkylation, decyanation and reduction, and then released in the specific cell compartment as coenzyme Me-Cbl and Ado-Cbl, according to their cytosolic or mitochondrial fate, respectively [46]. This step is crucial in the activation of the provitamin forms. Other corrinoid compounds do not fulfill the vitamin functions, in all probability due to the binding power of the lower ligand with the cobalt, which does not allow peroxisome activation [45]. It seems that all isoforms, provitamins and coenzymes should follow a mandatory route before being assigned to the appropriate cell district. However, the H-Cbl form may be more reactive, and its use can be facilitated by a number of enzymatic processes through non-specific cellular reactions [47]. If this mechanism were confirmed, the use of already active Cbl cofactors would not represent any provitamin advantage [45]. In 1982, Gimsing et al. analyzed Cbl in tissues from patients with pernicious anemia. After administration of H-Cbl or Cn-Cbl, they found that detected plasma Cbl was dependent on the form administered, dominant in the blood pattern. Results from erythrocytes and liver biopsies showed no differences, irrespective of the Cbl form used, indicating that administered Cbl preparations are converted in vivo to the necessary coenzymes [48]. Although current studies have many limitations and altogether there are no significant differences, the retention percentage after oral ingestion may change between different forms [49]. Following the ingestion of 1 μg of Cbl, the retention of Ado-Cbl and H-Cbl is 34% and 56%, respectively. Following the ingestion of 5 μg of Cbl, the retention of Ado-Cbl and Cn-Cbl is 13% and 20%, respectively. Following the ingestion of 25 μg of Cbl, the retention of Cn-Cbl and Ado-Cbl is 6% and 8%, respectively [50]. Updated data are not currently available.
+
+4. Absorption and Transport
+
+The absorption and transport of Cbl occurs via a complex network of proteins, which perform the task of optimizing the management of Cbl through the body districts. The study of rare genetic defects in carriers provided an opportunity to improve our understanding of the transport system and cellular trafficking of cobalamins [47,51]. Cbl is primarily associated with foodstuff proteins, such as Me-Cbl and Ado-Cbl. Free form, called crystalline or protein-unbound, is less represented and derived predominantly from supplements and fortified foods [25]. Transporters accept provitamin and coenzyme forms indifferently [52,53]. Following ingestion, the Cbl binds to the first salivary carrier R-binder or transcobalamin I, belonging to the corrin family of proteins. Its binding is non-specific and it binds various types of corrinoids, including antinutrient forms [52]. The increase of salivation promotes the secretion of R-binder and so the binding to the carrier that will occur after the dissociation from food proteins [54]. The gastric epithelial cells secrete hydrochloric acid and pepsin, responsible for the dissociation of Cbl from food proteins that enables binding to R-binder. The parietal cells also produce intrinsic factor (IF), another much more specific transporter for vitamin forms that binds Cbl released into the duodenum after cleavage from the R-binder through the use of trypsin and other pancreatic enzymes [55]. Thanks to the differing binding specificity, inactive analogs remain linked to R-binder and are excreted, while the vitamin forms continue on the route of absorption [56]. Binding to IF is critical for absorption into the terminal ileum, which is brought about by the membrane protein cubilin as part of the cubam receptor complex along with an amnion-less protein. The IF-Cbl complex is internalized by receptor-mediated endocytosis on the luminal side of the polarized enterocyte [57]. Inside the enterocyte, the IF-Cbl complex is degraded into the peroxisome with the recycling of cubam protein on the apical side, degrading IF and releasing Cbl from the baseline side due to the MRP1 transport protein. Here Cbl is readily associated with blood carriers [58]. In the blood stream, the cobalamins are transported by the trans-cobalamin II carrier (TCII) in a complex defined as holotranscobalamin II (HTCII) and considered the active Cbl form circulating in blood, as this transporter is highly specific to the molecules with vitamin activity [59]. Presumably, the TCII is secreted by endothelial cells of the cardiovascular system [60]. HTCII represents only a small percentage of the circulating Cbl (5%–20%). The remaining Cbl is linked to another more aspecific carrier named haptocorrin or transcobalamin III (HC), an isoform of the R-binder molecule [61]. While all cells have a specific receptor for HTCII called TCb1R, HC receptors have been discovered only in hepatocytes. It is thought that the function of this transporter is inactive analog removal through reverse transport to the liver and intestinal release from bile salts [62]. The HTCII complex that is not removed from the blood stream by the cell membrane protein TCb1R is filtered by the kidney, and reabsorbed in the proximal tubule through megalin protein-mediated reuptake [63]. The binding specificity of the different carriers for vitamin, high for IF and TCII and low for R-binder and HC, is necessary to reduce the absorption of a non-vitamin or degraded Cbl molecules that may saturate the transport system and affect vitamin absorption. Thus, the function of some carriers acquires the role of scavenger of the non-active corrinoid analogs. The TCb1R-HTCII complex is internalized in peripheral cells and degraded in the peroxisome with receptor recycling and proteolysis of TCII, including the release of Cbl in the cytosol due to transporters LMBD1 and ABCD4 [51,64,65]. Here, chaperon CblC removes upper ligands (methyl, hyroxyl, cyanide, or adenosyl), preparing Cbl for methylation and adenosylation [37,66,67].
+
+Active absorption is severely limited. It is estimated that the absorptive capacity of Cbl is 1.5–2 μg per meal and depends on the maximum saturation of the cubam pool [68]. Conditions that reduce the secretion or binding efficiency can inhibit this amount significantly, as occurs with aging, with the chronic use of proton pump inhibitors (PPI) in Gastro-Esophageal Reflux Disease (GERD) or with gastric dysfunctions such as atrophic gastritis [69]. There is, however, a passive diffusion across the mucosal epithelium. This system is concentration-dependent and it is estimated that about 1% of Cbl follows this route. The aspecific transport is gradient-dependent and may be significant in the use of high oral doses (0.5–1 mg), with a good efficacy also in persons with limited capacity for active absorption, such as in cases of pernicious anemia or gastric atrophy [70,71]. Enterohepatic circulation is essential for the efficient absorption of Cbl. In fact, an excess of Cbl not internalized by cells is also secreted with bile and reabsorbed by the IF transport pathway [72]. Infants born to mothers with an adequate intake of Cbl show reserves of about 25 μg at birth [73]. Due to the intense activity of cell replication in tissue expansion, breast milk should continue to provide Cbl linked to a corrin, from which it becomes separated through the proteolytic action of the child’s gastrointestinal enzymes [74].
+
+5. Assessment and Diagnostic Markers
+
+There is no reference method or gold standard regarding Cbl deficiency and the clinical signs could be hematological, neurological and/or biochemical [75]. The deficiency of Cbl is defined by the serum concentrations <110 pmol/L [76,77], <127 pmol/L [78], <148 pmol/L [79,80], <150 pmol/L [81,82,83], <156 pmol/L [84,85], <220 pmol/L [86], <250 pmol/L [8]. The Institute of Medicine defined 120–180 pmol/L as a depletion range [25]. With such heterogeneous deficiency criteria, there is a risk of ignoring conditions of medical relevance. Moreover, even at concentrations above the cutoffs of 156 pmol/L (a commonly used cutoff), deficiency conditions may already be present [18,87]. The predictive strength of blood concentration of total Cbl is very low and insufficient for a diagnosis of deficiency, which may result in loss of memory, personality disturbance, emotional liability and psychosis even with a low-normal Cbl blood concentration [88]. In fact, total Cbl does not take into account the ratio between HTCII and Cbl bound to haptocorrin. The detection of HTCII can provide useful information on the immediate availability of dietary Cbl [63]. The blood concentration of HTCII, like those of total Cbl, respond quickly to increased intake and thus can be misleading regardless of cellular restoration while using supplements [75]. HTCII is a more effective diagnostic marker compared to total Cbl but may be affected by the use of contraceptives as well as kidney or liver disease [89,90]. The sufficiency cutoff for HTCII is more homogeneously defined in literature as a plasma concentration above 35 pmol/L [18,82,84,91]. A Cbl deficiency at the cellular level is manifested through an accumulation of the intermediate products of the metabolic pathways, in which it participates as a coenzyme. The increased plasma concentration of HCY and urinary or serum MMA can provide more detailed information on the deficiency condition. As for serum Cbl, the criteria for an excess of HCY are heterogeneous: >15 μmol/L [78,80,81,83,85,92], >12 μmol/L [18,76,77,84,86,91,93,94], >10 μmol/L [8]. In addition, there are different criteria of deficiency for serum MMA cutoffs ranging from >271 nmol/L to >376 nmol/L, with the former being most prevalent [18,81,82,84,85,93,94,95]. Both blood markers, MMA and HCY, may be altered by renal failure and it is therefore useful to test glomerular function with creatinine [96]. The use of urinary MMA standardized for creatinine, although used less, may reduce the risk of an incorrect diagnosis [97]. Normally, the cutoff used for the assessment of Cbl deficiency by urinary MMA is >4 μg per mg of creatinine [98,99]. The increase of MMA can also be caused by intestinal bacterial overgrowth through the conversion of propionic acid produced by the human intestinal microbiota [100]. Given the high intake of vegetables in a vegetarian diet, it is unlikely that a rise of HCY is dependent on folate deficiency. It is likely that in fortification areas, where flour is enriched with folic acid, the main reason for the rise in plasma HCY is Cbl depletion [79]. The EFSA defined Cbl deficiency with serum Cbl below 140 pmol/L, serum MMA above 750 nmol/L, plasma HCY above 15 μmol/L and serum HTCII below 21–45 pmol/L [24]. In the Third National Health and Nutrition Examination Survey (NHANES III), the cutoffs for the diagnosis of hyperhomocysteinemia were defined as HCY above 11.4 μmol/L and 10.4 μmol for men and women, respectively [101]. The different values of diagnostic markers discussed are summarized in Table 1, Table 2 and Table 3.
+
+Some hematological markers can help to identify a shortage of vitamins, discriminating against red cell disorders as iron deficiency anemia, heterozygous thalassemia or other chronic diseases. The MCV and red cell distribution width (RDW) may increase in case of reduced availability of Cbl because of underlying hematopoietic alterations [102,103].
+
+Herbert defined various stages of deficiency with the use of multiple markers as summarized in Table 4 [72]:
+
+Unfortunately, some of the markers listed are not part of routine laboratory investigations and it is often difficult to locate diagnostic facilities that can perform all these tests.
+
+Deficiency states could be boosted by impaired absorption. The Schilling test is a method, now rarely used, that was developed in 1953 (thanks to the availability of labeled Cbl) and applied in the diagnosis of food Cbl malabsorption [104]. This method quantifies the fraction of orally ingested labeled Cbl excreted in urine. Even if the Schilling test was considered the gold standard in the diagnosis of a Cbl deficiency, the use of radioactive material and misleading results in patients with antibodies against IF make it less suitable for clinical practice [105].
+
+6. Status among Vegetarians
+
+In Western countries, the intake of Cbl in the general population appears to be above the estimated requirements [19,21,24]. Its need during pregnancy and lactation increase due to the expansion of tissues and delivery to the fetus or the newborn. Thus the recommended dietary allowance has been determined at 2.6 μg/day and 2.8 μg/day for pregnancy and lactation, respectively [19,20]. The EFSA, however, settled on a safer amount of AI at 4.5 μg/day and 5 μg/day for pregnant and breastfeeding women, respectively [24]. A Cbl deficiency may occur by absorption alteration or nutritional insufficiency. Deficiencies are common in the elderly as a result of secondary hypochlorhydria due to drug treatment or a physiological alteration of the gastrointestinal mucosa itself [106]. The malabsorption can take place in cases of gastric or ileal resections, inflammatory bowel disease or for genetic defects in transport and cellular trafficking proteins [47,51,107]. The shortage of Cbl for low or no intake from food has been documented in low-income populations with poor nutritional status or in the case of vegetarians, with the first reports among vegetarian Indian people and Seventh-Day Adventist Church members [108,109]. Recent studies reported low serum cobalamin among vegetarians [103]. A deficiency in 11%–90% of elderly, 62% of pregnant women, 25%–86% of children, and 21%–41% of adolescents has been documented [110]. In a systematic review of literature based on the blood concentration of Cbl among vegetarians, a deficiency was present ranging from 0% to 86.5% among adults and elderly, up to 45% in infants, from 0% to 33.3% in children and adolescents, and from 17% to 39% among pregnant women [111]. The use of supplements or fortified foods seems to prevent deficiencies, indicating that a well-planned plant-based diet has proven to be adequate and sustainable [112,113]. However, despite the use of fortified foods, deficiency over a period of five years could occur, demonstrating a continuing insufficient intake or a possible decline in the absorptive capacity due to aging [114]. In all likelihood, even when supplementation occurs, it is possible that concentrations sufficient to avoid the reduction of body stock in the liver, blood and kidney cannot be reached. The liver is the main reservoir with a capacity of around 1–1.5 mg of Cbl [114].
+
+Supplementation is often avoided due to preconceptions and aversion to products which are thought to be artificial, or due to the myth that the shortage will manifest itself only in rare cases after many years of ceased intake, an idea also supported by some researchers [115]. Although the shortage is documented in the macrobiotic community, many feel reluctant to use supplements, fortified foods, and more generally, processed foodstuffs [116].
+
+The concomitant use of more specific markers enables a more detailed diagnosis. In adult German vegetarians, Cbl deficiency was present in 58%–66% or 61%–72% of participants if both criteria HTCII/MMA or HTCII alone were adopted, respectively [84,91,93,95]. Cbl deficiency leads to the accumulation of HCY, a molecule linked independently to the risk of cardiovascular disease (CVD), endothelial dysfunction and diabetes [117,118]. For each increment of 5 μmol/L of plasma HCY, there was a 20% increase in the risk of coronary heart disease (CHD) [119]. Concentrations of HCY among vegetarians seem to be higher and this correlates negatively with cardiovascular risk [54,76,103]. In a qualitative and quantitative review of the literature, it emerged that hyperhomocysteinemia with or without Cbl hipovitaminosis is a compelling risk factor for dementia [120]. In a meta-analysis on the status of vegetarians compared with omnivores by plasma HCY, six cohort case studies and 11 cross-sectional studies with a total of 3230 participants were analyzed, and an inverse relationship between HCY and Cbl for all diets was detected. Gradual worsening of both markers was evident from omnivores to VN with intermediate values in LV/LOV [54]. The HCY mechanisms of action are still unclear, but several theories have been proposed, including the initiation of the atherogenic process of reactive oxygen species (ROS) formation, inhibition of nitric oxide (NO) synthesis and influences on aortic calcification [121,122,123]. A recent meta-analysis of genome-wide association studies examined 18 single-nucleotide polymorphisms associated with total HCY concentrations [124]. A Mendelian randomization strategy was used to find no association between total HCY and the risk of coronary artery disease in genetic variants. These data may mitigate a causal correlation between HCY and CVD, but total blood HCY could be a useful marker for Cbl deficiency. When HCY, HTCII or MMA were used alone as diagnostic markers, the prevalence of deficiencies was greater in VN than in LOV/LV [18,76,77,85,91]. Although in the past it was thought that only the VN were at risk of vitamin deficiencies, recent studies indicate that even the LOV are at risk [125,126,127]. Herrmann et al. found that deficiency rates among LOV/LV and VN were 32% and 43%, respectively [85]. Supplementation in LOV/LV was effective in reducing deficiency rates from 68% to 31%, but the amounts were still insufficient [18]. Also the increase of MCV and RDW, associated with the lack of Cbl, leads to the increased cardiovascular risk [128,129]. Neurological manifestations of vitamin deficiency can also occur in the absence of anemia [130]. If the repletion comes late, the myelin degeneration caused by deficiency can also be irreversible [131]. In a review of 89 case studies of Cbl deficiency, 13 of which were vegetarianism related, neurological manifestations included progressive spastic paraparesis, acute onset of irrelevant speech and inability to comprehend, involuntary movements of the upper extremities, unsteady gait, acute onset of dizziness, ataxia, vomiting, mildly impaired cognitive functions, disorientation in time and short-term memory loss [132]. Psychiatric abnormalities and dermatological and oral manifestations were also found [132]. In the absence of Cbl sources, the decline of Cbl in blood is already evident during the first five years after the adoption of a vegetarian diet even without taking into account more specific markers, dispelling the myth that the shortage appears only after a very long time [101]. The first signs of a deficiency can occur as early as two years after Cbl intake has ceased [95,97]. The risks related to shortage are also frequent in children born to vegetarian mothers with inadequate reserves [133]. A depleted status among vegetarian women may be responsible for Cbl deficiency in infants, as well as a failure to thrive, low acceptability of solid foods and delays in neurodevelopment [74]. Moreover, there are indications that an inadequate Cbl status during pregnancy will affect fetal programming mechanisms, resulting in an increase of adiposity and insulin resistance in the offspring at six years, as well as for the mother herself [134,135]. The role of one-carbon metabolism of non-communicable diseases in fetal growth has been discussed [136]. The influence of Cbl deficiency during pregnancy and breastfeeding is so considerable that even a dietary restriction in the short term can result in an inadequate state in the infant [137]. In a pooled analysis of 48 cases of infant deficiency, there was a remarkable similarity in clinical symptoms between maternal veganism and maternal pernicious anemia [74].
+
+7. Supplementation and Fortification
+
+Supplements have been demonstrated as efficient in the restoration of Cbl blood concentration [97,138]. Currently, the official position of associations and government agencies is categorical and unequivocal: in the case of a vegetarian diet, including LOV, LV and OV, supplementation of Cbl is required [11,13]. Cbl concentration per 100 g of cow’s milk, dairy products and chicken eggs ranged from 0.5 to 0.4 μg, from 4.2 to 3.6 μg, and from 2.5 to 1.1 μg, respectively [139,140]. Taking into account the losses during cooking and the specific absorption rate, these quantities are not sufficient to ensure the daily intake in a balanced diet [141]. The microorganisms generally used for large-scale productions of cobalamin are Propionibacterium freudenreichii, P. shermanii and Pseudomonas dentrificans [142]. The World Health Organization (WHO) and the Food and Agriculture Organization (FAO) Expert Consultation have jointly released a guide for nutrient calculation procedures for the necessary quantities when fortifying foods [143]. In some countries, certain foods are fortified, such as breakfast cereals, with Cbl. However, the quantities used are quite variable and the consumption of such foods cannot guarantee sufficiency in the absence of other sources [25,139]. Some researchers show that the daily intake levels used are insufficient to ensure proper Cbl intake in population subgroups at risk, and they recommended a mandatory program of fortification of flour with folic acid, as is currently the norm in Canada and the USA [144,145]. Although folic acid in the blood seems high among vegetarians, it can bring about a subcellular deficiency as a result of the “folate trap” mechanism, in which the absence of Cbl blocks folate in the form of 5-methyltetrahydrofolate. This occurrence results in the blockage of the methyl group transfer to the substrate. The folate trap can mask a possible silent functional deficiency of folic acid, even with high folate serum concentration [146]. The vegetarian diet, rich in folacin, may mask hematological symptoms, so Cbl deficiency may only be evident due to neurological signs in the late stages, such as neuropsychiatric abnormalities, neuropathy, dementia and, albeit rarely, atrophy of optic nerves [85,130]. Usually hematologic manifestations and anemia precede neurologic signs, which are more severe and mostly irreversible [147,148]. The response to treatment is inversely proportional to the severity of the deficiency state and to the latency of intervention [130]. Cbl used in fortified foodstuffs and in supplements is in crystalline form. There are different products containing Me-Cbl, Ado-Cbl and H-Cbl, either as a supplement or as pharmaceutical compositions.
+
+Cn-Cbl is the most used form due to its high stability, cost effectiveness and safety of use [45]. At present, a tolerable upper intake level (TUIL) for Cbl from food or supplements was not defined, as the published data are insufficient in determining toxicity events. An accumulation and an excess of absorption are highly unlikely, in fact Cbl is a water-soluble molecule that requires a specific transport system which is easily saturated [19,149]. Its safety has been demonstrated through the use of an ultra-high parenteral dose of 25 mg daily for 10 days followed by 25 mg monthly for five months [150]. Cn-Cbl is the most common form used in the literature and in supplement formulation. Furthermore, it is the only compatible form in fortification thanks to its decent stability when heated [30]. In rare cases of genetic defects in peroxisome activation enzymes, the use of provitamin forms may not be recommendable [45]. At high doses such as 1–2 mg, about 10 μg is absorbed through non-specific internalization, functioning also in malabsorption diseases [151]. The therapeutic administration of oral Cbl has proven to be as effective as intramuscular administration [152]. This is very useful, as intramuscular administration is far more expensive and rather painful for the patient, as well as not being free from complications [153]. Recently, it was debated whether the coenzymes Me-Cbl and Ado-Cbl can be more efficient; that is, as a ready-to-use form that does not require a prior conversion [154,155]. The use of these more expensive formulations is not necessarily justified. In the literature, evidence of efficacy and safety is scarce. Moreover, a more responsive and less stable H-Cbl isoform may not reach the target [45]. If all forms of Cbl follow the same path of reduction-oxidation in the cell, the potential superiority of the coenzyme forms will not exist [45]. Since the crystalline form of Cbl is not bound to food proteins, the bioavailability in supplements is equal, if not superior. The Institute of Medicine (IOM) considers that naturally occurring Cbl in food is absorbed by 50% in healthy adults [25].
+
+The vegetarian diet is very high in fiber, which may reduce the ability to absorb some nutrients efficiently [156]. An excess of fiber in the diet could disrupt the re-absorption of the Cbl mechanism through enterohepatic circulation, although there is no evidence to confirm that this happens in humans [157]. While there is not a higher incidence of anemia among vegetarians than in omnivores, in some cases iron intake may be inadequate [158]. Due to the low bioavailability of inorganic iron, the Institute of Medicine decided that the iron requirement is 1.8 times higher in a vegetarian diet [19]. Lower concentrations of iron can act on the gastric mucosa which favors atrophic gastritis, reducing the absorption capacity of Cbl via the intrinsic factor [110,159]. Although bone fractures among vegetarians are not statistically more frequent than in omnivores, a plant-based diet can result in lower calcium intake, especially among the VN [160]. The internalization of the IF-Cbl complex takes place thanks to a mechanism that requires calcium to function properly. A lower intake of calcium in the diet can inhibit the Cbl endocytosis mechanism in the distal ileum [161]. It was proposed that the metformin pharmacological treatment can alter the Ca-dependent uptake absorption of Cbl [162]. There are some indications that there is a correlation between polyunsaturated fatty acids of the series 3 (n3PUFA), especially long-chain (LC), and blood concentrations of HCY [163,164]. From preliminary data, the increased intake of LC n3PUFAs reduced plasma HCY with statistical significance [165,166,167]. Frequently, the vegetarian diet provides a high intake of n6PUFA and reduced contributions from n3PUFA, especially LC n3PUFA [168]. In addition to the possible link with HCY, excess n6PUFA can directly increase cardiovascular risk through the generation of proinflammatory eicosanoids and platelet aggregation [169]. For the above reasons, vegetarians should not underestimate Cbl intake through the appropriate use of supplements, while maintaining a balanced diet according to individual needs.
+
+Absorption of Cbl from supplements depends on the dose and frequency of the intake [170]. The absorption capacity depends on the saturable active transport and on the efficiency of the aspecific route. The consumption of oral doses of 1 μg, 10 μg, 50 μg, 500 μg, 1000 μg, are absorbed with an efficiency of 56%, 16%, 3%, 2%, 1.3%, respectively [151]. The presence of Cbl inside the human gut is not a sufficient amount in terms of a daily intake, since it cannot be absorbed through the specific transport that requires binding to the transporters. In addition, 98% of corrinoid compounds synthesized by the microbiota found in human feces appear to be inactive [171].
+
+Using multivitamins can be inefficient and counterproductive for the supplementation of Cbl. The Cbl can be degraded in the presence of vitamin C and copper with the formation of inactive by-products. These compounds can inhibit the transport system interacting with transporter proteins [172,173]. Nutritional yeast fortified with Cbl is available in the USA, though its use may be less effective than supplements, in the case of deficiency [97].
+
+8. Vegetable Sources of Vitamin B12 and Future Research
+
+The quantification of the Cbl content in foodstuff can be performed by various analytical systems, some of which are not able to distinguish between active and pseudo-Cbl analog forms. The recent use of more accurate systems, such as gas chromatographic methods or IF-based chemiluminescence, clarified that often the content of Cbl in food may have been overestimated [26].
+
+Vegetables like broccoli, asparagus and bean sprouts contain only traces of Cbl [174]. The presence of 0.1–1.2 μg/100 g in tea leaves is not enough to consider tea as an adequate source for daily intake [175]. The most commonly eaten mushrooms in Europe, such as porcini and pleurotus, do not contain relevant amounts of Cbl [31]. However, an Italian study has shown that selected types of oyster mushrooms grown in the southern areas of Italy show a wide range of concentrations of Cbl from 0.44 to 1.93 μg/100 g, as detected by ELISA immunoassay. The highest concentration was found in the species Pleurotus nebrodalis, typical of the mountain areas in central Sicily [176]. Less common mushrooms such as Craterellus cornucopioides or Cantharellus cibarius may contain 1.09–2.65 μg/100 g [177]. Shiitake mushrooms, popular among vegetarians, can contain up to 5.61 ± 3.9 μg of Cbl per 100 g of dry weight (mostly in active form), although with great variability [178]. Even in this case, although a portion of 50 g of dried shiitake could be adequate to achieve the daily requirement, it is unlikely that this will happen daily. Among the most widely used edible seaweeds, Enteromorpha sp. and Porphyra sp. (also known as nori) contain relevant amounts of Cbl ranging from 32.3 to 63.6 μg/100 g [179]. In vitro tests are promising, but there are not enough human clinical trials to consider the use of seaweed as favorable in vitamin provision [180,181]. In a clinical trial of six vegan children, the daily use of nori seaweed seemed to prevent Cbl deficiency, measured via serum Cbl [182]. In disagreement with these data, Dagnelie et al. found no positive effects in using nori seaweed and spirulina on Cbl-deficient children [183]. The Cbl content of other edible macroalgae is negligible and approximately zero [184]. In a pilot study, supplementation with Klamath microalgae (Aphanizomenon flos-Aque) improved Cbl status among 15 vegan subjects, assessed by serum Cbl and plasma HCY in a three-month open-label intervention [185]. Klamath contains about 32 μg/100 g of Cbl but Watanabe et al. extracted only a pseudovitamin analog from Klamath [186]. Chlorella pyrenoidosa is a microalgae frequently used as a supplement [187]. Corrinoid content in micro and macroalgae depends on an exogenous uptake due to the association with microorganisms responsible for the biosynthesis of Cbl [33]. In a pilot study of 17 LOV/VN, 9 g of Chlorella for 30–60 days were effective in mitigating Cbl deficiency, although these quantities are not compatible with a daily intake over the time period and the study was not independent [188]. Cbl in commercial preparations can be highly variable and still lack sufficient clinical trials on humans to verify the viability of use [189]. Several edible cyanobacteria, such as Spirulina platensis and Nostoc sp., contain significant amounts of corrinoids, many of which appear to be pseudovitamin [190]. Characterization with sensitive methods able to discriminate from different corrinoid compounds showed that the concentration of Cbl in spirulina was 127–244 μg per 100 g of dry weight, about 80% of which were non-vitamin compounds [191]. At present, cyanobacteria cannot be considered a reliable source of Cbl [190,192,193]. Some fermented vegetable foods, such as sauerkraut, natto and tempeh, can have significant amounts of Cbl. It is unlikely that their daily use in Western countries represents a stable source of Cbl. The presence of Cbl in these foods depends on environmental bacteria randomly present in the fermentative microorganism pool [194]. It is very difficult to standardize the content from one product to another as they are subject to wide variation. Tempeh, for example, during the fermentation of soy beans can develop Cbl in a range between 0.7 to 8 μg per 100 g [195]. Other fermented soy foodstuff has only trace amounts of Cbl [196,197]. In sauerkraut production, the addition of Proprionibacteria sp. to cabbage may boost Cbl concentration up to 7.2 μg/100 g [198]. The use of organic fertilizer can increase the content of Cbl in spinach leaves up to 0.14 μg/100 g. However, the quantity of spinach that needs to be ingested in order to satisfy the daily requirement would be prohibitive [199]. Treatment with cyanocobalamin during the sprouting of daikon or through hydroponic techniques in lettuce may increase retention of Cbl and delivery through plant foods [200,201]. Promising data has indicated production of soy yogurt with an enhanced production of Cbl up to 18 μg/L, as detected with the HPLC method [202]. Cbl content in vegetable foods are summarized in Table 5.
+
+9. Conclusions
+
+The choice of limiting or removing foods of animal origin from the diet is increasing in popularity due to ethical, environmental and health reasons, posing doubts over whether a number of these restrictions could be detrimental or useful [203]. The vegetarian diet can be sustainable at all stages of life and in all physiological conditions, including infancy, pregnancy, lactation, senescence and sports [13]. Compared to non-vegetarians, vegetarians have reduced body mass index (BMI), serum cholesterol, serum glucose and blood pressure with a lower mortality rate due to ischemic heart disease (IHD) [17,204]. However, underestimating the correct supplementation of cobalamin (Cbl) can nullify these benefits [103]. It is also necessary that the diet be balanced and nutritionally adequate to reduce the risks of other deficiencies which could indirectly affect the absorption of Cbl. Studies on the use of plant foods to increase the Cbl intake are promising, but still require more data. Some seaweed, mushrooms and fermented foods can be a useful source of Cbl, but the data are still insufficient and production is too heterogeneous. The standardization of Cbl-rich plant foods may be useful in preventing vitamin deficiency, overcoming the frequent ideological barriers on supplementation. The use of fortified toothpaste could be a promising alternative to the fortification of flour, resolving the possible reduction of vitamins during cooking [205]. Studies of efficacy in maintaining vitamin sufficiency with different Cbl forms are absent. More trials with vegetarian people using supplements or fortified foods are needed to better explain the efficacy of different strategies of cobalamin uptake, focusing on the best dosages, media or foods, if reliable. Future research on the half-life of Cbl in various human body districts after the intake of different vitamin B12 supplements (H-Cbl, Ado-Cbl, Me-Cbl, Cn-Cbl) would be very useful in helping us understand Cbl utilization and needs, especially in vegetarians. At present, there is no international consensus for supplementation in vegetarians. According to Carmel, a single oral dose of 50 μg, 500 μg or 1000 μg will be absorbed at an amount of 1.5 μg, 9.7 μg or 13 μg, respectively [151]. To meet the daily requirement of Cbl, one oral dose of 50–100 μg daily or 2000 μg weekly divided into two oral cyanocobalamin doses could be sufficient to meet the needs of 2.4 μg/day for healthy vegetarian adults, taking into account the efficiency of absorption and the passive route. In 1988, Herbert stated that vegetarians’ Cbl requirements could be satisfied by 1 μg tablet of vitamin B12 per day, based on human reabsorption through enterohepatic circulation [32]. This quantity is fairly low in respect to the proposed values for Cbl Dietary Reference Intake (DRI) in the general population [19,20]. Cyanocobalamin is the most economical—and historically the most used form—rendering it suitable for safe daily use [45]. There were no apparent substantial differences between the absorption of sublingual and oral forms [152,206]. However, oral dissolution could be critical in the secretion of the salivary R-binder and its subsequent bond. Since the Cbl would not be dissolved, about 88% could be not absorbed [54]. Since the development of a Cbl deficiency can also be observed among the LOV, the use of a supplement is necessary, regardless of the type of vegetarian diet [110]. In cases of malabsorption, such as hypochlorhydria or functional deficit, such amounts might be insufficient [151,207]. With senescence, the lowering of gastric secretion reduces the direct absorption capacities due to reduced release of IF and the impairment of active transport, but not of the passive transport. At the same time, the natural gastric barrier decreases with consequent risk of gastrointestinal bacterial overgrowth and competing for the use of ingested Cbl [69]. If rare genetic defects of cellular trafficking and processing proteins exist, the choice of alternative forms of Cbl, such as Me-Cbl or H-Cbl could improve the effectiveness of supplementation [154,208,209,210]. It was speculated that the use of Cn-Cbl is unsuitable for supplementation among smokers, because it represents a form preferentially excreted for the purpose of hydrocyanic acid removal [211,212]. In these cases, the use of H-Cbl may be desirable, although it is yet to be confirmed [213,214]. The data currently available do not permit an estimate of a maximum intake level for cobalamin. High levels of administration in particular lead to rare adverse events, mostly dermatological, such as pruritus, rash and skin eruptions [215]. The sufficiency of bodily stocks should not be a reason to delay supplementation, in light of the fact that the manifestation of the deficiency can occur through often irreversible neurological signs. The current data do not support the theory that vitamin deficiency needs 20–30 years to be manifested [125]. Nevertheless, future studies should take into account the possibility of supplementation even in a subclinical condition, as was already done for other deficiencies [216,217], which may become overt during the time-period [218,219]. The use of multiple diagnostic markers can facilitate the correct assessment of the status and allow a more sound decision in relation to the administration plan. The habit of using only one or a few of the multiple markers available implies that the deficiency status of Cbl among vegetarians, as among omnivores, may have sometimes been underestimated. Moreover, cobalamin displays other functions, not strictly metabolic, that could be lacking when deficient. A vitamin B12 deficiency could be related to oxidative stress markers like plasma glutathione, malondialdehyde and serum total antioxidant capacity, which could contribute to a neurophysiological disturbance [220]. Furthermore, Cbl, particularly H-Cbl, can act as a detoxifying agent, removing potentially dangerous cyanide molecules from the body [212].
+
+Author Contributions
+
+Vincenzo Muscia, Giuseppe Sarpietro and Micol Zigarelli collected data from the available literature; Gioacchina Maria Grazia La Ferrera, Gaetano Valenti and Fabrizio Sapia analyzed and interpreted the data retrieved from literature search; Gianluca Rizzo, Angela Nigro and Paola Rossetti wrote the draft of the manuscript; Salvatore Giovanni Vitale and Agnese Maria Chiara Rapisarda revised the draft of the manuscript; Antonio Simone Laganà and Massimo Buscema supervised the review development.
+
+Conflicts of Interest
+
+The authors declare no conflict of interest.
+
+References
+
+EURISPES 2016Available online: http://eurispes.eu/content/rapporto-italia-2016-la-sindrome-del-palio(accessed on 28 July 2016)
+
+EURISPES 2016
+
+LarssonC.L.JohanssonG.K.Dietary intake and nutritional status of young vegans and omnivores in SwedenAm. J. Clin. Nutr.2002761001061208182210.1093/ajcn/76.1.100
+
+Dietary intake and nutritional status of young vegans and omnivores in Sweden
+
+World Health OrganizationGlobal Status Report on Non Communicable Diseases 2014WHOGeneva, Switzerland2014
+
+FerdowsianH.R.BarnardN.D.Effects of plant-based diets on plasma lipidsAm. J. Cardiol.200910494795610.1016/j.amjcard.2009.05.03219766762
+
+Effects of plant-based diets on plasma lipids
+
+PettersenB.J.AnoushehR.FanJ.Jaceldo-SieglK.FraserG.E.Vegetarian diets and blood pressure among white subjects: Results from the Adventist Health Study-2 (AHS-2)Public Health Nutr.2012151909191610.1017/S136898001100345422230619PMC3443300
+
+Vegetarian diets and blood pressure among white subjects: Results from the Adventist Health Study-2 (AHS-2)
+
+BarnardN.D.KatcherH.I.JenkinsD.J.CohenJ.Turner-McGrievyG.Vegetarian and vegan diets in type 2 diabetes managementNutr. Rev.20096725526310.1111/j.1753-4887.2009.00198.x19386029
+
+Vegetarian and vegan diets in type 2 diabetes management
+
+TonstadS.ButlerT.YanR.FraserG.E.Type of vegetarian diet, body weight, and prevalence of type 2 diabetesDiabetes Care20093279179610.2337/dc08-188619351712PMC2671114
+
+Type of vegetarian diet, body weight, and prevalence of type 2 diabetes
+
+WaldmannA.KoschizkeJ.W.LeitzmannC.HahnA.German vegan study: Diet, life-style factors, and cardiovascular risk profileAnn. Nutr. Metab.20054936637210.1159/00008888816219987
+
+German vegan study: Diet, life-style factors, and cardiovascular risk profile
+
+KeyT.J.ApplebyP.N.DaveyG.K.AllenN.E.SpencerE.A.TravisR.C.Mortality in British vegetarians: Review and preliminary results from EPIC-OxfordAm. J. Clin. Nutr.200378S533S53810.1093/ajcn/78.3.533S12936946
+
+Mortality in British vegetarians: Review and preliminary results from EPIC-Oxford
+
+KeyT.J.FraserG.E.ThorogoodM.ApplebyP.N.BeraV.ReevesG.BurrM.L.Chang-ClaudeJ.Frentzel-BeymeR.KuzmaJ.W.Mortality in vegetarians and nonvegetarians: Detailed findings from a collaborative analysis of 5 prospective studiesAm. J. Clin. Nutr.199970S516S52410.1093/ajcn/70.3.516s10479225
+
+Mortality in vegetarians and nonvegetarians: Detailed findings from a collaborative analysis of 5 prospective studies
+
+U.S. Department of AgricultureU.S. Department of Health and Human ServicesDietary Guidelines for Americans 20107th ed.U.S. Government Printing OfficeWashington, DC, USA201010.3945/an.111.000430PMC309016822332062
+
+American Dietetic AssociationPosition of the American Dietetic Association: Vegetarian dietsJ. Am. Diet. Assoc.1988883513346497
+
+Position of the American Dietetic Association: Vegetarian diets
+
+CraigW.J.MangelsA.R.American Dietetic AssociationPosition of the American Dietetic Association: Vegetarian dietsJ. Am. Diet. Assoc.2009109126612821956286410.1016/j.jada.2009.05.027
+
+Position of the American Dietetic Association: Vegetarian diets
+
+AllenL.H.Causes of vitamin B12 and folate deficiencyFood Nutr. Bull.200829S20S3710.1177/15648265080292S10518709879
+
+Causes of vitamin B12 and folate deficiency
+
+O’LearyF.SammanS.Vitamin B12 in health and diseaseNutrients2010229931610.3390/nu203029922254022PMC3257642
+
+Vitamin B12 in health and disease
+
+StollhoffK.SchulteF.J.Vitamin B12 and brain developmentEur. J. Pediatr.198714620120510.1007/BF023432373569363
+
+Vitamin B12 and brain development
+
+LiD.Chemistry behind VegetarianismJ. Agric. Food Chem.20115977778410.1021/jf103846u21204526
+
+Chemistry behind Vegetarianism
+
+HerrmannW.SchorrH.ObeidR.GeiselJ.Vitamin B-12 status, particularly holotranscobalamin II and methylmalonic acid concentrations, and hyperhomocysteinemia in vegetariansAm. J. Clin. Nutr.2003781311361281678210.1093/ajcn/78.1.131
+
+Vitamin B-12 status, particularly holotranscobalamin II and methylmalonic acid concentrations, and hyperhomocysteinemia in vegetarians
+
+OttenJ.J.HellwigJ.P.MeyersL.D.Dietary Reference Intakes: The Essential Guide to Nutrient RequirementsInstitute of Medicine of the National AcademiesWashington, DC, USA2006
+
+Società Italiana di Nutrizione UmanaLARN: Livelli di Assunzione di Riferimento di Nutrienti ed Energia per la Popolazione ItalianaSocietà Italiana di Nutrizione UmanaMilano, Italy2014
+
+U.S. Department of AgricultureAgricultural Research ServiceBeltsville Human Nutrition Research CenterFood Surveys Research GroupU.S. Department of Health and Human ServicesCenters for Disease Control and PreventionNational Center for Health StatisticsWhat We Eat in America, NHANES 2009–2010. Nutrient Intakes from Food: Mean Amounts Consumed per Individual, by Gender and Age, in United States, 2009–2010Available online: https://www.ars.usda.gov/SP2UserFiles/Place/80400530/pdf/0910/tables_1-40_2009-2010.pdf(accessed on 28 July 2016)
+
+What We Eat in America, NHANES 2009–2010. Nutrient Intakes from Food: Mean Amounts Consumed per Individual, by Gender and Age, in United States, 2009–2010
+
+ObeidR.SchorrH.EckertR.HerrmannW.Vitamin B12 status in the elderly as judged by available biochemical markersClin. Chem.20045023824110.1373/clinchem.2003.02171714709663
+
+Vitamin B12 status in the elderly as judged by available biochemical markers
+
+YetleyE.A.PfeifferC.M.PhinneyK.W.BaileyR.L.BlackmoreS.BockJ.L.BrodyL.C.CarmelR.CurtinL.R.Durazo-ArvizuR.A.Biomarkers of vitamin B-12 status in NHANES: A roundtable summaryAm. J. Clin. Nutr.201194S313S32110.3945/ajcn.111.01324321593512PMC3127527
+
+Biomarkers of vitamin B-12 status in NHANES: A roundtable summary
+
+Panel on Dietetic Products, Nutrition, and AllergiesScientific opinion on dietary reference values for cobalamin (Vitamin B12)EFSA J.2015134150
+
+Scientific opinion on dietary reference values for cobalamin (Vitamin B12)
+
+Institute of MedicineA Report of the Standing Committee on the Scientific Evaluation of Dietary Reference Intakes and Its Panel on Folate, Other B Vitamins, and Choline and Subcommittee on Upper Reference Levels of Nutrients, Food and Nutrition BoardNational AcademyWashington, DC, USA1998
+
+WatanabeF.Vitamin B12 sources and bioavailabilityExp. Biol. Med.20072321266127410.3181/0703-MR-6717959839
+
+Vitamin B12 sources and bioavailability
+
+BorM.V.Lydeking-OlsenE.MøllerJ.NexøE.A daily intake of approximately 6 microg vitamin B-12 appears to saturate all the vitamin B-12-related variables in Danish postmenopausal womenAm. J. Clin. Nutr.20068352581640004910.1093/ajcn/83.1.52
+
+A daily intake of approximately 6 microg vitamin B-12 appears to saturate all the vitamin B-12-related variables in Danish postmenopausal women
+
+AndrèsE.KurtzJ.E.PerrinA.E.MaloiselF.DemangeatC.GoichotB.SchliengerJ.L.Oral cobalamin therapy for the treatment of patients with food-cobalamin malabsorptionAm. J. Med.200111112612910.1016/S0002-9343(01)00792-611498066
+
+Oral cobalamin therapy for the treatment of patients with food-cobalamin malabsorption
+
+PetersR.BurchL.WarnerJ.BeckettN.PoulterR.BulpittC.Haemoglobin, anaemia, dementia and cognitive decline in the elderly, a systematic reviewBMC Geriatr.200881810.1186/1471-2318-8-1818691409PMC2529275
+
+Haemoglobin, anaemia, dementia and cognitive decline in the elderly, a systematic review
+
+WatanabeF.YabutaY.TaniokaY.BitoT.Biologically active vitamin B12 compounds in foods for preventing deficiency among vegetarians and elderly subjectsJ. Agric. Food Chem.2013616769677510.1021/jf401545z23782218
+
+Biologically active vitamin B12 compounds in foods for preventing deficiency among vegetarians and elderly subjects
+
+WatanabeF.YabutaY.BitoT.TengF.Vitamin B12-containing plant food sources for vegetariansNutrients201461861187310.3390/nu605186124803097PMC4042564
+
+Vitamin B12-containing plant food sources for vegetarians
+
+HerbertV.Vitamin B-12: Plant sources, requirements, and assayAm. J. Clin. Nutr.198848852858304631410.1093/ajcn/48.3.852
+
+Vitamin B-12: Plant sources, requirements, and assay
+
+WatanabeF.AbeK.TakenakaS.TamuraY.MaruyamaI.NakanoY.Occurrence of cobalamin coenzymes in the photosynthetic green alga, Chlorella vulgarisBiosci. Biotechnol. Biochem.19976189689710.1271/bbb.61.89628862557
+
+Occurrence of cobalamin coenzymes in the photosynthetic green alga, Chlorella vulgaris
+
+SmithE.L.Purification of anti-pernicious anaemia factors from liverNature194816163810.1038/161638a018856623
+
+Purification of anti-pernicious anaemia factors from liver
+
+RandaccioL.GeremiaS.DemitriN.WuergesJ.Vitamin B12: Unique metalorganic compounds and the most complex vitaminsMolecules2010153228325910.3390/molecules1505322820657474PMC6257451
+
+Vitamin B12: Unique metalorganic compounds and the most complex vitamins
+
+QuadrosE.V.Advances in the understanding of cobalamin assimilation and metabolismBr. J. Haematol.201014819520410.1111/j.1365-2141.2009.07937.x19832808PMC2809139
+
+Advances in the understanding of cobalamin assimilation and metabolism
+
+GherasimC.LofgrenM.BanerjeeR.Navigating the B(12) road: Assimilation, delivery, and disorders of cobalaminJ. Biol. Chem.2013288131861319310.1074/jbc.R113.45881023539619PMC3650358
+
+Navigating the B(12) road: Assimilation, delivery, and disorders of cobalamin
+
+CooperB.A.RosenblattD.S.Inherited defects of vitamin B12 metabolismAnnu. Rev. Nutr.1987729132010.1146/annurev.nu.07.070187.0014513300737
+
+Inherited defects of vitamin B12 metabolism
+
+FentonW.A.HackA.M.WillardH.F.GertlerA.RosenbergL.E.Purification and properties of methylmalonyl coenzyme A mutase from human liverArch. Biochem. Biophys.198221481582310.1016/0003-9861(82)90088-16124211
+
+Purification and properties of methylmalonyl coenzyme A mutase from human liver
+
+MarshE.N.MeléndezG.D.Adenosylcobalamin enzymes: Theory and experiment begin to convergeBiochim. Biophys. Acta201218241154116410.1016/j.bbapap.2012.03.01222516318PMC3580769
+
+Adenosylcobalamin enzymes: Theory and experiment begin to converge
+
+ScalabrinoG.CarpoM.BamontiF.PizzinelliS.D’AvinoC.BresolinN.MeucciG.MartinelliV.ComiG.C.PeracchiM.High tumor necrosis factor-α in levels in cerebrospinal fluid of cobalamin-deficient patientsAnn. Neurol.20045688689010.1002/ana.2032515562428
+
+High tumor necrosis factor-α in levels in cerebrospinal fluid of cobalamin-deficient patients
+
+LiptonS.A.KimW.K.ChoiY.B.KumarS.D’EmiliaD.M.RayuduP.V.ArnelleD.R.StamlerJ.S.Neurotoxicity associated with dual actions of homocysteine at the N-methyl-d-aspartate receptorProc. Natl. Acad. Sci. USA1997945923592810.1073/pnas.94.11.59239159176PMC20882
+
+Neurotoxicity associated with dual actions of homocysteine at the N-methyl-d-aspartate receptor
+
+HodgkinD.C.KamperJ.MackayM.PickworthJ.TruebloodK.N.WhiteJ.G.Structure of vitamin B12Nature1956178646610.1038/178064a013348621
+
+Structure of vitamin B12
+
+ChaoualiN.GanaI.DorraA.KhelifiF.NouiouiA.MasriW.BelwaerI.GhorbelH.HedhiliA.Potential Toxic Levels of Cyanide in Almonds (Prunus amygdalus), Apricot Kernels (Prunus armeniaca), and Almond SyrupISRN Toxicol.2013201361064810.1155/2013/61064824171123PMC3793392
+
+Potential Toxic Levels of Cyanide in Almonds (Prunus amygdalus), Apricot Kernels (Prunus armeniaca), and Almond Syrup
+
+ObeidR.FedosovS.N.NexoE.Cobalamin coenzyme forms are not likely to be superior to cyano- and hydroxyl-cobalamin in prevention or treatment of cobalamin deficiencyMol. Nutr. Food Res.2015591364137210.1002/mnfr.20150001925820384PMC4692085
+
+Cobalamin coenzyme forms are not likely to be superior to cyano- and hydroxyl-cobalamin in prevention or treatment of cobalamin deficiency
+
+BanerjeeR.B12 trafficking in mammals: A for coenzyme escort serviceACS Chem. Biol.2006114915910.1021/cb600117417163662
+
+B12 trafficking in mammals: A for coenzyme escort service
+
+HannibalL.KimJ.BraschN.E.WangS.RosenblattD.S.BanerjeeR.JacobsenD.W.Processing of alkylcobalamins in mammalian cells: A role for the MMACHC (cblC) gene productMol. Genet. Metab.20099726026610.1016/j.ymgme.2009.04.00519447654PMC2709701
+
+Processing of alkylcobalamins in mammalian cells: A role for the MMACHC (cblC) gene product
+
+GimsingP.HippeE.Helleberg-RasmussenI.MoesgaardM.NielsenJ.L.Bastrup-MadsenP.BerlinR.HansenT.Cobalamin forms in plasma and tissue during treatment of vitamin B12 deficiencyScand. J. Haematol.19822931131810.1111/j.1600-0609.1982.tb00600.x7178836
+
+Cobalamin forms in plasma and tissue during treatment of vitamin B12 deficiency
+
+HerbertV.SullivanL.W.Activity of Coenzyme B12 in ManAnn. N. Y. Acad. Sci.196411285587010.1111/j.1749-6632.1964.tb45063.x14167318
+
+Activity of Coenzyme B12 in Man
+
+AdamsJ.F.RossS.K.MervynL.BoddyK.KingP.Absorption of cyanocobalamin, coenzyme B 12, methylcobalamin, and hydroxocobalamin at different dose levelsScand. J. Gastroenterol.1971624925210.3109/003655271091807025560708
+
+Absorption of cyanocobalamin, coenzyme B 12, methylcobalamin, and hydroxocobalamin at different dose levels
+
+GailusS.HöhneW.GasnierB.NürnbergP.FowlerB.RutschF.Insights into lysosomal cobalamin trafficking: Lessons learned from cblF diseaseJ. Mol. Med.20108845946610.1007/s00109-010-0601-x20174775
+
+Insights into lysosomal cobalamin trafficking: Lessons learned from cblF disease
+
+WuergesJ.GeremiaS.RandaccioL.Structural study on ligand specificity of human vitamin B12 transportersBiochem. J.200740343144010.1042/BJ2006139417274763PMC1876373
+
+Structural study on ligand specificity of human vitamin B12 transporters
+
+GruberK.PufferB.KräutlerB.Vitamin B12-derivatives-enzyme cofactors and ligands of proteins and nucleic acidsChem. Soc. Rev.2011404346436310.1039/c1cs15118e21687905
+
+Vitamin B12-derivatives-enzyme cofactors and ligands of proteins and nucleic acids
+
+ObersbyD.ChappellD.C.DunnettA.TsiamiA.A.Plasma total homocysteine status of vegetarians compared with omnivores: A systematic review and meta-analysisBr. J. Nutr.201310978579410.1017/S000711451200520X23298782
+
+Plasma total homocysteine status of vegetarians compared with omnivores: A systematic review and meta-analysis
+
+MathewsF.S.GordonM.M.ChenZ.RajashankarK.R.EalickS.E.AlpersD.H.SukumarN.Crystal structure of human intrinsic factor: Cobalamin complex at 2.6-A resolutionProc. Natl. Acad. Sci. USA2007104173111731610.1073/pnas.070322810417954916PMC2077253
+
+Crystal structure of human intrinsic factor: Cobalamin complex at 2.6-A resolution
+
+MuirM.ChanarinI.Separation of cobalamin analogues in human sera binding to intrinsic factor and to R-type vitamin B12 bindersBr. J. Haematol.19835461362110.1111/j.1365-2141.1983.tb02141.x6871110
+
+Separation of cobalamin analogues in human sera binding to intrinsic factor and to R-type vitamin B12 binders
+
+FyfeJ.C.MadsenM.HøjrupP.ChristensenE.I.TannerS.M.de la ChapelleA.HeQ.MoestrupS.K.The functional cobalamin (vitamin B12)-intrinsic factor receptor is a novel complex of cubilin and amnionlessBlood20041031573157910.1182/blood-2003-08-285214576052
+
+The functional cobalamin (vitamin B12)-intrinsic factor receptor is a novel complex of cubilin and amnionless
+
+Beedholm-EbsenR.van de WeteringK.HardleiT.NexøE.BorstP.MoestrupS.K.Identification of multidrug resistance protein 1 (MRP1/ABCC1) as a molecular gate for cellular export of cobalaminBlood20101151632163910.1182/blood-2009-07-23258719897579
+
+Identification of multidrug resistance protein 1 (MRP1/ABCC1) as a molecular gate for cellular export of cobalamin
+
+HippeE.OlesenH.Nature of vitamin B 12 binding. 3. Thermodynamics of binding to human intrinsic factor and transcobalaminsBiochim. Biophys. Acta1971243838810.1016/0005-2795(71)90039-05121623
+
+Nature of vitamin B 12 binding. 3. Thermodynamics of binding to human intrinsic factor and transcobalamins
+
+QuadrosE.V.RothenbergS.P.JaffeE.A.Endothelial cells from human umbilical vein secrete functional transcobalamin IIAm. J. Physiol.1989256C296C303249319410.1152/ajpcell.1989.256.2.C296
+
+Endothelial cells from human umbilical vein secrete functional transcobalamin II
+
+HerzlichB.HerbertV.Depletion of serum holotranscobalamin II. An early sign of negative vitamin B12 balanceLab. Investig.1988583323373347009
+
+Depletion of serum holotranscobalamin II. An early sign of negative vitamin B12 balance
+
+AshwellG.MorellA.The dual role of sialic acid in the hepatic recognition and catabolism of serum glycoproteinsBiochem. Soc. Symp.1974401171244620379
+
+The dual role of sialic acid in the hepatic recognition and catabolism of serum glycoproteins
+
+MoestrupS.K.BirnH.FischerP.B.PetersenC.M.VerroustP.J.SimR.B.ChristensenE.I.NexøE.Megalin-mediated endocytosis of transcobalamin-vitamin-B12 complexes suggests a role of the receptor in vitamin-B12 homeostasisProc. Natl. Acad. Sci. USA1996938612861710.1073/pnas.93.16.86128710919PMC38721
+
+Megalin-mediated endocytosis of transcobalamin-vitamin-B12 complexes suggests a role of the receptor in vitamin-B12 homeostasis
+
+NielsenM.J.RasmussenM.R.AndersenC.B.NexøE.MoestrupS.K.Vitamin B12 transport from food to the body’s cells—A sophisticated, multistep pathwayNat. Rev. Gastroenterol. Hepatol.2012934535410.1038/nrgastro.2012.7622547309
+
+Vitamin B12 transport from food to the body’s cells—A sophisticated, multistep pathway
+
+RutschF.GailusS.MiousseI.R.SuormalaT.SagnéC.ToliatM.R.NürnbergG.WittkampfT.BuersI.SharifiA.Identification of a putative lysosomal cobalamin exporter altered in the cblF defect of vitamin B12 metabolismNat. Genet.20094123423910.1038/ng.29419136951
+
+Identification of a putative lysosomal cobalamin exporter altered in the cblF defect of vitamin B12 metabolism
+
+LiZ.GherasimC.LesniakN.A.BanerjeeR.Glutathione-dependent one-electron transfer reactions catalyzed by a B12 trafficking proteinJ. Biol. Chem.2014289164871649710.1074/jbc.M114.56733924742678PMC4047415
+
+Glutathione-dependent one-electron transfer reactions catalyzed by a B12 trafficking protein
+
+KoutmosM.GherasimC.SmithJ.L.BanerjeeR.Structural basis of multifunctionality in a vitamin B12-processing enzymeJ. Biol. Chem.2011286297802978710.1074/jbc.M111.26137021697092PMC3191019
+
+Structural basis of multifunctionality in a vitamin B12-processing enzyme
+
+ScottJ.M.Bioavailability of vitamin B12Eur. J. Clin. Nutr.199751S49S539023481
+
+Bioavailability of vitamin B12
+
+BaikH.W.RussellR.M.Vitamin B12 deficiency in the elderlyAnnu. Rev. Nutr.19991935737710.1146/annurev.nutr.19.1.35710448529
+
+Vitamin B12 deficiency in the elderly
+
+BerlinH.BerlinR.BranteG.Oral treatment of pernicious anemia with high doses of vitamin B12 without intrinsic factorActa Med. Scand.196818424725810.1111/j.0954-6820.1968.tb02452.x5751528
+
+Oral treatment of pernicious anemia with high doses of vitamin B12 without intrinsic factor
+
+EliaM.Oral or parenteral therapy for B12 deficiencyLancet19983521721172210.1016/S0140-6736(05)79821-49848344
+
+Oral or parenteral therapy for B12 deficiency
+
+HerbertV.Staging vitamin B-12 (cobalamin) status in vegetariansAm. J. Clin. Nutr.199459S1213S122210.1093/ajcn/59.5.1213S8172125
+
+Staging vitamin B-12 (cobalamin) status in vegetarians
+
+McPheeA.J.DavidsonG.P.LeahyM.BeareT.Vitamin B12 deficiency in a breast fed infantArch. Dis. Child19886392192310.1136/adc.63.8.9213415328PMC1778965
+
+Vitamin B12 deficiency in a breast fed infant
+
+DrorD.K.AllenL.H.Effect of vitamin B12 deficiency on neurodevelopment in infants: Current knowledge and possible mechanismsNutr. Rev.20086625025510.1111/j.1753-4887.2008.00031.x18454811
+
+Effect of vitamin B12 deficiency on neurodevelopment in infants: Current knowledge and possible mechanisms
+
+SchneedeJ.UelandP.M.Novel and established markers of cobalamin deficiency: Complementary or exclusive diagnostic strategiesSemin. Vasc. Med.2005514015510.1055/s-2005-87239916047266
+
+Novel and established markers of cobalamin deficiency: Complementary or exclusive diagnostic strategies
+
+ElmadfaI.SingerI.Vitamin B-12 and homocysteine status among vegetarians: A global perspectiveAm. J. Clin. Nutr.200989S1693S169810.3945/ajcn.2009.26736Y19357223
+
+Vitamin B-12 and homocysteine status among vegetarians: A global perspective
+
+MajchrzakD.SingerI.MännerM.RustP.GenserD.WagnerK.H.ElmadfaI.B-vitamin status and concentrations of homocysteine in Austrian omnivores, vegetarians and vegansAnn. Nutr. Metab.20065048549110.1159/00009582816988496
+
+B-vitamin status and concentrations of homocysteine in Austrian omnivores, vegetarians and vegans
+
+BissoliL.Di FrancescoV.BallarinA.MandragonaR.TrespidiR.BroccoG.CarusoB.BoselloO.ZamboniM.Effect of vegetarian diet on homocysteine levelsAnn. Nutr. Metab.200246737910.1159/00005764412011576
+
+Effect of vegetarian diet on homocysteine levels
+
+GreenR.MillerJ.W.Vitamin B12 deficiency is the dominant nutritional cause of hyperhomocysteinemia in a folic acid-fortified populationClin. Chem. Lab. Med.2005431048105110.1515/CCLM.2005.18316197296
+
+Vitamin B12 deficiency is the dominant nutritional cause of hyperhomocysteinemia in a folic acid-fortified population
+
+NaikS.BhideV.BabhulkarA.MahalleN.ParabS.ThakreR.KulkarniM.Daily milk intake improves vitamin B-12 status in young vegetarian Indians: An intervention trialNutr. J.20131213610.1186/1475-2891-12-13624107225PMC3851996
+
+Daily milk intake improves vitamin B-12 status in young vegetarian Indians: An intervention trial
+
+RefsumH.YajnikC.S.GadkariM.SchneedeJ.VollsetS.E.OrningL.GuttormsenA.B.JoglekarA.SayyadM.G.UlvikA.Hyperhomocysteinemia and elevated methylmalonic acid indicate a high prevalence of cobalamin deficiency in Asian IndiansAm. J. Clin. Nutr.2001742332411147072610.1093/ajcn/74.2.233
+
+Hyperhomocysteinemia and elevated methylmalonic acid indicate a high prevalence of cobalamin deficiency in Asian Indians
+
+HaddadE.H.BerkL.S.KetteringJ.D.HubbardR.W.PetersW.R.Dietary intake and biochemical, hematologic, and immune status of vegans compared with nonvegetariansAm. J. Clin. Nutr.199970S586S59310.1093/ajcn/70.3.586s10479236
+
+Dietary intake and biochemical, hematologic, and immune status of vegans compared with nonvegetarians
+
+KarabudakE.KiziltanG.CigerimN.A comparison of some of the cardiovascular risk factors in vegetarian and omnivorous Turkish femalesJ. Hum. Nutr. Diet.200821132210.1111/j.1365-277X.2007.00831.x18184390
+
+A comparison of some of the cardiovascular risk factors in vegetarian and omnivorous Turkish females
+
+HerrmannW.ObeidR.SchorrH.GeiselJ.Functional vitamin B12 deficiency and determination of holotranscobalamin in populations at riskClin. Chem. Lab. Med.2003411478148810.1515/CCLM.2003.22714656029
+
+Functional vitamin B12 deficiency and determination of holotranscobalamin in populations at risk
+
+HerrmannW.SchorrH.PurschwitzK.RassoulF.RichterV.Total homocysteine, vitamin B(12), and total antioxidant status in vegetariansClin. Chem.2001471094110111375297
+
+Total homocysteine, vitamin B(12), and total antioxidant status in vegetarians
+
+KrivosíkováZ.Krajcovicová-KudláckováM.SpustováV.StefíkováK.ValachovicováM.BlazícekP.NĕmcováT.The association between high plasma homocysteine levels and lower bone mineral density in Slovak women: The impact of vegetarian dietEur. J. Nutr.20104914715310.1007/s00394-009-0059-119809862
+
+The association between high plasma homocysteine levels and lower bone mineral density in Slovak women: The impact of vegetarian diet
+
+HerrmannW.GeiselJ.Vegetarian lifestyle and monitoring of vitamin B-12 statusClin. Chim. Acta2002326475910.1016/S0009-8981(02)00307-812417096
+
+Vegetarian lifestyle and monitoring of vitamin B-12 status
+
+LindenbaumJ.HealtonE.B.SavageD.G.BrustJ.C.GarrettT.J.PodellE.R.MarcellP.D.StablerS.P.AllenR.H.Neuropsychiatric disorders caused by cobalamin deficiency in the absence of anemia or macrocytosisN. Engl. J. Med.19883181720172810.1056/NEJM1988063031826043374544
+
+Neuropsychiatric disorders caused by cobalamin deficiency in the absence of anemia or macrocytosis
+
+RiedelB.Bjørke MonsenA.L.UelandP.M.SchneedeJ.Effects of oral contraceptives and hormone replacement therapy on markers of cobalamin statusClin. Chem.20055177878110.1373/clinchem.2004.04382815684276
+
+Effects of oral contraceptives and hormone replacement therapy on markers of cobalamin status
+
+CarmelR.Measuring and interpreting holo-transcobalamin (holo-transcobalamin II)Clin. Chem.20024840740911861432
+
+Measuring and interpreting holo-transcobalamin (holo-transcobalamin II)
+
+HerrmannW.ObeidR.SchorrH.GeiselJ.The usefulness of holotranscobalamin in predicting vitamin B12 status in different clinical settingsCurr. Drug Metab.20056475310.2174/138920005299738415720207
+
+The usefulness of holotranscobalamin in predicting vitamin B12 status in different clinical settings
+
+HuangY.C.ChangS.J.ChiuY.T.ChangH.H.ChengC.H.The status of plasma homocysteine and related B-vitamins in healthy young vegetarians and nonvegetariansEur. J. Nutr.200342849010.1007/s00394-003-0387-512638029
+
+The status of plasma homocysteine and related B-vitamins in healthy young vegetarians and nonvegetarians
+
+GeiselJ.SchorrH.BodisM.IsberS.HübnerU.KnappJ.P.ObeidR.HerrmannW.The vegetarian lifestyle and DNA methylationClin. Chem. Lab. Med.2005431164116910.1515/CCLM.2005.20216197315
+
+The vegetarian lifestyle and DNA methylation
+
+ObeidR.GeiselJ.SchorrH.HübnerU.HerrmannW.The impact of vegetarianism on some haematological parametersEur. J. Haematol.20026927527910.1034/j.1600-0609.2002.02798.x12460231
+
+The impact of vegetarianism on some haematological parameters
+
+HerrmannW.ObeidR.SchorrH.HübnerU.GeiselJ.Sand-HillM.AliN.HerrmannM.Enhanced bone metabolism in vegetarians—The role of vitamin B12 deficiencyClin. Chem. Lab. Med.2009471381138710.1515/CCLM.2009.30219817650
+
+Enhanced bone metabolism in vegetarians—The role of vitamin B12 deficiency
+
+StablerS.P.LindenbaumJ.AllenR.H.The use of homocysteine and other metabolites in the specific diagnosis of vitamin B-12 deficiencyJ. Nutr.1996126S1266S127210.1093/jn/126.suppl_4.1266S8642468
+
+The use of homocysteine and other metabolites in the specific diagnosis of vitamin B-12 deficiency
+
+DonaldsonM.S.Metabolic vitamin B12 status on a mostly raw vegan diet with follow-up using tablets, nutritional yeast, or probiotic supplementsAnn. Nutr. Metab.20004422923410.1159/00004668911146329
+
+Metabolic vitamin B12 status on a mostly raw vegan diet with follow-up using tablets, nutritional yeast, or probiotic supplements
+
+KwokT.ChengG.LaiW.K.PoonP.WooJ.PangC.P.Use of fasting urinary methylmalonic acid to screen for metabolic vitamin B12 deficiency in older personsNutrition20042076476810.1016/j.nut.2004.06.00115325684
+
+Use of fasting urinary methylmalonic acid to screen for metabolic vitamin B12 deficiency in older persons
+
+MillerD.R.SpeckerB.L.HoM.L.NormanE.J.Vitamin B-12 status in a macrobiotic communityAm. J. Clin. Nutr.199153524529198942110.1093/ajcn/53.2.524
+
+Vitamin B-12 status in a macrobiotic community
+
+LindenbaumJ.SavageD.G.StablerS.P.AllenR.H.Diagnosis of cobalamin deficiency: II. Relative sensitivities of serum cobalamin, methylmalonic acid, and total homocysteine concentrationsAm. J. Hematol.1990349910710.1002/ajh.28303402052339684
+
+Diagnosis of cobalamin deficiency: II. Relative sensitivities of serum cobalamin, methylmalonic acid, and total homocysteine concentrations
+
+SelhubJ.JacquesP.F.RosenbergI.H.RogersG.BowmanB.A.GunterE.W.WrightJ.D.JohnsonC.L.Serum total homocysteine concentrations in the third National Health and Nutrition Examination Survey (1991–1994): Population reference ranges and contribution of vitamin status to high serum concentrationsAnn. Intern. Med.199913133133910.7326/0003-4819-131-5-199909070-0000310475885
+
+Serum total homocysteine concentrations in the third National Health and Nutrition Examination Survey (1991–1994): Population reference ranges and contribution of vitamin status to high serum concentrations
+
+BessmanJ.D.GilmerP.R.Jr.GardnerF.H.Improved classification of anemias by MCV and RDWAm. J. Clin. Pathol.19838032232610.1093/ajcp/80.3.3226881096
+
+Improved classification of anemias by MCV and RDW
+
+PawlakR.Is vitamin B12 deficiency a risk factor for cardiovascular disease in vegetarians?Am. J. Prev. Med.201548e11e2610.1016/j.amepre.2015.02.00925998928
+
+Is vitamin B12 deficiency a risk factor for cardiovascular disease in vegetarians?
+
+SchillingR.F.Intrinsic factor studies II. The effect of gastric juice on the urinary excretion of radioactivity after the oral administration of radioactive vitamin B12J. Lab. Clin. Med.19534286086610.1016/j.lab.2004.09.00113109347
+
+Intrinsic factor studies II. The effect of gastric juice on the urinary excretion of radioactivity after the oral administration of radioactive vitamin B12
+
+ChanarinI.Historical review: A history of pernicious anaemiaBr. J. Haematol.200011140741510.1046/j.1365-2141.2000.02238.x11122079
+
+Historical review: A history of pernicious anaemia
+
+HerrmannW.ObeidR.Causes and early diagnosis of vitamin B12 deficiencyDtsch. Arztebl. Int.20081056806851962328610.3238/arztebl.2008.0680PMC2696961
+
+Causes and early diagnosis of vitamin B12 deficiency
+
+HeadstromP.D.RulyakS.J.LeeS.D.Prevalence of and risk factors for vitamin B(12) deficiency in patients with Crohn’s diseaseInflamm. Bowel Dis.20081421722310.1002/ibd.2028217886286
+
+Prevalence of and risk factors for vitamin B(12) deficiency in patients with Crohn’s disease
+
+BanerjeeD.K.ChatterjeaJ.B.Serum vitamin B12 in vegetariansBr. Med. J.1960299299410.1136/bmj.2.5204.99213796384PMC2097880
+
+Serum vitamin B12 in vegetarians
+
+ArmstrongB.K.DavisR.E.NicolD.J.van MerwykA.J.LarwoodC.J.Hematological, vitamin B 12, and folate studies on Seventh-day Adventist vegetariansAm. J. Clin. Nutr.197427712718442482610.1093/ajcn/27.7.712
+
+Hematological, vitamin B 12, and folate studies on Seventh-day Adventist vegetarians
+
+PawlakR.ParrottS.J.RajS.Cullum-DuganD.LucusD.How prevalent is vitamin B(12) deficiency among vegetarians?Nutr. Rev.20137111011710.1111/nure.1200123356638
+
+How prevalent is vitamin B(12) deficiency among vegetarians?
+
+PawlakR.LesterS.E.BabatundeT.The prevalence of cobalamin deficiency among vegetarians assessed by serum vitamin B12: A review of literatureEur. J. Clin. Nutr.20146854154810.1038/ejcn.2014.4624667752
+
+The prevalence of cobalamin deficiency among vegetarians assessed by serum vitamin B12: A review of literature
+
+SchüpbachR.WegmüllerR.BerguerandC.BuiM.Herter-AeberliI.Micronutrient status and intake in omnivores, vegetarians and vegans in SwitzerlandEur. J. Nutr.201510.1007/s00394-015-1079-726502280
+
+Micronutrient status and intake in omnivores, vegetarians and vegans in Switzerland
+
+MądryE.LisowskaA.GrebowiecP.WalkowiakJ.The impact of vegan diet on B-12 status in healthy omnivores: Five-year prospective studyActa Sci. Pol. Technol. Aliment.20121120921222493163
+
+The impact of vegan diet on B-12 status in healthy omnivores: Five-year prospective study
+
+RappazzoM.E.SalmiH.A.HallC.A.The content of vitamin B12 in adult and foetal tissue: A comparative studyBr. J. Haematol.19701842543310.1111/j.1365-2141.1970.tb01456.x5420591
+
+The content of vitamin B12 in adult and foetal tissue: A comparative study
+
+RizzoN.S.Jaceldo-SieglK.SabateJ.FraserG.E.Nutrient profiles of vegetarian and nonvegetarian dietary patternsJ. Acad. Nutr. Diet.20131131610161910.1016/j.jand.2013.06.34923988511PMC4081456
+
+Nutrient profiles of vegetarian and nonvegetarian dietary patterns
+
+Van DusseldorpM.SchneedeJ.RefsumH.UelandP.M.ThomasC.M.de BoerE.van StaverenW.A.Risk of persistent cobalamin deficiency in adolescents fed a macrobiotic diet in early lifeAm. J. Clin. Nutr.1999696646711019756710.1093/ajcn/69.4.664
+
+Risk of persistent cobalamin deficiency in adolescents fed a macrobiotic diet in early life
+
+Van GuldenerC.StehouwerC.D.Diabetes mellitus and hyperhomocysteinemiaSemin. Vasc. Med.20022879510.1055/s-2002-2309916222599
+
+Diabetes mellitus and hyperhomocysteinemia
+
+Homocysteine Studies CollaborationHomocysteine and risk of ischemic heart disease and stroke: A meta-analysisJAMA2002288201520221238765410.1001/jama.288.16.2015
+
+Homocysteine and risk of ischemic heart disease and stroke: A meta-analysis
+
+HumphreyL.L.FuR.RogersK.FreemanM.HelfandM.Homocysteine level and coronary heart disease incidence: A systematic review and meta-analysisMayo Clin. Proc.2008831203121210.4065/83.11.120318990318
+
+Homocysteine level and coronary heart disease incidence: A systematic review and meta-analysis
+
+WerderS.F.Cobalamin deficiency, hyperhomocysteinemia, and dementiaNeuropsychiatr. Dis. Treat.2010615919510.2147/NDT.S656420505848PMC2874340
+
+Cobalamin deficiency, hyperhomocysteinemia, and dementia
+
+WelchG.N.LoscalzoJ.Homocysteine and atherothrombosisN. Engl. J. Med.199833810421050953567010.1056/NEJM199804093381507
+
+Homocysteine and atherothrombosis
+
+ShargorodskyM.BoazM.PasternakS.HanahR.MatasZ.FuxA.BeigelY.MashaviM.Serum homocysteine, folate, vitamin B12 levels and arterial stiffness in diabetic patients: Which of them is really important in atherogenesis?Diabetes Metab. Res. Rev.200925707510.1002/dmrr.90219065546
+
+Serum homocysteine, folate, vitamin B12 levels and arterial stiffness in diabetic patients: Which of them is really important in atherogenesis?
+
+MahalleN.KulkarniM.V.GargM.K.NaikS.S.Vitamin B12 deficiency and hyperhomocysteinemia as correlates of cardiovascular risk factors in Indian subjects with coronary artery diseaseJ. Cardiol.20136128929410.1016/j.jjcc.2012.11.00923473764
+
+Vitamin B12 deficiency and hyperhomocysteinemia as correlates of cardiovascular risk factors in Indian subjects with coronary artery disease
+
+Van MeursJ.B.PareG.SchwartzS.M.HazraA.TanakaT.VermeulenS.H.CotlarciucI.YuanX.MälarstigA.BandinelliS.Common genetic loci influencing plasma homocysteine concentrations and their effect on risk of coronary artery diseaseAm. J. Clin. Nutr.20139866867610.3945/ajcn.112.04454523824729PMC4321227
+
+Common genetic loci influencing plasma homocysteine concentrations and their effect on risk of coronary artery disease
+
+AllenL.H.How common is vitamin B-12 deficiency?Am. J. Clin. Nutr.200989S693S69610.3945/ajcn.2008.26947A19116323
+
+How common is vitamin B-12 deficiency?
+
+StablerS.P.AllenR.H.Vitamin B12 deficiency as a worldwide problemAnnu. Rev. Nutr.20042429932610.1146/annurev.nutr.24.012003.13244015189123
+
+Vitamin B12 deficiency as a worldwide problem
+
+AntonyA.C.Vegetarianism and vitamin B-12 (cobalamin) deficiencyAm. J. Clin. Nutr.200378361281676510.1093/ajcn/78.1.3
+
+Vegetarianism and vitamin B-12 (cobalamin) deficiency
+
+TonelliM.SacksF.ArnoldM.MoyeL.DavisB.PfefferM.for the Cholesterol and Recurrent Events (CARE) Trial InvestigatorsRelation between Red Blood Cell Distribution Width and Cardiovascular Event Rate in People with Coronary DiseaseCirculation200811716316810.1161/CIRCULATIONAHA.107.72754518172029
+
+Relation between Red Blood Cell Distribution Width and Cardiovascular Event Rate in People with Coronary Disease
+
+DabbahS.HammermanH.MarkiewiczW.AronsonD.Relation between red cell distribution width and clinical outcomes after acute myocardial infarctionAm. J. Cardiol.201010531231710.1016/j.amjcard.2009.09.02720102941
+
+Relation between red cell distribution width and clinical outcomes after acute myocardial infarction
+
+RalapanawaD.M.JayawickremeK.P.EkanayakeE.M.JayalathW.A.B12 deficiency with neurological manifestations in the absence of anaemiaBMC Res. Notes2015845810.1186/s13104-015-1437-926385097PMC4575440
+
+B12 deficiency with neurological manifestations in the absence of anaemia
+
+BrocadelloF.LevedianosG.PiccioneF.ManaraR.PesentiF.F.Irreversible subacute sclerotic combined degeneration of the spinal cord in a vegan subjectNutrition20072362262410.1016/j.nut.2007.05.00617616346
+
+Irreversible subacute sclerotic combined degeneration of the spinal cord in a vegan subject
+
+RusherD.R.PawlakR.A Review of 89 Published Case Studies of Vitamin B12 DeficiencyJ. Hum. Nutr. Food Sci.201311008
+
+A Review of 89 Published Case Studies of Vitamin B12 Deficiency
+
+KoebnickC.HoffmannI.DagnelieP.C.HeinsU.A.WickramasingheS.N.RatnayakaI.D.GruendelS.LindemansJ.LeitzmannC.Long-term ovo-lacto vegetarian diet impairs vitamin B-12 status in pregnant womenJ. Nutr.2004134331933261557003210.1093/jn/134.12.3319
+
+Long-term ovo-lacto vegetarian diet impairs vitamin B-12 status in pregnant women
+
+YajnikC.S.DeshmukhU.S.Maternal nutrition, intrauterine programming and consequential risks in the offspringRev. Endocr. Metab. Disord.2008920321110.1007/s11154-008-9087-z18661241
+
+Maternal nutrition, intrauterine programming and consequential risks in the offspring
+
+KnightB.A.ShieldsB.M.BrookA.HillA.BhatD.S.HattersleyA.T.YajnikC.S.Lower Circulating B12 Is Associated with Higher Obesity and Insulin Resistance during Pregnancy in a Non-Diabetic White British PopulationPLoS ONE201510e013526810.1371/journal.pone.013526826288227PMC4545890
+
+Lower Circulating B12 Is Associated with Higher Obesity and Insulin Resistance during Pregnancy in a Non-Diabetic White British Population
+
+YajnikC.S.DeshmukhU.S.Fetal programming: Maternal nutrition and role of one-carbon metabolismRev. Endocr. Metab. Disord.20121312112710.1007/s11154-012-9214-822415298
+
+Fetal programming: Maternal nutrition and role of one-carbon metabolism
+
+RosenblattD.S.WhiteheadV.M.Cobalamin and folate deficiency: Acquired and hereditary disorders in childrenSemin. Hematol.19993619349930566
+
+Cobalamin and folate deficiency: Acquired and hereditary disorders in children
+
+EvattM.L.TerryP.D.ZieglerT.R.OakleyG.P.Association between vitamin B12-containing supplement consumption and prevalence of biochemically defined B12 deficiency in adults in NHANES III (third national health and nutrition examination survey)Public Health Nutr.201013253110.1017/S136898000999027919519972PMC3066843
+
+Association between vitamin B12-containing supplement consumption and prevalence of biochemically defined B12 deficiency in adults in NHANES III (third national health and nutrition examination survey)
+
+USDA National Nutrient Database for Standard ReferenceUSDA Food Composition DatabaseAvailable online: https://ndb.nal.usda.gov(accessed on 28 July 2016)
+
+USDA National Nutrient Database for Standard Reference
+
+Banca Dati Di Composizione Degli Alimenti per Gli Studi Epidemiologici in Italia (BDA)Available online: http://www.bda-ieo.it(accessed on 28 July 2016)
+
+Banca Dati Di Composizione Degli Alimenti per Gli Studi Epidemiologici in Italia (BDA)
+
+DoscherholmenA.McMahonJ.RipleyD.Vitamin B12 absorption from eggsProc. Soc. Exp. Biol. Med.197514998799010.3181/00379727-149-389401172618
+
+Vitamin B12 absorption from eggs
+
+DubeyR.C.MaheshwariD.K.A Textbook of MicrobiologyS Chand & Company Ltd.New Delhi, India2013
+
+AllenL.de BenoistB.DaryO.HurrellR.Guidelines on Food Fortification with MicronutrientsWorld Health OrganizationFood and Agriculture OrganizationGeneva, Switzerland2006
+
+GreenR.Is it time for vitamin B-12 fortification? What are the questions?Am. J. Clin. Nutr.200989S712S71610.3945/ajcn.2008.26947E19141694PMC2647755
+
+Is it time for vitamin B-12 fortification? What are the questions?
+
+AllenL.H.RosenbergI.H.OakleyG.P.OmennG.S.Considering the case for vitamin B12 fortification of flourFood Nutr. Bull.201031S36S4610.1177/15648265100311S10420629351
+
+Considering the case for vitamin B12 fortification of flour
+
+StoverP.J.Physiology of folate and vitamin B12 in health and diseaseNutr. Rev.200462S3S1310.1111/j.1753-4887.2004.tb00070.x15298442
+
+Physiology of folate and vitamin B12 in health and disease
+
+BhuiyanA.DashS.ShahriarS.NahidF.ArefinS.A case of sub-acute combined degeneration of the spinal cord with associated pernicious anaemiaPulse20115576010.3329/pulse.v5i1.20193
+
+A case of sub-acute combined degeneration of the spinal cord with associated pernicious anaemia
+
+TanL.T.H.HoK.K.F.FongG.C.Y.OngK.L.Subacute combined degeneration of the spinal cordHong Kong J. Emerg. Med.2010177981
+
+Subacute combined degeneration of the spinal cord
+
+EFSA Panel on Dietetic Products, Nutrition, and Allergies (NDA)Tolerable Upper Intake Levels for Vitamins and MineralsEFSAParma, Italy2016
+
+ShibuyaK.MisawaS.NasuS.SekiguchiY.BeppuM.IwaiY.MitsumaS.IsoseS.ArimuraK.KajiR.Safety and efficacy of intravenous ultra-high dose methylcobalamin treatment for peripheral neuropathy: A phase I/II open label clinical trialIntern. Med.2014531927193110.2169/internalmedicine.53.195125175124
+
+Safety and efficacy of intravenous ultra-high dose methylcobalamin treatment for peripheral neuropathy: A phase I/II open label clinical trial
+
+CarmelR.How I treat cobalamin (vitamin B12) deficiencyBlood20081122214222110.1182/blood-2008-03-04025318606874PMC2532799
+
+How I treat cobalamin (vitamin B12) deficiency
+
+SharabiA.CohenE.SulkesJ.GartyM.Replacement therapy for vitamin B12 deficiency: Comparison between the sublingual and oral routeBr. J. Clin. Pharmacol.20035663563810.1046/j.1365-2125.2003.01907.x14616423PMC1884303
+
+Replacement therapy for vitamin B12 deficiency: Comparison between the sublingual and oral route
+
+Van WalravenC.AustinP.NaylorC.D.Vitamin B12 injections versus oral supplements. How much money could be saved by switching from injections to pills?Can. Fam. Physician200147798611212437PMC2014701
+
+Vitamin B12 injections versus oral supplements. How much money could be saved by switching from injections to pills?
+
+ThakkarK.BillaG.Treatment of vitamin B12 deficiency-methylcobalamine? Cyancobalamine? Hydroxocobalamin?-clearing the confusionEur. J. Clin. Nutr.2015691210.1038/ejcn.2014.16525117994
+
+Treatment of vitamin B12 deficiency-methylcobalamine? Cyancobalamine? Hydroxocobalamin?-clearing the confusion
+
+ZhangY.F.NingG.MecobalaminExpert Opin. Investig. Drugs20081795396410.1517/13543784.17.6.95318491996
+
+Mecobalamin
+
+Institute of MedicineDietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids (Macronutrients)National AcademiesWashington, DC, USA2005
+
+DoiK.MatsuuraM.KawaraA.TanakaT.BabaS.Influence of dietary fiber (konjac mannan) on absorption of vitamin B12 and vitamin ETohoku J. Exp. Med.198314167768110.1620/tjem.141.Suppl_6776096987
+
+Influence of dietary fiber (konjac mannan) on absorption of vitamin B12 and vitamin E
+
+AlexanderD.BallM.J.MannJ.Nutrient intake and haematological status of vegetarians and age-sex matched omnivoresEur. J. Clin. Nutr.1994485385467956998
+
+Nutrient intake and haematological status of vegetarians and age-sex matched omnivores
+
+HerbertV.Everyone should be tested for iron disordersJ. Am. Diet. Assoc.199292150215091308123
+
+Everyone should be tested for iron disorders
+
+ApplebyP.RoddamA.AllenN.KeyT.Comparative fracture risk in vegetarians and nonvegetarians in EPIC-OxfordEur. J. Clin. Nutr.2007611400140610.1038/sj.ejcn.160265917299475
+
+Comparative fracture risk in vegetarians and nonvegetarians in EPIC-Oxford
+
+HerzlichB.HerbertV.The role of the pancreas in cobalamin (vitamin B12) absorptionAm. J. Gastroenterol.1984794894936375352
+
+The role of the pancreas in cobalamin (vitamin B12) absorption
+
+BaumanW.A.ShawS.JayatillekeE.SpungenA.M.HerbertV.Increased intake of calcium reverses vitamin B12 malabsorption induced by metforminDiabetes Care2000231227123110.2337/diacare.23.9.122710977010
+
+Increased intake of calcium reverses vitamin B12 malabsorption induced by metformin
+
+LiD.YuX.M.XieH.B.ZhangY.H.WangQ.ZhouX.Q.YuP.WangL.J.Platelet phospholipid n-3 PUFA negatively associated with plasma homocysteine in middle-aged and geriatric hyperlipaemia patientsProstaglandins Leukot. Essent. Fat. Acids20077629329710.1016/j.plefa.2007.02.00317466498
+
+Platelet phospholipid n-3 PUFA negatively associated with plasma homocysteine in middle-aged and geriatric hyperlipaemia patients
+
+KulkarniA.MehendaleS.PisalH.KilariA.DangatK.SalunkheS.TaralekarV.JoshiS.Association of omega-3 fatty acids and homocysteine concentrations in pre-eclampsiaClin. Nutr.201130606410.1016/j.clnu.2010.07.00720719412
+
+Association of omega-3 fatty acids and homocysteine concentrations in pre-eclampsia
+
+GrundtH.NilsenD.W.MansoorM.A.HetlandØ.NordøyA.Reduction in homocysteine by n-3 polyunsaturated fatty acids after 1 year in a randomised double-blind study following an acute myocardial infarction: No effect on endothelial adhesion propertiesPathophysiol. Haemost. Thromb.200333889510.1159/00007385214624050
+
+Reduction in homocysteine by n-3 polyunsaturated fatty acids after 1 year in a randomised double-blind study following an acute myocardial infarction: No effect on endothelial adhesion properties
+
+PooyaS.H.JalaliM.D.JazayeryA.D.SaedisomeoliaA.EshraghianM.R.ToorangF.The efficacy of omega-3 fatty acid supplementation on plasma homocysteine and malondialdehyde levels of type 2 diabetic patientsNutr. Metab. Cardiovasc. Dis.20102032633110.1016/j.numecd.2009.04.00219540739
+
+The efficacy of omega-3 fatty acid supplementation on plasma homocysteine and malondialdehyde levels of type 2 diabetic patients
+
+ZemanM.ZákA.VeckaM.TvrzickáE.PísaríkováA.StankováB.N-3 fatty acid supplementation decreases plasma homocysteine in diabetic dyslipidemia treated with statin-fibrate combinationJ. Nutr. Biochem.20061737938410.1016/j.jnutbio.2005.08.00716214329
+
+N-3 fatty acid supplementation decreases plasma homocysteine in diabetic dyslipidemia treated with statin-fibrate combination
+
+RosellM.S.Lloyd-WrightZ.ApplebyP.N.SandersT.A.AllenN.E.KeyT.J.Long-chain n-3 polyunsaturated fatty acids in plasma in British meat-eating, vegetarian, and vegan menAm. J. Clin. Nutr.2005823273341608797510.1093/ajcn.82.2.327
+
+Long-chain n-3 polyunsaturated fatty acids in plasma in British meat-eating, vegetarian, and vegan men
+
+LiD.TurnerA.SinclairA.J.Relationship between platelet phospholipid FA and mean platelet volume in healthy menLipids20023790190610.1007/s11745-002-0977-012458626
+
+Relationship between platelet phospholipid FA and mean platelet volume in healthy men
+
+AdamsJ.F.The urinary excretion and tissue retention of Cyanocobalamin by subjects given repeated parenteral dosesJ. Clin. Pathol.196417313810.1136/jcp.17.1.3114099998PMC480666
+
+The urinary excretion and tissue retention of Cyanocobalamin by subjects given repeated parenteral doses
+
+AllenR.H.StablerS.P.Identification and quantitation of cobalamin and cobalamin analogues in human fecesAm. J. Clin. Nutr.200887132413351846925610.1093/ajcn/87.5.1324PMC2900183
+
+Identification and quantitation of cobalamin and cobalamin analogues in human feces
+
+KondoH.BinderM.J.KolhouseJ.F.SmytheW.R.PodellE.R.AllenR.H.Presence and formation of cobalamin analogues in multivitamin-mineral pillsJ. Clin. Investig.19827088989810.1172/JCI1106856126492PMC370297
+
+Presence and formation of cobalamin analogues in multivitamin-mineral pills
+
+TakenakaS.SugiyamaS.WatanabeF.AbeK.TamuraY.NakanoY.Effects of Carnosine and Anserine on the Destruction of Vitamin B12 with Vitamin C in the Presence of CopperBiosci. Biotechnol. Biochem.1997612137213910.1271/bbb.61.213727396893
+
+Effects of Carnosine and Anserine on the Destruction of Vitamin B12 with Vitamin C in the Presence of Copper
+
+MiyamotoE.Kittaka-KatsuraH.AdachiS.WatanabeF.Assay of vitamin B12 in edible bamboo shootsVitamins200579329332
+
+Assay of vitamin B12 in edible bamboo shoots
+
+Kittaka-KatsuraH.WatanabeF.NakanoY.Occurrence of vitamin B12 in green, blue, red, and black tea leavesJ. Nutr. Sci. Vitaminol.20045043844010.3177/jnsv.50.43815895521
+
+Occurrence of vitamin B12 in green, blue, red, and black tea leaves
+
+La GuardiaM.VenturellaG.VenturellaF.On the chemical composition and nutritional value of pleurotus taxa growing on umbelliferous plants (Apiaceae)J. Agric. Food Chem.2005535997600210.1021/jf030769616028987
+
+On the chemical composition and nutritional value of pleurotus taxa growing on umbelliferous plants (Apiaceae)
+
+WatanabeF.SchwarzJ.TakenakaS.MiyamotoE.OhishiN.NelleE.HochstrasserR.YabutaY.Characterization of vitamin B12compounds in the wild edible mushrooms black trumpet (Craterellus cornucopioides) and golden chanterelle (Cantharellus cibarius)J. Nutr. Sci. Vitaminol.20125843844110.3177/jnsv.58.43823419403
+
+Characterization of vitamin B12compounds in the wild edible mushrooms black trumpet (Craterellus cornucopioides) and golden chanterelle (Cantharellus cibarius)
+
+BitoT.TengF.OhishiN.TakenakaS.MiyamotoE.SakunoE.TerashimaK.YabutaY.WatanabeF.Characterization of vitamin B12 compounds in the fruiting bodies of shiitake mushroom (Lentinula edodes) and bed logs after fruiting of the mushroomMycoscience20145546246810.1016/j.myc.2014.01.008
+
+Characterization of vitamin B12 compounds in the fruiting bodies of shiitake mushroom (Lentinula edodes) and bed logs after fruiting of the mushroom
+
+WatanabeF.TakenakaS.KatsuraH.MasumderS.A.AbeK.TamuraY.NakanoY.Dried green and purple lavers (Nori) contain substantial amounts of biologically active vitamin B(12) but less of dietary iodine relative to other edible seaweedsJ. Agric. Food Chem.1999472341234310.1021/jf981065c10794633
+
+Dried green and purple lavers (Nori) contain substantial amounts of biologically active vitamin B(12) but less of dietary iodine relative to other edible seaweeds
+
+MiyamotoE.YabutaY.KwakC.S.EnomotoT.WatanabeF.Characterization of vitamin B12 compounds from Korean purple laver (Porphyra sp.) productsJ. Agric. Food Chem.2009572793279610.1021/jf803755s19256490
+
+Characterization of vitamin B12 compounds from Korean purple laver (Porphyra sp.) products
+
+YamadaS.ShibataY.TakayamaM.NaritaY.SugawaraK.FukudaM.Content and characteristics of vitamin B12 in some seaweedsJ. Nutr. Sci. Vitaminol.19964249750510.3177/jnsv.42.4979089476
+
+Content and characteristics of vitamin B12 in some seaweeds
+
+SuzukiH.Serum vitamin B12 levels in young vegans who eat brown riceJ. Nutr. Sci. Vitaminol.19954158759410.3177/jnsv.41.5878926531
+
+Serum vitamin B12 levels in young vegans who eat brown rice
+
+DagnelieP.C.van StaverenW.A.van den BergH.Vitamin B-12 from algae appears not to be bioavailableAm. J. Clin. Nutr.199153695697200082410.1093/ajcn/53.3.695
+
+Vitamin B-12 from algae appears not to be bioavailable
+
+WatanabeF.TakenakaS.Kittaka-KatsuraH.EbaraS.MiyamotoE.Characterization and bioavailability of vitamin B12-compounds from edible algaeJ. Nutr. Sci. Vitaminol.20024832533110.3177/jnsv.48.32512656203
+
+Characterization and bioavailability of vitamin B12-compounds from edible algae
+
+BaroniL.ScoglioS.BenedettiS.BonettoC.PagliaraniS.BenedettiY.RocchiM.CanestrariF.Effect of a Klamath algae product (“AFA-B12”) on blood levels of vitamin B12 and homocysteine in vegan subjects: A pilot studyInt. J. Vitam. Nutr. Res.20097911712310.1024/0300-9831.79.2.11720108213
+
+Effect of a Klamath algae product (“AFA-B12”) on blood levels of vitamin B12 and homocysteine in vegan subjects: A pilot study
+
+MiyamotoE.TaniokaY.NakaoT.BarlaF.InuiH.FujitaT.WatanabeF.NakanoY.Purification and characterization of a corrinoid-compound in an edible cyanobacterium Aphanizomenon flos-aquae as a nutritional supplementary foodJ. Agric. Food Chem.2006549604960710.1021/jf062300r17147452
+
+Purification and characterization of a corrinoid-compound in an edible cyanobacterium Aphanizomenon flos-aquae as a nutritional supplementary food
+
+PulzO.GrossW.Valuable products from biotechnology of microalgaeAppl. Microbiol. Biotechnol.20046563564810.1007/s00253-004-1647-x15300417
+
+Valuable products from biotechnology of microalgae
+
+MerchantR.E.PhillipsT.W.UdaniJ.Nutritional Supplementation with Chlorella pyrenoidosa Lowers Serum Methylmalonic Acid in Vegans and Vegetarians with a Suspected Vitamin B12 DeficiencyJ. Med. Food2015181357136210.1089/jmf.2015.005626485478
+
+Nutritional Supplementation with Chlorella pyrenoidosa Lowers Serum Methylmalonic Acid in Vegans and Vegetarians with a Suspected Vitamin B12 Deficiency
+
+Kittaka-KatsuraH.FujitaT.WatanabeF.NakanoY.Purification and characterization of a corrinoid compound from Chlorella tablets as an algal health foodJ. Agric. Food Chem.2002504994499710.1021/jf020345w12166996
+
+Purification and characterization of a corrinoid compound from Chlorella tablets as an algal health food
+
+WatanabeF.TaniokaY.MiyamotoE.FujitaT.TakenakaH.NakanoY.Purification and characterization of corrinoid-compounds from the dried powder of an edible cyanobacterium, Nostoc commune (Ishikurage)J. Nutr. Sci. Vitaminol.20075318318610.3177/jnsv.53.18317616007
+
+Purification and characterization of corrinoid-compounds from the dried powder of an edible cyanobacterium, Nostoc commune (Ishikurage)
+
+WatanabeF.KatsuraH.TakenakaS.FujitaT.AbeK.TamuraY.NakatsukaT.NakanoY.Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tabletsJ. Agric. Food Chem.1999474736474110.1021/jf990541b10552882
+
+Pseudovitamin B(12) is the predominant cobamide of an algal health food, spirulina tablets
+
+HerbertV.DrivasG.Spirulina and vitamin B 12JAMA19822483096309710.1001/jama.1982.033302300180176815345
+
+Spirulina and vitamin B 12
+
+TaniokaY.YabutaY.MiyamotoE.InuiH.WatanabeF.Analysis of vitamin B12 in food by silica gel 60 TLC and bioautography with vitamin B12-dependent Escherichia coli 215J. Liq. Chromatogr. Relat. Technol.2008311977198510.1080/10826070802197453
+
+Analysis of vitamin B12 in food by silica gel 60 TLC and bioautography with vitamin B12-dependent Escherichia coli 215
+
+DenterJ.BispingB.Formation of B-vitamins by bacteria during the soaking process of soybeans for tempe fermentationInt. J. Food Microbiol.199422233110.1016/0168-1605(94)90004-38060790
+
+Formation of B-vitamins by bacteria during the soaking process of soybeans for tempe fermentation
+
+NoutM.J.R.RomboutsF.M.Recent developments in tempe researchJ. Appl. Bacteriol.19906960963310.1111/j.1365-2672.1990.tb01555.x
+
+Recent developments in tempe research
+
+OkadaN.HadioetomoP.S.NikkuniS.KatohK.OhtaT.Vitamin B12 content of fermented foods in the tropicsRep. Natl. Food Res. Inst.198343126129
+
+Vitamin B12 content of fermented foods in the tropics
+
+KwakC.S.HwangJ.Y.WatanabeF.ParkS.C.Vitamin B12 contents in some Korean fermented foods and edible seaweedsKorean Nutr.200841439447
+
+Vitamin B12 contents in some Korean fermented foods and edible seaweeds
+
+BabuchowskiA.Laniewska-MorozL.Warminska-RadykoI.Propionibacteria in fermented vegetablesLait19997911312410.1051/lait:199919
+
+Propionibacteria in fermented vegetables
+
+MozafarA.Enrichment of some B-vitamins in plants with application of organic fertilizersPlant Soil199416730531110.1007/BF00007957
+
+Enrichment of some B-vitamins in plants with application of organic fertilizers
+
+SatoK.KudoY.MuramatsuK.Incorporation of a high level of vitamin B12 into a vegetable, kaiware daikon (Japanese radish sprout), by the absorption from its seedsBiochim. Biophys. Acta2004167213513710.1016/j.bbagen.2004.03.01115182932
+
+Incorporation of a high level of vitamin B12 into a vegetable, kaiware daikon (Japanese radish sprout), by the absorption from its seeds
+
+BitoT.OhishiN.HatanakaY.TakenakaS.NishiharaE.YabutaY.WatanabeF.Production and characterization of cyanocobalamin-enriched lettuce (Lactuca sativa L.) grown using hydroponicsJ. Agric. Food Chem.2013613852385810.1021/jf305033s23578327
+
+Production and characterization of cyanocobalamin-enriched lettuce (Lactuca sativa L.) grown using hydroponics
+
+GuQ.ZhangC.SongD.LiP.ZhuX.Enhancing vitamin B12 content in soy-yogurt by Lactobacillus reuteriInt. J. Food Microbiol.2015206565910.1016/j.ijfoodmicro.2015.04.03325955289
+
+Enhancing vitamin B12 content in soy-yogurt by Lactobacillus reuteri
+
+RizzoG.BaroniL.Health and ecological implications of fish consumption: A deeper insightMed. J. Nutr. Metab.2016972210.3233/MNM-160054
+
+Health and ecological implications of fish consumption: A deeper insight
+
+CraigW.J.Nutrition concerns and health effects of vegetarian dietsNutr. Clin. Pract.20102561362010.1177/088453361038570721139125
+
+Nutrition concerns and health effects of vegetarian diets
+
+Clinical Trials NCT02679833Available online: https://clinicaltrials.gov/ct2/show/NCT02679833(accessed on 28 July 2016)
+
+Clinical Trials NCT02679833
+
+YazakiY.ChowG.MattieM.A single-center, double-blinded, randomized controlled study to evaluate the relative efficacy of sublingual and oral vitamin B-complex administration in reducing total serum homocysteine levelsJ. Altern. Complement. Med.20061288188510.1089/acm.2006.12.88117109579
+
+A single-center, double-blinded, randomized controlled study to evaluate the relative efficacy of sublingual and oral vitamin B-complex administration in reducing total serum homocysteine levels
+
+Vidal-AlaballJ.ButlerC.C.Cannings-JohnR.GoringeA.HoodK.McCaddonA.McDowellI.PapaioannouA.Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiencyCochrane Database Syst. Rev.20053CD00465510.1002/14651858.CD004655.pub2PMC511201516034940
+
+Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiency
+
+OladipoO.RosenblattD.S.WatkinsD.MiousseI.R.SprietsmaL.DietzenD.J.ShinawiM.Cobalamin F disease detected by newborn screening and follow-up on a 14-year-old patientPediatrics2011128e1636e164010.1542/peds.2010-351822065268
+
+Cobalamin F disease detected by newborn screening and follow-up on a 14-year-old patient
+
+WaggonerD.J.UedaK.MantiaC.DowtonS.B.Methylmalonic aciduria (cblF): Case report and response to therapyAm. J. Med. Genet.19987937337510.1002/(SICI)1096-8628(19981012)79:5<373::AID-AJMG8>3.0.CO;2-K9779804
+
+Methylmalonic aciduria (cblF): Case report and response to therapy
+
+AnderssonH.C.ShapiraE.Biochemical and clinical response to hydroxocobalamin versus cyanocobalamin treatment in patients with methylmalonic acidemia and homocystinuria (cblC)J. Pediatr.199813212112410.1016/S0022-3476(98)70496-29470012
+
+Biochemical and clinical response to hydroxocobalamin versus cyanocobalamin treatment in patients with methylmalonic acidemia and homocystinuria (cblC)
+
+LinnellJ.C.SmithA.D.SmithC.L.WilsonJ.MatthewsD.M.Effects of smoking on metabolism and excretion of vitamin B12Br. Med. J.1968221521610.1136/bmj.2.5599.2155653029PMC1985886
+
+Effects of smoking on metabolism and excretion of vitamin B12
+
+ShepherdG.VelezL.I.Role of hydroxocobalamin in acute cyanide poisoningAnn. Pharmacother.20084266166910.1345/aph.1K55918397973
+
+Role of hydroxocobalamin in acute cyanide poisoning
+
+FreemanA.G.Cyanocobalamin—A case for withdrawal: Discussion paperJ. R. Soc. Med.199285686687147455410.1177/014107689208501110PMC1293728
+
+Cyanocobalamin—A case for withdrawal: Discussion paper
+
+FreemanA.G.Hydroxocobalamin versus cyanocobalaminJ. R. Soc. Med.199689659913560310.1177/014107689608901127PMC1296017
+
+Hydroxocobalamin versus cyanocobalamin
+
+BaltaI.OzuguzP.Vitamin B12-induced acneiform eruptionCutan. Ocul. Toxicol.201433949510.3109/15569527.2013.80865723815241
+
+Vitamin B12-induced acneiform eruption
+
+CianciA.ColacurciN.PaolettiA.M.PerinoA.CicinelliE.MaffeiS.Di MartinoM.DaguatiR.StomatiM.PilloniM.Soy isoflavones, inulin, calcium, and vitamin D3 in post-menopausal hot flushes: An observational studyClin. Exp. Obstet. Gynecol.20154274374526753476
+
+Soy isoflavones, inulin, calcium, and vitamin D3 in post-menopausal hot flushes: An observational study
+
+CigniniP.MangiaficoL.PadulaF.D’EmidioL.DugoN.AloisiA.GiorlandinoC.VitaleS.G.Supplementation with a dietary multicomponent (Lafergin®) based on Ferric Sodium EDTA (Ferrazone®): Results of an observational studyJ. Prenat. Med.201591710.11138/jpm/2015.9.1.00126918091PMC4747564
+
+Supplementation with a dietary multicomponent (Lafergin®) based on Ferric Sodium EDTA (Ferrazone®): Results of an observational study
+
+ColoneseF.LaganàA.S.ColoneseE.SofoV.SalmeriF.M.GraneseR.TrioloO.The pleiotropic effects of vitamin D in gynaecological and obstetric diseases: An overview on a hot topicBiomed. Res. Int.2015201598628110.1155/2015/98628126000308PMC4426767
+
+The pleiotropic effects of vitamin D in gynaecological and obstetric diseases: An overview on a hot topic
+
+LaganàA.S.VitaleS.G.NigroA.SofoV.SalmeriF.M.RossettiP.RapisardaA.M.La VigneraS.CondorelliR.A.RizzoG.Pleiotropic Actions of Peroxisome Proliferator-Activated Receptors (PPARs) in Dysregulated Metabolic Homeostasis, Inflammation and Cancer: Current Evidence and Future PerspectivesInt. J. Mol. Sci.201617E99910.3390/ijms1707099927347932PMC4964375
+
+Pleiotropic Actions of Peroxisome Proliferator-Activated Receptors (PPARs) in Dysregulated Metabolic Homeostasis, Inflammation and Cancer: Current Evidence and Future Perspectives
+
+MisraU.K.KalitaJ.SinghS.K.RahiS.K.Oxidative stress markers in vitamin B12 deficiencyMol. Neurobiol.20161710.1007/s12035-016-9736-226843105
+
+Oxidative stress markers in vitamin B12 deficiency

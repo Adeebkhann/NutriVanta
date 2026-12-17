@@ -1,0 +1,113 @@
+{
+  "total": 3763,
+  "nutrition_available": 0,
+  "with_servings": 1738,
+  "indian_with_servings": 83,
+  "top_15": [
+    {
+      "id": "WB-4519100",
+      "title": "Appam (Fermented Rice Pancake)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4679638",
+      "title": "Ashoka Halwa (Mung Bean Pudding)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4630287",
+      "title": "Baingan Bartha (South Indian Eggplant with Chili) II",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4629607",
+      "title": "Baingan Bartha (South Indian Eggplant with Coconut and Chili) I",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4630288",
+      "title": "Basic Indian Tomato Gravy",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4527528",
+      "title": "Bengal Potatoes",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4684928",
+      "title": "Bhuna Khichuri (Bengali Rice and Lentils)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4615183",
+      "title": "Boiled Cucumber and Grated Coconut (Pachadi)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4615143",
+      "title": "Borhani (Spiced Yogurt Drink)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4615177",
+      "title": "Buttermilk Curry Soup (Kadi Pakora)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4629681",
+      "title": "Chakarai Pongal (Sweet Rice and Black Gram Pudding)",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4630849",
+      "title": "Chapati",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4517373",
+      "title": "Chicken Biryani",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4615182",
+      "title": "Chicken Curry",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    },
+    {
+      "id": "WB-4518587",
+      "title": "Chicken Madras",
+      "indian": true,
+      "has_servings": true,
+      "nutrition_available": false
+    }
+  ]
+}

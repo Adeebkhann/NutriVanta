@@ -1,0 +1,58 @@
+import { ArrowLeft, ExternalLink } from 'lucide-react'
+import { useState } from 'react'
+import { api } from '../api'
+import { Failure, Skeleton, useLoad } from '../ui'
+
+export default function Keto({ start }: { start: string }) {
+  const [diet, setDiet] = useState(start)
+  const { data, error, retry } = useLoad(() => api.ketoSources(diet), `keto-sources ${diet}`)
+  return (
+    <>
+      <a className="link" href="#/explore"><ArrowLeft size={16} aria-hidden />Recipe explorer</a>
+      <header className="page-head">
+        <p className="eyebrow">Keto recipes</p>
+        <h1>Dr. Khalid Jamil</h1>
+        <p className="lede">Keto preparations checked against his book. The book is all rights reserved and permission to reproduce it
+          has not been obtained, so ingredients and steps are not shown here. Each entry says where to read them.</p>
+      </header>
+
+      <section className="card search-card" aria-label="Filters">
+        <label className="field">
+          <span>Food pattern</span>
+          <select value={diet} onChange={e => setDiet(e.target.value)}>
+            <option value="">Vegetarian, no egg</option>
+            <option value="eggs">Vegetarian with egg</option>
+            <option value="vegan">Vegan by ingredient names</option>
+            <option value="non-vegetarian">Non-vegetarian and all</option>
+          </select>
+        </label>
+      </section>
+
+      {error && <Failure message={error} retry={retry} />}
+      {!data && !error && <Skeleton cards={2} label="Loading references" />}
+      {data && (
+        <section aria-labelledby="keto-results">
+          <p className="panel panel-caution">{data.caution}</p>
+          <div className="section-head"><h2 id="keto-results" role="status">{data.entries.length} {data.entries.length === 1 ? 'entry' : 'entries'}</h2></div>
+          {data.hidden > 0 && <p className="meta">{data.hidden} not shown because of the food pattern or your saved exclusions.</p>}
+          <div className="grid">
+            {data.entries.map(e => (
+              <article className="card keto-entry" key={e.id}>
+                <div className="card-body">
+                  <h3>{e.title} · {e.version.toLowerCase()}</h3>
+                  <p className="meta">{e.kind} · {data.author} · {e.pages}</p>
+                  <p>{e.keto_presentation}</p>
+                  <p className="meta">Not stated or unresolved: {e.missing.join('; ')}.</p>
+                  <p className="tag warn">Source reference only</p>
+                  <p><a href={e.url} target="_blank" rel="noreferrer">Read {e.title.toLowerCase()}, {e.version.toLowerCase()}, in the book <ExternalLink size={14} aria-hidden /></a></p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="fine">Source: <a href={data.work_url} target="_blank" rel="noreferrer">{data.work}</a>. {data.licence} Checked {data.checked}.
+            His videos are not listed: their contents have not been reviewed.</p>
+        </section>
+      )}
+    </>
+  )
+}

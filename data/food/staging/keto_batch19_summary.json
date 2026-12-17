@@ -1,0 +1,28 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 19: Multi-Source Recipe Acquisition & Nutrition Verification",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "open_recipe_corpus",
+      "url": "https://github.com/Rippy1911/open-recipe-corpus",
+      "licence": "CC BY-SA 4.0",
+      "records_inspected": 3013,
+      "local_staging": "data/food/staging/open_recipe_corpus.jsonl",
+      "status": "downloaded_and_inspected"
+    },
+    {
+      "id": "open_recipe_archive",
+      "url": "https://github.com/AdamBouhmad/open-recipe-archive",
+      "licence": "Public Domain",
+      "status": "index_verified_54000_plus"
+    },
+    {
+      "id": "forkue",
+      "url": "https://forkue.com/developers/recipe-dataset/",
+      "licence": "CC BY 4.0",
+      "records_reported": 2672,
+      "status": "rights_verified"
+    }
+  ],
+  "staged_keto_count": 0
+}

@@ -1,0 +1,283 @@
+{
+ "recipe_id": "NV-REC-001",
+ "recipe_name": "Besan chilla",
+ "recipe_source": "original_demonstration",
+ "recipe_source_id": null,
+ "licence": "NutriVanta project content; no third-party recipe copied. Ingredient data: see food records (CoFID OGL v3.0 / USDA CC0).",
+ "recipe_version": "0.1",
+ "ingredients": [
+  "Chickpea flour (besan)",
+  "Onion, red, raw",
+  "Tomato, raw",
+  "Coriander leaves, raw",
+  "Green chilli, raw",
+  "Turmeric, ground",
+  "Salt, table",
+  "Sunflower oil (linoleic approx. 65%)"
+ ],
+ "ingredient_food_ids": [
+  "NV-FOOD-015",
+  "NV-FOOD-020",
+  "NV-FOOD-021",
+  "NV-FOOD-031",
+  "NV-FOOD-057",
+  "NV-FOOD-052",
+  "NV-FOOD-050",
+  "NV-FOOD-047"
+ ],
+ "ingredient_quantities": [
+  100,
+  50,
+  50,
+  10,
+  5,
+  1,
+  2,
+  10
+ ],
+ "quantity_units": [
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g",
+  "g"
+ ],
+ "raw_edible_weight": {
+  "total_g": 228,
+  "note": "Authored input weights of the edible part. Excludes water. Not weighed in a kitchen."
+ },
+ "preparation_method": "Whisk besan with water, stir in chopped vegetables, turmeric and salt. Cook thin rounds on an oiled pan, both sides, until cooked through.",
+ "cooking_notes": "Not cooked or tested.",
+ "water_added": {
+  "ml": 150,
+  "measured": false
+ },
+ "oil_added": {
+  "g": 10
+ },
+ "salt_added": {
+  "g": 2
+ },
+ "final_yield_if_measured": null,
+ "serving_definition": "1 of 2 equal shares of the batch (authored; no gram portion or household measure claimed)",
+ "dietary_tags": [
+  "vegetarian",
+  "vegan"
+ ],
+ "allergen_status": {
+  "gluten": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "milk": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "peanut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "tree_nut": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "soy": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "sesame": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  },
+  "mustard": {
+   "status": "unknown",
+   "yes_from": [],
+   "unknown_from": [
+    "NV-FOOD-015",
+    "NV-FOOD-052",
+    "NV-FOOD-050",
+    "NV-FOOD-047"
+   ]
+  }
+ },
+ "missing_data_status": [
+  "cooked yield not measured",
+  "no nutrient retention factors",
+  "cross-contact not assessed",
+  "onion/garlic and other observance rules not assessed"
+ ],
+ "author": "Original demonstration recipe drafted by Claude Code (AI) for NutriVanta, 2026-12-14",
+ "independent_checker": "Independent AI checker agent, 2026-12-14 (not a human or qualified nutrition reviewer)",
+ "review_status": "approved_for_synthetic_demonstration_not_allergy_cleared",
+ "raw_ingredient_totals": {
+  "basis": "sum of raw input ingredients for the whole batch; NOT a cooked-dish or per-portion measurement",
+  "values": {
+   "protein_g": {
+    "total": 23.83,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Protein",
+     "NV-FOOD-020": "Protein",
+     "NV-FOOD-021": "Protein",
+     "NV-FOOD-031": "Protein",
+     "NV-FOOD-057": "Protein",
+     "NV-FOOD-052": "Protein",
+     "NV-FOOD-050": "Protein",
+     "NV-FOOD-047": "Protein"
+    }
+   },
+   "fat_g": {
+    "total": 15.59,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Fat",
+     "NV-FOOD-020": "Total lipid (fat)",
+     "NV-FOOD-021": "Fat",
+     "NV-FOOD-031": "Total lipid (fat)",
+     "NV-FOOD-057": "Total lipid (fat)",
+     "NV-FOOD-052": "Total lipid (fat)",
+     "NV-FOOD-050": "Total lipid (fat)",
+     "NV-FOOD-047": "Total lipid (fat)"
+    }
+   },
+   "sodium_mg": {
+    "total": 783.88,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Sodium",
+     "NV-FOOD-020": "Sodium, Na",
+     "NV-FOOD-021": "Sodium",
+     "NV-FOOD-031": "Sodium, Na",
+     "NV-FOOD-057": "Sodium, Na",
+     "NV-FOOD-052": "Sodium, Na",
+     "NV-FOOD-050": "Sodium, Na",
+     "NV-FOOD-047": "Sodium, Na"
+    }
+   },
+   "iron_mg": {
+    "total": 3.66,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Iron",
+     "NV-FOOD-020": "Iron, Fe",
+     "NV-FOOD-021": "Iron",
+     "NV-FOOD-031": "Iron, Fe",
+     "NV-FOOD-057": "Iron, Fe",
+     "NV-FOOD-052": "Iron, Fe",
+     "NV-FOOD-050": "Iron, Fe",
+     "NV-FOOD-047": "Iron, Fe"
+    }
+   },
+   "calcium_mg": {
+    "total": 80.26,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Calcium",
+     "NV-FOOD-020": "Calcium, Ca",
+     "NV-FOOD-021": "Calcium",
+     "NV-FOOD-031": "Calcium, Ca",
+     "NV-FOOD-057": "Calcium, Ca",
+     "NV-FOOD-052": "Calcium, Ca",
+     "NV-FOOD-050": "Calcium, Ca",
+     "NV-FOOD-047": "Calcium, Ca"
+    }
+   },
+   "energy_kcal": {
+    "total": null,
+    "known_part_only": null,
+    "gaps": [],
+    "source_nutrient_names": {
+     "NV-FOOD-015": "Energy (kcal)",
+     "NV-FOOD-020": "Energy",
+     "NV-FOOD-021": "Energy (kcal)",
+     "NV-FOOD-031": "Energy",
+     "NV-FOOD-057": "Energy",
+     "NV-FOOD-052": "Energy",
+     "NV-FOOD-050": "Energy",
+     "NV-FOOD-047": "Energy"
+    },
+    "by_dataset": {
+     "CoFID": 360.0,
+     "USDA": 117.82
+    },
+    "not_combined_reason": "CoFID and USDA derive energy differently and no conversion rule has been adopted"
+   }
+  },
+  "not_computed": {
+   "carbohydrate": "CoFID and USDA definitions differ",
+   "fibre": "NSP/AOAC methods differ between datasets",
+   "vitamin_b12": "unreported for several ingredients"
+  },
+  "summation_rule": "Protein, fat, sodium, iron and calcium are added across datasets where units are identical; method differences are accepted and not converted. Energy, carbohydrate and fibre are not combined."
+ },
+ "check_record": {
+  "date": "2026-12-14",
+  "method": "own extraction from raw source files (_scripts/check_*.py)",
+  "verified": [
+   "sha256 and size of all files listed in food/source_registry/sources.json (51 of 51); extracted USDA CSVs identical to the zip members",
+   "licence statements present in the saved official evidence (USDA CC0 on FDC API guide; CoFID OGL v3.0 on GOV.UK publication page and OGL text)",
+   "each ingredient food ID, name and raw-row description",
+   "energy, protein, fat, sodium, iron, calcium values and units per 100 g against the raw CoFID/USDA rows",
+   "batch totals independently recomputed from raw values (agree to 2 decimals); gaps left null",
+   "arithmetic of raw edible weight; quantities labelled authored and not weighed",
+   "diet class vegan/vegetarian from ingredient identities",
+   "allergen status 'unknown' is consistent with the ingredient records"
+  ],
+  "caveats": [
+   "Energy total adds CoFID kcal (available carbohydrate x 3.75, fibre excluded) to USDA Atwater kcal (carbohydrate by difference, fibre included); protein nitrogen factors may also differ. Approximate only; the recipe file does not say this. USDA non-oil share about 29 of 478 kcal.",
+   "Turmeric (USDA 55 mg Fe/100 g) gives 0.55 of 3.66 mg iron."
+  ],
+  "unknown": [
+   "cooked yield, portion weight, nutrient retention",
+   "quantities never weighed, cooked or tasted",
+   "allergen cross-contact and additives (all 7 listed allergens unknown); allergens outside the list, including legume allergy, not assessed",
+   "match to Indian cultivars and brands (UK/US samples)",
+   "CoFID per-row third-party rights not independently cleared",
+   "originality of the recipe text not verifiable"
+  ]
+ }
+}

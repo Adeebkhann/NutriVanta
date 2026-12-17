@@ -1,0 +1,44 @@
+[
+  {
+    "title": "ICMR-NIN Dietary Guidelines for Indians 2024",
+    "url": "https://www.nin.res.in/",
+    "reason": "Excluded by project licence rules (NC/ND/unclear). Not downloaded or stored. URL is the publisher home page; licence not re-verified in this run.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "ICMR-NIN nutrient requirement reports",
+    "url": "https://www.nin.res.in/",
+    "reason": "Excluded by project licence rules (NC/ND/unclear). Not downloaded or stored. Publisher home page only; licence not re-verified.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "Indian Food Composition Tables 2017",
+    "url": "https://www.nin.res.in/",
+    "reason": "Excluded by project licence rules (NC/ND/unclear). Not downloaded or stored. Publisher home page only; licence not re-verified.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "Indian Nutrient Databank (INDB)",
+    "url": null,
+    "reason": "Excluded by project licence rules (NC/ND/unclear). Not downloaded or stored. Official URL not verified in this run.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "WHO nutrition material under CC BY-NC-SA",
+    "url": "https://www.who.int/",
+    "reason": "Excluded by project licence rules (NC/ND/unclear). Not downloaded or stored. Publisher home page only.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "NIH Office of Dietary Supplements fact sheets (incl. B12, iron)",
+    "url": "https://ods.od.nih.gov/",
+    "reason": "Site answered HTTP 403 with a bot challenge to robots.txt, API page and policy pages; not bypassed. Licence not verified, nothing stored.",
+    "recorded_date": "2026-12-14"
+  },
+  {
+    "title": "PMC OA web service (oa.fcgi)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi",
+    "reason": "HTTP 404. PMC cloud bucket and E-utilities used instead (not a content rejection).",
+    "recorded_date": "2026-12-14"
+  }
+]

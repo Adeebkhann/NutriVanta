@@ -1,0 +1,7 @@
+{
+  "indian_kitchen_inspected": 1359,
+  "with_explicit_servings_in_body": 18,
+  "with_metric_or_weight_in_body": 7,
+  "staged_count": 0,
+  "reason": "Historical markdown bodies lack structured per-ingredient gram quantities and serving yields"
+}

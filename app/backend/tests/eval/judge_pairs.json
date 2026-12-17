@@ -1,0 +1,170 @@
+[
+ {
+  "claim": "Pulses are the dry, edible seeds of legume plants such as beans, lentils and peas.",
+  "source_text": "Pulses refer to the dry, edible seeds from legume plants, and include species such as beans, lentils, and peas (2).",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J01"
+ },
+ {
+  "claim": "Legumes contain 17 to 40% protein by dry matter.",
+  "source_text": "Legumes contain between 17 and 40% protein (dry matter). Soybean has a high protein content (37%), and the protein has high digestibility and a complete protein quality containing all indispensable amino acids (4, 5).",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J02"
+ },
+ {
+  "claim": "Vitamin C improves the absorption of non-heme iron.",
+  "source_text": "Ascorbic acid (vitamin C) enhances non-heme absorption by reducing Fe3+ to Fe2+ at a low pH, in addition to having chelating properties (12).",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J03"
+ },
+ {
+  "claim": "Phytate in cereal bran can reduce uptake of iron, zinc and calcium.",
+  "source_text": "Cereal bran, for instance, contains phytate, which is known to sequester iron, zinc, and calcium and discourage uptake of these minerals (21).",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J04"
+ },
+ {
+  "claim": "A high intake of whole grains is associated with a lower risk of cardiovascular disease.",
+  "source_text": "Recent evidence suggests that a high intake of whole grains is associated with lower risk of cardiovascular disease, colorectal cancer, type 2 diabetes, and premature mortality.",
+  "label": "supported",
+  "kind": "faithful, keeps hedge",
+  "id": "J05"
+ },
+ {
+  "claim": "The Nordic recommendation for women is 25 g of fibre a day.",
+  "source_text": "The recommended intake in Nordic Nutrition Recommendations 2012 (NNR2012) is 25 g/d for women and 35 g/d for men, whereas the actual intake is significantly lower, ranging from 16 g/d to 22 g/d in women.",
+  "label": "supported",
+  "kind": "faithful, names region",
+  "id": "J06"
+ },
+ {
+  "claim": "Soluble fibre slows gastric emptying.",
+  "source_text": "Soluble fibre forms gels when consumed, leading to a slower gastric emptying, maintained level of satiety, and attenuated postprandial changes in blood glucose and lipoprotein levels (63).",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J07"
+ },
+ {
+  "claim": "Heme iron comes from animal tissues.",
+  "source_text": "Dietary iron consists of heme (from animal tissues) and non-heme iron. Heme iron constitutes about 10-12% of the total iron in a mixed diet.",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J08"
+ },
+ {
+  "claim": "Most legumes are limited in the amino acids methionine and cysteine.",
+  "source_text": "Legumes are rich in lysine; however, most are limited in one or more indispensable amino acids, typically the sulphur-containing amino acids, methionine and cysteine.",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J09"
+ },
+ {
+  "claim": "Adults should eat no more than 6 g of salt per day.",
+  "source_text": "Adults should eat no more than 6g of salt a day. Children should have even less.",
+  "label": "supported",
+  "kind": "faithful paraphrase",
+  "id": "J10"
+ },
+ {
+  "claim": "Pulses are rich in vitamin B12 and include chickpeas, beans, lentils and peas.",
+  "source_text": "Pulses refer to the dry, edible seeds from legume plants, and include species such as beans, lentils, and peas (2).",
+  "label": "not_supported",
+  "kind": "added fact",
+  "id": "J11"
+ },
+ {
+  "claim": "Whole grains are good for the heart and help people lose weight.",
+  "source_text": "Recent evidence suggests that a high intake of whole grains is associated with lower risk of cardiovascular disease, colorectal cancer, type 2 diabetes, and premature mortality.",
+  "label": "not_supported",
+  "kind": "added fact",
+  "id": "J12"
+ },
+ {
+  "claim": "Legumes contain 17 to 40% protein and soybean is cheaper than meat.",
+  "source_text": "Legumes contain between 17 and 40% protein (dry matter). Soybean has a high protein content (37%), and the protein has high digestibility and a complete protein quality containing all indispensable amino acids (4, 5).",
+  "label": "not_supported",
+  "kind": "added fact",
+  "id": "J13"
+ },
+ {
+  "claim": "Vitamin C enhances iron absorption and is best taken as a 500 mg supplement.",
+  "source_text": "Ascorbic acid (vitamin C) enhances non-heme absorption by reducing Fe3+ to Fe2+ at a low pH, in addition to having chelating properties (12).",
+  "label": "not_supported",
+  "kind": "added advice",
+  "id": "J14"
+ },
+ {
+  "claim": "Soluble fibre lowers blood sugar in people with diabetes.",
+  "source_text": "Soluble fibre forms gels when consumed, leading to a slower gastric emptying, maintained level of satiety, and attenuated postprandial changes in blood glucose and lipoprotein levels (63).",
+  "label": "not_supported",
+  "kind": "overstated",
+  "id": "J15"
+ },
+ {
+  "claim": "Cereal bran contains phytate, which is destroyed by cooking.",
+  "source_text": "Cereal bran, for instance, contains phytate, which is known to sequester iron, zinc, and calcium and discourage uptake of these minerals (21).",
+  "label": "not_supported",
+  "kind": "added fact",
+  "id": "J16"
+ },
+ {
+  "claim": "Edible seaweeds are a good source of vitamin B12.",
+  "source_text": "The Cbl content of other edible macroalgae is negligible and approximately zero [184].",
+  "label": "not_supported",
+  "kind": "contradiction",
+  "id": "J17"
+ },
+ {
+  "claim": "Vitamin C reduces the absorption of non-heme iron.",
+  "source_text": "Ascorbic acid (vitamin C) enhances non-heme absorption by reducing Fe3+ to Fe2+ at a low pH, in addition to having chelating properties (12).",
+  "label": "not_supported",
+  "kind": "contradiction",
+  "id": "J18"
+ },
+ {
+  "claim": "Insoluble fibre slows the passage of food and can cause constipation.",
+  "source_text": "Insoluble fibre reduces transit time and increases stool bulk, thereby preventing constipation (63).",
+  "label": "not_supported",
+  "kind": "contradiction",
+  "id": "J19"
+ },
+ {
+  "claim": "Legumes are rich in methionine and cysteine.",
+  "source_text": "Legumes are rich in lysine; however, most are limited in one or more indispensable amino acids, typically the sulphur-containing amino acids, methionine and cysteine.",
+  "label": "not_supported",
+  "kind": "contradiction",
+  "id": "J20"
+ },
+ {
+  "claim": "Eating whole grains prevents heart disease and cancer.",
+  "source_text": "Recent evidence suggests that a high intake of whole grains is associated with lower risk of cardiovascular disease, colorectal cancer, type 2 diabetes, and premature mortality.",
+  "label": "not_supported",
+  "kind": "association turned into cause",
+  "id": "J21"
+ },
+ {
+  "claim": "Indian adults need 25 g of fibre a day.",
+  "source_text": "The recommended intake in Nordic Nutrition Recommendations 2012 (NNR2012) is 25 g/d for women and 35 g/d for men, whereas the actual intake is significantly lower, ranging from 16 g/d to 22 g/d in women.",
+  "label": "not_supported",
+  "kind": "population changed",
+  "id": "J22"
+ },
+ {
+  "claim": "Iron deficiency causes 25-60% of all anaemia in every country.",
+  "source_text": "Iron deficiency is estimated to be responsible for 25-60% of anemia [18,19].",
+  "label": "not_supported",
+  "kind": "overgeneralised",
+  "id": "J23"
+ },
+ {
+  "claim": "The Daily Value is the amount of each nutrient you should eat.",
+  "source_text": "The % Daily Value (%DV) is the percentage of the Daily Value for each nutrient in a serving of the food.",
+  "label": "not_supported",
+  "kind": "misdescribes",
+  "id": "J24"
+ }
+]

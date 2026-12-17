@@ -1,0 +1,21 @@
+{
+  "batch": "Keto Recipe Intelligence, Batch 5: External Dataset Ingestion",
+  "date": "2026-12-17",
+  "ingested_count": 0,
+  "sources_audited": [
+    {
+      "id": "josephrmartinez_recipe_dataset",
+      "url": "https://github.com/josephrmartinez/recipe-dataset",
+      "reported_licence": "CC BY-SA 3.0",
+      "status": "EXCLUDED",
+      "reason": "README states dataset was created by scraping Epicurious; repository licence does not cover underlying third-party recipe content."
+    },
+    {
+      "id": "open_recipe_data",
+      "url": "https://github.com/jakevdp/open-recipe-data",
+      "reported_licence": "CC BY 3.0",
+      "status": "EXCLUDED",
+      "reason": "Derived from fictivekin/openrecipes (web-scraped third-party recipe sites); CC BY 3.0 covers repository/schema only, not underlying third-party recipe content."
+    }
+  ]
+}

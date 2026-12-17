@@ -1,0 +1,1191 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="ijfo6568539" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Int J Food Sci</journal-id><journal-id journal-id-type="iso-abbrev">Int J Food Sci</journal-id><journal-id journal-id-type="pmc-domain-id">2916</journal-id><journal-id journal-id-type="pmc-domain">intjfoodsci</journal-id><journal-id journal-id-type="nlm-id">101627297</journal-id><journal-id journal-id-type="publisher-id">IJFO</journal-id><journal-title-group><journal-title>International Journal of Food Science</journal-title></journal-title-group><issn pub-type="epub">2314-5765</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13053941</article-id><article-id pub-id-type="pmcid-ver">PMC13053941.1</article-id><article-id pub-id-type="pmcaid">13053941</article-id><article-id pub-id-type="pmcaiid">13053941</article-id><article-id pub-id-type="pmid">41953146</article-id><article-id pub-id-type="doi">10.1155/ijfo/6568539</article-id><article-id pub-id-type="publisher-id">IJFO6568539</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Urban Consumer Behaviors in Kochi, India: Food Choice Motivations, Food Label Literacy, and Nutrition Panel Use</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author"><name name-style="western"><surname>Bhagyanath</surname><given-names initials="ER">E. Rajashree</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0006-2555-591X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Sreedevi</surname><given-names initials="A">Aswathy</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6037-9265</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>draswathygopan@gmail.com</email></address></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Santos</surname><given-names initials="SR">Sydney R.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0002-1112-2153</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Bhaskaran</surname><given-names initials="R">Renjitha</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5630-5776</contrib-id><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Gittelsohn</surname><given-names initials="J">Joel</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2761-3280</contrib-id><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><contrib-group><contrib id="cr-0006" contrib-type="editor"><name name-style="western"><surname>Pothiyappan</surname><given-names initials="K">Karthik</given-names></name><address><email>soubhagya04@kgpian.iitkgp.ac.in</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Community Medicine and Public Health</named-content>, <named-content content-type="organisation-division">Amrita Institute of Medical Sciences and Research Centre</named-content>, <city>Kochi</city>, <named-content content-type="country-part">Kerala</named-content>, <country>India</country>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of International Health</named-content>, <institution>Johns Hopkins Bloomberg School of Public Health</institution>, <city>Baltimore</city>, <named-content content-type="country-part">Maryland</named-content>, <country>USA</country>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://jhu.edu" ext-link-type="uri">jhu.edu</ext-link>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biostatistics</named-content>, <named-content content-type="organisation-division">Amrita Institute of Medical Sciences and Research Centre</named-content>, <city>Kochi</city>, <named-content content-type="country-part">Kerala</named-content>, <country>India</country>
+</aff><pub-date pub-type="epub"><day>06</day><month>4</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">503605</issue-id><elocation-id>6568539</elocation-id><history><date date-type="rev-recd"><day>06</day><month>11</month><year>2025</year></date><date date-type="received"><day>08</day><month>4</month><year>2025</year></date><date date-type="accepted"><day>05</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>06</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-25 22:31:49.807"><day>25</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 E. Rajashree Bhagyanath et al. International Journal of Food Science published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="IJFO-2026-6568539.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:IJFO-2026-6568539.pdf"/><abstract><p>As consumer preferences shift, a nutritional revolution marked by increased consumption of energy‐dense processed foods is driving a rise in chronic, noncommunicable diseases. Factors influencing food purchasing behaviors were assessed among the urban population of Kochi, India. A community‐based cross‐sectional survey was conducted among 680 participants aged 18–60 years. Health benefits, convenience, and sensory appeal were found to be the most significant factors considered while purchasing packaged food. Participants who were younger (<italic toggle="yes">p</italic> = 0.002), female (<italic toggle="yes">p</italic> = 0.011), and/or had at least one reported comorbidity (<italic toggle="yes">p</italic> = 0.010) were significantly more concerned with the food′s sensory appeal, while participants from lower socioeconomic backgrounds were significantly more likely to consider price (<italic toggle="yes">p</italic> = 0.007). Furthermore, consumers who placed importance on the natural content and health‐promoting aspects of food were significantly more likely to have food label literacy (<italic toggle="yes">p</italic> &lt; 0.05) and/or use nutrition panels (<italic toggle="yes">p</italic> &lt; 0.05). Participants with higher food label literacy were more likely to use nutrition panels (<italic toggle="yes">p</italic> = 0.017, adjusted <italic toggle="yes">R</italic>
+<sup>2</sup>: 0.017). These findings underscore the importance of tailoring public health interventions to demographic‐specific motivations. Community‐based educational interventions shown to improve food label literacy and utilization may help promote individual consideration of natural and health‐promoting aspects of food products while shopping, which is associated with healthier food consumption patterns.</p></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">consumers</kwd><kwd id="kwd-0002">food choice motivation</kwd><kwd id="kwd-0003">food label literacy</kwd><kwd id="kwd-0004">nutrition panel use</kwd><kwd id="kwd-0005">urban</kwd></kwd-group><counts><fig-count count="1"/><table-count count="8"/><ref-count count="74"/><page-count count="14"/><word-count count="7853"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:07.04.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ijfo6568539-cit-2001">
+<string-name name-style="western">
+<surname>Bhagyanath</surname>, <given-names>E. Rajashree</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sreedevi</surname>, <given-names>Aswathy</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Santos</surname>, <given-names>Sydney R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bhaskaran</surname>, <given-names>Renjitha</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gittelsohn</surname>, <given-names>Joel</given-names>
+</string-name>, 
+<article-title>Urban Consumer Behaviors in Kochi, India: Food Choice Motivations, Food Label Literacy, and Nutrition Panel Use</article-title>, 
+<source>International Journal of Food Science</source>, <volume>2026</volume>, <elocation-id>6568539</elocation-id>, 14 pages, <year>2026</year>. 
+<pub-id pub-id-type="doi">10.1155/ijfo/6568539</pub-id>
+<pub-id pub-id-type="pmcid">PMC13053941</pub-id><pub-id pub-id-type="pmid">41953146</pub-id></mixed-citation>
+</p><fn-group><fn id="note-0001"><p>
+<bold>Academic Editor:</bold> Karthik Pothiyappan</p></fn></fn-group></notes></front><body><sec id="sec-0001"><title>1. Introduction</title><p>Noncommunicable diseases (NCDs) are currently responsible for roughly 63% of all fatalities in India [<xref rid="bib-0001" ref-type="bibr">1</xref>], with diet‐related NCDs (DR‐NCDs) on the rise [<xref rid="bib-0002" ref-type="bibr">2</xref>]. Obesity in particular is becoming more pervasive; India recorded a significant increase in overweight and obese adult populations [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Younger age groups have also experienced this trend, with currently 38 million children aged 5 and under being overweight or obese [<xref rid="bib-0004" ref-type="bibr">4</xref>].</p><p>The growing prevalence of DR‐NCDs has been linked to India′s nutrition transition, which is characterized by a widespread increase in the intake of energy‐dense and processed foods such as refined grains, fried foods, and snacks with high salt or sugar content [<xref rid="bib-0005" ref-type="bibr">5</xref>]. This is also reflected in the growing food and beverage sector, which accounts for 3% of India′s GDP and about two‐thirds of its total retail market [<xref rid="bib-0006" ref-type="bibr">6</xref>]. One cause of this nutrition transition is India′s expanding class of urban workers, many of whom rely on the convenience of processed foods for their meals [<xref rid="bib-0007" ref-type="bibr">7</xref>].</p><p>In recent years, the state of Kerala, India, has experienced both a nutritional and epidemiological transition, contributing to a substantial rise in NCDs, placing it among the Indian states with the highest NCD burden [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. Dietary factors, particularly unhealthy eating habits, have been identified as a key risk factor in the rising prevalence of NCDs in Kerala [<xref rid="bib-0010" ref-type="bibr">10</xref>]. One major consequence of these changing dietary patterns is the increasing prevalence of overweight and obesity, which are important precursors to several DR‐NCDs, including diabetes [<xref rid="bib-0011" ref-type="bibr">11</xref>]. In urban Kerala, approximately 40.4% of women and 40.1% of men are overweight or obese, which is comparable to other Indian urban centers such as Chandigarh city (43.9% of women and 34.4% of men) and urban Delhi (41.2% of women and 37.9% of men). The prevalence of diabetes, a major DR‐NCD, is high in Kerala with 24.8% women and 27.4% men having blood sugar levels greater than 140 mg/dL. This prevalence is comparable to that observed in other urban areas, such as Andhra Pradesh, where 23.2% of women and 24.9% of men have blood sugar levels exceeding 140 mg/dL [<xref rid="bib-0012" ref-type="bibr">12</xref>]. Dietary and lifestyle transitions that increase NCD risk, such as greater consumption of processed and energy‐dense foods as well as reduced physical activity, are well‐documented among several Indian urban populations, including Kerala [<xref rid="bib-0013" ref-type="bibr">13</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>].</p><p>Kochi is the largest urban agglomeration in the state of Kerala [<xref rid="bib-0014" ref-type="bibr">14</xref>]. As a Tier‐2 city, as designated by the Government of India [<xref rid="bib-0015" ref-type="bibr">15</xref>], Kochi is similar to other Tier‐2 Indian cities such as Chandigarh, Faridabad (Delhi), Visakhapatnam(Andhra Pradesh), and Mysuru (Karnataka) in terms of city′s overall quality of life, social development, population size, economic development, infrastructure, educational institutions, and healthcare facilities [<xref rid="bib-0015" ref-type="bibr">15</xref>]. These patterns suggest that Kochi′s urban findings may be broadly comparable to other Indian urban centers.</p><p>Intervention focusing on dietary intake as a key risk factor for NCDs is a pressing need across the country [<xref rid="bib-0016" ref-type="bibr">16</xref>]. One avenue for targeting food consumption patterns, and ultimately diet‐related health outcomes, is to address food purchasing choices [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Pre‐existing research has found that purchasing decisions are the result of a complex process with two types of influencing factors: internal or food effects, such as sensory aspects and physiological preferences, and external or nonfood effects, including psychological, social, and cultural factors [<xref rid="bib-0017" ref-type="bibr">17</xref>]. Some of these factors are shaped by the information about the nature and characteristics of food provided on food item labels, which can be used by consumers to make informed decisions about their purchases [<xref rid="bib-0018" ref-type="bibr">18</xref>]. However, so far, there has been minimal research on the factors influencing food purchasing choices among Indian consumers. Existing studies have only assessed a small subset of potential factors, primarily those relating to perceived healthfulness and sensory appeal [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0020" ref-type="bibr">20</xref>]. Furthermore, current literature on this topic has relied on qualitative approaches and has yet to employ quantitative collection methods [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0021" ref-type="bibr">21</xref>] where associations can be examined statistically. Although previous research in India has investigated food choice motivation factors, food label literacy, and nutrition panel use [<xref rid="bib-0022" ref-type="bibr">22</xref>–<xref rid="bib-0025" ref-type="bibr">25</xref>], these topics have so far been investigated in isolation. Since there is a significant research gap in quantitatively linking these domains, this study is aimed at uniquely examining how nutrition panel use and food label literacy influence specific food choice motivators such as price, convenience, sensory appeal, natural content, weight control, and health within an urban Indian population. By statistically modeling these relationships, the study offers a data‐driven understanding of how informed consumers translate nutritional information utilization into actual purchasing preferences. This quantitative assessment of the relationship between label engagement and food choice adds novel insight into consumer behavior during India′s ongoing nutrition transition and provides evidence‐based direction for targeted public health and behavioral interventions in urban settings.</p><sec id="sec-0002"><title>1.1. Conceptual Framework for Examining Determinants of Food Purchasing</title><p>The conceptual framework for the present study (Figure <xref rid="fig-0001" ref-type="fig">1</xref>) was developed by incorporating elements from a conceptual antecedents–decisions–outcomes framework of consumer behavior toward food and nutrition labels [<xref rid="bib-0026" ref-type="bibr">26</xref>] and a framework of cognitive processes underlying the use of food labels [<xref rid="bib-0027" ref-type="bibr">27</xref>], both proposed in earlier studies. Food choice motivation is influenced by food label literacy and nutrition panel use which in turn are determined by sociodemographic factors such as age, gender, education, and socioeconomic status.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Food purchasing conceptual framework.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="IJFO-2026-6568539-g001.jpg"/></fig><p>The study is aimed at investigating the following:<list list-type="simple"><list-item><label>1.</label><p>What is the impact of sociodemographic factors on food choice motivation factors, food label literacy, and nutrition panel use?</p></list-item><list-item><label>2.</label><p>What is the level of food label literacy and nutrition panel use among urban Indian consumers, and what is their relationship with each other?</p></list-item><list-item><label>3.</label><p>What is the impact of food label literacy and nutrition panel use on food choice motivation factors?</p></list-item><list-item><label>4.</label><p>What food choice factors (such as price, sensory appeal, and health benefits) motivate urban consumers in India while purchasing packaged foods?</p></list-item></list>
+</p></sec></sec><sec id="sec-0003"><title>2. Materials and Methods</title><sec id="sec-0004"><title>2.1. Study Population</title><p>A community‐based cross‐sectional study was conducted in the Kochi Corporation of Ernakulam District in Kerala, India, from March to July 2021. The study population was made up of Kochi Corporation residents aged 18–60 years. The age range of 15–59 years is generally considered the working‐age group in India [<xref rid="bib-0028" ref-type="bibr">28</xref>]; however, in this study, we included participants aged 18–60 years to align with the legal age of adulthood and the upper limit of employment age/retirement age [<xref rid="bib-0029" ref-type="bibr">29</xref>, <xref rid="bib-0030" ref-type="bibr">30</xref>]. Similar age ranges have been utilized in recent Indian‐based studies on food label literacy and nutrition panel use, as well as previous research on consumer behavior [<xref rid="bib-0019" ref-type="bibr">19</xref>, <xref rid="bib-0031" ref-type="bibr">31</xref>–<xref rid="bib-0035" ref-type="bibr">35</xref>].</p><p>Additionally, participants must have purchased at least one labeled and packaged food product in the last 6 months. The study excluded households with people who were unable to read, write, and comprehend English because Indian food labels are written in English and reading food labels was an essential part of study participation. Other exclusion criteria included households which were locked, indicating that these families had relocated to other cities, and households where residents were self‐isolating due to being infected with COVID‐19. Only one person per household was recruited for the study.</p></sec><sec id="sec-0005"><title>2.2. Sample Size Estimation</title><p>Sample size was calculated based on the research article by Mor and Sethia [<xref rid="bib-0022" ref-type="bibr">22</xref>]; the mean and standard deviation, respectively, for the food choice types were found to be 4.90 and 2.32 for price, 5.39 and 2.14 for health, 4.36 and 1.63 for convenience, 6.50 and 0.25 for sensory appeal, 1.93 and 1.26 for natural content, and 3.21 and 2.32 for weight control.</p><p>With 95% confidence and 20% allowable error, using the formula <italic toggle="yes">n</italic> = <italic toggle="yes">Z</italic>
+<sup>2</sup>/<italic toggle="yes">d</italic>
+<sup>2</sup> 
+<italic toggle="yes">σ</italic> (where <italic toggle="yes">Z</italic> = 1.96, <italic toggle="yes">d</italic> = 20<italic toggle="yes">%</italic> or 0.02, and <italic toggle="yes">σ</italic> is the standard deviation), the minimum sample size comes to 521 (with price), 440 (with health), 257 (with convenience), 154 (natural content), 522 (with weight control), and 6 (sensory appeal).</p><p>The sample size taken for the study is the highest among these which is 521. After multiplying by the design effect of 1.3, the minimum sample size is worked out to be 677. The present study has recruited 680 participants.</p></sec><sec id="sec-0006"><title>2.3. Sampling Technique</title><p>To include samples from all parts of Kochi Corporation, cluster sampling was opted for. Given the variation in population size across clusters (divisions), the probability proportional to the sample size method was applied to select clusters and ensure representativeness.</p><p>Kochi Corporation has five administrative zones, subdivided into 74 divisions, which were considered clusters. A list of all divisions with their population was prepared, and the total population of each zone was obtained by summing the population of its divisions. The total number of clusters to be taken was calculated by dividing the final sample size by the number of individuals to be taken from each cluster.</p><p>The required final sample size was 677, with 20 individuals to be taken from each cluster, giving a total of 34 clusters. The number of clusters selected from each zone was determined by dividing the total zone population by the total population of Kochi Corporation (633,553) and multiplying by 34, the total number of clusters in the sample (Appendix <xref rid="sec-0024" ref-type="sec">A</xref>).</p><sec id="sec-0007"><title>2.3.1. Selection of Clusters From Each Zone</title><p>Sampling interval was calculated using the following formula:<disp-formula id="disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="M1" display="block"><mml:mtable><mml:mlabeledtr id="eq1d1e541"><mml:mtd><mml:mtable><mml:mlabeledtr id="EEq13"><mml:mtd><mml:mtext>Sampling</mml:mtext><mml:mtext> </mml:mtext><mml:mtext>interval</mml:mtext><mml:mo>=</mml:mo><mml:mtext>total</mml:mtext><mml:mtext> </mml:mtext><mml:mtext>population</mml:mtext><mml:mo>/</mml:mo></mml:mtd></mml:mlabeledtr><mml:mtr><mml:mtd><mml:mtext>number</mml:mtext><mml:mtext> </mml:mtext><mml:mtext>of</mml:mtext><mml:mtext> </mml:mtext><mml:mtext>clusters</mml:mtext><mml:mo>=</mml:mo><mml:mn>6335533418,634</mml:mn><mml:mo>,</mml:mo><mml:mo>/</mml:mo><mml:mo>=</mml:mo><mml:mo>.</mml:mo></mml:mtd></mml:mtr></mml:mtable></mml:mtd></mml:mlabeledtr></mml:mtable></mml:math>
+</disp-formula>
+</p><p>A random number (≤ 18,634) was chosen using a random number table. The first cluster was the division containing the cumulative population nearest to this random number. Subsequent clusters were identified by adding the sampling interval repeatedly (“random number + sampling interval”), continuing zone by zone until 34 clusters were selected (Appendix <xref rid="sec-0025" ref-type="sec">B</xref>).</p><p>The clearance from the institutional ethical committee (Amrita Institute of Medical Sciences, Kochi, Kerala, India) was obtained through ECASM‐AIMS‐2021‐099 dated February 16, 2021. Informed written consent was obtained from each study participant. Each participant was asked to fill out the food choice, food label literacy, and nutrition panel use questionnaires.</p></sec></sec><sec id="sec-0008"><title>2.4. Data Collection</title><p>A total of 810 houses were visited, out of which 130 houses could not be enrolled as they did not meet the eligibility criteria. Data were ultimately collected from respondents representing 680 households. A questionnaire was administered to the participants to assess food choice motivations, food label literacy, and nutrition panel use (File S1).</p><p>A standardized food choice questionnaire developed by Steptoe et al. was adapted and used to assess food choice motivations [<xref rid="bib-0036" ref-type="bibr">36</xref>]. In total, the questionnaire assesses nine domains: price, sensory appeal, weight control, natural content, convenience, health, mood, ethical concern, and familiarity. In the present study, only the first six of these domains were included, as these were found to be the most relevant within Indian contexts, as reported in a 2010 study [<xref rid="bib-0037" ref-type="bibr">37</xref>]. The relative importance of each food choice motivation domain was measured on a 5‐point Likert scale, allowing participants to choose from <italic toggle="yes">strongly disagree</italic> (score = 1) to <italic toggle="yes">strongly agree</italic> (score = 5). The domain score for price was obtained through an assessment of three questions, sensory appeal through four questions, weight control through three questions, natural content through three questions, convenience through five questions, and health through six questions. Scores were calculated based on multiple questions per domain, with the average score representing the domain′s importance. For example, sensory appeal was assessed through four questions on the degree of importance the consumer places on the smell, appearance, texture, and taste while purchasing food, and the responses were averaged to determine the final mean score of the domain.</p><p>Food label literacy and nutrition panel use were assessed by structured questionnaires adapted from previously established literature [<xref rid="bib-0031" ref-type="bibr">31</xref>, <xref rid="bib-0034" ref-type="bibr">34</xref>, <xref rid="bib-0038" ref-type="bibr">38</xref>, <xref rid="bib-0039" ref-type="bibr">39</xref>]. Food label literacy was assessed by evaluating the number of correct responses to seven questions. Participants were shown the label of a common Indian food product, Dal Bukhara or black gram lentil curry, as a reference for answering the questionnaire. Dal Bukhara was chosen for this study because it is a culturally familiar and nutritionally relevant food item that is widely available across urban Indian markets. It carries a standard nutrition panel with certification symbols, making it well‐suited for evaluating multiple dimensions of label comprehension. Its widespread availability and moderate ingredient profile allow it to simulate average consumer decision‐making scenarios encountered during routine shopping, and it can be reasonably generalized to other packaged products. Using the Dal Bukhara label, participants were asked to identify the serving size, the amount of protein and fiber in one serving, and if the product was safe for consumption by individuals with hypertension. They were also asked to interpret packaging logos, including certification seals and vegetarian‐friendly symbols. Correct answers were given a score of 1, and incorrect answers were given a score of 0, with a maximum score of 7 indicating the highest level of food label literacy.</p><p>Nutrition panel use was calculated by summing the responses to questions that assessed participants′ use of 20 common nutrition panel components, including calories, fat, and sodium. This questionnaire used a Likert scale to assess the frequency with which each nutrition panel component was consulted when purchasing packaged food. The scores were 0 for <italic toggle="yes">never</italic>, 1 for <italic toggle="yes">rarely</italic>, 2 for <italic toggle="yes">occasionally</italic>, 3 for <italic toggle="yes">often</italic>, and 4 for <italic toggle="yes">always</italic>. Higher scores indicated a greater use of nutrition panels, with a maximum score of 80 and a minimum score of 0.</p></sec><sec id="sec-0009"><title>2.5. Data Analysis</title><p>When tested for scale reliability, the food choice motivation questionnaire showed good reliability for price, very good reliability for natural content, sensory appeal, and convenience, and excellent reliability for weight control and health (Table <xref rid="tbl-0001" ref-type="table">1</xref>). Furthermore, the food label literacy questionnaire showed fair reliability (Cronbach′s alpha 0.542), and the nutrition panel use questionnaire showed excellent reliability (Cronbach′s alpha 0.984).</p><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Reliability statistics for food choice motivation factors in a standardized survey.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Food choice motivation factor</th><th align="center" rowspan="1" colspan="1">Cronbach′s alpha</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Price</td><td align="center" rowspan="1" colspan="1">0.696</td></tr><tr><td align="left" rowspan="1" colspan="1">Natural content</td><td align="center" rowspan="1" colspan="1">0.881</td></tr><tr><td align="left" rowspan="1" colspan="1">Sensory appeal</td><td align="center" rowspan="1" colspan="1">0.883</td></tr><tr><td align="left" rowspan="1" colspan="1">Convenience</td><td align="center" rowspan="1" colspan="1">0.896</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight control</td><td align="center" rowspan="1" colspan="1">0.909</td></tr><tr><td align="left" rowspan="1" colspan="1">Health</td><td align="center" rowspan="1" colspan="1">0.954</td></tr></tbody></table></table-wrap><p>Data was analyzed using SPSS Version 21.0. A frequency analysis was done to examine the general characteristics of households participating in the study. An independent sample <italic toggle="yes">t</italic>‐test was applied to determine the association between food choice motivations and sociodemographic variables. A chi‐square test was used to identify the association between sociodemographic variables and both food label literacy and nutrition panel use.</p><p>To find the correlation between food label literacy and nutrition panel use, a Pearson correlation coefficient was computed, and its statistical significance was tested using linear regression <italic toggle="yes">t</italic>‐test. Lastly, a binary logistic regression was completed for the factors found to be significant in the chi‐square test. Quantitative variables, including food choice motivation factors, were expressed as mean and standard deviation.</p></sec></sec><sec id="sec-0010"><title>3. Results</title><sec id="sec-0011"><title>3.1. Study Sample</title><p>The study recruited 680 participants with a mean age of 38.16 ± 13.74 years. The majority of participants identified as male (59.9%), above the poverty line (86.4%), had at least a graduate degree (79.4%), lived in a household with at least three other people (87%), and/or were without children 18 years or younger (61.3%). The most common employment status was full time (48.8%). The majority (80%) of participants reported that they were not diagnosed with any common comorbidities, which included diabetes, hypertension, heart disease, dyslipidemia, or cancer. Out of the 136 participants who reported having comorbidity, the most common was diabetes (49.2%), followed by hypertension (44.1%), heart disease (15.4%), dyslipidemia (19.11%), and then cancer (2.9%). Almost half (46.5%) of the participants reported that no other family members had comorbidities in their household (Table <xref rid="tbl-0002" ref-type="table">2</xref>).</p><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>Descriptive statistics of urban residents from Kochi, India, who completed food choice, food label literacy, and nutrition panel use questionnaires (<italic toggle="yes">n</italic> = 680).</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Sociodemographic factor</th><th align="center" rowspan="1" colspan="1">Categories</th><th align="center" rowspan="1" colspan="1">Frequency</th><th align="center" rowspan="1" colspan="1">Percentage (%)</th></tr></thead><tbody><tr><td rowspan="4" align="left" colspan="1">Age categories (in years)</td><td align="center" rowspan="1" colspan="1">18–25</td><td align="center" rowspan="1" colspan="1">84</td><td align="center" rowspan="1" colspan="1">12.4</td></tr><tr><td align="center" rowspan="1" colspan="1">26–35</td><td align="center" rowspan="1" colspan="1">290</td><td align="center" rowspan="1" colspan="1">42.6</td></tr><tr><td align="center" rowspan="1" colspan="1">36–45</td><td align="center" rowspan="1" colspan="1">121</td><td align="center" rowspan="1" colspan="1">17.8</td></tr><tr><td align="center" rowspan="1" colspan="1">≥ 46</td><td align="center" rowspan="1" colspan="1">185</td><td align="center" rowspan="1" colspan="1">27.2</td></tr><tr><td rowspan="2" align="left" colspan="1">Gender</td><td align="center" rowspan="1" colspan="1">Male</td><td align="center" rowspan="1" colspan="1">407</td><td align="center" rowspan="1" colspan="1">59.9</td></tr><tr><td align="center" rowspan="1" colspan="1">Female</td><td align="center" rowspan="1" colspan="1">273</td><td align="center" rowspan="1" colspan="1">40.1</td></tr><tr><td rowspan="8" align="left" colspan="1">Education</td><td align="center" rowspan="1" colspan="1">Not completed primary school</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">0.1</td></tr><tr><td align="center" rowspan="1" colspan="1">1–5 years of schooling</td><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">Up to 10 years of schooling</td><td align="center" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">1.6</td></tr><tr><td align="center" rowspan="1" colspan="1">10–12 years of schooling</td><td align="center" rowspan="1" colspan="1">79</td><td align="center" rowspan="1" colspan="1">11.6</td></tr><tr><td align="center" rowspan="1" colspan="1">Intermediate/diploma</td><td align="center" rowspan="1" colspan="1">42</td><td align="center" rowspan="1" colspan="1">6.2</td></tr><tr><td align="center" rowspan="1" colspan="1">Graduate</td><td align="center" rowspan="1" colspan="1">333</td><td align="center" rowspan="1" colspan="1">49</td></tr><tr><td align="center" rowspan="1" colspan="1">Postgraduate</td><td align="center" rowspan="1" colspan="1">202</td><td align="center" rowspan="1" colspan="1">29.7</td></tr><tr><td align="center" rowspan="1" colspan="1">Ph.D.</td><td align="center" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">0.7</td></tr><tr><td rowspan="5" align="left" colspan="1">Employment status</td><td align="center" rowspan="1" colspan="1">Unemployed</td><td align="center" rowspan="1" colspan="1">90</td><td align="center" rowspan="1" colspan="1">13.2</td></tr><tr><td align="center" rowspan="1" colspan="1">Retired</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">6.6</td></tr><tr><td align="center" rowspan="1" colspan="1">Homemaker</td><td align="center" rowspan="1" colspan="1">141</td><td align="center" rowspan="1" colspan="1">20.7</td></tr><tr><td align="center" rowspan="1" colspan="1">Part time employed</td><td align="center" rowspan="1" colspan="1">72</td><td align="center" rowspan="1" colspan="1">10.6</td></tr><tr><td align="center" rowspan="1" colspan="1">Full time employed</td><td align="center" rowspan="1" colspan="1">332</td><td align="center" rowspan="1" colspan="1">48.8</td></tr><tr><td rowspan="2" align="left" colspan="1">Socioeconomic class</td><td align="center" rowspan="1" colspan="1">Above poverty line (APL)</td><td align="center" rowspan="1" colspan="1">538</td><td align="center" rowspan="1" colspan="1">86.4</td></tr><tr><td align="center" rowspan="1" colspan="1">Below poverty line (BPL)</td><td align="center" rowspan="1" colspan="1">85</td><td align="center" rowspan="1" colspan="1">13.6</td></tr><tr><td rowspan="4" align="left" colspan="1">Household size</td><td align="center" rowspan="1" colspan="1">1 member</td><td align="center" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">1.3</td></tr><tr><td align="center" rowspan="1" colspan="1">2 members</td><td align="center" rowspan="1" colspan="1">79</td><td align="center" rowspan="1" colspan="1">11.6</td></tr><tr><td align="center" rowspan="1" colspan="1">3–4 members</td><td align="center" rowspan="1" colspan="1">417</td><td align="center" rowspan="1" colspan="1">61.3</td></tr><tr><td align="center" rowspan="1" colspan="1">5 or more than 5 members</td><td align="center" rowspan="1" colspan="1">175</td><td align="center" rowspan="1" colspan="1">25.7</td></tr><tr><td align="left" rowspan="1" colspan="1">Children under 18 years old in the house</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">263</td><td align="center" rowspan="1" colspan="1">38.7</td></tr><tr><td align="left" rowspan="1" colspan="1">Comorbidities</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">136</td><td align="center" rowspan="1" colspan="1">20</td></tr><tr><td align="left" rowspan="1" colspan="1">Diabetes</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">67</td><td align="center" rowspan="1" colspan="1">9.9</td></tr><tr><td align="left" rowspan="1" colspan="1">Hypertension</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">8.8</td></tr><tr><td align="left" rowspan="1" colspan="1">Heart disease</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">3.1</td></tr><tr><td align="left" rowspan="1" colspan="1">Dyslipidemia</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">3.8</td></tr><tr><td align="left" rowspan="1" colspan="1">Cancer</td><td align="center" rowspan="1" colspan="1">Yes</td><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">0.6</td></tr><tr><td rowspan="3" align="left" colspan="1">Family members with comorbidities</td><td align="center" rowspan="1" colspan="1">No</td><td align="center" rowspan="1" colspan="1">316</td><td align="center" rowspan="1" colspan="1">46.5</td></tr><tr><td align="center" rowspan="1" colspan="1">Yes, one person</td><td align="center" rowspan="1" colspan="1">257</td><td align="center" rowspan="1" colspan="1">37.8</td></tr><tr><td align="center" rowspan="1" colspan="1">Yes, more than one person</td><td align="center" rowspan="1" colspan="1">107</td><td align="center" rowspan="1" colspan="1">15.7</td></tr></tbody></table></table-wrap></sec><sec id="sec-0012"><title>3.2. Sociodemographic Impacts on Food Choice Motivational Factors</title><p>Multiple linear regression analysis showed statistical significance for the food choice motivational factor price (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.023) and sensory appeal (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.089) on various sociodemographic factors. Participants in the “below poverty line” category placed more importance on the price of the packaged food they purchased (<italic toggle="yes">B</italic> = 0.748, <italic toggle="yes">p</italic> = 0.007). Younger participants placed greater importance on the sensory appeal of the food; for each unit decrease in age, the score for sensory appeal increased significantly (<italic toggle="yes">B</italic> = 1.75, <italic toggle="yes">p</italic> = 0.002). Compared to males, females were more likely to prioritize sensory appeal as a food choice motivator (<italic toggle="yes">B</italic> = −1.12, <italic toggle="yes">p</italic> = 0.011). Additionally, participants who had at least one reported comorbidity placed more importance on sensory appeal compared to those without comorbidities (<italic toggle="yes">B</italic> = 1.63, <italic toggle="yes">p</italic> = 0.010) (Table <xref rid="tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>Independent determinants of the food choice motivation factors.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th rowspan="2" colspan="1"/><th colspan="2" align="center" rowspan="1">Price</th><th colspan="2" align="center" rowspan="1">Sensory appeal</th><th colspan="2" align="center" rowspan="1">Weight control</th><th colspan="2" align="center" rowspan="1">Natural content</th><th colspan="2" align="center" rowspan="1">Convenience</th><th colspan="2" align="center" rowspan="1">Health</th></tr><tr><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">B</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic> value</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">0.522</td><td align="center" rowspan="1" colspan="1">0.030</td><td align="center" rowspan="1" colspan="1">−1.750</td><td align="center" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td><td align="center" rowspan="1" colspan="1">−0.709</td><td align="center" rowspan="1" colspan="1">0.062</td><td align="center" rowspan="1" colspan="1">−0.438</td><td align="center" rowspan="1" colspan="1">0.275</td><td align="center" rowspan="1" colspan="1">−0.474</td><td align="center" rowspan="1" colspan="1">&lt; 0.010</td><td align="center" rowspan="1" colspan="1">−1.295</td><td align="center" rowspan="1" colspan="1">0.145</td></tr><tr><td align="left" rowspan="1" colspan="1">Gender</td><td align="center" rowspan="1" colspan="1">−0.098</td><td align="center" rowspan="1" colspan="1">0.634</td><td align="center" rowspan="1" colspan="1">−1.120</td><td align="center" rowspan="1" colspan="1">
+<bold>0.011</bold>
+</td><td align="center" rowspan="1" colspan="1">−0.566</td><td align="center" rowspan="1" colspan="1">0.085</td><td align="center" rowspan="1" colspan="1">−0.677</td><td align="center" rowspan="1" colspan="1">0.052</td><td align="center" rowspan="1" colspan="1">−1.034</td><td align="center" rowspan="1" colspan="1">0.052</td><td align="center" rowspan="1" colspan="1">−1.103</td><td align="center" rowspan="1" colspan="1">0.108</td></tr><tr><td align="left" rowspan="1" colspan="1">Comorbidities</td><td align="center" rowspan="1" colspan="1">−0.509</td><td align="center" rowspan="1" colspan="1">0.058</td><td align="center" rowspan="1" colspan="1">1.630</td><td align="center" rowspan="1" colspan="1">
+<bold>0.010</bold>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">0.448</td><td align="center" rowspan="1" colspan="1">0.664</td></tr><tr><td align="left" rowspan="1" colspan="1">Food label literacy</td><td align="center" rowspan="1" colspan="1">−0.038</td><td align="center" rowspan="1" colspan="1">0.845</td><td align="center" rowspan="1" colspan="1">1.270</td><td align="center" rowspan="1" colspan="1">
+<bold>0.002</bold>
+</td><td align="center" rowspan="1" colspan="1">0.585</td><td align="center" rowspan="1" colspan="1">0.074</td><td align="center" rowspan="1" colspan="1">1.048</td><td align="center" rowspan="1" colspan="1">
+<bold>0.003</bold>
+</td><td align="center" rowspan="1" colspan="1">1.308</td><td align="center" rowspan="1" colspan="1">
+<bold>0.013</bold>
+</td><td align="center" rowspan="1" colspan="1">1.593</td><td align="center" rowspan="1" colspan="1">
+<bold>0.019</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Nutrition panel use</td><td align="center" rowspan="1" colspan="1">0.176</td><td align="center" rowspan="1" colspan="1">0.356</td><td align="center" rowspan="1" colspan="1">0.100</td><td align="center" rowspan="1" colspan="1">0.804</td><td align="center" rowspan="1" colspan="1">1.763</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" rowspan="1" colspan="1">1.582</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td><td align="center" rowspan="1" colspan="1">0.711</td><td align="center" rowspan="1" colspan="1">0.175</td><td align="center" rowspan="1" colspan="1">3.314</td><td align="center" rowspan="1" colspan="1">
+<bold>&lt; 0.001</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Occupation</td><td align="center" rowspan="1" colspan="1">0.004</td><td align="center" rowspan="1" colspan="1">0.984</td><td align="center" rowspan="1" colspan="1">0.150</td><td align="center" rowspan="1" colspan="1">0.741</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Education</td><td align="center" rowspan="1" colspan="1">0.014</td><td align="center" rowspan="1" colspan="1">0.955</td><td align="center" rowspan="1" colspan="1">0.620</td><td align="center" rowspan="1" colspan="1">0.346</td><td align="center" rowspan="1" colspan="1">−0.534</td><td align="center" rowspan="1" colspan="1">0.317</td><td align="center" rowspan="1" colspan="1">−0.382</td><td align="center" rowspan="1" colspan="1">0.488</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">−0.167</td><td align="center" rowspan="1" colspan="1">0.878</td></tr><tr><td align="left" rowspan="1" colspan="1">Socioeconomic status</td><td align="center" rowspan="1" colspan="1">0.748</td><td align="center" rowspan="1" colspan="1">
+<bold>0.007</bold>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">
+<bold>—</bold>
+</td><td align="center" rowspan="1" colspan="1">−0.167</td><td align="center" rowspan="1" colspan="1">0.377</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">0.271</td><td align="center" rowspan="1" colspan="1">0.486</td></tr></tbody></table><table-wrap-foot><fn id="note-0002"><p>
+<italic toggle="yes">Note:</italic> The significant values are in bold emphasise.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0013"><title>3.3. Food Label Literacy and Nutrition Panel Use</title><p>The mean score for food label literacy was 3.96 ± 1.37 with the majority (60.4%) of participants scoring ≤ 4, indicating low food label literacy among the study population. In assessing nutrition panel use, the mean score was 22.79 ± 23.64, with over half (55.9%) of participants scoring ≤ 23, reflecting minimal use of nutrition panels (Table <xref rid="tbl-0004" ref-type="table">4</xref>). There was a mild positive correlation between food label literacy and nutrition panel use (<italic toggle="yes">p</italic> = 0.017, <italic toggle="yes">r</italic> = 0.133, adjusted <italic toggle="yes">R</italic>
+<sup>2</sup>: 0.017).</p><table-wrap position="float" id="tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>Distribution of food label literacy score and nutrition panel use score.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><tbody><tr><td colspan="3" align="center" rowspan="1">
+<bold>Distribution of food label literacy score</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Score (minimum 0, maximum 7)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Frequency</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Percentage (%)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">≤ 4</td><td align="center" rowspan="1" colspan="1">411</td><td align="center" rowspan="1" colspan="1">60.4</td></tr><tr><td align="left" rowspan="1" colspan="1">&gt; 4</td><td align="center" rowspan="1" colspan="1">269</td><td align="center" rowspan="1" colspan="1">39.6</td></tr><tr><td colspan="3" align="center" rowspan="1">
+<bold>Distribution of the nutrition panel use score</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<bold>Score (minimum 0, maximum 80)</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Frequency</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Percentage (%)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">≤ 23</td><td align="center" rowspan="1" colspan="1">380</td><td align="center" rowspan="1" colspan="1">55.9</td></tr><tr><td align="left" rowspan="1" colspan="1">&gt; 23</td><td align="center" rowspan="1" colspan="1">300</td><td align="center" rowspan="1" colspan="1">44.1</td></tr></tbody></table></table-wrap></sec><sec id="sec-0014"><title>3.4. Sociodemographic Impacts on Food Label Literacy and Nutrition Panel Use</title><p>Multivariate regression analysis revealed that food label literacy was almost two times higher among those with more education, specifically those with a graduate degree or higher (aOR = 1.812 [95% CI]). Similarly, female participants were significantly more likely to use nutrition panels compared to males (aOR = 1.541 [95% CI]) (Table <xref rid="tbl-0005" ref-type="table">5</xref>).</p><table-wrap position="float" id="tbl-0005" content-type="Table" orientation="portrait"><label>Table 5</label><caption><p>Independent determinants of food label literacy and nutrition panel use.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><tbody><tr><td colspan="4" align="center" rowspan="1">
+<bold>Independent determinants of food label literacy</bold>
+</td></tr><tr><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<bold>B</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>p value</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Adjusted OR (95% CI)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">0.009</td><td align="center" rowspan="1" colspan="1">0.967</td><td align="center" rowspan="1" colspan="1">1.009 (0.662, 1.537)</td></tr><tr><td align="left" rowspan="1" colspan="1">Gender</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">0.783</td><td align="center" rowspan="1" colspan="1">1.051 (0.736, 1.501)</td></tr><tr><td align="left" rowspan="1" colspan="1">Education</td><td align="center" rowspan="1" colspan="1">0.592</td><td align="center" rowspan="1" colspan="1">
+<bold>0.013</bold>
+</td><td align="center" rowspan="1" colspan="1">1.812 (1.134, 2.896)</td></tr><tr><td align="left" rowspan="1" colspan="1">Employment status</td><td align="center" rowspan="1" colspan="1">−0.184</td><td align="center" rowspan="1" colspan="1">0.324</td><td align="center" rowspan="1" colspan="1">0.832 (0.578, 1.198)</td></tr><tr><td align="left" rowspan="1" colspan="1">Socioeconomic status</td><td align="center" rowspan="1" colspan="1">0.023</td><td align="center" rowspan="1" colspan="1">0.928</td><td align="center" rowspan="1" colspan="1">1.023 (0.621, 1.687)</td></tr><tr><td align="left" rowspan="1" colspan="1">Comorbidities</td><td align="center" rowspan="1" colspan="1">0.305</td><td align="center" rowspan="1" colspan="1">0.218</td><td align="center" rowspan="1" colspan="1">1.357 (0.835, 2.205)</td></tr><tr><td colspan="4" align="center" rowspan="1">
+<bold>Independent determinants of nutrition panel use</bold>
+</td></tr><tr><td rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<bold>B</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>p value</bold>
+</td><td align="center" rowspan="1" colspan="1">
+<bold>Adjusted OR (95% CI)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Age</td><td align="center" rowspan="1" colspan="1">0.145</td><td align="center" rowspan="1" colspan="1">0.494</td><td align="center" rowspan="1" colspan="1">1.156 (0.763, 1.753)</td></tr><tr><td align="left" rowspan="1" colspan="1">Gender</td><td align="center" rowspan="1" colspan="1">0.432</td><td align="center" rowspan="1" colspan="1">
+<bold>0.016</bold>
+</td><td align="center" rowspan="1" colspan="1">1.541 (1.085, 2.189)</td></tr><tr><td align="left" rowspan="1" colspan="1">Education</td><td align="center" rowspan="1" colspan="1">−0.257</td><td align="center" rowspan="1" colspan="1">0.254</td><td align="center" rowspan="1" colspan="1">0.773 (0.497, 1.203)</td></tr><tr><td align="left" rowspan="1" colspan="1">Employment status</td><td align="center" rowspan="1" colspan="1">0.072</td><td align="center" rowspan="1" colspan="1">0.693</td><td align="center" rowspan="1" colspan="1">1.074 (0.753, 1.532)</td></tr><tr><td align="left" rowspan="1" colspan="1">Socioeconomic status</td><td align="center" rowspan="1" colspan="1">0.257</td><td align="center" rowspan="1" colspan="1">0.304</td><td align="center" rowspan="1" colspan="1">1.292 (0.793, 2.108)</td></tr><tr><td align="left" rowspan="1" colspan="1">Comorbidities</td><td align="center" rowspan="1" colspan="1">−0.277</td><td align="center" rowspan="1" colspan="1">0.243</td><td align="center" rowspan="1" colspan="1">0.758 (0.477, 1.206)</td></tr></tbody></table><table-wrap-foot><fn id="note-0003"><p>
+<italic toggle="yes">Note:</italic> The bold means that value is statistically significant: <italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec-0015"><title>3.5. Impact of Food Label Literacy and Nutrition Panel Use on Food Choice Motivation Factors</title><p>Multiple linear regression analysis showed statistical significance for the relationship between food label literacy and the food choice motivational factors: natural content (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.109), health benefits (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.113), convenience (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.042), and sensory appeal (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.089). Similarly, nutrition panel use showed statistically significant correlations with natural content (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.109), weight control aspects (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.117), and health benefits (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.113). Participants with higher food label literacy considered the natural content (<italic toggle="yes">p</italic> = 0.003), health benefits (<italic toggle="yes">p</italic> = 0.019), convenience (<italic toggle="yes">p</italic> = 0.013), and sensory appeal (<italic toggle="yes">p</italic> = 0.002) of food items as significantly more important. Additionally, participants who made greater use of nutrition panels while purchasing packaged foods gave significantly higher importance to weight control aspects (<italic toggle="yes">p</italic> &lt; 0.001), natural content (<italic toggle="yes">p</italic> &lt; 0.001), and health benefits (<italic toggle="yes">p</italic> &lt; 0.001) (Table <xref rid="tbl-0003" ref-type="table">3</xref>).</p></sec><sec id="sec-0016"><title>3.6. Assessment of Food Choice Motivation Factors</title><p>Overall, the factors that most commonly motivated consumers while purchasing packaged food were the health benefits (mean score 21.15 ± 6.28), convenience of purchase and preparation (mean score 17.68 ± 4.62), and sensory appeal aspects such as taste, smell, texture, and appearance (mean score 13.87 ± 3.78) (Table <xref rid="tbl-0006" ref-type="table">6</xref>).</p><table-wrap position="float" id="tbl-0006" content-type="Table" orientation="portrait"><label>Table 6</label><caption><p>Mean score distribution of food choice motivation factors.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Domains (minimum and maximum score)</th><th align="center" rowspan="1" colspan="1">Mean score (standard deviation)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Health (minimum 6, maximum 30)</td><td align="center" rowspan="1" colspan="1">21.15 (6.28)</td></tr><tr><td align="left" rowspan="1" colspan="1">Convenience (minimum 5, maximum 25)</td><td align="center" rowspan="1" colspan="1">17.68 (4.62)</td></tr><tr><td align="left" rowspan="1" colspan="1">Sensory appeal (minimum 4, maximum 20)</td><td align="center" rowspan="1" colspan="1">13.87 (3.78)</td></tr><tr><td align="left" rowspan="1" colspan="1">Price (minimum 3, maximum 15)</td><td align="center" rowspan="1" colspan="1">10.25 (2.41)</td></tr><tr><td align="left" rowspan="1" colspan="1">Natural content (minimum 3, maximum 15)</td><td align="center" rowspan="1" colspan="1">10.05 (3.30)</td></tr><tr><td align="left" rowspan="1" colspan="1">Weight control (minimum 3, maximum 15)</td><td align="center" rowspan="1" colspan="1">9.63 (3.16)</td></tr></tbody></table></table-wrap></sec></sec><sec id="sec-0017"><title>4. Discussion</title><p>This is the first quantitative study to assess the relationship between food choice motivators, food label literacy, and nutrition panel use in influencing Indian consumers′ food purchasing decisions. The study identified sensory appeal and price as the only motivational factors significantly linked to sociodemographic characteristics. Younger participants, females, and those with at least one reported comorbidity were more influenced by sensory appeal. Participants from lower socioeconomic backgrounds prioritized price when shopping. Food label literacy was correlated with education, and higher nutrition panel use was more common among females. Both food label literacy and nutrition panel use were associated with several motivational factors. Notably, consumers with higher food label literacy and nutrition panel use placed greater importance on the natural content and health‐promoting aspects of food products. Food label literacy was also correlated with sensory appeal and convenience. Additionally, those with higher nutrition panel use were more concerned about weight control. Health benefits, convenience, and sensory appeal were the most important factors considered by participants when purchasing packaged food items. Furthermore, consumers with higher food label literacy are more likely to use nutrition panels.</p><p>These results substantiate the relationships reflected in the present study′s food purchasing conceptual framework. Specifically, sociodemographic factors, including age, gender, and economic status, were found to have a significant effect on consumers′ food choice motivations. Food label literacy and nutrition panel use had a significantly positive influence on each other, and both independently influenced several food choice motivation factors. Food label and nutrition label use therefore appear to have a more intermediary role in determining purchasing decisions.</p><p>The high prevalence of female urban residents in Kerala′s workforce with disposable incomes may explain the strong link between identifying as female and prioritizing sensory appeal [<xref rid="bib-0040" ref-type="bibr">40</xref>], as their financial independence enables them to appreciate the esthetic and experiential aspects of food. Pre‐existing literature in other parts of India, including a study conducted in Patna, Bihar, has found a similar correlation between food motivation factors and gender [<xref rid="bib-0041" ref-type="bibr">41</xref>]. Furthermore, a study from Vellore found that younger individuals were concerned about the taste of packaged foods [<xref rid="bib-0042" ref-type="bibr">42</xref>]. As social media has become more commonly utilized among young consumers, visually appealing foods that are more widely featured and promoted on these platforms have gained popularity [<xref rid="bib-0007" ref-type="bibr">7</xref>]. As a result, younger individuals may see food as an experience rather than just sustenance, explaining their preference for sensory appeal [<xref rid="bib-0043" ref-type="bibr">43</xref>]. Other countries have also reported similar findings; one study revealed that young consumers in Malaysia identified sensory appeal as one of their top factors influencing food choice motives [<xref rid="bib-0044" ref-type="bibr">44</xref>].</p><p>The use of food labels and nutrition panels among the study population also aligned with previous research. Studies have already highlighted the link between education and understanding food labels [<xref rid="bib-0033" ref-type="bibr">33</xref>, <xref rid="bib-0023" ref-type="bibr">23</xref>]. Food label literacy “refers to an individual′s capacity to obtain, comprehend, and utilize information found on nutrition labels” [<xref rid="bib-0045" ref-type="bibr">45</xref>]. However, the use of nutrition labels “is an active process that involves searching out information, evaluating its meaning, and making a decision based on that evaluation” [<xref rid="bib-0046" ref-type="bibr">46</xref>]. Thus, behavioral and skill‐related barriers appear to influence nutrition panel use more strongly than educational attainment [<xref rid="bib-0047" ref-type="bibr">47</xref>]. This may explain why, in the present study, education was a significant determinant for food label literacy but not for nutrition panel use.</p><p>The present study also found that females used nutrition panels at higher rates than males. Women in India often handle meal planning and family health [<xref rid="bib-0048" ref-type="bibr">48</xref>, <xref rid="bib-0049" ref-type="bibr">49</xref>]; as a result, they may focus on the nutritional value of food by assessing nutrition panels more than other family or household members. Research from other countries has also found significant relationships between women and nutrition panel use, including studies among consumers in London and Egypt [<xref rid="bib-0050" ref-type="bibr">50</xref>, <xref rid="bib-0051" ref-type="bibr">51</xref>]. Similar to the present study, a study conducted in New Delhi and Hyderabad observed that consumers concerned about fat and sugar intake, reflecting an interest in weight control and health, made more use of the nutrition facts panel [<xref rid="bib-0021" ref-type="bibr">21</xref>]. Studies from Puducherry and South Delhi also found that consumers who frequently used food labels primarily did so to assess health‐related aspects and for weight reduction [<xref rid="bib-0035" ref-type="bibr">35</xref>, <xref rid="bib-0052" ref-type="bibr">52</xref>]. These findings are not unique to India; for example, a study in the United States found that individuals who paid more attention to nutrition information on package fronts were more likely to consume a healthy diet [<xref rid="bib-0053" ref-type="bibr">53</xref>]. Overall, future research should include an investigation of the limited use of food labels found in the present study, and whether alternative ways, such as front‐of‐package labeling, are needed to convey nutrition information on food items to make it more accessible for consumers [<xref rid="bib-0054" ref-type="bibr">54</xref>–<xref rid="bib-0056" ref-type="bibr">56</xref>].</p><p>Research conducted in different jurisdictions across India has also found health, sensory appeal, and convenience to be some of the most important food choice motivation factors among consumers. However, this study revealed much stronger preferences compared to previous findings [<xref rid="bib-0020" ref-type="bibr">20</xref>, <xref rid="bib-0022" ref-type="bibr">22</xref>, <xref rid="bib-0025" ref-type="bibr">25</xref>]. For example, in a study conducted in Mumbai, which also employed the questionnaire developed by Steptoe et al., investigators found health (3.51 ± 0.73), sensory appeal (3.63 ± 0.77), convenience (3.61 ± 0.82), and weight control (3.17 ± 0.84) to be some of the most important factors [<xref rid="bib-0025" ref-type="bibr">25</xref>]. Higher mean values for the food choice motivators in the present study may be caused by social, economic, and cultural differences between Kerala and other Indian states. Specifically, Kerala is a relatively high‐income state with a higher average income, the highest Sustainable Development Goal and Human Development Index scores [<xref rid="bib-0057" ref-type="bibr">57</xref>]. These facts could explain the stronger preference for motivators that are correlated with more expensive food products, such as convenience and sensory appeal. Furthermore, Kerala is the most literate state in the country [<xref rid="bib-0057" ref-type="bibr">57</xref>] and has surpassed the national average in gross enrollment ratio for males and females [<xref rid="bib-0058" ref-type="bibr">58</xref>]. The state also has the highest prevalence of chronic diseases in the country [<xref rid="bib-0059" ref-type="bibr">59</xref>]. This may mean that Kerala′s residents are more educated and aware of diet‐related health issues, leading to greater concern about the impact of food on health and weight control.</p><p>This study′s findings can help guide future interventions for Indian consumers. Since sensory appeal matters to younger individuals and those with comorbidities, promoting healthier food choices in these groups is essential. Schools could include food label education in nutrition curricula to encourage early awareness. Previous studies in India and Brazil were successful in increasing the awareness and use of food labels among students through implementing educational interventions in schools [<xref rid="bib-0060" ref-type="bibr">60</xref>, <xref rid="bib-0055" ref-type="bibr">55</xref>]. Similarly, health professionals, nutritionists, and community health workers could also include this knowledge in their nutrition counseling for patients with comorbidities. Multiple studies from various countries, including India, have found positive improvements in consumers′ use of nutrition labels following health education interventions [<xref rid="bib-0061" ref-type="bibr">61</xref>, <xref rid="bib-0062" ref-type="bibr">62</xref>]. Furthermore, a study among Latinos in the United States demonstrated that food label use increased significantly after community health workers delivered nutrition education sessions focused on food labels to individuals with Type 2 diabetes [<xref rid="bib-0063" ref-type="bibr">63</xref>]. On a more systemic level, it is also important for the food industry to consider improving the sensory aspects of healthy food so that they are more appealing to consumers.</p><p>Furthermore, as this study has found that men are less likely to use nutrition panels, measures that target this half of the population are necessary. Future research to assess the feasibility of interventions in different physical and virtual spaces that men tend to congregate is necessary. Several studies have shown how workplace interventions can be successful in promoting food label usage to make healthier decisions [<xref rid="bib-0064" ref-type="bibr">64</xref>]. Social media campaigns incorporating imagery and/or messaging directed at men are another potential avenue to be explored, given that the majority of consumers are influenced by food labeling information disseminated through media such as television, newspapers, advertisements, and social media platforms [<xref rid="bib-0039" ref-type="bibr">39</xref>, <xref rid="bib-0065" ref-type="bibr">65</xref>]. However, it is worth noting that previous educational interventions that included all genders have still resulted in a positive change in the knowledge of nutrition labeling, attitudes, and behaviors of men, and therefore, interventions specifically for one gender may not be necessary [<xref rid="bib-0061" ref-type="bibr">61</xref>].</p><p>Leveraging technology can further enhance consumers′ ability to interpret and use nutrition information effectively. International nutrition scanner apps such as Yuka, MyFitnessPal, and FoodSwitch are also available in India, enabling consumers to assess the nutritional quality, additives, and organic status of foods while shopping and to find healthier alternatives [<xref rid="bib-0066" ref-type="bibr">66</xref>, <xref rid="bib-0067" ref-type="bibr">67</xref>]. The FoodSwitch app, which was developed by the George Institute for Global Health, provides traffic‐light nutrition ratings to help consumers make quick comparisons between packaged foods. However, its database coverage is still limited to selected product categories in India and may not include all locally available brands, which can restrict its utility for diverse Indian markets [<xref rid="bib-0068" ref-type="bibr">68</xref>]. Apps such as TruthIn, Chuki, and FactsScan are developed in India and cover a wider database and include even tackling the problem of misleading information on the labels [<xref rid="bib-0069" ref-type="bibr">69</xref>]. These initiatives demonstrate how technology can translate complex nutrition panel data into accessible, actionable information at the point of purchase. Future research could evaluate the effectiveness of such digital tools in improving consumers′ understanding of nutrition labels and influencing healthier food choices.</p><p>Public health campaigns that simplify nutrition information can complement educational interventions by making label use more practical and accessible in everyday contexts. The “Label Padhega India” (“India will read labels”) movement was launched in 2024 to help empower consumers and included resources to help consumers understand food labels [<xref rid="bib-0070" ref-type="bibr">70</xref>]. “Har Label Kuch Kehta Hai” (every label speaks) campaign launched by FSSAI in 2025 provides guidelines on interpreting labels, including information on FSSAI logos and nutrition panels [<xref rid="bib-0071" ref-type="bibr">71</xref>]. These initiatives are aimed at enhancing consumer awareness and encouraging healthier food choices. However, their impact and effectiveness are yet to be evaluated.</p><p>Cultural, social, and socioeconomic factors in India play a defining role in shaping how consumers perceive, interpret, and use food labels. India′s food environment is complex, where traditional eating patterns coexist with an expanding market for processed foods driven by urbanization and changing lifestyles [<xref rid="bib-0005" ref-type="bibr">5</xref>, <xref rid="bib-0007" ref-type="bibr">7</xref>]. The social structure, in which household food decisions are often made collectively and primarily influenced by women, affects individual engagement with label information [<xref rid="bib-0048" ref-type="bibr">48</xref>, <xref rid="bib-0049" ref-type="bibr">49</xref>]. The present study′s finding that female participants were guided by sensory appeal yet had a greater utilization of nutrition panels suggests a dual influence: While taste and appearance remain important drivers, women′s active role in family food provisioning may also heighten their attentiveness to nutritional information and health considerations. Socioeconomic stratification also plays a critical role, as households from higher income groups increasingly prefer convenience‐oriented and sensory‐appealing foods, while lower income consumers remain guided by affordability and price sensitivity [<xref rid="bib-0005" ref-type="bibr">5</xref>]. Consistent with this pattern, the present study found that participants from lower socioeconomic backgrounds prioritized price when purchasing foods, highlighting how economic constraints continue to play a dominant role in shaping everyday food choices over sensory or convenience considerations. Furthermore, the predominance of English language labeling presents a barrier in a multilingual country where functional literacy in English remains uneven across regions and socioeconomic groups [<xref rid="bib-0072" ref-type="bibr">72</xref>, <xref rid="bib-0073" ref-type="bibr">73</xref>]. Media exposure, marketing of “health” foods, and aspirational consumption patterns among urban middle‐class households in India have also been found to shape perceptions of packaged food quality and healthfulness [<xref rid="bib-0007" ref-type="bibr">7</xref>]. Taken together, these findings highlight that food label use in India is not merely an individual behavior but one embedded within cultural, social, and economic contexts. Understanding these contextual influences is crucial for developing interventions that resonate with India′s socially and economically diverse consumer base.</p><p>One limitation of the study is that three domains—familiarity, mood, and ethical concern—were not included in the food choice motivator assessment [<xref rid="bib-0037" ref-type="bibr">37</xref>]. However, based on previous research, it is unlikely that these are important criteria for this study′s population. Another limitation of this study is that comorbidities were self‐reported and not cross‐checked with evidenced records, although the validity of self‐reported morbidity has been established in previous studies [<xref rid="bib-0074" ref-type="bibr">74</xref>]. Furthermore, the eligibility requirement of being able to read English may have introduced selection bias, as individuals with greater English proficiency may differ in their health literacy, dietary habits, and/or purchasing behaviors compared to the general population of Kochi. Future research could explore the experiences of non‐English readers to provide a more comprehensive understanding of food label interpretation across diverse populations, as well as assess how language barriers impact food choices and dietary behaviors. There are inherent limitations related to the sample size. While the number of participants is sufficient to detect general trends and provide reliable insights at the population level, the sample may not be fully representative of all subgroups within the population. As a result, the findings may have limited generalizability, and variations across specific strata such as age groups, gender, socioeconomic status, or educational levels may not be fully captured. Additionally, the study population is limited to urban Kochi, which differs in sociodemographic characteristics, dietary habits, and food purchasing behaviors from other urban areas in India. Therefore, while the findings contribute valuable evidence on nutrition label comprehension and consumer decision‐making, the results should be interpreted with discretion when applying them to other populations or regions.</p></sec><sec id="sec-0018"><title>5. Conclusion</title><p>Food choice motivation, food label literacy, and nutrition panel use are closely related to food purchasing decisions among Indian consumers. Food label literacy and nutrition panel use, which include information on the natural content and health benefits of food items, enable consumers to make informed choices about their food shopping. Therefore, promoting both may have significant benefits for consumers′ health and well‐being. Concerted campaigns aimed at promoting food label literacy and nutrition panel use can play a crucial role in educating Indian consumers. Furthermore, future research is necessary to explore the discrepancies in gender, age, and education on food choice motivations, label literacy, and nutrition panel use.</p></sec><sec id="sec-0020"><title>Funding</title><p>No funding was received for this manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0021"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="link-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting Information</bold> Additional supporting information can be found online in the Supporting Information section. File S1: The questionnaire used to interview participants is organized into four sections, from Part A to Part D. Part A: Sociodemographic and general details of the respondents. Part B: Standardized food choice questionnaire to assess food choice motivations—price, sensory appeal, weight control, natural content, convenience, and health. Part C: Structured questionnaire to assess food label literacy among the participants. Part D: Structured questionnaire to assess nutrition panel use among the participants.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="IJFO-2026-6568539-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="sec-0019"><title>Acknowledgments</title><p>The authors extend their acknowledgment to the residents of Kochi Corporation for their participation in the study and for sharing valuable insights. Sincere gratitude is extended to Ms. Asha Bhagyanath, Ms. Anusree Bhagyanath and Mr. Vishnu Bhagyanath for their assistance in data collection and their steadfast support in the conduct of the study.</p></ack><sec sec-type="data-availability" id="sec-0023"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>Nethan</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sinha</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mehrotra</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Non Communicable Disease Risk Factors and Their Trends in India</article-title>, <source>Asian Pacific Journal of Cancer Prevention</source>. (<year>2017</year>) <volume>18</volume>, no. 7, <fpage>2005</fpage>–<lpage>2010</lpage>, 28749643.<pub-id pub-id-type="pmid">28749643</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.22034/APJCP.2017.18.7.2005</pub-id><pub-id pub-id-type="pmcid">PMC5648412</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>Misra</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Singhal</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sivakumar</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bhagat</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jaiswal</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Khurana</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Nutrition Transition in India: Secular Trends in Dietary Intake and Their Relationship to Diet-Related Non-Communicable Diseases</article-title>, <source>Journal of Diabetes</source>. (<year>2011</year>) <volume>3</volume>, no. 4, <fpage>278</fpage>–<lpage>292</lpage>, <pub-id pub-id-type="doi">10.1111/j.1753-0407.2011.00139.x</pub-id>, 2-s2.0-80052988506, 21649865.<pub-id pub-id-type="pmid">21649865</pub-id>
+</mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>Verma</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Esht</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Alshehri</surname>
+<given-names>M. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aljahni</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chauhan</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morsy</surname>
+<given-names>W. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kapoor</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kalra</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Factors Contributing to the Change in Overweight/Obesity Prevalence Among Indian Adults: A Multivariate Decomposition Analysis of Data From the National Family Health Surveys</article-title>, <source>Advances in Therapy</source>. (<year>2023</year>) <volume>40</volume>, no. 12, <fpage>5222</fpage>–<lpage>5242</lpage>, <pub-id pub-id-type="doi">10.1007/s12325-023-02670-3</pub-id>, 37755602.<pub-id pub-id-type="pmid">37755602</pub-id>
+<pub-id pub-id-type="pmcid">PMC10611613</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Branca</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lartey</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Oenema</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Aguayo</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stordalen</surname>
+<given-names>G. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Richardson</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arvelo</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Afshin</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Transforming the Food System to Fight Non-Communicable Diseases</article-title>, <source>BMJ</source>. (<year>2019</year>) <volume>364</volume>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.l296</pub-id><pub-id pub-id-type="pmcid">PMC6349221</pub-id><pub-id pub-id-type="pmid">30692128</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Bailey</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garg</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kapoor</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wasser</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dorairaj</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jaacks</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Food Choice Drivers in the Context of the Nutrition Transition in Delhi, India</article-title>, <source>Journal of Nutrition Education and Behavior</source>. (<year>2018</year>) <volume>50</volume>, no. 7, <fpage>675</fpage>–<lpage>686</lpage>.<pub-id pub-id-type="pmid">29709444</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jneb.2018.03.013</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Memon</surname>
+<given-names>S. U. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pawase</surname>
+<given-names>V. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pavase</surname>
+<given-names>T. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Soomro</surname>
+<given-names>M. A.</given-names>
+</string-name>, <article-title>Investigation of COVID-19 Impact on the Food and Beverages Industry: China and India Perspective</article-title>, <source>Foods</source>. (<year>2021</year>) <volume>10</volume>, no. 5.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/foods10051069</pub-id><pub-id pub-id-type="pmcid">PMC8150930</pub-id><pub-id pub-id-type="pmid">34066050</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>G. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kulkarni</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rathi</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Evolving Food Choices Among the Urban Indian Middle-Class: A Qualitative Study</article-title>, <source>Frontiers in Nutrition</source>. (<year>2022</year>) <volume>9</volume>, Available from: March 2024 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.frontiersin.org/articles/10.3389/fnut.2022.844413" ext-link-type="uri">https://www.frontiersin.org/articles/10.3389/fnut.2022.844413</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnut.2022.844413</pub-id><pub-id pub-id-type="pmcid">PMC9001910</pub-id><pub-id pub-id-type="pmid">35425799</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Verma</surname>
+<given-names>V. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Dash</surname>
+<given-names>U.</given-names>
+</string-name>, <article-title>Assessing the Household Economic Burden of Non-Communicable Diseases in India: Evidence From Repeated Cross-Sectional Surveys</article-title>, <source>BMC Public Health</source>. (<year>2021</year>) <volume>21</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12889-021-10828-3</pub-id>, 33962625.<pub-id pub-id-type="pmcid">PMC8106177</pub-id><pub-id pub-id-type="pmid">33962625</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Sivasankaran</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Thankappan</surname>
+<given-names>K. R.</given-names>
+</string-name>, <article-title>Prevention of Non-Communicable Diseases Requires a Life Course Approach: A Case Study From Kerala</article-title>, <source>Indian Journal of Medical Research</source>. (<year>2013</year>) <volume>137</volume>, no. 5, <fpage>874</fpage>–<lpage>877</lpage>, 23760370.<pub-id pub-id-type="pmid">23760370</pub-id>
+<pub-id pub-id-type="pmcid">PMC3734676</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Soman</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>Dietary Habits and Selected Noncommunicable Disease Risk Factors Among Middle-Aged Adults in Rural Kerala</article-title>, <source>International Journal of Community Medicine and Public Health</source>. (<year>2023</year>) <volume>10</volume>, no. 6, <fpage>2234</fpage>–<lpage>2239</lpage>.</mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Moosaie</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ghaemi</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mechanick</surname>
+<given-names>J. I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shadnoush</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Firouzabadi</surname>
+<given-names>F. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kermanchi</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poopak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Esteghamati</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Forouzanfar</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fatemi Abhari</surname>
+<given-names>S. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mansournia</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khosravi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gholami</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nakhjavani</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Esteghamati</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Obesity and Diabetic Complications: A Study From the Nationwide Diabetes Report of the National Program for Prevention and Control of Diabetes (NPPCD-2021) Implications for Action on Multiple Scales</article-title>, <source>Primary Care Diabetes</source>. (<year>2022</year>) <volume>16</volume>, no. 3, <fpage>422</fpage>–<lpage>429</lpage>, <pub-id pub-id-type="doi">10.1016/j.pcd.2022.03.009</pub-id>, 35396199.<pub-id pub-id-type="pmid">35396199</pub-id>
+</mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="miscellaneous" id="cit-0012">
+<article-title>National, State and Union Territory, and District Fact Sheets 2019-21 National Family Health Survey NFHS5 (English)</article-title>, Available from: November 2025 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://dhsprogram.com/publications/publication-OF43-Other-Fact-Sheets.cfm" ext-link-type="uri">https://dhsprogram.com/publications/publication-OF43-Other-Fact-Sheets.cfm</ext-link>.</mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="miscellaneous" id="cit-0013">
+<string-name name-style="western">
+<surname>Joshi</surname>
+<given-names>K. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bera</surname>
+<given-names>O. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jasani</surname>
+<given-names>K. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gohel</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sheth</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Urban-Rural Health Transitions in India: A Comprehensive Review of Non-Communicable Disease Trends and Risk Landscapes. Cureus</article-title>, <year>2025</year>, Available from: October 2025 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cureus.com/articles/392251-urban-rural-health-transitions-in-india-a-comprehensive-review-of-non-communicable-disease-trends-and-risk-landscapes" ext-link-type="uri">https://cureus.com/articles/392251-urban-rural-health-transitions-in-india-a-comprehensive-review-of-non-communicable-disease-trends-and-risk-landscapes</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.90030</pub-id><pub-id pub-id-type="pmcid">PMC12431961</pub-id><pub-id pub-id-type="pmid">40951108</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Joy</surname>
+<given-names>T. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>George</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Paul</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Renjini</surname>
+<given-names>B. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rakesh</surname>
+<given-names>P. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sreedevi</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Assessment of Vaccine Coverage and Associated Factors Among Children in Urban Agglomerations of Kochi, Kerala</article-title>, <source>Journal of Family Medicine and Primary</source>. (<year>2019</year>) <volume>8</volume>, no. 1, <fpage>91</fpage>–<lpage>96</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/jfmpc.jfmpc_276_18</pub-id><pub-id pub-id-type="pmcid">PMC6396615</pub-id><pub-id pub-id-type="pmid">30911486</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="miscellaneous" id="cit-0015">
+<string-name name-style="western">
+<surname>Invest Uttar Pradesh &amp; Government of India</surname>
+</string-name>, <article-title>Decoding Indian Cities: Classifications in Tier I, II, III, IV</article-title>, <year>2023</year>, Available from: January 2026 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://invest.up.gov.in/wp-content/uploads/2023/06/decoding_270623.pdf" ext-link-type="uri">https://invest.up.gov.in/wp-content/uploads/2023/06/decoding_270623.pdf</ext-link>.</mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Budreviciute</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Damiati</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sabir</surname>
+<given-names>D. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Onder</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schuller-Goetzburg</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Plakys</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Katileviciute</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Khoja</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kodzius</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Management and Prevention Strategies for Non-Communicable Diseases (NCDs) and Their Risk Factors</article-title>, <source>Front Public Health</source>. (<year>2020</year>) <volume>8</volume>, <elocation-id>574111</elocation-id>.<pub-id pub-id-type="pmid">33324597</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpubh.2020.574111</pub-id><pub-id pub-id-type="pmcid">PMC7726193</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Szakály</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kontor</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kovács</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Popp</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pető</surname>
+<given-names>K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Polereczki</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Adaptation of the Food Choice Questionnaire: The Case of Hungary</article-title>, <source>British Food Journal</source>. (<year>2018</year>) <volume>120</volume>, no. 7, <fpage>1474</fpage>–<lpage>1488</lpage>, <pub-id pub-id-type="doi">10.1108/BFJ-07-2017-0404</pub-id>, 2-s2.0-85050686269, 30166648.<pub-id pub-id-type="pmid">30166648</pub-id>
+<pub-id pub-id-type="pmcid">PMC6091656</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Kodali</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Telaprolu</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Food Label and Its Influence on Consumer Buying Behavior: A Review of Research Studies</article-title>, <source>International Journal of Science and Research</source>. (<year>2018</year>) <volume>7</volume>, no. 6.</mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Mediratta</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Mathur</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Determinants of Food Choices Among Adults (20–40 Years Old) Residing in Delhi, India</article-title>, <source>Current Developments in Nutrition</source>. (<year>2023</year>) <volume>7</volume>, no. 2, <elocation-id>100029</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cdnut.2023.100029</pub-id>, 37180083.<pub-id pub-id-type="pmid">37180083</pub-id>
+<pub-id pub-id-type="pmcid">PMC10111585</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Imtiyaz</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Soni</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Yukongdi</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>Role of Sensory Appeal, Nutritional Quality, Safety, and Health Determinants on Convenience Food Choice in an Academic Environment</article-title>, <source>Foods</source>. (<year>2021</year>) <volume>10</volume>, no. 2.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/foods10020345</pub-id><pub-id pub-id-type="pmcid">PMC7916031</pub-id><pub-id pub-id-type="pmid">33562836</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Vemula</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gavaravarapu</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mendu</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mathur</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Avula</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Use of Food Label Information by Urban Consumers in India - A Study Among Supermarket Shoppers</article-title>, <source>Public Health Nutrition</source>. (<year>2014</year>) <volume>17</volume>, no. 9, <fpage>2104</fpage>–<lpage>2114</lpage>, <pub-id pub-id-type="doi">10.1017/S1368980013002231</pub-id>, 2-s2.0-84905280891, 23965761.<pub-id pub-id-type="pmid">23965761</pub-id>
+<pub-id pub-id-type="pmcid">PMC11108719</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Mor</surname>
+<given-names>K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sethia</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Changing Consumption Basket in Rural and Urban Areas–A Journey From Conventional Food to Convenience Food</article-title>, <source>Pacific Business Review International</source>. (<year>2018</year>) <volume>10</volume>, no. 10.</mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>Donga</surname>
+<given-names>G.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>A Review of Research Studies on Factors Affecting Consumers′ Use of Nutritional Labels</article-title>, <source>Nutrition &amp; Food Science International Journal</source>. (<year>2018</year>) <volume>7</volume>, no. 3, <fpage>1</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Misra</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Knowledge, Attitudes, and Label Use Among College Students</article-title>, <source>Journal of the American Dietetic Association</source>. (<year>2007</year>) <volume>107</volume>, no. 12, <fpage>2130</fpage>–<lpage>2134</lpage>, 18060900.<pub-id pub-id-type="pmid">18060900</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jada.2007.09.001</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="miscellaneous" id="cit-0025">
+<string-name name-style="western">
+<surname>Samanta</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Factors Influencing Food Choice Among Urban Indian Young Adults</article-title>, Available from: March 2024 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.academia.edu/14529226/Factors_Influencing_Food_Choice_among_urban_indian_young_adults" ext-link-type="uri">https://www.academia.edu/14529226/Factors_Influencing_Food_Choice_among_urban_indian_young_adults</ext-link>.</mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Priya</surname>
+<given-names>K. M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Alur</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Analyzing Consumer Behaviour Towards Food and Nutrition Labeling: A Comprehensive Review</article-title>, <source>Heliyon</source>. (<year>2023</year>) <volume>9</volume>, no. 9, <elocation-id>e19401</elocation-id>.<pub-id pub-id-type="pmid">37681180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.heliyon.2023.e19401</pub-id><pub-id pub-id-type="pmcid">PMC10480642</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>L.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Cassady</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>The Effects of Nutrition Knowledge on Food Label Use. A Review of the Literature</article-title>, <source>Appetite</source>. (<year>2015</year>) <volume>92</volume>, <fpage>207</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="pmid">26025086</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.appet.2015.05.029</pub-id><pub-id pub-id-type="pmcid">PMC4499482</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="miscellaneous" id="cit-0028">
+<string-name name-style="western">
+<surname>PopulationStatistics22.pdf</surname>
+</string-name>, Available from: November 2025 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://mospi.gov.in/sites/default/files/publication_reports/women-men22/PopulationStatistics22.pdf" ext-link-type="uri">https://mospi.gov.in/sites/default/files/publication_reports/women-men22/PopulationStatistics22.pdf</ext-link>.</mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Mathiharan</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Law on Consent and Confidentiality in India: A Need for Clarity</article-title>, <source>National medical journal of India</source>. (<year>2014</year>) <volume>27</volume>, no. 1, <fpage>39</fpage>–<lpage>42</lpage>, 25403126.<pub-id pub-id-type="pmid">25403126</pub-id>
+</mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Mukku</surname>
+<given-names>S. S. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Harbishettar</surname>
+<given-names>V.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sivakumar</surname>
+<given-names>P. T.</given-names>
+</string-name>, <article-title>Psychological Morbidity After Job Retirement: A Review</article-title>, <source>Asian Journal of Psychiatry</source>. (<year>2018</year>) <volume>1</volume>, <fpage>58</fpage>–<lpage>63</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ajp.2018.08.003</pub-id><pub-id pub-id-type="pmid">30130665</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Cannoosamy</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pugo Gunsam</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jeewon</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Consumer Knowledge and Attitudes Toward Nutritional Labels</article-title>, <source>Journal of Nutrition Education and Behavior</source>. (<year>2014</year>) <volume>46</volume>, no. 5, <fpage>334</fpage>–<lpage>340</lpage>, <pub-id pub-id-type="doi">10.1016/j.jneb.2014.03.010</pub-id>, 2-s2.0-84944451138, 24933235.<pub-id pub-id-type="pmid">24933235</pub-id>
+</mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Robert</surname>
+<given-names>S. D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Chandran</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Survey on Consumer Knowledge and Use of Food Labels</article-title>, <source>International Journal of Health Sciences and Research</source>. (<year>2017</year>) <volume>7</volume>, no. 10.</mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="book" id="cit-0033">
+<string-name name-style="western">
+<surname>Verma</surname>
+<given-names>S.</given-names>
+</string-name>, <source>Exploring Purchase Intentions of Packaged Food Based on Front of Package Label (FOPL) Among Adult Consumers in Chandigarh: A Cross Sectional Study</source>, <year>2024</year>, <publisher-name>Clinical Nutrition and Hospital Dietetics</publisher-name>.</mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="miscellaneous" id="cit-0034">
+<string-name name-style="western">
+<surname>Rao</surname>
+<given-names>S. V.</given-names>
+</string-name>, <article-title>Perception of Health Food Labels and Factors Influencing Consumer Perception. University</article-title>, <year>2019</year>, Available from: April 2024 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://shodhganga.inflibnet.ac.in:8443/jspui/handle/10603/259964" ext-link-type="uri">https://shodhganga.inflibnet.ac.in:8443/jspui/handle/10603/259964</ext-link>.</mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Kaur</surname>
+<given-names>S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>D. A.</given-names>
+</string-name>, <article-title>Assessment of Knowledge, Attitude and Practice (KAP) Vis-a-Vis Food Labels</article-title>, <source>PUSA Journal of Hospitality and Applied Sciences</source>. (<year>2020</year>) <volume>6</volume>, <fpage>58</fpage>–<lpage>71</lpage>.</mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Steptoe</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pollard</surname>
+<given-names>T. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wardle</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Development of a Measure of the Motives Underlying the Selection of Food: The Food Choice Questionnaire</article-title>, <source>Appetite</source>. (<year>1995</year>) <volume>25</volume>, no. 3, <fpage>267</fpage>–<lpage>284</lpage>, 8746966.<pub-id pub-id-type="pmid">8746966</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/appe.1995.0061</pub-id></mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Chaudhury</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Determinants of Consumer Behavior in Buying RTE Foods</article-title>, <source>Journal of Business and Retail Management Research</source>. (<year>2010</year>) <volume>5</volume>, no. 1, <fpage>22</fpage>–<lpage>31</lpage>.</mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Reynolds</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Treu</surname>
+<given-names>J. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Njike</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walker</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Katz</surname>
+<given-names>C. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Katz</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>The Validation of a Food Label Literacy Questionnaire for Elementary School Children</article-title>, <source>Journal of Nutrition Education and Behavior</source>. (<year>2012</year>) <volume>44</volume>, no. 3, <fpage>262</fpage>–<lpage>266</lpage>, <pub-id pub-id-type="doi">10.1016/j.jneb.2011.09.006</pub-id>, 2-s2.0-84863414073, 22406011.<pub-id pub-id-type="pmid">22406011</pub-id>
+</mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="book" id="cit-0039">
+<string-name name-style="western">
+<surname>George</surname>
+<given-names>T.</given-names>
+</string-name>, <source>Knowledge, attitude and practices study on consumer awareness on food labelling</source>, <year>2021</year>, <publisher-name>Ernakulam: St. Teresa’s College (Autonomous)</publisher-name>, http://117.239.78.102:8080/jspui/handle/123456789/2151.</mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="miscellaneous" id="cit-0040">
+<string-name name-style="western">
+<surname>Mathew</surname>
+<given-names>S. S.</given-names>
+</string-name>, <article-title>Labour Market ‘Inclusion’ in an Era of Economic Growth: A Case of Women Workers in Kerala, India</article-title>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ihdindia.org/sarnet/module1/ShalinaSusanMathewSARNETPaperRevised.pdf" ext-link-type="uri">https://ihdindia.org/sarnet/module1/ShalinaSusanMathewSARNETPaperRevised.pdf</ext-link>.</mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Pandey</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Purchasing Intentions of Women Toward Processed Food</article-title>, <source>International Journal of Science and Research Archive</source>. (<year>2023</year>) <volume>8</volume>, no. 1, <fpage>445</fpage>–<lpage>453</lpage>.</mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Palaniammal</surname>
+<given-names>V.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Madan</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>A Study on Consumer Buying Behavior Towards Ready-to-Eat Food Products in Vellore District</article-title>, <source>International Journal of Engineering Researches and Management Studies</source>. (<year>2017</year>) <volume>4</volume>, no. 8, <fpage>102</fpage>–<lpage>110</lpage>.</mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Glover</surname>
+<given-names>D.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sumberg</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Youth and Food Systems Transformation</article-title>, <source>Frontiers in Sustainable Food Systems</source>. (<year>2020</year>) <volume>4</volume>, Available from: January 2026 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.00101/full" ext-link-type="uri">https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.00101/full</ext-link>.</mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Joseph</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>S. T.</given-names>
+</string-name>, <article-title>Food Label Reading Habits and Their Correlations With Food Choice Motives Among Young Consumers During the Transition to the Endemic Phase of COVID-19</article-title>, <source>Measurement: Food</source>. (<year>2023</year>) <volume>12</volume>, <elocation-id>100115</elocation-id>.</mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Kamarudin</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Poh</surname>
+<given-names>B. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yahya</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Nor</surname>
+<given-names>N. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sharif</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Talib</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Food Label Literacy Among Malaysian School Adolescents: A Prevalence Study</article-title>, <source>Plos One</source>. (<year>2025</year>) <volume>20</volume>, no. 5, <elocation-id>e0324142</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0324142</pub-id>, 40440613.<pub-id pub-id-type="pmid">40440613</pub-id>
+<pub-id pub-id-type="pmcid">PMC12122031</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Nayga</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Determinants of Consumers′ Use of Nutritional Information on Food Packages</article-title>, <source>Agricultural and Applied Economics</source>. (<year>1996</year>) <volume>28</volume>, no. 2, <fpage>303</fpage>–<lpage>312</lpage>.</mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Hess</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Visschers</surname>
+<given-names>V. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Siegrist</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>The Role of Health-Related, Motivational and Sociodemographic Aspects in Predicting Food Label Use: A Comprehensive Study</article-title>, <source>Public Health Nutrition</source>. (<year>2012</year>) <volume>15</volume>, no. 3, <fpage>407</fpage>–<lpage>414</lpage>, <pub-id pub-id-type="doi">10.1017/S136898001100156X</pub-id>, 2-s2.0-84856323317, 21752310.<pub-id pub-id-type="pmid">21752310</pub-id>
+</mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Flagg</surname>
+<given-names>L. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sen</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kilgore</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Locher</surname>
+<given-names>J. L.</given-names>
+</string-name>, <article-title>The Influence of Gender, Age, Education and Household Size on Meal Preparation and Food Shopping Responsibilities</article-title>, <source>Public Health Nutrition</source>. (<year>2014</year>) <volume>17</volume>, no. 9, <fpage>2061</fpage>–<lpage>2070</lpage>, <pub-id pub-id-type="doi">10.1017/S1368980013002267</pub-id>, 2-s2.0-84905247918, 23988018.<pub-id pub-id-type="pmid">23988018</pub-id>
+<pub-id pub-id-type="pmcid">PMC3858465</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Kapur</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Roles of Women in Promoting Well-Being of Families and Communities</article-title>, <source>ResearchGate</source>. (<year>2023</year>) https://www.researchgate.net/publication/376046558_Roles_of_Women_in_promoting_Well-being_of_Families_and_Communities.</mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Pollard</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Steptoe</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wardle</surname>
+<given-names>J.</given-names>
+</string-name>, <article-title>Motives Underlying Healthy Eating: Using the Food Choice Questionnaire to Explain Variation in Dietary Intake</article-title>, <source>Journal of Biosocial Science</source>. (<year>1998</year>) <volume>30</volume>, no. 2, <fpage>165</fpage>–<lpage>179</lpage>, 9746823.<pub-id pub-id-type="pmid">9746823</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/s0021932098001655</pub-id></mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Mehanna</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ashour</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Tawfik</surname>
+<given-names>M. D.</given-names>
+</string-name>, <article-title>Public Awareness, Attitude, and Practice Regarding Food Labeling, Alexandria, Egypt</article-title>, <source>BMC Nutrition</source>. (<year>2024</year>) <volume>10</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s40795-023-00770-5</pub-id>, 38243333.<pub-id pub-id-type="pmcid">PMC10797718</pub-id><pub-id pub-id-type="pmid">38243333</pub-id></mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cit-0052">
+<string-name name-style="western">
+<surname>Jain</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gomathi</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kar</surname>
+<given-names>S. S.</given-names>
+</string-name>, <article-title>Consumer Awareness and Status of Food Labeling in Selected Supermarkets of Puducherry: An Exploratory Study</article-title>, <source>International Journal of Advanced Medical and Health Research</source>. (<year>2018</year>) <volume>5</volume>, no. 1, <fpage>36</fpage>–<lpage>40</lpage>.</mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Miller</surname>
+<given-names>L. M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cassady</surname>
+<given-names>D. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Applegate</surname>
+<given-names>E. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Beckett</surname>
+<given-names>L. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gibson</surname>
+<given-names>T. N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ellwood</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Relationships Among Food Label Use, Motivation, and Dietary Quality</article-title>, <source>Nutrients</source>. (<year>2015</year>) <volume>7</volume>, no. 2, <fpage>1068</fpage>–<lpage>1080</lpage>, <pub-id pub-id-type="doi">10.3390/nu7021068</pub-id>, 2-s2.0-84922489374, 25665157.<pub-id pub-id-type="pmid">25665157</pub-id>
+<pub-id pub-id-type="pmcid">PMC4344575</pub-id></mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Weng</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>Y. Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lord</surname>
+<given-names>A. Y. Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>H. H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>W. H.</given-names>
+</string-name>, <article-title>The Application of Traffic-Light Food Labelling in a Worksite Canteen Intervention in Taiwan</article-title>, <source>Public Health</source>. (<year>2017</year>) <volume>150</volume>, <fpage>17</fpage>–<lpage>25</lpage>, <pub-id pub-id-type="doi">10.1016/j.puhe.2017.04.005</pub-id>, 2-s2.0-85020377753, 28622567.<pub-id pub-id-type="pmid">28622567</pub-id>
+</mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cit-0055">
+<string-name name-style="western">
+<surname>Castagnoli</surname>
+<given-names>J. D. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Santos</surname>
+<given-names>E. F. D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Novello</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>How Interdisciplinary Interventions Can Improve the Educational Process of Children Regarding the Nutritional Labeling of Foods</article-title>, <source>Foods</source>. (<year>2023</year>) <volume>12</volume>, no. 23.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/foods12234290</pub-id><pub-id pub-id-type="pmcid">PMC10706482</pub-id><pub-id pub-id-type="pmid">38231747</pub-id></mixed-citation></ref><ref id="bib-0056"><label>56</label><mixed-citation publication-type="journal" id="cit-0056">
+<string-name name-style="western">
+<surname>Roberto</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ng</surname>
+<given-names>S. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ganderats-Fuentes</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hammond</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barquera</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jauregui</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Taillie</surname>
+<given-names>L. S.</given-names>
+</string-name>, <article-title>The Influence of Front-of-Package Nutrition Labeling on Consumer Behavior and Product Reformulation</article-title>, <source>Annual Review of Nutrition</source>. (<year>2021</year>) <volume>41</volume>, <fpage>529</fpage>–<lpage>550</lpage>, <pub-id pub-id-type="doi">10.1146/annurev-nutr-111120-094932</pub-id>, 34339293.<pub-id pub-id-type="pmid">34339293</pub-id></mixed-citation></ref><ref id="bib-0057"><label>57</label><mixed-citation publication-type="journal" id="cit-0057">
+<string-name name-style="western">
+<surname>John</surname>
+<given-names>K. T.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>K. S.</given-names>
+</string-name>, <article-title>Developmental Challenges to Internationalizing the Higher Education Sector: A Critical Inquiry of Business Schools in Kerala</article-title>, <source>Rajagiri Management Journal</source>. (<year>2023</year>) <volume>17</volume>, no. 1, <fpage>52</fpage>–<lpage>83</lpage>.</mixed-citation></ref><ref id="bib-0058"><label>58</label><mixed-citation publication-type="journal" id="cit-0058">
+<string-name name-style="western">
+<surname>Tilak</surname>
+<given-names>J. B. G.</given-names>
+</string-name>, <article-title>How Is Kerala Doing in Higher Education</article-title>, <source>Rajagiri Journal of Social Development</source>. (<year>2016</year>) <volume>8</volume>, no. 1, <fpage>3</fpage>–<lpage>18</lpage>.</mixed-citation></ref><ref id="bib-0059"><label>59</label><mixed-citation publication-type="journal" id="cit-0059">
+<string-name name-style="western">
+<surname>Jana</surname>
+<given-names>A.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Chattopadhyay</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Prevalence and Potential Determinants of Chronic Disease Among Elderly in India: Rural-Urban Perspectives</article-title>, <source>Plos One</source>. (<year>2022</year>) <volume>17</volume>, no. 3, <elocation-id>e0264937</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0264937</pub-id>, 35275937.<pub-id pub-id-type="pmid">35275937</pub-id>
+<pub-id pub-id-type="pmcid">PMC8916671</pub-id></mixed-citation></ref><ref id="bib-0060"><label>60</label><mixed-citation publication-type="journal" id="cit-0060">
+<string-name name-style="western">
+<surname>Jha</surname>
+<given-names>C.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>D. V.</given-names>
+</string-name>, <article-title>Effect of School-Based Nutrition Intervention on Food Label Related Knowledge and Practices of Children and Their Parents</article-title>, <source>Annals of the Romanian Society for Cell Biology</source>. (<year>2021</year>) <volume>25</volume>, no. 7.</mixed-citation></ref><ref id="bib-0061"><label>61</label><mixed-citation publication-type="journal" id="cit-0061">
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jia</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z.</given-names>
+</string-name>, <article-title>Effect Evaluation of Health Education Intervention on Nutrition Label for Community Residents in Shanghai</article-title>, <source>Journal of Hygiene Research</source>. (<year>2020</year>) <volume>49</volume>, no. 5, <fpage>744</fpage>–<lpage>754</lpage>, <pub-id pub-id-type="doi">10.19813/j.cnki.weishengyanjiu.2020.05.008</pub-id>, 33070817.<pub-id pub-id-type="pmid">33070817</pub-id>
+</mixed-citation></ref><ref id="bib-0062"><label>62</label><mixed-citation publication-type="journal" id="cit-0062">
+<string-name name-style="western">
+<surname>Moore</surname>
+<given-names>S. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Donnelly</surname>
+<given-names>J. K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cade</surname>
+<given-names>J. E.</given-names>
+</string-name>, <article-title>Effect of Educational Interventions on Understanding and Use of Nutrition Labels: A Systematic Review</article-title>, <source>Nutrients</source>. (<year>2018</year>) <volume>10</volume>, no. 10.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu10101432</pub-id><pub-id pub-id-type="pmcid">PMC6213388</pub-id><pub-id pub-id-type="pmid">30287766</pub-id></mixed-citation></ref><ref id="bib-0063"><label>63</label><mixed-citation publication-type="journal" id="cit-0063">
+<string-name name-style="western">
+<surname>Kollannoor-Samuel</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shebl</surname>
+<given-names>F. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Segura-Pérez</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chhabra</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vega-López</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pérez-Escamilla</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Effects of Food Label Use on Diet Quality and Glycemic Control Among Latinos With Type 2 Diabetes in a Community Health Worker–Supported Intervention</article-title>, <source>American Journal of Public Health</source>. (<year>2016</year>) <volume>106</volume>, no. 6, <fpage>1059</fpage>–<lpage>1066</lpage>, <pub-id pub-id-type="doi">10.2105/AJPH.2016.303091</pub-id>, 2-s2.0-84968879569, 27077337.<pub-id pub-id-type="pmid">27077337</pub-id>
+<pub-id pub-id-type="pmcid">PMC4880245</pub-id></mixed-citation></ref><ref id="bib-0064"><label>64</label><mixed-citation publication-type="journal" id="cit-0064">
+<string-name name-style="western">
+<surname>Naicker</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Shrestha</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Joshi</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Willett</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Spiegelman</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Workplace Cafeteria and Other Multicomponent Interventions to Promote Healthy Eating Among Adults: A Systematic Review</article-title>, <source>Preventive Medicine Reports</source>. (<year>2021</year>) <volume>22</volume>, <elocation-id>101333</elocation-id>.<pub-id pub-id-type="pmid">33732606</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pmedr.2021.101333</pub-id><pub-id pub-id-type="pmcid">PMC7937753</pub-id></mixed-citation></ref><ref id="bib-0065"><label>65</label><mixed-citation publication-type="journal" id="cit-0065">
+<string-name name-style="western">
+<surname>Mansilla</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stancu</surname>
+<given-names>V.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stickel</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Grasso</surname>
+<given-names>S.</given-names>
+</string-name>, <article-title>Increasing Food Labelling Awareness Through a Massive Open Online Course (MOOC)</article-title>, <source>Nutrition Bulletin</source>. (<year>2021</year>) <volume>46</volume>, no. 4, <fpage>443</fpage>–<lpage>450</lpage>.</mixed-citation></ref><ref id="bib-0066"><label>66</label><mixed-citation publication-type="journal" id="cit-0066">
+<string-name name-style="western">
+<surname>Sucharitha</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Harini</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Mathangi</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Smart4Health–Apps as Health Promotion Tool: Awareness of Food (Nutritive Value) Apps and Usage in Purchasing Pre-Packaged Food Products Among Consumers in Urban Chennai</article-title>, <source>International Journal of Scientific Research</source>. (<year>2017</year>) <volume>6</volume>, no. 12, <fpage>1</fpage>–<lpage>7</lpage>.</mixed-citation></ref><ref id="bib-0067"><label>67</label><mixed-citation publication-type="miscellaneous" id="cit-0067">
+<string-name name-style="western">
+<surname>Banerjee</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mendu</surname>
+<given-names>V. V. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Korrapati</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gavaravarapu</surname>
+<given-names>S. M.</given-names>
+</string-name>, <article-title>Calorie Counting Smart Phone Apps: Effectiveness in Nutritional Awareness, Lifestyle Modification and Weight Management Among Young Indian Adults</article-title>, Health Informatics Journal 2019 Available from: January 2026 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://journals.sagepub.com/doi/full/10.1177/1460458219852531" ext-link-type="uri">https://journals.sagepub.com/doi/full/10.1177/1460458219852531</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1460458219852531</pub-id><pub-id pub-id-type="pmid">31195885</pub-id></mixed-citation></ref><ref id="bib-0068"><label>68</label><mixed-citation publication-type="journal" id="cit-0068">
+<string-name name-style="western">
+<surname>Dunford</surname>
+<given-names>E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Trevena</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Goodsell</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ng</surname>
+<given-names>K. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Webster</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Millis</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hugueniot</surname>
+<given-names>O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Neal</surname>
+<given-names>B.</given-names>
+</string-name>, <article-title>FoodSwitch: A Mobile Phone App to Enable Consumers to Make Healthier Food Choices and Crowdsourcing of National Food Composition Data</article-title>, <source>JMIR MHealth UHealth</source>. (<year>2014</year>) <volume>2</volume>, no. 3, <elocation-id>e3230</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2196/mhealth.3230</pub-id><pub-id pub-id-type="pmcid">PMC4147708</pub-id><pub-id pub-id-type="pmid">25147135</pub-id></mixed-citation></ref><ref id="bib-0069"><label>69</label><mixed-citation publication-type="miscellaneous" id="cit-0069">
+<article-title>Now You Can Click, Scan to See the Hidden Truth About Packaged Food</article-title>, Times of India2025 Available from: January 2026 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/now-you-can-click-scan-to-see-the-hidden-truth-about-packaged-food/articleshow/121773886.cms" ext-link-type="uri">https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/now-you-can-click-scan-to-see-the-hidden-truth-about-packaged-food/articleshow/121773886.cms</ext-link>.</mixed-citation></ref><ref id="bib-0070"><label>70</label><mixed-citation publication-type="miscellaneous" id="cit-0070">
+<string-name name-style="western">
+<surname>SpeakIn</surname>
+</string-name>, <article-title>Label Padhega India’ Sparks Nationwide Food Literacy Movement</article-title>, <year>2024</year>, Available from: November 2025 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.speakin.co/edit/label-padhega-india-sparks-nationwide-food-literacy-movement/" ext-link-type="uri">https://www.speakin.co/edit/label-padhega-india-sparks-nationwide-food-literacy-movement/</ext-link>.</mixed-citation></ref><ref id="bib-0071"><label>71</label><mixed-citation publication-type="journal" id="cit-0071">
+<string-name name-style="western">
+<surname>Kukreja</surname>
+<given-names>N.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Patil</surname>
+<given-names>P. C.</given-names>
+</string-name>, <article-title>An Overview of Ultra-Processed Food (UPF) Brand Regulations in India</article-title>, <source>International Journal of Scientific Harmonization of Digital Horizons</source>. (<year>2025</year>) <volume>1</volume>.</mixed-citation></ref><ref id="bib-0072"><label>72</label><mixed-citation publication-type="journal" id="cit-0072">
+<string-name name-style="western">
+<surname>Pahlani</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Narendra Talati</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lopez-Arana</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Narayanan</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Food Labelling in India: A Scoping Review of Consumer Engagement, Comprehension, and Purchase Behaviour</article-title>, <source>Global Health Action</source>. (<year>2025</year>) <volume>18</volume>, no. 1, <elocation-id>2574132</elocation-id>.<pub-id pub-id-type="pmid">41216757</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/16549716.2025.2574132</pub-id><pub-id pub-id-type="pmcid">PMC12608109</pub-id></mixed-citation></ref><ref id="bib-0073"><label>73</label><mixed-citation publication-type="journal" id="cit-0073">
+<string-name name-style="western">
+<surname>Kansal</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Raj</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pedapanga</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Worsley</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rathi</surname>
+<given-names>N.</given-names>
+</string-name>, <article-title>Indian Adolescents′ Perceptions of Packaged Food and Food Labels-A Qualitative Inquiry</article-title>, <source>Appetite</source>. (<year>2023</year>) <volume>180</volume>, <elocation-id>106342</elocation-id>.<pub-id pub-id-type="pmid">36223859</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.appet.2022.106342</pub-id></mixed-citation></ref><ref id="bib-0074"><label>74</label><mixed-citation publication-type="journal" id="cit-0074">
+<string-name name-style="western">
+<surname>Prinja</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jeet</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Validity of Self-Reported Morbidity</article-title>, <source>Indian Journal of Medical Research</source>. (<year>2012</year>) <volume>136</volume>, no. 5, <fpage>722</fpage>–<lpage>724</lpage>.<pub-id pub-id-type="pmid">23287117</pub-id>
+<pub-id pub-id-type="pmcid">PMC3573591</pub-id></mixed-citation></ref></ref-list><app-group><app id="app-0001" content-type="appendix"><sec id="sec-0024"><title>Appendix 1</title><table-wrap position="anchor" id="tbl-0007" content-type="Table" orientation="portrait"><label>Table A1</label><caption><p>Number of clusters required from each zone.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Sl. no.</th><th align="center" rowspan="1" colspan="1">Zone</th><th align="center" rowspan="1" colspan="1">Number of divisions</th><th align="center" rowspan="1" colspan="1">Total population</th><th align="center" rowspan="1" colspan="1">Number of clusters</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1.</td><td align="center" rowspan="1" colspan="1">Edapally</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">133,146</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">2.</td><td align="center" rowspan="1" colspan="1">Vyttila</td><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">109,789</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="left" rowspan="1" colspan="1">3.</td><td align="center" rowspan="1" colspan="1">Central and Pachalam</td><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">124,620</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">4.</td><td align="center" rowspan="1" colspan="1">Fort Kochi and Mattancherry</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">168,591</td><td align="center" rowspan="1" colspan="1">9</td></tr><tr><td align="left" rowspan="1" colspan="1">5.</td><td align="center" rowspan="1" colspan="1">Palluruthy</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">97,407</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td colspan="2" align="left" rowspan="1">Total</td><td align="center" rowspan="1" colspan="1">74</td><td align="center" rowspan="1" colspan="1">633,553</td><td align="center" rowspan="1" colspan="1">34</td></tr></tbody></table></table-wrap></sec><sec id="sec-0025"><title>Appendix 2</title><table-wrap position="anchor" id="tbl-0008" content-type="Table" orientation="portrait"><label>Table A2</label><caption><p>Divisions selected for survey using probability proportional to sample size sampling.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Zone</th><th align="center" rowspan="1" colspan="1">Division no.</th><th align="center" rowspan="1" colspan="1">Division name</th><th align="center" rowspan="1" colspan="1">Total population</th><th align="center" rowspan="1" colspan="1">Cumulative population</th><th align="center" rowspan="1" colspan="1">Identified cluster</th><th align="center" rowspan="1" colspan="1">Cluster no.</th></tr></thead><tbody><tr><td rowspan="15" align="left" colspan="1">Edapally</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">Elamakkara North</td><td align="center" rowspan="1" colspan="1">8547</td><td align="center" rowspan="1" colspan="1">8547</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">34</td><td align="center" rowspan="1" colspan="1">Puthukalavattom</td><td align="center" rowspan="1" colspan="1">9034</td><td align="center" rowspan="1" colspan="1">17,581</td><td align="center" rowspan="1" colspan="1">13,981</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">35</td><td align="center" rowspan="1" colspan="1">Ponekkara</td><td align="center" rowspan="1" colspan="1">8757</td><td align="center" rowspan="1" colspan="1">26,338</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">36</td><td align="center" rowspan="1" colspan="1">Kunnumpuram</td><td align="center" rowspan="1" colspan="1">7589</td><td align="center" rowspan="1" colspan="1">33,927</td><td align="center" rowspan="1" colspan="1">32,615</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="center" rowspan="1" colspan="1">37</td><td align="center" rowspan="1" colspan="1">Edapally</td><td align="center" rowspan="1" colspan="1">9183</td><td align="center" rowspan="1" colspan="1">43,110</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">38</td><td align="center" rowspan="1" colspan="1">Devankulangara</td><td align="center" rowspan="1" colspan="1">8634</td><td align="center" rowspan="1" colspan="1">51,744</td><td align="center" rowspan="1" colspan="1">51,249</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="center" rowspan="1" colspan="1">39</td><td align="center" rowspan="1" colspan="1">Karukappilli</td><td align="center" rowspan="1" colspan="1">7638</td><td align="center" rowspan="1" colspan="1">59,382</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">40</td><td align="center" rowspan="1" colspan="1">Mamangalam</td><td align="center" rowspan="1" colspan="1">5770</td><td align="center" rowspan="1" colspan="1">65,152</td><td align="center" rowspan="1" colspan="1">69,883</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="center" rowspan="1" colspan="1">41</td><td align="center" rowspan="1" colspan="1">Padivattom</td><td align="center" rowspan="1" colspan="1">11,745</td><td align="center" rowspan="1" colspan="1">76,897</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">42</td><td align="center" rowspan="1" colspan="1">Vennala</td><td align="center" rowspan="1" colspan="1">9708</td><td align="center" rowspan="1" colspan="1">86,605</td><td align="center" rowspan="1" colspan="1">88,517</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="center" rowspan="1" colspan="1">43</td><td align="center" rowspan="1" colspan="1">Palarivattom</td><td align="center" rowspan="1" colspan="1">9354</td><td align="center" rowspan="1" colspan="1">95,959</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">44</td><td align="center" rowspan="1" colspan="1">Karanakodam</td><td align="center" rowspan="1" colspan="1">8582</td><td align="center" rowspan="1" colspan="1">104,541</td><td align="center" rowspan="1" colspan="1">107,151</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="center" rowspan="1" colspan="1">70</td><td align="center" rowspan="1" colspan="1">Kaloor North</td><td align="center" rowspan="1" colspan="1">8968</td><td align="center" rowspan="1" colspan="1">113,509</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">71</td><td align="center" rowspan="1" colspan="1">Elamakkara</td><td align="center" rowspan="1" colspan="1">7881</td><td align="center" rowspan="1" colspan="1">121,390</td><td align="center" rowspan="1" colspan="1">125,785</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="center" rowspan="1" colspan="1">72</td><td align="center" rowspan="1" colspan="1">Pottakuzhi</td><td align="center" rowspan="1" colspan="1">11,756</td><td align="center" rowspan="1" colspan="1">133,146</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="14" align="left" colspan="1">Vyttila</td><td align="center" rowspan="1" colspan="1">45</td><td align="center" rowspan="1" colspan="1">Thammanam</td><td align="center" rowspan="1" colspan="1">9938</td><td align="center" rowspan="1" colspan="1">9938</td><td align="center" rowspan="1" colspan="1">11,390</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">46</td><td align="center" rowspan="1" colspan="1">Chakkaraparambu</td><td align="center" rowspan="1" colspan="1">6557</td><td align="center" rowspan="1" colspan="1">16,495</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">Chalikkavattom</td><td align="center" rowspan="1" colspan="1">4952</td><td align="center" rowspan="1" colspan="1">21,447</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">48</td><td align="center" rowspan="1" colspan="1">Ponnurunni East</td><td align="center" rowspan="1" colspan="1">9126</td><td align="center" rowspan="1" colspan="1">30,573</td><td align="center" rowspan="1" colspan="1">30,024</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="center" rowspan="1" colspan="1">49</td><td align="center" rowspan="1" colspan="1">Vyttila</td><td align="center" rowspan="1" colspan="1">7524</td><td align="center" rowspan="1" colspan="1">38,097</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">50</td><td align="center" rowspan="1" colspan="1">Chambakkara</td><td align="center" rowspan="1" colspan="1">8024</td><td align="center" rowspan="1" colspan="1">46,121</td><td align="center" rowspan="1" colspan="1">48,658</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="center" rowspan="1" colspan="1">51</td><td align="center" rowspan="1" colspan="1">Poonithura</td><td align="center" rowspan="1" colspan="1">8935</td><td align="center" rowspan="1" colspan="1">55,056</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">52</td><td align="center" rowspan="1" colspan="1">Vyttila Janatha</td><td align="center" rowspan="1" colspan="1">10,726</td><td align="center" rowspan="1" colspan="1">65,782</td><td align="center" rowspan="1" colspan="1">67,292</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="center" rowspan="1" colspan="1">53</td><td align="center" rowspan="1" colspan="1">Ponnurunni</td><td align="center" rowspan="1" colspan="1">5119</td><td align="center" rowspan="1" colspan="1">70,901</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">54</td><td align="center" rowspan="1" colspan="1">Elamkulam</td><td align="center" rowspan="1" colspan="1">6279</td><td align="center" rowspan="1" colspan="1">77,180</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">55</td><td align="center" rowspan="1" colspan="1">Girinagar</td><td align="center" rowspan="1" colspan="1">11,267</td><td align="center" rowspan="1" colspan="1">88,447</td><td align="center" rowspan="1" colspan="1">85,926</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="center" rowspan="1" colspan="1">56</td><td align="center" rowspan="1" colspan="1">Panampilly Nagar</td><td align="center" rowspan="1" colspan="1">7933</td><td align="center" rowspan="1" colspan="1">96,380</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">57</td><td align="center" rowspan="1" colspan="1">Kadavanthra</td><td align="center" rowspan="1" colspan="1">5522</td><td align="center" rowspan="1" colspan="1">101,902</td><td align="center" rowspan="1" colspan="1">104,560</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="center" rowspan="1" colspan="1">63</td><td align="center" rowspan="1" colspan="1">Gandhinagar</td><td align="center" rowspan="1" colspan="1">7887</td><td align="center" rowspan="1" colspan="1">109,789</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="15" align="left" colspan="1">Central and Pachalam</td><td align="center" rowspan="1" colspan="1">31</td><td align="center" rowspan="1" colspan="1">Vaduthala West</td><td align="center" rowspan="1" colspan="1">9025</td><td align="center" rowspan="1" colspan="1">9025</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">Vaduthala East</td><td align="center" rowspan="1" colspan="1">7795</td><td align="center" rowspan="1" colspan="1">16,892</td><td align="center" rowspan="1" colspan="1">14,150</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">58</td><td align="center" rowspan="1" colspan="1">Konthuruthy</td><td align="center" rowspan="1" colspan="1">9973</td><td align="center" rowspan="1" colspan="1">26,793</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">59</td><td align="center" rowspan="1" colspan="1">Thevara</td><td align="center" rowspan="1" colspan="1">4569</td><td align="center" rowspan="1" colspan="1">31,362</td><td align="center" rowspan="1" colspan="1">32,784</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="center" rowspan="1" colspan="1">60</td><td align="center" rowspan="1" colspan="1">Perumanoor</td><td align="center" rowspan="1" colspan="1">5941</td><td align="center" rowspan="1" colspan="1">37,303</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">61</td><td align="center" rowspan="1" colspan="1">Ravipuram</td><td align="center" rowspan="1" colspan="1">8721</td><td align="center" rowspan="1" colspan="1">46,024</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">62</td><td align="center" rowspan="1" colspan="1">Ernakulam South</td><td align="center" rowspan="1" colspan="1">10,047</td><td align="center" rowspan="1" colspan="1">56,071</td><td align="center" rowspan="1" colspan="1">51,418</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="center" rowspan="1" colspan="1">64</td><td align="center" rowspan="1" colspan="1">Kathrikadavu</td><td align="center" rowspan="1" colspan="1">8734</td><td align="center" rowspan="1" colspan="1">64,805</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">65</td><td align="center" rowspan="1" colspan="1">Kaloor South</td><td align="center" rowspan="1" colspan="1">4414</td><td align="center" rowspan="1" colspan="1">69,219</td><td align="center" rowspan="1" colspan="1">70,052</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="center" rowspan="1" colspan="1">66</td><td align="center" rowspan="1" colspan="1">Ernakulam Central</td><td align="center" rowspan="1" colspan="1">5970</td><td align="center" rowspan="1" colspan="1">75,189</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">67</td><td align="center" rowspan="1" colspan="1">Ernakulam North</td><td align="center" rowspan="1" colspan="1">9018</td><td align="center" rowspan="1" colspan="1">84,207</td><td align="center" rowspan="1" colspan="1">88,686</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="center" rowspan="1" colspan="1">68</td><td align="center" rowspan="1" colspan="1">Ayyappankavu</td><td align="center" rowspan="1" colspan="1">10,174</td><td align="center" rowspan="1" colspan="1">94,381</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">69</td><td align="center" rowspan="1" colspan="1">Thrikkanarvattom</td><td align="center" rowspan="1" colspan="1">10,488</td><td align="center" rowspan="1" colspan="1">104,369</td><td align="center" rowspan="1" colspan="1">107,320</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">Pachalam</td><td align="center" rowspan="1" colspan="1">8352</td><td align="center" rowspan="1" colspan="1">113,221</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">74</td><td align="center" rowspan="1" colspan="1">Thattazham</td><td align="center" rowspan="1" colspan="1">11,399</td><td align="center" rowspan="1" colspan="1">124,620</td><td align="center" rowspan="1" colspan="1">125,954</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td rowspan="18" align="left" colspan="1">Fort Kochi and Mattancherry</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">Fort Kochi</td><td align="center" rowspan="1" colspan="1">10,279</td><td align="center" rowspan="1" colspan="1">10,279</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">Kalvathy</td><td align="center" rowspan="1" colspan="1">7814</td><td align="center" rowspan="1" colspan="1">18,093</td><td align="center" rowspan="1" colspan="1">17,519</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">Earaveli</td><td align="center" rowspan="1" colspan="1">6425</td><td align="center" rowspan="1" colspan="1">24,518</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">Karippalam</td><td align="center" rowspan="1" colspan="1">8882</td><td align="center" rowspan="1" colspan="1">33,400</td><td align="center" rowspan="1" colspan="1">36,153</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">Mundamveli</td><td align="center" rowspan="1" colspan="1">14,723</td><td align="center" rowspan="1" colspan="1">48,123</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">23</td><td align="center" rowspan="1" colspan="1">Manassery</td><td align="center" rowspan="1" colspan="1">8403</td><td align="center" rowspan="1" colspan="1">56,526</td><td align="center" rowspan="1" colspan="1">54,787</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="center" rowspan="1" colspan="1">24</td><td align="center" rowspan="1" colspan="1">Moolamkuzhi</td><td align="center" rowspan="1" colspan="1">8121</td><td align="center" rowspan="1" colspan="1">64,647</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">Nazarat</td><td align="center" rowspan="1" colspan="1">7277</td><td align="center" rowspan="1" colspan="1">71,924</td><td align="center" rowspan="1" colspan="1">73,421</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="center" rowspan="1" colspan="1">27</td><td align="center" rowspan="1" colspan="1">Fort Kochi Veli</td><td align="center" rowspan="1" colspan="1">7456</td><td align="center" rowspan="1" colspan="1">79,380</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">Amaravathy</td><td align="center" rowspan="1" colspan="1">9439</td><td align="center" rowspan="1" colspan="1">88,819</td><td align="center" rowspan="1" colspan="1">92,055</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="center" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">Cheralai</td><td align="center" rowspan="1" colspan="1">7741</td><td align="center" rowspan="1" colspan="1">113,812</td><td align="center" rowspan="1" colspan="1">110,689</td><td align="center" rowspan="1" colspan="1">6</td></tr><tr><td align="center" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">Panayappilly</td><td align="center" rowspan="1" colspan="1">11,429</td><td align="center" rowspan="1" colspan="1">125,241</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">Chakkamadam</td><td align="center" rowspan="1" colspan="1">5046</td><td align="center" rowspan="1" colspan="1">130,287</td><td align="center" rowspan="1" colspan="1">129,323</td><td align="center" rowspan="1" colspan="1">7</td></tr><tr><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">Karuvelipady</td><td align="center" rowspan="1" colspan="1">7673</td><td align="center" rowspan="1" colspan="1">137,960</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">11</td><td align="center" rowspan="1" colspan="1">Thoppumpady</td><td align="center" rowspan="1" colspan="1">9266</td><td align="center" rowspan="1" colspan="1">147,226</td><td align="center" rowspan="1" colspan="1">147,957</td><td align="center" rowspan="1" colspan="1">8</td></tr><tr><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">Chullikkal</td><td align="center" rowspan="1" colspan="1">6623</td><td align="center" rowspan="1" colspan="1">153,849</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">29</td><td align="center" rowspan="1" colspan="1">Island North</td><td align="center" rowspan="1" colspan="1">4666</td><td align="center" rowspan="1" colspan="1">158,515</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">Island South</td><td align="center" rowspan="1" colspan="1">10,076</td><td align="center" rowspan="1" colspan="1">168,591</td><td align="center" rowspan="1" colspan="1">166,591</td><td align="center" rowspan="1" colspan="1">9</td></tr><tr><td rowspan="10" align="left" colspan="1">Palluruthy</td><td align="center" rowspan="1" colspan="1">12</td><td align="center" rowspan="1" colspan="1">Tharebhagom</td><td align="center" rowspan="1" colspan="1">8925</td><td align="center" rowspan="1" colspan="1">8925</td><td align="center" rowspan="1" colspan="1">11,873</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">Kadebhagam</td><td align="center" rowspan="1" colspan="1">10,203</td><td align="center" rowspan="1" colspan="1">19,128</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">14</td><td align="center" rowspan="1" colspan="1">Thazhappu</td><td align="center" rowspan="1" colspan="1">10,699</td><td align="center" rowspan="1" colspan="1">29,827</td><td align="center" rowspan="1" colspan="1">30,507</td><td align="center" rowspan="1" colspan="1">2</td></tr><tr><td align="center" rowspan="1" colspan="1">15</td><td align="center" rowspan="1" colspan="1">Edakochi North</td><td align="center" rowspan="1" colspan="1">9574</td><td align="center" rowspan="1" colspan="1">39,401</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">16</td><td align="center" rowspan="1" colspan="1">Edakochi South</td><td align="center" rowspan="1" colspan="1">7808</td><td align="center" rowspan="1" colspan="1">47,209</td><td align="center" rowspan="1" colspan="1">49,141</td><td align="center" rowspan="1" colspan="1">3</td></tr><tr><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">Perumpadappu</td><td align="center" rowspan="1" colspan="1">9442</td><td align="center" rowspan="1" colspan="1">56,651</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">Konam</td><td align="center" rowspan="1" colspan="1">9863</td><td align="center" rowspan="1" colspan="1">66,514</td><td align="center" rowspan="1" colspan="1">67,775</td><td align="center" rowspan="1" colspan="1">4</td></tr><tr><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">Palluruthy Kacheripady</td><td align="center" rowspan="1" colspan="1">11,100</td><td align="center" rowspan="1" colspan="1">77,614</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">Nambiapuram</td><td align="center" rowspan="1" colspan="1">8747</td><td align="center" rowspan="1" colspan="1">86,361</td><td align="center" rowspan="1" colspan="1">86,409</td><td align="center" rowspan="1" colspan="1">5</td></tr><tr><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">Pullardesam</td><td align="center" rowspan="1" colspan="1">11,046</td><td align="center" rowspan="1" colspan="1">97,407</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr></tbody></table></table-wrap></sec></app></app-group></back></article>

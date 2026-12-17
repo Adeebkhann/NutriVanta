@@ -1,0 +1,980 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="fsn370103" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Food Sci Nutr</journal-id><journal-id journal-id-type="iso-abbrev">Food Sci Nutr</journal-id><journal-id journal-id-type="pmc-domain-id">2357</journal-id><journal-id journal-id-type="pmc-domain">fsn</journal-id><journal-id journal-id-type="nlm-id">101605473</journal-id><journal-id journal-id-type="publisher-id">FSN3</journal-id><journal-title-group><journal-title>Food Science &amp; Nutrition</journal-title></journal-title-group><issn pub-type="epub">2048-7177</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12061842</article-id><article-id pub-id-type="pmcid-ver">PMC12061842.1</article-id><article-id pub-id-type="pmcaid">12061842</article-id><article-id pub-id-type="pmcaiid">12061842</article-id><article-id pub-id-type="pmid">40351369</article-id><article-id pub-id-type="doi">10.1002/fsn3.70103</article-id><article-id pub-id-type="publisher-id">FSN370103</article-id><article-id pub-id-type="other">FSN3-2024-10-3098.R3</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>The Effect of Germination on Antinutritional Components, In Vitro Starch and Protein Digestibility, Content, and Bioaccessibility of Phenolics and Antioxidants of Some Pulses</article-title></title-group><contrib-group><contrib id="fsn370103-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Yılmaz Tuncel</surname><given-names initials="N">Neşe</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2700-5840</contrib-id><xref rid="fsn370103-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>neseyilmaz@comu.edu.tr</email><email>neseyilmaztuncel@gmail.com</email></address></contrib><contrib id="fsn370103-cr-0002" contrib-type="author"><name name-style="western"><surname>Polat Kaya</surname><given-names initials="H">Havva</given-names></name><xref rid="fsn370103-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="fsn370103-cr-0003" contrib-type="author"><name name-style="western"><surname>Sakarya</surname><given-names initials="FB">Fatma Betül</given-names></name><xref rid="fsn370103-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="fsn370103-cr-0004" contrib-type="author"><name name-style="western"><surname>Andaç</surname><given-names initials="AE">Ali Emre</given-names></name><xref rid="fsn370103-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="fsn370103-cr-0005" contrib-type="author"><name name-style="western"><surname>Korkmaz</surname><given-names initials="F">Fatma</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6834-4833</contrib-id><xref rid="fsn370103-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="fsn370103-cr-0006" contrib-type="author"><name name-style="western"><surname>Ozkan</surname><given-names initials="G">Gulay</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6375-1608</contrib-id><xref rid="fsn370103-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="fsn370103-cr-0007" contrib-type="author"><name name-style="western"><surname>Tuncel</surname><given-names initials="NB">Necati Barış</given-names></name><xref rid="fsn370103-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="fsn370103-cr-0008" contrib-type="author"><name name-style="western"><surname>Capanoglu</surname><given-names initials="E">Esra</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0335-9433</contrib-id><xref rid="fsn370103-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="fsn370103-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Applied Sciences, Department of Food Technology</named-content>
+<institution>Çanakkale Onsekiz Mart University</institution>
+<city>Çanakkale</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="fsn370103-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Chemical and Metallurgical Engineering, Department of Food Engineering</named-content>
+<institution>Istanbul Technical University</institution>
+<city>Istanbul</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="fsn370103-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Engineering, Department of Food Engineering</named-content>
+<institution>Çanakkale Onsekiz Mart University</institution>
+<city>Çanakkale</city>
+<country country="TR">Türkiye</country>
+</aff><aff id="fsn370103-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Engineering, Department of Food Engineering</named-content>
+<institution>Balıkesir University</institution>
+<city>Balıkesir</city>
+<country country="TR">Türkiye</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Neşe Yılmaz Tuncel (<email>neseyilmaz@comu.edu.tr</email>; <email>neseyilmaztuncel@gmail.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>5</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>5</month><year>2025</year></pub-date><volume>13</volume><issue seq="422">5</issue><issue-id pub-id-type="pmc-issue-id">487626</issue-id><issue-id pub-id-type="doi">10.1002/fsn3.v13.5</issue-id><elocation-id>e70103</elocation-id><history><date date-type="rev-recd"><day>27</day><month>2</month><year>2025</year></date><date date-type="received"><day>31</day><month>10</month><year>2024</year></date><date date-type="accepted"><day>28</day><month>2</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>09</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-08 22:19:58.467"><day>08</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Food Science &amp; Nutrition</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="FSN3-13-e70103.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:FSN3-13-e70103.pdf"/><abstract><title>ABSTRACT</title><p>The objective of this study was to investigate the impact of 24‐ and 48‐h germination on antinutrient levels (phytic acid, trypsin inhibitors, saponins, and tannins), in vitro starch and protein digestibility, and the content and bioaccessibility of phenolic compounds and antioxidants in chickpeas, peas, mung beans, and lentils. Germination resulted in reductions of phytic acid by up to 75.65% and trypsin inhibitor activity by up to 39.20% in the pulses studied. In contrast, saponin levels showed a significant increase, rising nearly threefold with germination, while mung beans exhibited an exceptional 27‐fold increase. Tannins decreased in lentils (2.6‐fold) and mung beans (5.8‐fold), increased in peas (1.6‐fold), and remained unchanged in chickpeas following germination. In vitro protein digestibility generally increased with germination, reaching up to 4.40%, except in peas, where a decline was observed. Germination significantly enhanced total digestible starch content while reducing resistant starch in all pulses except chickpeas. Mung beans exhibited the highest total phenolic content and antioxidant capacity, followed by lentils. Although germination significantly elevated total phenolic content in all pulses, this increase did not always align with antioxidant capacity outcomes. Additionally, germination led to a decline in the bioaccessibility of phenolics. However, the amount of phenolic compounds progressively increased during gastric and intestinal digestion, with intestinal digestion further enhancing the total antioxidant capacity of the pulses.</p></abstract><abstract abstract-type="graphical"><p>Germination reduced phytic acid (7.03%–75.65%) and trypsin inhibitor activity (4.72%–39.20%), while its effects on tannins and saponins varied. It generally improved in vitro protein digestibility except in peas and increased TDS while decreasing resistant starch, except in chickpeas. Although germination increased total phenolic content, it lowered its bioaccessibility in all pulses.<boxed-text position="anchor" content-type="graphic" id="fsn370103-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="FSN3-13-e70103-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="fsn370103-kwd-0001">legumes</kwd><kwd id="fsn370103-kwd-0002">phytic acid</kwd><kwd id="fsn370103-kwd-0003">saponin</kwd><kwd id="fsn370103-kwd-0004">sprouting</kwd><kwd id="fsn370103-kwd-0005">tannin</kwd><kwd id="fsn370103-kwd-0006">trypsin inhibitors</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Çanakkale Onsekiz Mart Üniversitesi
+</institution><institution-id institution-id-type="doi">10.13039/100009055</institution-id></institution-wrap></funding-source><award-id>FBA‐2022‐4012</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="5"/><page-count count="12"/><word-count count="9700"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.6 mode:remove_FC converted:29.05.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="fsn370103-ntgp-0001"><fn fn-type="funding" id="fsn370103-note-0001"><p>
+<bold>Funding:</bold> This study was supported by the Scientific Research Projects Coordination Unit of Çanakkale Onsekiz Mart University (Project ID: FBA‐2022‐4012).</p></fn></fn-group></notes></front><body id="fsn370103-body-0001"><def-list list-content="abbreviations" id="fsn370103-dl-0001"><title>Abbreviations</title><def-item><term id="fsn370103-li-0001">BAEE</term><def id="fsn370103-li-0002"><p>N‐Benzoyl‐L‐Arginine Ethyl Ester</p></def></def-item><def-item><term id="fsn370103-li-0003">BAPNA</term><def id="fsn370103-li-0004"><p>
+<italic toggle="yes">N</italic>
+<sub>α</sub>‐Benzoyl‐DL‐arginine <italic toggle="yes">p</italic>‐nitroanilide</p></def></def-item><def-item><term id="fsn370103-li-0005">CUPRAC</term><def id="fsn370103-li-0006"><p>Copper (II) ion reducing antioxidant capacity</p></def></def-item><def-item><term id="fsn370103-li-0007">DMACA</term><def id="fsn370103-li-0008"><p>4‐(dimethylamino)cinnamaldehyde</p></def></def-item><def-item><term id="fsn370103-li-0009">GAE</term><def id="fsn370103-li-0010"><p>Gallic acid equivalents</p></def></def-item><def-item><term id="fsn370103-li-0011">GD</term><def id="fsn370103-li-0012"><p>Gastric digestion</p></def></def-item><def-item><term id="fsn370103-li-0013">ID</term><def id="fsn370103-li-0014"><p>Intestinal digestion</p></def></def-item><def-item><term id="fsn370103-li-0015">IVPD</term><def id="fsn370103-li-0016"><p>In vitro protein digestibility</p></def></def-item><def-item><term id="fsn370103-li-0017">RDS</term><def id="fsn370103-li-0018"><p>Rapidly digestible starch</p></def></def-item><def-item><term id="fsn370103-li-0019">RS</term><def id="fsn370103-li-0020"><p>Resistant starch</p></def></def-item><def-item><term id="fsn370103-li-0021">SDS</term><def id="fsn370103-li-0022"><p>Slowly digestible starch</p></def></def-item><def-item><term id="fsn370103-li-0023">TAC</term><def id="fsn370103-li-0024"><p>Total antioxidant capacity</p></def></def-item><def-item><term id="fsn370103-li-0025">TDS</term><def id="fsn370103-li-0026"><p>Total digestible starch</p></def></def-item><def-item><term id="fsn370103-li-0027">TE</term><def id="fsn370103-li-0028"><p>Trolox equivalents</p></def></def-item><def-item><term id="fsn370103-li-0029">TIA</term><def id="fsn370103-li-0030"><p>Trypsin inhibitor activity</p></def></def-item><def-item><term id="fsn370103-li-0031">TIU</term><def id="fsn370103-li-0032"><p>Trypsin inhibitor units</p></def></def-item><def-item><term id="fsn370103-li-0033">TP</term><def id="fsn370103-li-0034"><p>Total phenolics</p></def></def-item><def-item><term id="fsn370103-li-0035">UD</term><def id="fsn370103-li-0036"><p>Undigested</p></def></def-item></def-list><sec id="fsn370103-sec-0001"><label>1</label><title>Introduction</title><p>Pulses, which belong to the <italic toggle="yes">Leguminosae</italic> family, rank as the second‐most consumed crop by humans after cereals (Samtiya et al. <xref rid="fsn370103-bib-0047" ref-type="bibr">2020</xref>). They are an affordable source of protein, crucial for meeting the dietary needs of large populations, particularly in developing countries. Renowned for their high protein, fiber, phenolic content, and antioxidants, pulses play a vital role in providing a balanced and nutritious diet (Liu et al. <xref rid="fsn370103-bib-0031" ref-type="bibr">2020</xref>). The antioxidant properties of phenolic compounds in pulses have drawn considerable attention due to their potential in preventing chronic diseases (Xu et al. <xref rid="fsn370103-bib-0059" ref-type="bibr">2018</xref>). Additionally, pulses offer functional properties such as thickening, gelling, and water‐ and oil‐holding when incorporated into food formulations as ingredients (Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>). In recognition of their health benefits, the Food and Agriculture Organization (FAO) of the United Nations designated 2016 as the International Year of Pulses under the theme Nutritious Seeds for a Sustainable Future (FAO <xref rid="fsn370103-bib-0016" ref-type="bibr">2016</xref>). In addition to their nutritional benefits, pulses also play a crucial role in soil fertility through nitrogen fixation, aiding in soil maintenance and restoration.</p><p>Despite the recognized nutritional benefits of pulses, their integration into diets may be impacted by cooking challenges, the presence of antinutritional compounds, low protein and starch digestibility, poor mineral bioavailability, and strong flavors (Ghavidel and Prakash <xref rid="fsn370103-bib-0018" ref-type="bibr">2007</xref>). To address these issues, the food industry has implemented various treatments, including germination, boiling, fermentation, extrusion, roasting, infrared and microwave heating, and enzymatic modification on whole pulses and their derivatives (Patterson et al. <xref rid="fsn370103-bib-0041" ref-type="bibr">2017</xref>; Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>). Among these, germination stands out as a green, sustainable, and effective processing technique that improves nutritional value, raises phenolic compound levels, enhances the functional properties of pulses for diverse food uses, reduces cooking time, and lowers antinutritional factors (Chinma et al. <xref rid="fsn370103-bib-0010" ref-type="bibr">2022</xref>; Romano et al. <xref rid="fsn370103-bib-0046" ref-type="bibr">2024</xref>; Setia et al. <xref rid="fsn370103-bib-0048" ref-type="bibr">2019</xref>; Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>; Xu et al. <xref rid="fsn370103-bib-0059" ref-type="bibr">2018</xref>). Germination processes are generally categorized into short‐term (24–72 h) and long‐term (72–168 h), with long‐term germination facing challenges such as microbial safety and reduced yield of raw materials (Chinma et al. <xref rid="fsn370103-bib-0010" ref-type="bibr">2022</xref>; Setia et al. <xref rid="fsn370103-bib-0048" ref-type="bibr">2019</xref>). Therefore, short‐term germination (24–72 h) is more commonly applied. Despite its potential, the specific effects of short‐term germination on antinutritional compounds and the digestibility and bioaccessibility of nutrients are still not completely clear. This study aimed to examine the changes in antinutrients such as phytate, trypsin inhibitors, saponins, and tannins, along with the in vitro digestibility of starch and protein, as well as the content and bioaccessibility of phenolics and antioxidants during germination in a simulated digestion system.</p></sec><sec sec-type="materials-and-methods" id="fsn370103-sec-0002"><label>2</label><title>Materials and Methods</title><sec sec-type="materials" id="fsn370103-sec-0003"><label>2.1</label><title>Materials</title><p>Dry seeds of chickpea (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Cicer arietinum</italic>
+</styled-content> L., Koçbaşı variety), lentil (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Lens culinaris</italic>
+</styled-content> L., green lentil cultivar), pea (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Pisum sativum</italic>
+</styled-content> L., green pea cultivar), and mung bean (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Vigna radiata</italic>
+</styled-content> L., green mung bean cultivar) were obtained from supermarkets.</p></sec><sec id="fsn370103-sec-0004"><label>2.2</label><title>Chemicals</title><p>All chemicals used in the analytical procedures were of analytical grade and purchased from Merck (Darmstadt, Germany) or Sigma‐Aldrich (St. Louis, MO, USA).</p></sec><sec id="fsn370103-sec-0005"><label>2.3</label><title>Germination Procedure</title><p>The germination process for the pulses was carried out following the method outlined by Xu et al. (<xref rid="fsn370103-bib-0059" ref-type="bibr">2018</xref>). The pulse seeds were soaked in a 1% NaOCl solution for 30 min and subsequently rinsed with tap water until a neutral pH was reached. Afterward, the seeds were hydrated in darkness at 25°C for 24 h and then incubated in a climate‐controlled cabinet (Nüve, TK 120; Ankara, Turkey) at 25°C in the dark for either 24 or 48 h (Figure <xref rid="fsn370103-fig-0001" ref-type="fig">1</xref>). After germination, the seeds were dried in a laboratory dryer (Tre Spade Atacama, F77000; Torino, Italy) at 50°C until their moisture content dropped below 10%. Both control (ungerminated) and germinated seeds were ground for 3.5 min using a laboratory mill (Retsch, GM 200; Haan, Germany) and then passed through a 500 μm sieve. All samples were stored in the dark at −18°C for later analysis.</p><fig position="float" fig-type="FIGURE" id="fsn370103-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Photographs of the raw and germinated pulses.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="FSN3-13-e70103-g001.jpg"/></fig></sec><sec id="fsn370103-sec-0006"><label>2.4</label><title>Determination of Antinutritional Compounds</title><sec id="fsn370103-sec-0007"><label>2.4.1</label><title>Phytic Acid</title><p>The phytic acid content of the pulse flours was determined using the standard AOAC method (method no: 986.11) (AOAC <xref rid="fsn370103-bib-0003" ref-type="bibr">2003</xref>). In brief, an extract prepared using diluted HCl (2.4%) was combined with EDTA‐NaOH and then loaded onto an ion‐exchange column. Phytate was digested using a mixture of sulfuric (95.0%–98.0%) and nitric acids (65%), followed by elution with a 0.7 M NaCl solution. After the reaction, the residue was treated with a molybdate solution and sulfonic acid reagent and then incubated at 25°C for 15 min. Absorbance values were measured at 640 nm using a UV–VIS spectrophotometer (Shimadzu, UV‐160A; Kyoto, Japan).</p></sec><sec id="fsn370103-sec-0008"><label>2.4.2</label><title>Trypsin Inhibitors</title><p>The trypsin inhibitory activity (TIA) of the pulse flours was assessed following the half‐volume (5 mL) method (Liu <xref rid="fsn370103-bib-0030" ref-type="bibr">2019</xref>). Once trypsin inhibitors were extracted from the pulse flours using 10 mM NaOH, the extract was appropriately diluted to achieve trypsin inhibition ranging from 30% to 70%. The diluted suspensions were then combined with <italic toggle="yes">N</italic>
+<sub>α</sub>‐Benzoyl‐DL‐arginine <italic toggle="yes">p</italic>‐nitroanilide (BAPNA) (Sigma code: B4875) as the substrate and incubated at 37°C for 10 min in the presence of the trypsin enzyme (salt‐free, porcine pancreas ≥ 13,000–20,000 BAAE units/g protein‐ One BAEE [N‐Benzoyl‐L‐Arginine Ethyl Ester (BAEE) Hydrolysis Units] unit will produce a change in delta A253 of 0.001 per min with BAEE as substrate at pH 7.6 at 25°C). After exactly 10 min, the reaction was stopped by adding 1 mL of a 30% acetic acid solution. The absorbance was measured at 410 nm using a UV–VIS spectrophotometer, and the TIA was expressed in trypsin inhibitor units (TIU) per milligram of the sample.</p></sec><sec id="fsn370103-sec-0009"><label>2.4.3</label><title>Saponin</title><p>The method specified by Antoine et al. (<xref rid="fsn370103-bib-0002" ref-type="bibr">2022</xref>) was applied to determine the saponin content in the samples. Saponins were extracted from 0.5 g of pulse flours using 5 mL of an 80% methanol solution. The sample was mixed on an incubated shaker (Jeio Tech, IS‐971‐R; Seoul, Korea) at 25°C for 24 h, then centrifuged (Nüve, NF 800R; Ankara, Turkey) at 2000× <italic toggle="yes">g</italic> for 5 min at 4°C. The saponin extract (0.2 mL) was combined with 80% methanol (0.3 mL), 8% vanillin (0.5 mL), and 72% sulfuric acid (5 mL) solutions, then incubated at 60°C for 10 min. The absorbance values were recorded at 544 nm, employing an 80% methanol solution as the reference. The results were reported in terms of soyasaponin I equivalents.</p></sec><sec id="fsn370103-sec-0010"><label>2.4.4</label><title>Tannin</title><p>Tannins were analyzed using a spectrophotometric method described by Antoine et al. (<xref rid="fsn370103-bib-0002" ref-type="bibr">2022</xref>). Two hundred milligrams of pulse flour were extracted with 20 mL of distilled water and centrifuged at 4200× <italic toggle="yes">g</italic> and 4°C for 4 min. Then, 4 mL of tannin extract was mixed with 2 mL of methanol solution (50:50, v/v) and 1 mL of DMACA (4‐(dimethylamino)cinnamaldehyde) solution and kept in the dark for 30 min. Absorbance was measured at 640 nm using a methanol solution (50:50, v/v) as the reference. The results were expressed in terms of catechin equivalents.</p></sec></sec><sec id="fsn370103-sec-0011"><label>2.5</label><title>In Vitro Protein Digestibility</title><p>The in vitro protein digestibility (IVPD) of the pulses was measured using the method described by Guldiken et al. (<xref rid="fsn370103-bib-0020" ref-type="bibr">2022</xref>). The pulse flour dispersion (6.25 mg protein/mL) was adjusted to pH 8.0 using 0.1 M NaOH and then placed in a water bath (Memmert, WNB 22‐SV 1422; Schwabach, Germany) at 37°C for 1 h. After adding 1 mL of the multi‐enzyme solution consisting of [trypsin (Sigma code: T0303) (1.6 mg/mL), chymotrypsin (Sigma code: C4129) (3.1 mg/mL), and protease (Sigma code: P5147) (1.3 mg/mL) in 10 mL water, pH 8.0] to the sample dispersion, the pH change was monitored for 10 min <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline" overflow="scroll"><mml:mrow><mml:mrow><mml:mfenced close=")" open="("><mml:mrow><mml:msub><mml:mi>ΔpH</mml:mi><mml:mfenced close=")" open="("><mml:mrow><mml:mn>10</mml:mn><mml:mspace width="0.25em"/><mml:mi>min</mml:mi></mml:mrow></mml:mfenced></mml:msub></mml:mrow></mml:mfenced></mml:mrow></mml:mrow></mml:math>. The following equation was used to calculate IVPD<disp-formula id="fsn370103-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block" overflow="scroll"><mml:mrow><mml:mrow><mml:mtext>IVPD</mml:mtext><mml:mspace width="0.25em"/><mml:mfenced close=")" open="("><mml:mo>%</mml:mo></mml:mfenced><mml:mo linebreak="goodbreak">=</mml:mo><mml:mn>65.66</mml:mn><mml:mo linebreak="goodbreak">+</mml:mo><mml:mn>18.10</mml:mn><mml:mo linebreak="goodbreak">×</mml:mo><mml:msub><mml:mi>ΔpH</mml:mi><mml:mfenced close=")" open="("><mml:mrow><mml:mn>10</mml:mn><mml:mspace width="0.25em"/><mml:mi>min</mml:mi></mml:mrow></mml:mfenced></mml:msub></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p></sec><sec id="fsn370103-sec-0012"><label>2.6</label><title>In Vitro Starch Digestibility</title><p>The in vitro starch digestibility of the pulses was assessed using the method described by Englyst et al. (<xref rid="fsn370103-bib-0014" ref-type="bibr">1992</xref>) with a digestible and resistant starch assay kit (K‐DSTRS Kit; Megazyme, International, Bray, Ireland). Briefly, the amount of glucose released at specific time points during controlled enzymatic hydrolysis was determined using a spectrophotometer at 510 nm. The percentages of rapidly digestible starch (RDS), slowly digestible starch (SDS), and total digestible starch (TDS) were measured after incubation with α‐amylase and amyloglucosidase enzymes in a water bath at 37°C for 20, 120, and 240 min, respectively. Moreover, resistant starch (RS) was calculated as the starch remaining unhydrolyzed after 240 min of incubation.</p></sec><sec id="fsn370103-sec-0013"><label>2.7</label><title>Extraction of Total Phenolics</title><p>The total phenolics (TP) of the samples were extracted according to the previous study of Capanoglu et al. (<xref rid="fsn370103-bib-0007" ref-type="bibr">2008</xref>). Two grams of ground samples were weighed into 15 mL test tubes, and 5 mL of methanol solution (75:25, v/v) was added. The mixture was vortexed for 10 s and then incubated at 25°C for 15 min in an ultrasonic bath (USC900TH; VWR, Radnor, PA, USA). At the end of this period, the prepared mixtures were centrifuged for 10 min at 4°C at 2000× <italic toggle="yes">g</italic> (Universal32R; HettichZentrifugen, Tuttlingen, Germany). This extraction procedure was repeated with the collected supernatants. The volumes of the two collected upper phases were combined and adjusted to 10 mL. The samples were then stored at −20°C for further analysis.</p></sec><sec id="fsn370103-sec-0014"><label>2.8</label><title>In Vitro Gastrointestinal Digestion Simulation</title><p>The protocol reported by Minekus et al. (<xref rid="fsn370103-bib-0035" ref-type="bibr">2014</xref>) was conducted with minor modifications to simulate the in vitro gastrointestinal digestion system. Buccal, gastric, and intestinal digestion juices were prepared based on the aforementioned protocol. For simulating oral digestion, 5 g of sample, composed of 1 g of pulse flour and 4 g of distilled water, was combined with 4 mL of salivary juice, 25 μL of 0.3 mol/L CaCl<sub>2</sub>, and 975 μL of distilled water. This mixture was incubated in a water bath shaker (Memmert SV1422; Memmert GmbH &amp; Co. Nürnberg, Germany) at 37°C for 2 min.</p><p>To simulate gastric digestion, the remaining oral bolus was mixed with 7.5 mL of gastric juice, 1.6 mL of pepsin solution (417 μkat/mL), and 5 μL of 0.3 mol/L CaCl<sub>2</sub>, and the pH of the prepared samples was adjusted to 3.0 with 0.2 mL of 1 mol/L HCl. Finally, the volume of the mixture was adjusted to 20 mL with distilled water and kept in a water bath shaker for 2 h at 37°C. At the end of the 2 h incubation period, 5 mL of aliquots from each sample were separated to analyze gastric digestion.</p><p>Then, 8.25 mL of intestinal juice, 3.75 mL of pancreatin (13 μkat/mL), 1.875 mL of 160 mmol/L bile, and 30 μL of 0.3 mol/L CaCl<sub>2</sub> were added to the remaining gastric chyme. The pH of the mixture was adjusted to 7.0 with 1 mol/L NaOH. The final volume was completed to 30 mL and kept in a water bath shaker for 2 h at 37°C. Following the in vitro gastrointestinal digestion, all samples were cooled by submerging them in an ice bath. The residual and bioaccessible fractions were then separated by centrifugation (Megafuge 8R; Thermo Scientific, Darmstadt, Germany) at 11,500× <italic toggle="yes">g</italic> for 30 min at 4°C. The supernatants were stored at −20°C until they were subjected to spectrophotometric analysis.</p><p>To eliminate any interference caused by the enzymes and buffers utilized in the in vitro digestion protocol, a blank sample (the same amount of distilled water substituted for samples) was also used to simulate gastrointestinal digestion.</p></sec><sec id="fsn370103-sec-0015"><label>2.9</label><title>Phenolics and Antioxidants</title><sec id="fsn370103-sec-0016"><label>2.9.1</label><title>Total Phenolics</title><p>TP content of all samples was determined according to the Folin‐Ciocalteau method (Singleton and Rossi <xref rid="fsn370103-bib-0053" ref-type="bibr">1965</xref>). Absorbance values of the mixtures (15 μL of sample, 112.5 μL of 0.2 N Folin‐Ciocalteau reagent, and 112.5 μL of 6% sodium carbonate (w/v)) were measured after 60 min of incubation at 25°C in the dark by using a spectrophotometer (BioTek Instruments; Synergy HT) at 765 nm. A calibration curve was used (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.9979, <italic toggle="yes">y</italic> = 9.6217<italic toggle="yes">x</italic> − 0.033) to determine the TP content of the samples, and the results were expressed as mg gallic acid equivalents (GAE)/100 g.</p></sec><sec id="fsn370103-sec-0017"><label>2.9.2</label><title>Antioxidant Capacity</title><p>The total antioxidant capacity (TAC) of the samples was determined by the copper(II) ion reducing antioxidant capacity (CUPRAC) method of Apak et al. (<xref rid="fsn370103-bib-0004" ref-type="bibr">2014</xref>). In brief, 7 μL of extract was mixed with 70 μL of 10 mM copper(II) chloride, 70 μL of 7.5 mM neocuproine, 70 μL of 1 mM ammonium acetate (pH 7.0), and 70 μL of distilled water, respectively. The mixture was shaken for 10 s at room temperature and then incubated in the dark at 25°C for 30 min. After incubation, absorbance was measured at 450 nm. A calibration curve (<italic toggle="yes">R</italic>
+<sup>2</sup> = 0.991, <italic toggle="yes">y</italic> = 1.1684<italic toggle="yes">x</italic> + 0.0038) was used to determine the TAC of the samples, with results expressed as mg Trolox equivalents (TE)/100 g.</p></sec></sec><sec id="fsn370103-sec-0018"><label>2.10</label><title>Statistical Analysis</title><p>One‐way ANOVA analysis was performed using Minitab (ver. 20; StatSoft Inc., Tulsa, OK, USA) to evaluate the effects of germination. Tukey's test was used for multiple comparisons, with a significant difference defined at <italic toggle="yes">p</italic> &lt; 0.05. All measurements were performed in at least three replicates, and the results were reported as mean ± standard error.</p></sec></sec><sec id="fsn370103-sec-0019"><label>3</label><title>Results and Discussion</title><sec id="fsn370103-sec-0020"><label>3.1</label><title>Antinutritional Factors</title><sec id="fsn370103-sec-0021"><label>3.1.1</label><title>Phytic Acid</title><p>Phytic acid serves as the primary source of phosphorus in seeds and is considered one of the main anti‐nutritional factors that inhibit optimal nutrient absorption (Samtiya et al. <xref rid="fsn370103-bib-0047" ref-type="bibr">2020</xref>). It exhibits a marked ability to bind minerals, especially calcium, and is associated with the inhibition of digestive enzymes (proteases and α‐amylases) (Erba et al. <xref rid="fsn370103-bib-0015" ref-type="bibr">2019</xref>). The phytic acid content in ungerminated chickpeas, lentils, and peas was similar, ranging between 368 and 382 mg/100 g. However, mung beans had the lowest phytic acid content among all control pulses, with 174.70 mg/100 g (Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>). Varying levels of phytic acid have been reported in the literature for pulses, 404–1400 mg/100 g for chickpeas (Bueckert et al. <xref rid="fsn370103-bib-0006" ref-type="bibr">2011</xref>; Shi et al. <xref rid="fsn370103-bib-0050" ref-type="bibr">2018</xref>), 420–770 mg/100 g for peas (Chigwedere et al. <xref rid="fsn370103-bib-0009" ref-type="bibr">2023</xref>), 612–1191 mg/100 g for lentils (Sinkovič et al. <xref rid="fsn370103-bib-0054" ref-type="bibr">2022</xref>), and 441–990 mg/100 g for mung beans (Dahiya et al. <xref rid="fsn370103-bib-0011" ref-type="bibr">2015</xref>; Tajoddin et al. <xref rid="fsn370103-bib-0057" ref-type="bibr">2011</xref>). In general, the phytic acid levels reported in the literature for mung beans and peas are lower compared to those of other pulses. Variations in phytic acid content can be influenced by factors such as variety or cultivar, climate, geographical location, irrigation practices, soil characteristics, cropping season, and analytical methods used (Shi et al. <xref rid="fsn370103-bib-0050" ref-type="bibr">2018</xref>). Germination resulted in a 7.03%–10.66% decrease in the phytic acid content of chickpeas, although this change was statistically insignificant (<italic toggle="yes">p</italic> &gt; 0.05). Similarly, Erba et al. (<xref rid="fsn370103-bib-0015" ref-type="bibr">2019</xref>) observed a small decrease (approximately 5%) in the phytic acid content of chickpeas after germination at 22°C for 3 days. However, it was observed that germination caused a significant decrease in the phytic acid content of lentils, peas, and mung beans (<italic toggle="yes">p</italic> &lt; 0.05). Germination for 24 and 48 h resulted in the largest decrease in phytic acid content in lentils, with reductions of 55.87% and 75.65%, respectively. Peas experienced a decrease of 21.06%–44.12%, and mung beans showed a reduction of 30.39%–39.74% after 24 and 48 h of germination, respectively. The duration of germination was positively associated with phytate breakdown, showing a pronounced effect in lentils. Many researchers have also reported notable decreases in the phytic acid content of pulses due to germination (Erba et al. <xref rid="fsn370103-bib-0015" ref-type="bibr">2019</xref>; Liberal et al. <xref rid="fsn370103-bib-0029" ref-type="bibr">2024</xref>; Pal et al. <xref rid="fsn370103-bib-0039" ref-type="bibr">2017</xref>).</p><table-wrap position="float" id="fsn370103-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Antinutritional compounds in raw and germinated pulses<xref rid="fsn370103-note-0002" ref-type="table-fn">*</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pulse type</th><th align="center" valign="bottom" rowspan="1" colspan="1">Germination time (h)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Phytic acid (mg/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Trypsin inhibitors (TIU/mg)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Saponin (mg/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Tannin (mg/100 g)</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Chickpeas</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">382.80 ± 17.60<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">6.26 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">21.37 ± 1.75<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">49.45 ± 3.77<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">355.90 ± 34.30<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">6.00 ± 0.05<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">20.74 ± 1.34<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">51.50 ± 3.79<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">342.00 ± 42.30<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5.52 ± 0.03<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">29.34 ± 1.20<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">51.85 ± 5.41<sup>a</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Lentils</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">375.50 ± 15.10<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4.59 ± 0.07<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16.87 ± 1.00<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">25.82 ± 0.82<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">165.70 ± 24.10<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4.16 ± 0.02<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">20.14 ± 2.09<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">13.17 ± 0.52<sup>b</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">91.42 ± 1.88<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3.14 ± 0.05<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">33.52 ± 2.85<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">9.88 ± 2.58<sup>b</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Peas</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">368.11 ± 3.37<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.27 ± 0.12<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">12.20 ± 1.78<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">4.57 ± 0.48<sup>b</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">290.57 ± 5.81<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.25 ± 0.11<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.05 ± 1.73<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3.89 ± 0.53<sup>b</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">205.70 ± 11.40<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">1.21 ± 0.02<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">33.48 ± 2.14<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7.34 ± 0.29<sup>a</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Mung beans</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">174.70 ± 13.20<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5.97 ± 0.01<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2.28 ± 0.71<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16.97 ± 1.45<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">121.61 ± 0.81<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">5.31 ± 0.24<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">19.25 ± 0.61<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8.08 ± 4.19<sup>ab</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">105.29 ± 5.23<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3.63 ± 0.06<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">61.20 ± 0.23<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2.89 ± 0.26<sup>b</sup>
+</td></tr></tbody></table><table-wrap-foot id="fsn370103-ntgp-0002"><fn id="fsn370103-note-0002"><label>*</label><p>Means followed by different small letters (a, b, c) within each column are significantly different (<italic toggle="yes">p</italic> &lt; 0.05).</p></fn></table-wrap-foot></table-wrap><p>The reduction in phytic acid content due to germination is mainly attributed to increased phytase activity as well as the leaching of water‐soluble phytate during soaking (Elliott et al. <xref rid="fsn370103-bib-0012" ref-type="bibr">2022</xref>; Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>). The degradation products of phytic acids, such as inositol monophosphates or diphosphates, exhibit reduced or negligible ability to chelate minerals and form insoluble complexes. The degree of phytate reduction can vary depending on the species, cultivar, germination conditions, and native phytase activity (Elliott et al. <xref rid="fsn370103-bib-0012" ref-type="bibr">2022</xref>). The lower phytate reduction observed in chickpeas compared to other pulses germinated under the same conditions may be linked to their lower endogenous phytase activity.</p></sec><sec id="fsn370103-sec-0022"><label>3.1.2</label><title>Trypsin Inhibitors</title><p>Trypsin inhibitors are prevalent in diverse organisms, but they are especially concentrated in pulses. Trypsin inhibitors are identified as antinutrients due to their ability to bind to proteases, which disrupts the enzymes' function in breaking down proteins and, therefore, affects the absorption and digestion of amino acids (Liberal et al. <xref rid="fsn370103-bib-0029" ref-type="bibr">2024</xref>). TIA in ungerminated control samples was 6.26 TIU/mg in chickpeas, 5.97 TIU/mg in mung beans, 4.59 TIU/mg in lentils, and 1.27 TIU/mg in peas (Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>). While the variability in methods and units used complicates direct comparisons with TIA data from the literature, similar findings have been reported (Shi et al. <xref rid="fsn370103-bib-0051" ref-type="bibr">2017</xref>).</p><p>The highest and the lowest TIA were observed in chickpeas and peas, respectively, in both control and germinated samples. Germination led to a significant decrease in TIA for chickpeas, lentils, and mung beans (<italic toggle="yes">p</italic> &lt; 0.05), while its effect on TIA in peas was not statistically significant (<italic toggle="yes">p</italic> &gt; 0.05). Mung beans showed the greatest reduction in TIA among the pulses tested, decreasing by 11.06% and 39.20% after 24 and 48 h of germination, respectively. The reduction in TIA was 31.60% for lentils and 11.82% for chickpeas after 48 h of germination. However, TIA in peas decreased only from 1.27 to 1.21 TIU/mg over the same period. Higher reduction rates in TIA due to germination have also been reported in the literature. Marengo et al. (<xref rid="fsn370103-bib-0033" ref-type="bibr">2017</xref>) detected a 45% decrease in TIA of chickpeas after germination at 18°C–4°C for 3 days. Pal et al. (<xref rid="fsn370103-bib-0039" ref-type="bibr">2017</xref>) germinated five varieties of lentils for 48 h and observed a decrease in TIA ranging from 61.86% to 71.29%.</p><p>The decrease in trypsin inhibitor activity during germination can be attributed to several factors, including enzymatic breakdown facilitated by proteolytic activity during the germination process (Elobuike et al. <xref rid="fsn370103-bib-0013" ref-type="bibr">2021</xref>). The germination process triggers metabolic transformations that reshape the seed's biochemical environment, enhancing nutrient availability. At the same time, changes in pH and enzyme activity contribute to the breakdown of inhibitors, while modifications in disulfide bonds promote the denaturation of trypsin inhibitors by bypassing intricate physiological pathways (Gunathunga et al. <xref rid="fsn370103-bib-0022" ref-type="bibr">2024</xref>).</p></sec><sec id="fsn370103-sec-0023"><label>3.1.3</label><title>Saponins</title><p>Saponins, surface‐active secondary compounds predominantly found in plants, can inhibit a variety of digestive enzymes, including amylase, glucosidase, trypsin, chymotrypsin, and lipase, which may contribute to digestive health concerns (Samtiya et al. <xref rid="fsn370103-bib-0047" ref-type="bibr">2020</xref>). Moreover, saponins are major contributors to bitterness, with a remarkably low detection threshold of 8 mg/L (Gultekin Subasi et al. <xref rid="fsn370103-bib-0021" ref-type="bibr">2024</xref>). Conversely, studies have indicated that saponin consumption enhances protection against cancer risk, lowers blood cholesterol levels, influences blood sugar response, and exhibits anti‐inflammatory, hypocholesterolaemia, and immunomodulatory activities (Shi et al. <xref rid="fsn370103-bib-0049" ref-type="bibr">2004</xref>). As shown in Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>, the saponin content of control pulses followed the descending order of chickpeas &gt; lentils &gt; peas &gt; mung beans. Generally, the saponin levels observed in the current study were lower than those documented in the literature, likely due to variations in the pulse varieties employed, the analytical methods utilized for determination, and the agricultural practices. Stone et al. (<xref rid="fsn370103-bib-0056" ref-type="bibr">2021</xref>) reported saponin amounts of 291–341 mg/100 g for chickpeas, 171–320 mg/100 g for lentils, and 158–170 mg/100 g for peas. Additionally, Lee et al. (<xref rid="fsn370103-bib-0028" ref-type="bibr">2011</xref>) documented a saponin content of 431 mg/100 g for mung beans.</p><p>Unlike other antinutrients, the saponin content in pulses did not decrease after germination; instead, it increased. After 24 h of germination, there was no significant change (<italic toggle="yes">p</italic> &gt; 0.05) in saponin content observed in chickpeas, lentils, and peas, whereas a significant increase was observed in mung beans (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>). However, after 48 h of germination, there was a notable increase in saponin content across all pulses (<italic toggle="yes">p</italic> &lt; 0.05). Of all the pulse samples, germinated mung beans exhibited a dramatic rise in saponin content, being 8 to 28 times higher compared to the control sample (Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>). A general increasing trend in saponin content with germination has also been documented in the literature. It has been reported that the saponin content of chickpeas (Pérez‐Ramírez et al. <xref rid="fsn370103-bib-0042" ref-type="bibr">2023</xref>), soybeans (Miglani and Sharma <xref rid="fsn370103-bib-0034" ref-type="bibr">2018</xref>), and black beans (Cardador‐Martínez et al. <xref rid="fsn370103-bib-0008" ref-type="bibr">2020</xref>; Guajardo‐Flores et al. <xref rid="fsn370103-bib-0019" ref-type="bibr">2012</xref>) increases with germination. Sprouts have been found to contain higher levels of saponins compared to cotyledons or seed coats (Guajardo‐Flores et al. <xref rid="fsn370103-bib-0019" ref-type="bibr">2012</xref>; Singh et al. <xref rid="fsn370103-bib-0052" ref-type="bibr">2017</xref>). Guajardo‐Flores et al. (<xref rid="fsn370103-bib-0019" ref-type="bibr">2012</xref>) noted that while saponin concentration in the seed coat decreases during the first day of germination, it subsequently increases as the proportion of sprouts relative to the total weight of the germinated seeds grows. Additionally, Cardador‐Martínez et al. (<xref rid="fsn370103-bib-0008" ref-type="bibr">2020</xref>) suggested that the increase in saponin content might be attributed to the activation or synthesis of enzyme systems involved in producing secondary compounds and altering the seed structure.</p></sec><sec id="fsn370103-sec-0024"><label>3.1.4</label><title>Tannins</title><p>Tannins are phenolic compounds soluble in water that hinder the breakdown of proteins during digestion by deactivating various digestive enzymes. This occurs through the formation of multiple hydrogen bonds between the hydroxyl group of tannins and the carbonyl group of proteins, leading to the creation of both reversible and irreversible complexes between tannins and proteins (Liberal et al. <xref rid="fsn370103-bib-0029" ref-type="bibr">2024</xref>). In the control pulses, tannin content varied from 4.57 to 49.45 mg/100 g, with peas showing the lowest and chickpeas the highest content (Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>). The tannin contents reported in the literature for pulses vary widely, likely due to differences in the plant variety, environmental conditions, specific plant part analyzed, maturity of the material, and the extraction and analytical methods used.</p><p>In this study, no consistent trend in tannin content was observed in response to germination. The tannin content of chickpeas remained unchanged after both 24 and 48 h of germination (<italic toggle="yes">p</italic> &gt; 0.05). This finding is consistent with Hithamani and Srinivasan (<xref rid="fsn370103-bib-0023" ref-type="bibr">2014</xref>), who also reported no significant change in chickpea tannin content after 48 h of germination at 25°C. Conversely, germination resulted in a significant decrease in tannin content in lentils and mung beans (<italic toggle="yes">p</italic> &lt; 0.05). Specifically, after 24 h of germination, tannin content in lentils and mung beans decreased by approximately 50%. This reduction became more pronounced after 48 h, with tannin content dropping by 61.62% for lentils and 70.51% for mung beans. Similarly, Pal et al. (<xref rid="fsn370103-bib-0039" ref-type="bibr">2017</xref>) reported a decrease of 58.57%–66.52% in tannin content across five lentil varieties after 48 h of germination. Other researchers also observed a decreasing trend in tannin content with germination for lentils (Liberal et al. <xref rid="fsn370103-bib-0029" ref-type="bibr">2024</xref>) and mung beans (Elobuike et al. <xref rid="fsn370103-bib-0013" ref-type="bibr">2021</xref>). This decrease has been linked to increased polyphenol oxidase activity during germination (Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>). James et al. (<xref rid="fsn370103-bib-0025" ref-type="bibr">2020</xref>) suggested that the decline in tannin content might be due to interactions between tannins and proteins, carbohydrates, and enzymes within the plant matrix.</p><p>In contrast, an unexpected increase in tannin content was noted in peas after 48 h of germination (<italic toggle="yes">p</italic> &lt; 0.05). James et al. (<xref rid="fsn370103-bib-0025" ref-type="bibr">2020</xref>) also observed a slight rise in tannin content in pigeon peas after 2–4 days of germination.</p><p>In this study, the variation in tannin levels in the tested pulses as a result of germination is linked to their initial tannin content. Chickpeas, which had the highest initial tannin content (49.45 mg/100 g), were unaffected by the germination process (<italic toggle="yes">p</italic> &gt; 0.05). In contrast, peas, with the lowest initial tannin content (4.57 mg/100 g), showed an increase in tannins. Lentils and mung beans, with moderate initial tannin levels (25.82 mg/100 g for lentils and 16.97 mg/100 g for mung beans), experienced a decrease in tannin content due to germination. This implies that seeds with varying initial tannin levels may undergo different changes under the same germination conditions. To validate this hypothesis, it is crucial to conduct comprehensive testing using identical plant materials with different tannin concentrations.</p></sec></sec><sec id="fsn370103-sec-0025"><label>3.2</label><title>In Vitro Protein Digestibility</title><p>IVPD values for raw and germinated pulses are presented in Table <xref rid="fsn370103-tbl-0002" ref-type="table">2</xref>. Control pulses exhibited IVPD values ranging from 78.05% to 84.74%. Similarly, Sofi et al. (<xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>) reported IVPD values of 83.8% and 84.6% for two chickpea cultivars (GNG‐469 and ‐1581, respectively). Nosworthy et al. (<xref rid="fsn370103-bib-0038" ref-type="bibr">2017</xref>) found IVPD values of 85.02% and 87.89% for chickpeas and lentils, respectively. Additionally, Park et al. (<xref rid="fsn370103-bib-0040" ref-type="bibr">2010</xref>) documented IVPD values ranging from 79.9% to 83.5% across eight pea cultivars.</p><table-wrap position="float" id="fsn370103-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>In vitro protein digestibility of raw and germinated pulses (%)<xref rid="fsn370103-note-0004" ref-type="table-fn">*</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pulse type</th><th align="center" valign="bottom" rowspan="1" colspan="1">Germination period (h)</th><th align="center" valign="bottom" rowspan="1" colspan="1">IVPD (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Variation rate (%)</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Chickpeas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">80.50 ± 0.10<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">81.13 ± 0.05<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+0.78</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">84.03 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+4.38</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Lentils</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">78.23 ± 0.05<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">80.41 ± 0.05<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+2.78</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">81.22 ± 0.10<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+3.82</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Peas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">84.74 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">82.76 ± 0.15<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−2.33</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">82.77 ± 0.36<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">−2.32</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Mung beans</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">78.05 ± 0.05<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">—</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">80.41 ± 0.06<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+3.02</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">81.49 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">+4.40</td></tr></tbody></table><table-wrap-foot id="fsn370103-ntgp-0003"><fn id="fsn370103-note-0003"><p>Abbreviation: IVPD, in vitro protein digestibility.</p></fn><fn id="fsn370103-note-0004"><label>*</label><p>Means followed by different small letters are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn></table-wrap-foot></table-wrap><p>Germination enhanced the IVPD of chickpeas, lentils, and mung beans, whereas the IVPD of both raw and germinated peas remained comparable, with a slight decrease observed. After 24 h of germination, the lowest increase in IVPD was observed in chickpeas (0.63%), while this rate was 2.18% and 2.36% in lentils and mung beans, respectively. However, the IVPD of chickpeas increased by 3.53% after 48 h of germination, while for lentils and mung beans, the increases were 2.99% and 3.44%, respectively. Nonetheless, extended germination periods led to significant increases in IVPD in pulses, except for peas (<italic toggle="yes">p</italic> &lt; 0.05). Chinma et al. (<xref rid="fsn370103-bib-0010" ref-type="bibr">2022</xref>) similarly observed IVPD values of 83.10%, 86.44%, and 88.90% in Bambara groundnut flour after 24, 48, and 72 h of germination, respectively.</p><p>An increase in IVPD resulting from germination has been documented by several studies, with the primary causes identified as partial protein hydrolysis and a decrease in antinutritional factors, especially phytic acid and tannin (Ghavidel and Prakash <xref rid="fsn370103-bib-0018" ref-type="bibr">2007</xref>; Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>). It is noteworthy that the IVPD of peas showed a minor reduction after 24 or 48 h of germination. This could be related to insufficient activation of enzymes during germination or the stability of pea proteins, which may remain unaffected by germination, causing no significant change in IVPD. Likewise, Urbano et al. (<xref rid="fsn370103-bib-0058" ref-type="bibr">2005</xref>) utilized a multienzyme pH drop method and reported a reduction in IVPD of germinated peas over 6 days. The researchers linked this decline to the presence of pea peptides that resist proteolytic enzyme activity.</p></sec><sec id="fsn370103-sec-0026"><label>3.3</label><title>In Vitro Starch Digestibility</title><p>In vitro starch digestibility values for raw and germinated pulses are presented in Table <xref rid="fsn370103-tbl-0003" ref-type="table">3</xref>. Germination resulted in minor and insignificant changes in the RDS content of chickpeas and peas after 48 h (<italic toggle="yes">p</italic> &gt; 0.05). In contrast, lentils and mung beans exhibited a notable increase in their RDS content, rising up to 1.5 and 1.9 times, respectively, over the 48‐h germination period (<italic toggle="yes">p</italic> &lt; 0.05). Additionally, the SDS content of all tested pulses increased with prolonging the germination period except for the chickpeas (<italic toggle="yes">p</italic> &lt; 0.05) (Table <xref rid="fsn370103-tbl-0003" ref-type="table">3</xref>).</p><table-wrap position="float" id="fsn370103-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>In vitro starch digestibility of raw and germinated pulses<xref rid="fsn370103-note-0006" ref-type="table-fn">*</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pulse type</th><th align="center" valign="bottom" rowspan="1" colspan="1">Germination time (h)</th><th align="center" valign="bottom" rowspan="1" colspan="1">RDS (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">SDS (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">TDS (%)</th><th align="center" valign="bottom" rowspan="1" colspan="1">RS (%)</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Chickpeas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2.40 ± 0.14<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">11.10 ± 0.06<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">20.24 ± 0.59<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">13.14 ± 0.64 <sup>b</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">1.84 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">9.00 ± 0.31<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16.95 ± 0.73<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">15.74 ± 0.31<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">2.10 ± 0.29<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10.07 ± 0.16<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.38 ± 0.02<sup>ab</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14.04 ± 0.80<sup>ab</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Lentils</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2.78 ± 0.07<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">8.71 ± 0.16<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14.85 ± 0.04<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">12.45 ± 0.11<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">3.39 ± 0.10<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">17.49 ± 0.21<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">25.27 ± 0.25<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">12.13 ± 0.14<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">4.28 ± 0.21<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">20.24 ± 0.27<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">31.82 ± 0.59<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7.66 ± 0.16<sup>b</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Peas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">4.01 ± 0.14<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">11.38 ± 0.11<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.06 ± 0.55<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">15.17 ± 0.09<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">3.35 ± 0.02<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14.26 ± 0.17<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">24.29 ± 0.70<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">14.28 ± 0.08<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">4.47 ± 0.25<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">16.22 ± 0.24<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">28.05 ± 1.73<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">10.90 ± 0.37<sup>b</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Mung beans</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">2.40 ± 0.14<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7.69 ± 0.04<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">12.28 ± 0.10<sup>c</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.88 ± 0.22<sup>a</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">3.46 ± 0.05<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">12.62 ± 0.33<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">20.54 ± 0.12<sup>b</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">11.66 ± 0.4<sup>b</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">4.67 ± 0.05<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">18.45 ± 0.04<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">26.34 ± 0.45<sup>a</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">3.11 ± 0.05<sup>c</sup>
+</td></tr></tbody></table><table-wrap-foot id="fsn370103-ntgp-0004"><fn id="fsn370103-note-0005"><p>Abbreviations: RDS, Rapid digestible starch; RS, Resistant starch; SDS, Slowly digestible starch; TDS, Total digestible starch.</p></fn><fn id="fsn370103-note-0006"><label>*</label><p>Means followed by different small letters within each column are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn></table-wrap-foot></table-wrap><p>This study assessed the RDS, SDS, and TDS fractions following incubation with starch‐digesting enzymes at 37°C for 20, 120, and 240 min. RDS represents the starch fraction that undergoes rapid and complete digestion in the gastrointestinal tract, leading to a swift increase in postprandial plasma glucose. In contrast, SDS is digested at a slower pace in the small intestine. The TDS content, which refers to the hydrolyzed starch after 240 min, significantly increased with germination in all pulses except chickpeas (<italic toggle="yes">p</italic> &lt; 0.05). Specifically, the TDS content of lentils and mung beans increased by more than 100%, and that of peas increased by more than 50% after 48 h of germination (Table <xref rid="fsn370103-tbl-0003" ref-type="table">3</xref>). Increased starch digestibility with germination is also documented in the literature, as supported by the findings from Sofi et al. (<xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>) for two different chickpea cultivars, Kaur et al. (<xref rid="fsn370103-bib-0026" ref-type="bibr">2015</xref>) for mung beans, and Romano et al. (<xref rid="fsn370103-bib-0046" ref-type="bibr">2024</xref>) for lentils. It is proposed that the reduction of antinutritional factors during germination might boost enzymatic activity, thereby improving starch digestibility (Romano et al. <xref rid="fsn370103-bib-0046" ref-type="bibr">2024</xref>). Moreover, the breakdown of protein and fiber structures during germination could make starch granules more accessible to enzymes (Setia et al. <xref rid="fsn370103-bib-0048" ref-type="bibr">2019</xref>). The increased activity of endogenous α‐amylase during germination may also play a role in the enhanced starch digestibility (Sofi et al. <xref rid="fsn370103-bib-0055" ref-type="bibr">2023</xref>).</p><p>The lack of expected improvement in chickpea starch digestibility may be attributed to the higher levels of antinutritional compounds present. As shown in Table <xref rid="fsn370103-tbl-0001" ref-type="table">1</xref>, chickpeas had the highest concentrations of all analyzed antinutritional compounds. Variations in in vitro starch digestibility, both among different species and within a single species, may be influenced by factors such as limited enzyme activity, the size and structure of starch granules, the degree of crystallinity, the amylose‐to‐amylopectin ratio, and chain lengths (Hoover et al. <xref rid="fsn370103-bib-0024" ref-type="bibr">2010</xref>).</p><p>Additionally, germination led to a significant decrease in RS content, which refers to starch remaining unhydrolyzed after 240 min for all pulses except chickpeas (<italic toggle="yes">p</italic> &lt; 0.05). Mung beans exhibited the largest reductions in RS content during both 24 h and 48 h of germination, ranging from 7.22% to 15.55%. Lentils and peas showed reductions of up to 4.79% in RS content. Previous studies have reported similar reductions in RS content in pulses such as green lentils (Romano et al. <xref rid="fsn370103-bib-0046" ref-type="bibr">2024</xref>), peas (Setia et al. <xref rid="fsn370103-bib-0048" ref-type="bibr">2019</xref>), chickpeas (Chinma et al. <xref rid="fsn370103-bib-0010" ref-type="bibr">2022</xref>), and mung beans (Kaur et al. <xref rid="fsn370103-bib-0026" ref-type="bibr">2015</xref>) following germination.</p></sec><sec id="fsn370103-sec-0027"><label>3.4</label><title>Total Phenolics</title><p>The effect of simulated in vitro digestion on TP of various pulses during different germination periods is shown in Table <xref rid="fsn370103-tbl-0004" ref-type="table">4</xref>. Among all undigested samples, mung beans exhibited the highest TP content both before (95 ± 3 mg GAE/100 g) and after germination (156 ± 23 mg GAE/100 g). Additionally, germination led to a time‐dependent increase in TP content across the samples. Gharachorloo et al. (<xref rid="fsn370103-bib-0017" ref-type="bibr">2013</xref>) found that the TP content of all germinated chickpeas, lentils, and white beans extracted with different solvents was significantly higher compared to ungerminated samples (<italic toggle="yes">p</italic> &lt; 0.05). Similarly, Ramos‐Pacheco et al. (<xref rid="fsn370103-bib-0043" ref-type="bibr">2024</xref>) observed an increase in the TP content of white and red quinoa during 0, 24, and 48 h of germination. Various exogenous and endogenous aspects, such as hormones, light, temperature, and nutrients, affect the enzymes involved in the biosynthesis of bioactive components. During germination, the activation of endogenous enzymes in pulses leads to changes in the chemical composition of lentils, beans, and peas (López‐Amorós et al. <xref rid="fsn370103-bib-0032" ref-type="bibr">2006</xref>; Nemhauser and Chory <xref rid="fsn370103-bib-0037" ref-type="bibr">2002</xref>). Additionally, the increase in phenolic compounds may be linked to the shikimic acid pathway, which contributes to phenolic biosynthesis (Kim et al. <xref rid="fsn370103-bib-0027" ref-type="bibr">2016</xref>).</p><table-wrap position="float" id="fsn370103-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Content and bioaccessibility of total phenolics in raw and germinated pulses<xref rid="fsn370103-note-0008" ref-type="table-fn">*</xref>, <xref rid="fsn370103-note-0009" ref-type="table-fn">**</xref>, <xref rid="fsn370103-note-0010" ref-type="table-fn">***</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pulse type</th><th align="center" valign="bottom" rowspan="1" colspan="1">Germination time (h)</th><th align="center" valign="bottom" rowspan="1" colspan="1">UD (mg GAE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">GD (mg GAE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ID (mg GAE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Bioaccessibility (%)</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Chickpeas</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">37 ± 5<sup>defC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">60 ± 11<sup>dB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">200 ± 22<sup>dA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">536 ± 59<sup>b1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">44 ± 3<sup>defC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">107 ± 14<sup>bB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">231 ± 15<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">530 ± 34<sup>b1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">55 ± 4<sup>cdC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">84 ± 11<sup>bcB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">234 ± 20<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">429 ± 37<sup>bcde2</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Lentils</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">55 ± 3<sup>cdC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">87 ± 16<sup>bcB12</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">252 ± 27<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">462 ± 50<sup>cb1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">56 ± 5<sup>cdC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">72 ± 6<sup>cdB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">249 ± 24<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">445 ± 42<sup>bdc1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">63 ± 11<sup>cC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">103 ± 11<sup>bB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">221 ± 25<sup>cdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">351 ± 39<sup>cde2</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Mung beans</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">95 ± 3<sup>bB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">88 ± 18<sup>bcB12</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">286 ± 26<sup>abA12</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">302 ± 28<sup>e1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">99 ± 17<sup>bB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">69 ± 13<sup>cdC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">330 ± 37<sup>aA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">332 ± 37<sup>de1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">156 ± 23<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">91 ± 6<sup>bcA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">263 ± 28<sup>bcA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">168 ± 18<sup>f2</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Peas</td><td align="center" valign="top" rowspan="1" colspan="1">Control</td><td align="center" valign="top" rowspan="1" colspan="1">27 ± 2<sup>fC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">103 ± 7<sup>bB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">203 ± 40<sup>dA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">740 ± 120<sup>a1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">33 ± 6<sup>efC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">103 ± 4<sup>bB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">232 ± 22<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">700 ± 68<sup>a1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">48 ± 4<sup>cdeC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">148 ± 15<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">239 ± 27<sup>bcdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">499 ± 57<sup>b2</sup>
+</td></tr></tbody></table><table-wrap-foot id="fsn370103-ntgp-0005"><fn id="fsn370103-note-0007"><p>Abbreviations: GAE, gallic acid equivalents; GD, gastric digestion; ID, intestinal digestion; UD, undigested.</p></fn><fn id="fsn370103-note-0008"><label>*</label><p>Within each column, means followed by different small cases are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn><fn id="fsn370103-note-0009"><label>**</label><p>Within each row, means followed by different capital letters are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn><fn id="fsn370103-note-0010"><label>***</label><p>Within each group of samples, means followed by different numbers are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn></table-wrap-foot></table-wrap><p>After gastric digestion, the TP content of all samples except mung beans increased significantly (<italic toggle="yes">p</italic> &lt; 0.05). This rise in phenolic compound release is likely due to the acidic environment of the gastric phase, which facilitates greater phenolic release (Bermúdez‐Soto et al. <xref rid="fsn370103-bib-0005" ref-type="bibr">2007</xref>). A significant increase in TP content was also observed for all samples following intestinal digestion (<italic toggle="yes">p</italic> &lt; 0.05). Previous research found that the TP content of germinated lentils significantly increased during the intestinal phase (Miyahira et al. <xref rid="fsn370103-bib-0036" ref-type="bibr">2022</xref>). The TP content of the samples exhibited variability during germination when subjected to in vitro simulated digestion. The bioaccessibility of TP decreased for chickpeas, lentils, and peas during all germination times. Conversely, the TP of mung beans became more bioaccessible after 24 h of germination but then significantly decreased by the end of 48 h. The bioaccessibility of phenolic compounds may be affected by factors such as the binding of phenolic compounds within the food matrix, cell wall structure, and varying concentrations in plant tissues (Miyahira et al. <xref rid="fsn370103-bib-0036" ref-type="bibr">2022</xref>).</p></sec><sec id="fsn370103-sec-0028"><label>3.5</label><title>Antioxidants</title><p>The changes in TAC of the pulses during in vitro gastrointestinal digestion are presented in Table <xref rid="fsn370103-tbl-0005" ref-type="table">5</xref>. Consistent with the TP results, ungerminated mung beans had the highest TAC value at 232 ± 21 mg TE/100 g, followed by ungerminated lentils at 222 ± 33 mg TE/100 g among the undigested samples. However, there was no correlation between the TP content and TAC values of samples during germination. Germination significantly increased the TAC of undigested chickpeas and peas (<italic toggle="yes">p</italic> &lt; 0.05), while the TAC of lentils decreased significantly, and there was no significant change in the TAC of mung beans. Guajardo‐Flores et al. (<xref rid="fsn370103-bib-0019" ref-type="bibr">2012</xref>) reported no significant change in TAC for black beans during germination, whereas López‐Amorós et al. (<xref rid="fsn370103-bib-0032" ref-type="bibr">2006</xref>) observed a significant increase in TAC for peas but a decrease for lentils. Germination generally enhances antioxidant activity in pulses and cereals by increasing the release and biosynthesis of phenolic acids and flavonoids through the hydrolysis of the cell wall matrix, which includes structural proteins, lignin, cellulose, hemicellulose, and pectin (Alvarez‐Jubete et al. <xref rid="fsn370103-bib-0001" ref-type="bibr">2010</xref>). Nonetheless, the activation of endogenous enzymes during germination leads to varying changes in the chemical structures of lentils, beans, and peas (Rao and Deosthale <xref rid="fsn370103-bib-0044" ref-type="bibr">1987</xref>).</p><table-wrap position="float" id="fsn370103-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Antioxidant capacity and bioaccessibility of raw and germinated pulses<xref rid="fsn370103-note-0012" ref-type="table-fn">*</xref>, <xref rid="fsn370103-note-0013" ref-type="table-fn">**</xref>, <xref rid="fsn370103-note-0014" ref-type="table-fn">***</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pulse type</th><th align="center" valign="bottom" rowspan="1" colspan="1">Germination time (h)</th><th align="center" valign="bottom" rowspan="1" colspan="1">UD (mg TE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">GD (mg TE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">ID (mg TE/100 g)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Bioaccessibility (%)</th></tr></thead><tbody valign="top"><tr><td align="left" rowspan="3" valign="top" colspan="1">Chickpeas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">63 ± 9<sup>eB3</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">43 ± 5<sup>fC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">237 ± 20<sup>cdeA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">377 ± 31<sup>a1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">83 ± 9<sup>deB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">108 ± 11<sup>cdB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">271 ± 43<sup>cdA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">327 ± 52<sup>ab1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">117 ± 13<sup>bdcB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">38 ± 6<sup>fC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">227 ± 39<sup>cdeA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">193 ± 33<sup>d2</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Lentils</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">222 ± 33<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">298 ± 50<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">603 ± 77<sup>aA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">271 ± 35<sup>bc1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">130 ± 15<sup>bcB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">92 ± 17<sup>deC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">251 ± 43<sup>cdA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">193 ± 33<sup>d2</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">156 ± 15<sup>bB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">108 ± 17<sup>cdC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">299 ± 22<sup>cA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">192 ± 14<sup>d2</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Mung beans</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">232 ± 21<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">110 ± 12<sup>cdC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">402 ± 59<sup>bA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">174 ± 25<sup>de1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">205 ± 23<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">68 ± 5<sup>efC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">256 ± 26<sup>cdA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">125 ± 13<sup>e2</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">205 ± 38<sup>aB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">109 ± 7<sup>cdC1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">415 ± 38<sup>bA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">203 ± 19<sup>d1</sup>
+</td></tr><tr><td align="left" rowspan="3" valign="top" colspan="1">Peas</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1">61 ± 6<sup>eB3</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">90 ± 7<sup>deA3</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">71 ± 11<sup>fB3</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">118 ± 18<sup>e2</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">24</td><td align="center" valign="top" rowspan="1" colspan="1">94 ± 17<sup>cdeC2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">135 ± 7<sup>bcB2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">199 ± 23<sup>deA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">213 ± 25<sup>cd1</sup>
+</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">48</td><td align="center" valign="top" rowspan="1" colspan="1">131 ± 18<sup>bcB1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">151 ± 9<sup>bA1</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">155 ± 14<sup>efA2</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">118 ± 11<sup>e2</sup>
+</td></tr></tbody></table><table-wrap-foot id="fsn370103-ntgp-0006"><fn id="fsn370103-note-0011"><p>Abbreviations: GD, gastric digestion; ID, intestinal digestion; TE, Trolox equivalents; UD, undigested.</p></fn><fn id="fsn370103-note-0012"><label>*</label><p>Within each column, means followed by different small cases are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn><fn id="fsn370103-note-0013"><label>**</label><p>Within each row, means followed by different capital letters are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn><fn id="fsn370103-note-0014"><label>***</label><p>Within each group of samples, means followed by different numbers are significantly different (<italic toggle="yes">p &lt;</italic> 0.05).</p></fn></table-wrap-foot></table-wrap><p>Following simulated gastric digestion, the results varied; however, the TAC of most samples showed a significant decrease compared to the undigested pulses (<italic toggle="yes">p</italic> &lt; 0.05). Germination had a noticeable effect on the TAC of gastric‐digested samples, with some showing an initial increase followed by a decrease, while others displayed the opposite trend. In contrast, intestinal digestion resulted in an increase in TAC for all samples. During the intestinal phase, the rise in antioxidant potential is attributed to the formation of new oxidation products that are more effective than their precursors. Additionally, the presence of non‐phenolic antioxidants may also contribute to this increase (Rasera et al. <xref rid="fsn370103-bib-0045" ref-type="bibr">2023</xref>). While the bioaccessibility of TAC decreased in chickpeas and lentils with increased germination time, the TAC of peas became more available after 24 h of germination but significantly reduced after 48 h. On the other hand, in the case of mung beans, the in vitro retention of TAC slightly decreased in the 24 h germinated sample, while the 48 h germinated sample showed significantly higher TAC bioaccessibility.</p></sec></sec><sec sec-type="conclusions" id="fsn370103-sec-0029"><label>4</label><title>Conclusion</title><p>Germination for up to 48 h resulted in reductions in phytic acid ranging from 7.03% to 75.65%, with TIA reductions varying between 4.72% and 39.20% across the pulses studied. Saponins increased, while tannin levels fluctuated depending on their initial content during germination. Control pulses exhibited IVPD values ranging from 78.05% to 84.74%. Germination improved IVPD in chickpeas, lentils, and mung beans, while peas showed similar IVPD between raw and germinated forms, with a slight decline.</p><p>Except for chickpeas, germination significantly increased TDS content and decreased RS content in all pulses. Mung beans had the highest TP content and TAC in undigested samples, followed by lentils. After intestinal digestion, all samples showed significant increases in TP content, although the bioaccessibility of TP generally decreased with germination. Germination significantly boosted TAC in undigested chickpeas and peas (<italic toggle="yes">p</italic> &lt; 0.05), while it caused a significant decrease in lentils and had no effect on mung beans. Intestinal digestion, however, generally increased TAC in all samples.</p><p>In conclusion, the results varied based on both the pulse species and the germination conditions. The key limitations of this study include various germination conditions, such as temperature and duration, as well as genetic differences among varieties and cultivars, all of which may impact germination outcomes. A more extensive study involving different varieties under multiple conditions would enhance the depth of analysis, which is recommended for future research.</p></sec><sec id="fsn370103-sec-0036"><title>Author Contributions</title><p>
+<bold>Neşe Yılmaz Tuncel:</bold> conceptualization (equal), formal analysis (equal), funding acquisition (lead), writing – original draft (equal). <bold>Havva Polat Kaya:</bold> data curation (equal), formal analysis (equal), methodology (equal). <bold>Fatma Betül Sakarya:</bold> data curation (equal), formal analysis (equal). <bold>Ali Emre Andaç:</bold> formal analysis (equal), methodology (equal), visualization (equal). <bold>Fatma Korkmaz:</bold> data curation (equal), visualization (equal), writing – original draft (equal). <bold>Gulay Ozkan:</bold> data curation (equal), writing – review and editing (equal). <bold>Necati Barış Tuncel:</bold> supervision (equal), writing – review and editing (equal). <bold>Esra Capanoglu:</bold> supervision (equal), writing – review and editing (equal).</p></sec><sec id="fsn370103-sec-0034"><title>Ethics Statement</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="fsn370103-sec-0031"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><ack id="fsn370103-sec-0030"><title>Acknowledgments</title><p>Thanks to the Scientific Research Projects Coordination Unit of Çanakkale Onsekiz Mart University for funding this study (Project ID: FBA‐2022‐4012).</p></ack><sec sec-type="data-availability" id="fsn370103-sec-0033"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author.</p></sec><ref-list content-type="cited-references" id="fsn370103-bibl-0001"><title>References</title><ref id="fsn370103-bib-0001"><mixed-citation publication-type="journal" id="fsn370103-cit-0001">
+<string-name name-style="western">
+<surname>Alvarez‐Jubete</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wijngaard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Arendt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Gallagher</surname>
+</string-name>. <year>2010</year>. “<article-title>Polyphenol Composition and In Vitro Antioxidant Activity of Amaranth, Quinoa Buckwheat and Wheat as Affected by Sprouting and Baking</article-title>.” <source>Food Chemistry</source>
+<volume>119</volume>, no. <issue>2</issue>: <fpage>770</fpage>–<lpage>778</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2009.07.032</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0002"><mixed-citation publication-type="journal" id="fsn370103-cit-0002">
+<string-name name-style="western">
+<surname>Antoine</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Georgé</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Leca</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Reduction of Pulse “Antinutritional” Content by Optimizing Pulse Canning Process Is Insufficient to Improve Fat‐Soluble Vitamin Bioavailability</article-title>.” <source>Food Chemistry</source>
+<volume>370</volume>: <elocation-id>131021</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2021.131021</pub-id>.<pub-id pub-id-type="pmid">34536784</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0003"><mixed-citation publication-type="book" id="fsn370103-cit-0003">
+<collab collab-type="authors">AOAC</collab>
+. <year>2003</year>. <source>Official Method of Analysis</source>. <edition designator="17">17th ed</edition>. <publisher-name>Association of Official Analytical Chemists</publisher-name>.</mixed-citation></ref><ref id="fsn370103-bib-0004"><mixed-citation publication-type="book" id="fsn370103-cit-0004">
+<string-name name-style="western">
+<surname>Apak</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Özyürek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Güçlü</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bekdeşer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bener</surname>
+</string-name>. <year>2014</year>. “<part-title>The CUPRAC Methods of Antioxidant Measurement for Beverages</part-title>.” In <source>Processing and Impact on Antioxidants in Beverages</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Preedy</surname>
+</string-name>
+</person-group>. <publisher-name>Academic Press</publisher-name>. <pub-id pub-id-type="doi">10.1016/B978-0-12-404738-9.00024-6</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0005"><mixed-citation publication-type="journal" id="fsn370103-cit-0005">
+<string-name name-style="western">
+<surname>Bermúdez‐Soto</surname>, <given-names>M. J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Tomás‐Barberán</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>García‐Conesa</surname>
+</string-name>. <year>2007</year>. “<article-title>Stability of Polyphenols in Chokeberry (<italic toggle="yes">Aronia melanocarpa</italic>) Subjected to In Vitro Gastric and Pancreatic Digestion</article-title>.” <source>Food Chemistry</source>
+<volume>102</volume>, no. <issue>3</issue>: <fpage>865</fpage>–<lpage>874</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2006.06.025</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0006"><mixed-citation publication-type="journal" id="fsn370103-cit-0006">
+<string-name name-style="western">
+<surname>Bueckert</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Thavarajah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Thavarajah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Pritchard</surname>
+</string-name>. <year>2011</year>. “<article-title>Phytic Acid and Mineral Micronutrients in Field‐Grown Chickpea (<italic toggle="yes">Cicer arietinum</italic> L.) Cultivars From Western Canada</article-title>.” <source>European Food Research and Technology</source>
+<volume>233</volume>, no. <issue>2</issue>: <fpage>203</fpage>–<lpage>212</lpage>. <pub-id pub-id-type="doi">10.1007/s00217-011-1495-8</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0007"><mixed-citation publication-type="journal" id="fsn370103-cit-0007">
+<string-name name-style="western">
+<surname>Capanoglu</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Beekwilder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Boyacioglu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hall</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>de Vos</surname>
+</string-name>. <year>2008</year>. “<article-title>Changes in Antioxidant and Metabolite Profiles During Production of Tomato Paste</article-title>.” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>56</volume>, no. <issue>3</issue>: <fpage>964</fpage>–<lpage>973</lpage>. <pub-id pub-id-type="doi">10.1021/jf072990e</pub-id>.<pub-id pub-id-type="pmid">18205308</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0008"><mixed-citation publication-type="journal" id="fsn370103-cit-0008">
+<string-name name-style="western">
+<surname>Cardador‐Martínez</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Martínez‐Tequitlalpan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gallardo‐Velazquez</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Effect of Instant Controlled Pressure‐Drop on the Non‐Nutritional Compounds of Seeds and Sprouts of Common Black Bean (<italic toggle="yes">Phaseolus vulgaris</italic> L.)</article-title>.” <source>Molecules</source>
+<volume>25</volume>, no. <issue>6</issue>: <elocation-id>1464</elocation-id>. <pub-id pub-id-type="doi">10.3390/molecules25061464</pub-id>.<pub-id pub-id-type="pmid">32213962</pub-id>
+<pub-id pub-id-type="pmcid">PMC7146566</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0009"><mixed-citation publication-type="journal" id="fsn370103-cit-0009">
+<string-name name-style="western">
+<surname>Chigwedere</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Stone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Konieczny</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Examination of the Functional Properties, Protein Quality, and Iron Bioavailability of Low‐Phytate Pea Protein Ingredients</article-title>.” <source>European Food Research and Technology</source>
+<volume>249</volume>, no. <issue>6</issue>: <fpage>1517</fpage>–<lpage>1529</lpage>. <pub-id pub-id-type="doi">10.1007/s00217-023-04232-x</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0010"><mixed-citation publication-type="journal" id="fsn370103-cit-0010">
+<string-name name-style="western">
+<surname>Chinma</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. O.</given-names>
+<surname>Abu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. E.</given-names>
+<surname>Adedeji</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Nutritional Composition, Bioactivity, Starch Characteristics, Thermal and Microstructural Properties of Germinated Pigeon Pea Flour</article-title>.” <source>Food Bioscience</source>
+<volume>49</volume>: <elocation-id>101900</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.fbio.2022.101900</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0011"><mixed-citation publication-type="journal" id="fsn370103-cit-0011">
+<string-name name-style="western">
+<surname>Dahiya</surname>, <given-names>P. K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Linnemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A. J. S.</given-names>
+<surname>Van Boekel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Khetarpaul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Grewal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J. R.</given-names>
+<surname>Nout</surname>
+</string-name>. <year>2015</year>. “<article-title>Mung Bean: Technological and Nutritional Potential</article-title>.” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>55</volume>, no. <issue>5</issue>: <fpage>670</fpage>–<lpage>688</lpage>. <pub-id pub-id-type="doi">10.1080/10408398.2012.671202</pub-id>.<pub-id pub-id-type="pmid">24915360</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0012"><mixed-citation publication-type="journal" id="fsn370103-cit-0012">
+<string-name name-style="western">
+<surname>Elliott</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Woods</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. D.</given-names>
+<surname>Green</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. P.</given-names>
+<surname>Nugent</surname>
+</string-name>. <year>2022</year>. “<article-title>Can Sprouting Reduce Phytate and Improve the Nutritional Composition and Nutrient Bioaccessibility in Cereals and Legumes?</article-title>” <source>Nutrition Bulletin</source>
+<volume>47</volume>, no. <issue>2</issue>: <fpage>138</fpage>–<lpage>156</lpage>. <pub-id pub-id-type="doi">10.1111/nbu.12549</pub-id>.<pub-id pub-id-type="pmid">36045098</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0013"><mixed-citation publication-type="journal" id="fsn370103-cit-0013">
+<string-name name-style="western">
+<surname>Elobuike</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Idowu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Adeola</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Bakare</surname>
+</string-name>. <year>2021</year>. “<article-title>Nutritional and Functional Attributes of Mungbean (<italic toggle="yes">Vigna radiata</italic> [L] Wilczek) Flour as Affected by Sprouting Time</article-title>.” <source>Legume Science</source>
+<volume>3</volume>, no. <issue>4</issue>: <elocation-id>e100</elocation-id>. <pub-id pub-id-type="doi">10.1002/leg3.100</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0014"><mixed-citation publication-type="journal" id="fsn370103-cit-0014">
+<string-name name-style="western">
+<surname>Englyst</surname>, <given-names>H. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Kingman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Cummings</surname>
+</string-name>. <year>1992</year>. “<article-title>Classification and Measurement of Nutritionally Important Starch Fractions</article-title>.” <source>European Journal of Clinical Nutrition</source>
+<volume>46</volume>, no. <issue>Suppl 2</issue>: <fpage>S33</fpage>–<lpage>S50</lpage>.<pub-id pub-id-type="pmid">1330528</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0015"><mixed-citation publication-type="journal" id="fsn370103-cit-0015">
+<string-name name-style="western">
+<surname>Erba</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Angelino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Marti</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Effect of Sprouting on Nutritional Quality of Pulses</article-title>.” <source>International Journal of Food Sciences and Nutrition</source>
+<volume>70</volume>, no. <issue>1</issue>: <fpage>30</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1080/09637486.2018.1478393</pub-id>.<pub-id pub-id-type="pmid">29848118</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0016"><mixed-citation publication-type="miscellaneous" id="fsn370103-cit-0016">
+<collab collab-type="authors">FAO</collab>
+. <year>2016</year>. <article-title>“International Year of Pulses 2016.”</article-title>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.fao.org/pulses-2016/en/" ext-link-type="uri">https://www.fao.org/pulses‐2016/en/</ext-link>.</mixed-citation></ref><ref id="fsn370103-bib-0017"><mixed-citation publication-type="journal" id="fsn370103-cit-0017">
+<string-name name-style="western">
+<surname>Gharachorloo</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ghiassi Tarzi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Baharinia</surname>
+</string-name>. <year>2013</year>. “<article-title>The Effect of Germination on Phenolic Compounds and Antioxidant Activity of Pulses</article-title>.” <source>Journal of the American Oil Chemists' Society</source>
+<volume>90</volume>, no. <issue>3</issue>: <fpage>407</fpage>–<lpage>411</lpage>. <pub-id pub-id-type="doi">10.1007/s11746-012-2170-3</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0018"><mixed-citation publication-type="journal" id="fsn370103-cit-0018">
+<string-name name-style="western">
+<surname>Ghavidel</surname>, <given-names>R. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Prakash</surname>
+</string-name>. <year>2007</year>. “<article-title>The Impact of Germination and Dehulling on Nutrients, Antinutrients, In Vitro Iron and Calcium Bioavailability and In Vitro Starch and Protein Digestibility of Some Legume Seeds</article-title>.” <source>LWT‐ Food Science and Technology</source>
+<volume>40</volume>, no. <issue>7</issue>: <fpage>1292</fpage>–<lpage>1299</lpage>. <pub-id pub-id-type="doi">10.1016/j.lwt.2006.08.002</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0019"><mixed-citation publication-type="journal" id="fsn370103-cit-0019">
+<string-name name-style="western">
+<surname>Guajardo‐Flores</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>García‐Patiño</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Serna‐Guerrero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Gutiérrez‐Uribe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. O.</given-names>
+<surname>Serna‐Saldívar</surname>
+</string-name>. <year>2012</year>. “<article-title>Characterization and Quantification of Saponins and Flavonoids in Sprouts, Seed Coats and Cotyledons of Germinated Black Beans</article-title>.” <source>Food Chemistry</source>
+<volume>134</volume>, no. <issue>3</issue>: <fpage>1312</fpage>–<lpage>1319</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2012.03.020</pub-id>.<pub-id pub-id-type="pmid">25005948</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0020"><mixed-citation publication-type="journal" id="fsn370103-cit-0020">
+<string-name name-style="western">
+<surname>Guldiken</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Konieczny</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Franczyk</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Impacts of Infrared Heating and Tempering on the Chemical Composition, Morphological, Functional Properties of Navy Bean and Chickpea Flours</article-title>.” <source>European Food Research and Technology</source>
+<volume>248</volume>, no. <issue>3</issue>: <fpage>767</fpage>–<lpage>781</lpage>. <pub-id pub-id-type="doi">10.1007/s00217-021-03918-4</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0021"><mixed-citation publication-type="journal" id="fsn370103-cit-0021">
+<string-name name-style="western">
+<surname>Gultekin Subasi</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Forghani</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Abdollahi</surname>
+</string-name>. <year>2024</year>. “<article-title>Exploring Swedish Pea Varieties Suitable for Protein Isolation, Focusing on Antinutrients and Off‐Flavors</article-title>.” <source>Journal of Food Composition and Analysis</source>
+<volume>128</volume>: <elocation-id>105988</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jfca.2024.105988</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0022"><mixed-citation publication-type="journal" id="fsn370103-cit-0022">
+<string-name name-style="western">
+<surname>Gunathunga</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Senanayake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Jayasinghe</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Germination Effects on Nutritional Quality: A Comprehensive Review of Selected Cereals and Pulses Changes</article-title>.” <source>Journal of Food Composition and Analysis</source>
+<volume>128</volume>: <elocation-id>106024</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jfca.2024.106024</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0023"><mixed-citation publication-type="journal" id="fsn370103-cit-0023">
+<string-name name-style="western">
+<surname>Hithamani</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Srinivasan</surname>
+</string-name>. <year>2014</year>. “<article-title>Bioaccessibility of Polyphenols From Wheat (<italic toggle="yes">Triticum aestivum</italic>), sorghum (<italic toggle="yes">Sorghum bicolor</italic>), green Gram (<italic toggle="yes">Vigna radiata</italic>), and Chickpea (<italic toggle="yes">Cicer arietinum</italic>) as Influenced by Domestic Food Processing</article-title>.” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>62</volume>, no. <issue>46</issue>: <fpage>11170</fpage>–<lpage>11179</lpage>. <pub-id pub-id-type="doi">10.1021/jf503450u</pub-id>.<pub-id pub-id-type="pmid">25340251</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0024"><mixed-citation publication-type="journal" id="fsn370103-cit-0024">
+<string-name name-style="western">
+<surname>Hoover</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hughes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Chung</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2010</year>. “<article-title>Composition, Molecular Structure, Properties, and Modification of Pulse Starches: A Review</article-title>.” <source>Food Research International</source>
+<volume>43</volume>, no. <issue>2</issue>: <fpage>399</fpage>–<lpage>413</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodres.2009.09.001</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0025"><mixed-citation publication-type="journal" id="fsn370103-cit-0025">
+<string-name name-style="western">
+<surname>James</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T. U.</given-names>
+<surname>Nwabueze</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ndife</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. I.</given-names>
+<surname>Onwuka</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ata'Anda Usman</surname>
+</string-name>. <year>2020</year>. “<article-title>Influence of Fermentation and Germination on Some Bioactive Components of Selected Lesser Legumes Indigenous to Nigeria</article-title>.” <source>Journal of Agriculture and Food Research</source>
+<volume>2</volume>: <elocation-id>100086</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jafr.2020.100086</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0026"><mixed-citation publication-type="journal" id="fsn370103-cit-0026">
+<string-name name-style="western">
+<surname>Kaur</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K. S.</given-names>
+<surname>Sandhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ahlawat</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sharma</surname>
+</string-name>. <year>2015</year>. “<article-title>In Vitro Starch Digestibility, Pasting and Textural Properties of Mung Bean: Effect of Different Processing Methods</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>52</volume>, no. <issue>3</issue>: <fpage>1642</fpage>–<lpage>1648</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-013-1136-2</pub-id>.<pub-id pub-id-type="pmid">25745235</pub-id>
+<pub-id pub-id-type="pmcid">PMC4348271</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0027"><mixed-citation publication-type="journal" id="fsn370103-cit-0027">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>M. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. Y.</given-names>
+<surname>Jang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lee</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Free and Bound Form Bioactive Compound Profiles in Germinated Black Soybean (<italic toggle="yes">Glycine max</italic> L.)</article-title>.” <source>Food Science and Biotechnology</source>
+<volume>25</volume>, no. <issue>6</issue>: <fpage>1551</fpage>–<lpage>1559</lpage>. <pub-id pub-id-type="doi">10.1007/s10068-016-0240-2</pub-id>.<pub-id pub-id-type="pmid">30263444</pub-id>
+<pub-id pub-id-type="pmcid">PMC6049237</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0028"><mixed-citation publication-type="journal" id="fsn370103-cit-0028">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>J. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Jeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. H.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Chun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.‐Y.</given-names>
+<surname>Imm</surname>
+</string-name>. <year>2011</year>. “<article-title>Comparative Analyses of Total Phenols, Flavonoids, Saponins and Antioxidant Activity in Yellow Soy Beans and Mung Beans</article-title>.” <source>International Journal of Food Science &amp; Technology</source>
+<volume>46</volume>, no. <issue>12</issue>: <fpage>2513</fpage>–<lpage>2519</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2621.2011.02775.x</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0029"><mixed-citation publication-type="journal" id="fsn370103-cit-0029">
+<string-name name-style="western">
+<surname>Liberal</surname>, <given-names>Â.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Â.</given-names>
+<surname>Fernandes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. C. F. R.</given-names>
+<surname>Ferreira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Vivar‐Quintana</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Barros</surname>
+</string-name>. <year>2024</year>. “<article-title>Effect of Different Physical Pre‐Treatments on Physicochemical and Techno‐Functional Properties, and on the Antinutritional Factors of Lentils (<italic toggle="yes">Lens culinaris</italic> spp)</article-title>.” <source>Food Chemistry</source>
+<volume>450</volume>: <elocation-id>139293</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2024.139293</pub-id>.<pub-id pub-id-type="pmid">38631207</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0030"><mixed-citation publication-type="journal" id="fsn370103-cit-0030">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>K.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Soybean Trypsin Inhibitor Assay: Further Improvement of the Standard Method Approved and Reapproved by American Oil Chemists' Society and American Association of Cereal Chemists International</article-title>.” <source>Journal of the American Oil Chemists' Society</source>
+<volume>96</volume>: <fpage>635</fpage>–<lpage>645</lpage>. <pub-id pub-id-type="doi">10.1002/aocs.12205</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0031"><mixed-citation publication-type="journal" id="fsn370103-cit-0031">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ragaee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Marcone</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. S. M.</given-names>
+<surname>Abdel‐Aal</surname>
+</string-name>. <year>2020</year>. “<article-title>Composition of Phenolic Acids and Antioxidant Properties of Selected Pulses Cooked With Different Heating Conditions</article-title>.” <source>Food</source>
+<volume>9</volume>, no. <issue>7</issue>: <elocation-id>908</elocation-id>. <pub-id pub-id-type="doi">10.3390/foods9070908</pub-id>.<pub-id pub-id-type="pmcid">PMC7404658</pub-id><pub-id pub-id-type="pmid">32664208</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0032"><mixed-citation publication-type="journal" id="fsn370103-cit-0032">
+<string-name name-style="western">
+<surname>López‐Amorós</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hernández</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Estrella</surname>
+</string-name>. <year>2006</year>. “<article-title>Effect of Germination on Legume Phenolic Compounds and Their Antioxidant Activity</article-title>.” <source>Journal of Food Composition and Analysis</source>
+<volume>19</volume>, no. <issue>4</issue>: <fpage>277</fpage>–<lpage>283</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfca.2004.06.012</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0033"><mixed-citation publication-type="journal" id="fsn370103-cit-0033">
+<string-name name-style="western">
+<surname>Marengo</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Carpen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Bonomi</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Macromolecular and Micronutrient Profiles of Sprouted Chickpeas to Be Used Forintegrating Cereal‐Based Food</article-title>.” <source>Cereal Chemistry</source>
+<volume>94</volume>, no. <issue>1</issue>: <fpage>82</fpage>–<lpage>88</lpage>. <pub-id pub-id-type="doi">10.1094/CCHEM-04-16-0108-FI</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0034"><mixed-citation publication-type="journal" id="fsn370103-cit-0034">
+<string-name name-style="western">
+<surname>Miglani</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sharma</surname>
+</string-name>. <year>2018</year>. “<article-title>Impact of Germination Time and Temperature Onphenolics, Bioactive Compounds and Antioxidant Activity of Different Coloured Soybean</article-title>.” <source>Proceedings of the National Academy of Sciences, India Section B: Biological Sciences</source>
+<volume>88</volume>, no. <issue>1</issue>: <fpage>175</fpage>–<lpage>184</lpage>. <pub-id pub-id-type="doi">10.1007/s40011-016-0744-9</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0035"><mixed-citation publication-type="journal" id="fsn370103-cit-0035">
+<string-name name-style="western">
+<surname>Minekus</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alminger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Alvito</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>A Standardised Static In Vitro Digestion Method Suitable for Food—An International Consensus</article-title>.” <source>Food &amp; Function</source>
+<volume>5</volume>, no. <issue>6</issue>: <fpage>1113</fpage>–<lpage>1124</lpage>. <pub-id pub-id-type="doi">10.1039/C3FO60702J</pub-id>.<pub-id pub-id-type="pmid">24803111</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0036"><mixed-citation publication-type="journal" id="fsn370103-cit-0036">
+<string-name name-style="western">
+<surname>Miyahira</surname>, <given-names>R. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>de Lima Pena</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. A.</given-names>
+<surname>Fabiano</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Changes in Phenolic Compound and Antioxidant Activity of Germinated Broccoli, Wheat, and Lentils During Simulated Gastrointestinal Digestion</article-title>.” <source>Plant Foods for Human Nutrition</source>
+<volume>77</volume>, no. <issue>2</issue>: <fpage>233</fpage>–<lpage>240</lpage>. <pub-id pub-id-type="doi">10.1007/s11130-022-00970-7</pub-id>.<pub-id pub-id-type="pmid">35553352</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0037"><mixed-citation publication-type="book" id="fsn370103-cit-0037">
+<string-name name-style="western">
+<surname>Nemhauser</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chory</surname>
+</string-name>. <year>2002</year>. <source>Photomorphogenesis</source>. Vol. <volume>1</volume>. <publisher-name>Arabidopsis Book/American Society of Plant Biologists</publisher-name>. <pub-id pub-id-type="doi">10.1199/tab.0054</pub-id>.<pub-id pub-id-type="pmcid">PMC3243328</pub-id><pub-id pub-id-type="pmid">22303211</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0038"><mixed-citation publication-type="journal" id="fsn370103-cit-0038">
+<string-name name-style="western">
+<surname>Nosworthy</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Neufeld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Frohlich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Young</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Malcolmson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>House</surname>
+</string-name>. <year>2017</year>. “<article-title>Determination of the Protein Quality of Cooked Canadian Pulses</article-title>.” <source>Food Science &amp; Nutrition</source>
+<volume>5</volume>, no. <issue>4</issue>: <fpage>896</fpage>–<lpage>903</lpage>. <pub-id pub-id-type="doi">10.1002/fsn3.473</pub-id>.<pub-id pub-id-type="pmid">28748078</pub-id>
+<pub-id pub-id-type="pmcid">PMC5521049</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0039"><mixed-citation publication-type="journal" id="fsn370103-cit-0039">
+<string-name name-style="western">
+<surname>Pal</surname>, <given-names>R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bhartiya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Yadav</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Effect of Dehulling, Germination and Cooking on Nutrients, Anti‐Nutrients, Fatty Acid Composition and Antioxidant Properties in Lentil (<italic toggle="yes">Lens culinaris</italic>)</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>54</volume>, no. <issue>4</issue>: <fpage>909</fpage>–<lpage>920</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-016-2351-4</pub-id>.<pub-id pub-id-type="pmid">28303042</pub-id>
+<pub-id pub-id-type="pmcid">PMC5336446</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0040"><mixed-citation publication-type="journal" id="fsn370103-cit-0040">
+<string-name name-style="western">
+<surname>Park</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T. W.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.‐K.</given-names>
+<surname>Baik</surname>
+</string-name>. <year>2010</year>. “<article-title>Relationship Between Proportion and Composition of Albumins, and In Vitro Protein Digestibility of Raw and Cooked Pea Seeds (<italic toggle="yes">Pisum sativum</italic> L.)</article-title>.” <source>Journal of the Science of Food and Agriculture</source>
+<volume>90</volume>, no. <issue>10</issue>: <fpage>1719</fpage>–<lpage>1725</lpage>. <pub-id pub-id-type="doi">10.1002/jsfa.4007</pub-id>.<pub-id pub-id-type="pmid">20564440</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0041"><mixed-citation publication-type="journal" id="fsn370103-cit-0041">
+<string-name name-style="western">
+<surname>Patterson</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Curran</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Der</surname>
+</string-name>. <year>2017</year>. “<article-title>Effect of Processing on Antinutrient Compounds in Pulses</article-title>.” <source>Cereal Chemistry</source>
+<volume>94</volume>, no. <issue>1</issue>: <fpage>2</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1094/CCHEM-05-16-0144-FI</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0042"><mixed-citation publication-type="journal" id="fsn370103-cit-0042">
+<string-name name-style="western">
+<surname>Pérez‐Ramírez</surname>, <given-names>I. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Escobedo‐Alvarez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mendoza‐Sánchez</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Phytochemical Profile and Composition of Chickpea (<italic toggle="yes">Cicer arietinum</italic> L.): Varietal Differences and Effect of Germination Under Elicited Conditions</article-title>.” <source>Plants</source>
+<volume>12</volume>, no. <issue>17</issue>: <elocation-id>3093</elocation-id>. <pub-id pub-id-type="doi">10.3390/plants12173093</pub-id>.<pub-id pub-id-type="pmid">37687340</pub-id>
+<pub-id pub-id-type="pmcid">PMC10489618</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0043"><mixed-citation publication-type="journal" id="fsn370103-cit-0043">
+<string-name name-style="western">
+<surname>Ramos‐Pacheco</surname>, <given-names>B. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Choque‐Quispe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Ligarda‐Samanez</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Effect of Germination on the Physicochemical Properties, Functional Groups, Content of Bioactive Compounds, and Antioxidant Capacity of Different Varieties of Quinoa (<italic toggle="yes">Chenopodium quinoa</italic> Willd.) Grown in the High Andean Zone of Peru</article-title>.” <source>Food</source>
+<volume>13</volume>, no. <issue>3</issue>: <elocation-id>417</elocation-id>. <pub-id pub-id-type="doi">10.3390/foods13030417</pub-id>.<pub-id pub-id-type="pmcid">PMC10855556</pub-id><pub-id pub-id-type="pmid">38338552</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0044"><mixed-citation publication-type="journal" id="fsn370103-cit-0044">
+<string-name name-style="western">
+<surname>Rao</surname>, <given-names>P. U.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. G.</given-names>
+<surname>Deosthale</surname>
+</string-name>. <year>1987</year>. “<article-title>Polyphenoloxidase Activity in Germinated Legume Seeds</article-title>.” <source>Journal of Food Science</source>
+<volume>52</volume>, no. <issue>6</issue>: <fpage>1549</fpage>–<lpage>1551</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2621.1987.tb05877.x</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0045"><mixed-citation publication-type="journal" id="fsn370103-cit-0045">
+<string-name name-style="western">
+<surname>Rasera</surname>, <given-names>G. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>de Camargo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. J. S.</given-names>
+<surname>Castro</surname>
+</string-name>. <year>2023</year>. “<article-title>Bioaccessibility of Phenolic Compounds Using the Standardized INFOGEST Protocol: A Narrative Review</article-title>.” <source>Comprehensive Reviews in Food Science and Food Safety</source>
+<volume>22</volume>, no. <issue>1</issue>: <fpage>260</fpage>–<lpage>286</lpage>. <pub-id pub-id-type="doi">10.1111/1541-4337.13065</pub-id>.<pub-id pub-id-type="pmid">36385735</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0046"><mixed-citation publication-type="journal" id="fsn370103-cit-0046">
+<string-name name-style="western">
+<surname>Romano</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Luca</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Romano</surname>
+</string-name>. <year>2024</year>. “<article-title>Effects of Germination Time on the Structure, Functionality, Flavour Attributes, and In Vitro Digestibility of Green Altamura Lentils (<italic toggle="yes">Lens culinaris</italic> Medik.) Flour</article-title>.” <source>Food &amp; Function</source>
+<volume>15</volume>, no. <issue>7</issue>: <fpage>3539</fpage>–<lpage>3551</lpage>. <pub-id pub-id-type="doi">10.1039/D3FO05758E</pub-id>.<pub-id pub-id-type="pmid">38465882</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0047"><mixed-citation publication-type="journal" id="fsn370103-cit-0047">
+<string-name name-style="western">
+<surname>Samtiya</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Aluko</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Dhewa</surname>
+</string-name>. <year>2020</year>. “<article-title>Plant Food Anti‐Nutritional Factors and Their Reduction Strategies: An Overview</article-title>.” <source>Food Production, Processing and Nutrition</source>
+<volume>2</volume>, no. <issue>1</issue>: <fpage>6</fpage>. <pub-id pub-id-type="doi">10.1186/s43014-020-0020-5</pub-id>.</mixed-citation></ref><ref id="fsn370103-bib-0048"><mixed-citation publication-type="journal" id="fsn370103-cit-0048">
+<string-name name-style="western">
+<surname>Setia</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Dai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Nickerson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Sopiwnyk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Malcolmson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ai</surname>
+</string-name>. <year>2019</year>. “<article-title>Impacts of Short‐Term Germination on the Chemical Compositions, Technological Characteristics and Nutritional Quality of Yellow Pea and Faba Bean Flours</article-title>.” <source>Food Research International</source>
+<volume>122</volume>: <fpage>263</fpage>–<lpage>272</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodres.2019.04.021</pub-id>.<pub-id pub-id-type="pmid">31229080</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0049"><mixed-citation publication-type="journal" id="fsn370103-cit-0049">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Arunasalam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Yeung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Kakuda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Mittal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Jiang</surname>
+</string-name>. <year>2004</year>. “<article-title>Saponins From Edible Legumes: Chemistry, Processing, and Health Benefits</article-title>.” <source>Journal of Medicinal Food</source>
+<volume>7</volume>, no. <issue>1</issue>: <fpage>67</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.1089/109662004322984734</pub-id>.<pub-id pub-id-type="pmid">15117556</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0050"><mixed-citation publication-type="journal" id="fsn370103-cit-0050">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Arntfield</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nickerson</surname>
+</string-name>. <year>2018</year>. “<article-title>Changes in Levels of Phytic Acid, Lectins and Oxalates During Soaking and Cooking of Canadian Pulses</article-title>.” <source>Food Research International</source>
+<volume>107</volume>: <fpage>660</fpage>–<lpage>668</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodres.2018.02.056</pub-id>.<pub-id pub-id-type="pmid">29580532</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0051"><mixed-citation publication-type="journal" id="fsn370103-cit-0051">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Arntfield</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. T.</given-names>
+<surname>Nickerson</surname>
+</string-name>. <year>2017</year>. “<article-title>Changes in Levels of Enzyme Inhibitors During Soaking and Cooking for Pulses Available in Canada</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>54</volume>, no. <issue>4</issue>: <fpage>1014</fpage>–<lpage>1022</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-017-2519-6</pub-id>.<pub-id pub-id-type="pmid">28303052</pub-id>
+<pub-id pub-id-type="pmcid">PMC5336459</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0052"><mixed-citation publication-type="journal" id="fsn370103-cit-0052">
+<string-name name-style="western">
+<surname>Singh</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Singh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kaur</surname>
+</string-name>. <year>2017</year>. “<article-title>Saponins in Pulses and Their Health Promoting Activities: A Review</article-title>.” <source>Food Chemistry</source>
+<volume>233</volume>: <fpage>540</fpage>–<lpage>549</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2017.04.161</pub-id>.<pub-id pub-id-type="pmid">28530610</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0053"><mixed-citation publication-type="journal" id="fsn370103-cit-0053">
+<string-name name-style="western">
+<surname>Singleton</surname>, <given-names>V. L.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Rossi</surname>
+</string-name>. <year>1965</year>. “<article-title>Colorimetry of Total Phenolics With Phosphomolybdic‐Phosphotungstic Acid Reagents</article-title>.” <source>American Journal of Enology and Viticulture</source>
+<volume>16</volume>, no. <issue>3</issue>: <fpage>144</fpage>–<lpage>158</lpage>.</mixed-citation></ref><ref id="fsn370103-bib-0054"><mixed-citation publication-type="journal" id="fsn370103-cit-0054">
+<string-name name-style="western">
+<surname>Sinkovič</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Pipan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Šibul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Nemeš</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tepić Horecki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Meglič</surname>
+</string-name>. <year>2022</year>. “<article-title>Nutrients, Phytic Acid and Bioactive Compounds in Marketable Pulses</article-title>.” <source>Plants</source>
+<volume>12</volume>, no. <issue>1</issue>: <elocation-id>170</elocation-id>. <pub-id pub-id-type="doi">10.3390/plants12010170</pub-id>.<pub-id pub-id-type="pmid">36616298</pub-id>
+<pub-id pub-id-type="pmcid">PMC9824021</pub-id></mixed-citation></ref><ref id="fsn370103-bib-0055"><mixed-citation publication-type="journal" id="fsn370103-cit-0055">
+<string-name name-style="western">
+<surname>Sofi</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rafiq</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Singh</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Impact of Germination on Structural, Physicochemical, Techno‐Functional, and Digestion Properties of Desi Chickpea (<italic toggle="yes">Cicer arietinum</italic> L.) Flour</article-title>.” <source>Food Chemistry</source>
+<volume>405</volume>: <elocation-id>135011</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2022.135011</pub-id>.<pub-id pub-id-type="pmid">36442241</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0056"><mixed-citation publication-type="journal" id="fsn370103-cit-0056">
+<string-name name-style="western">
+<surname>Stone</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Waelchli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Çabuk</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The Levels of Bioactive Compounds Found in Raw and Cooked Canadian Pulses</article-title>.” <source>Food Science and Technology International</source>
+<volume>27</volume>, no. <issue>6</issue>: <fpage>528</fpage>–<lpage>538</lpage>. <pub-id pub-id-type="doi">10.1177/1082013220973804</pub-id>.<pub-id pub-id-type="pmid">33222551</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0057"><mixed-citation publication-type="journal" id="fsn370103-cit-0057">
+<string-name name-style="western">
+<surname>Tajoddin</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Shinde</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lalitha</surname>
+</string-name>. <year>2011</year>. “<article-title>In Vivo Reduction the Phytic Acid Content of Mung Bean (<italic toggle="yes">Phaseolus aureus</italic> L) Cultivars During Germination</article-title>.” <source>American‐Eurasian Journal of Agricultural &amp; Environmental Sciences</source>
+<volume>10</volume>, no. <issue>1</issue>: <fpage>127</fpage>–<lpage>132</lpage>.</mixed-citation></ref><ref id="fsn370103-bib-0058"><mixed-citation publication-type="journal" id="fsn370103-cit-0058">
+<string-name name-style="western">
+<surname>Urbano</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>López‐Jurado</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Frejnagel</surname>
+</string-name>, et al. <year>2005</year>. “<article-title>Nutritional Assessment of Raw and Germinated Pea (<italic toggle="yes">Pisum sativum</italic> L.) Protein and Carbohydrate by In Vitro and In Vivo Techniques</article-title>.” <source>Nutrition</source>
+<volume>21</volume>, no. <issue>2</issue>: <fpage>230</fpage>–<lpage>239</lpage>. <pub-id pub-id-type="doi">10.1016/j.nut.2004.04.025</pub-id>.<pub-id pub-id-type="pmid">15723753</pub-id>
+</mixed-citation></ref><ref id="fsn370103-bib-0059"><mixed-citation publication-type="journal" id="fsn370103-cit-0059">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Peckrul</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Chen</surname>
+</string-name>. <year>2018</year>. “<article-title>Pulse Seed Germination Improves Antioxidative Activity of Phenolic Compounds in Stripped Soybean Oil‐In‐Water Emulsions</article-title>.” <source>Food Chemistry</source>
+<volume>250</volume>: <fpage>140</fpage>–<lpage>147</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2018.01.049</pub-id>.<pub-id pub-id-type="pmid">29412904</pub-id>
+</mixed-citation></ref></ref-list></back></article>

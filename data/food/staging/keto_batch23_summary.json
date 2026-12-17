@@ -1,0 +1,15 @@
+{
+  "forkue_inspected": 2672,
+  "independently_calculated": 0,
+  "by_keto_class": {
+    "keto_compatible": 0,
+    "portion_dependent": 0,
+    "usually_unsuitable": 0,
+    "insufficient_data": 2672
+  },
+  "staged_count": 0,
+  "ora_summary": {
+    "collection_count": 31,
+    "recipe_count": 54843
+  }
+}
