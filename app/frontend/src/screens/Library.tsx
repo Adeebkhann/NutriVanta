@@ -53,7 +53,7 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
     </label>
   )
   const pages = found.data ? Math.ceil(found.data.total / found.data.page_size) : 0
-  const narrowed = [query.cuisine, query.meal, query.tag, query.quality, query.highlight, query.exclude].filter(Boolean).length
+  const narrowed = [query.cuisine, query.meal, query.tag, query.quality, query.highlight, query.exclude, query.keto].filter(Boolean).length
   const [open, setOpen] = useState(narrowed > 0)
 
   return (
@@ -122,6 +122,14 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
                 </select>
               </label>
               <label className="field">
+                <span>Keto</span>
+                <select value={query.keto} onChange={e => change({ keto: e.target.value as LibraryQuery['keto'] })}>
+                  <option value="">Any</option>
+                  <option value="compatible">{KETO.compatible}</option>
+                  <option value="candidate">{KETO.candidate}</option>
+                </select>
+              </label>
+              <label className="field">
                 <span>Protein and fibre (estimate)</span>
                 <select value={query.highlight} onChange={e => change({ highlight: e.target.value as LibraryQuery['highlight'] })}>
                   <option value="">Any</option>
@@ -132,6 +140,22 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
             </div>
           </div>
         )}
+        {(() => {
+          const active: [string, () => void][] = []
+          if (query.q) active.push([`Search: ${query.q}`, () => { setTyped({ ...typed, q: '' }); setQuery({ ...query, q: '', page: 1 }) }])
+          if (query.cuisine) active.push([`Cuisine: ${query.cuisine}`, () => change({ cuisine: '' })])
+          if (query.meal) active.push([`Meal: ${query.meal}`, () => change({ meal: '' })])
+          if (query.tag) active.push([`Contains: ${query.tag}`, () => change({ tag: '' })])
+          if (query.exclude) active.push([`Leaving out: ${query.exclude}`, () => { setTyped({ ...typed, exclude: '' }); setQuery({ ...query, exclude: '', page: 1 }) }])
+          if (query.keto) active.push([KETO[query.keto], () => change({ keto: '' })])
+          if (query.quality) active.push([`Suitability: ${QUALITY[query.quality]}`, () => change({ quality: '' })])
+          if (query.highlight) active.push([query.highlight, () => change({ highlight: '' })])
+          return active.length > 0 && (
+            <div className="chips" aria-label="Active filters">
+              {active.map(([label, remove]) => <button type="button" key={label} className="chip on" aria-label={`Remove filter ${label}`} onClick={remove}>{label} ×</button>)}
+            </div>
+          )
+        })()}
         {query.everyday && <p className="fine">Core-food meals: breakfast, soup, salad, main or side dishes using vegetables, pulses, whole
           grains, egg, chicken or fish, with no sweetener listed and no deep-frying. It does not mean the recipe is healthy; see each
           recipe’s suitability. Turn it off to see desserts, drinks and everything else.</p>}
@@ -145,7 +169,8 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
           <div className="section-head"><h2 id="results" role="status">{found.data.total} {found.data.total === 1 ? 'recipe' : 'recipes'}</h2></div>
           {found.data.hidden_by_profile > 0 && <p className="meta">{found.data.hidden_by_profile} recipes are hidden by your saved food
             pattern and the foods you never include. <a href="#/profile">Edit profile</a></p>}
-          {found.data.total === 0 && <div className="panel panel-neutral"><ImageOff size={20} aria-hidden /><p>Nothing in the library matches. This is a gap in the library, not a sign that no such dish exists.</p></div>}
+          {found.data.total === 0 && <div className="panel panel-neutral"><ImageOff size={20} aria-hidden /><p>Nothing in the library matches. This is a gap in the library, not a sign that no such dish exists.{query.everyday && ' “Core-food meals only” is on and hides desserts, drinks and some dishes.'}</p>
+            {query.everyday && <button type="button" className="btn secondary small" onClick={() => change({ everyday: false })}>Show all recipes</button>}</div>}
           <div className="grid stagger">{found.data.recipes.map(r => <RecipeCard key={r.id} recipe={r} />)}</div>
           {pages > 1 && (
             <div className="actions pager">

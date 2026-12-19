@@ -136,6 +136,96 @@ class RecipeLibrary:
                 recipe["_wait"], recipe["_waits"] = wait_minutes(recipe)
                 recipe["_keto"] = None
                 self.recipes[recipe["id"]] = recipe
+        fp_path = data_dir / "food/first_party/keto_recipes.jsonl"
+        if fp_path.is_file():
+            for line in fp_path.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                fp = json.loads(line)
+                rid = fp["id"]
+                if rid in self.recipes:
+                    continue
+                diet = fp.get("diet_type", "vegetarian")
+                self.recipes[rid] = {
+                    "id": rid,
+                    "title": fp["title"],
+                    "photo": None,
+                    "cuisines": [fp.get("cuisine", "Indian")],
+                    "meal_types": [fp.get("meal_category", "dinner").capitalize()],
+                    "meals": [fp.get("meal_category", "dinner").capitalize()],
+                    "diet": ["Vegetarian"] if diet == "vegetarian" else ["Non-vegetarian"],
+                    "diet_tags": ["Vegetarian"] if diet == "vegetarian" else ["Non-vegetarian"],
+                    "animal": [] if diet == "vegetarian" else ["meat"],
+                    "portion_grams": 200.0,
+                    "uncounted_food": [],
+                    "missing": [],
+                    "unknown_contents": [],
+                    "categories": [],
+                    "total_minutes": None,
+                    "time_text": "",
+                    "allergens": [],
+                    "ingredient_tags": [],
+                    "servings": str(fp.get("servings")) if fp.get("servings") is not None else None,
+                    "ingredients": [{"text": f"{i['grams']} g {i['name']}", "name": i["name"], "quantity": f"{i['grams']} g"} for i in fp.get("ingredients", [])],
+                    "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])],
+                    "steps": fp.get("instructions") or [],
+                    "source": {"name": "First-Party Keto Specification", "dataset": "First-Party Keto Specification", "licence": "First-Party Original", "url": "", "authors": ["NutriVanta"], "revision": "1.0"},
+                    "per_serving": fp.get("per_serving"),
+                    "keto_class": fp.get("keto_class"),
+                    "provenance": fp.get("provenance"),
+                    "_quality": assess({"title": fp["title"], "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])], "steps": fp.get("instructions") or [], "missing": [], "unknown_contents": []}),
+                    "_title": set(tokens(fp["title"])),
+                    "_ingredients": set(tokens(" ".join(f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])))),
+                    "_main": set(tokens(" ".join(i["name"] for i in fp.get("ingredients", [])))) - MEASURE_STEMS - {"salt", "water", "oil", "sugar", "pepper", "powder", "seed"},
+                    "_everyday": everyday_meal({"meals": [fp.get("meal_category", "dinner").capitalize()], "ingredient_tags": [], "title": fp["title"], "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])], "steps": fp.get("instructions") or []}),
+                    "_wait": 0,
+                    "_waits": [],
+                    "_keto": fp.get("keto_class") == "keto_compatible",
+                }
+        fk_path = data_dir / "food/staging/keto_recipes_batch27.jsonl"
+        if fk_path.is_file():
+            for line in fk_path.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                fk = json.loads(line)
+                rid = fk["id"]
+                if rid in self.recipes:
+                    continue
+                self.recipes[rid] = {
+                    "id": rid,
+                    "title": fk["title"],
+                    "photo": None,
+                    "cuisines": [fk.get("cuisine") or "American"],
+                    "meal_types": [fk.get("course") or "Breakfast"],
+                    "meals": [fk.get("course") or "Breakfast"],
+                    "diet": ["Contains egg"],
+                    "diet_tags": ["Contains egg"],
+                    "animal": ["egg"],
+                    "portion_grams": 200.0,
+                    "uncounted_food": [],
+                    "missing": [],
+                    "unknown_contents": [],
+                    "categories": [],
+                    "total_minutes": None,
+                    "time_text": "",
+                    "allergens": [],
+                    "ingredient_tags": [],
+                    "servings": str(fk.get("servings")) if fk.get("servings") is not None else None,
+                    "ingredients": [],
+                    "_lines": [],
+                    "steps": [],
+                    "source": {"name": "Forkue", "dataset": "Forkue", "licence": fk.get("license", "CC-BY-4.0"), "url": fk.get("url", ""), "authors": ["Forkue"], "revision": "1.0"},
+                    "per_serving": fk.get("per_serving"),
+                    "keto_class": fk.get("keto_class"),
+                    "_quality": assess({"title": fk["title"], "_lines": [], "steps": [], "missing": [], "unknown_contents": []}),
+                    "_title": set(tokens(fk["title"])),
+                    "_ingredients": set(),
+                    "_main": set(),
+                    "_everyday": everyday_meal({"meals": [fk.get("course") or "Breakfast"], "ingredient_tags": [], "title": fk["title"], "_lines": [], "steps": []}),
+                    "_wait": 0,
+                    "_waits": [],
+                    "_keto": fk.get("keto_class") == "keto_compatible",
+                }
         self.estimates: dict[str, dict] = {}
         self.ingredients_db = IngredientDatabase(data_dir)
         self.order = sorted(self.recipes, key=lambda i: (self.recipes[i]["photo"] is None, self.recipes[i]["title"].lower()))
@@ -149,6 +239,29 @@ class RecipeLibrary:
                 by_name.setdefault(food["name"], food)
         self.estimates = {rid: estimate(r, comp, by_name) for rid, r in self.recipes.items()}
         for rid, r in self.recipes.items():
+            if not self.estimates[rid]["available"] and r.get("per_serving"):
+                ps = r["per_serving"]
+                e_kcal = float(ps.get("energy") or 0.0)
+                c_g = float(ps.get("carbohydrate") or 0.0)
+                self.estimates[rid] = {
+                    "available": True,
+                    "basis": "serving",
+                    "per_serving": (e_kcal, float(ps.get("protein") or 0.0), c_g, float(ps.get("fat") or 0.0), float(ps.get("fibre") or 0.0), None, None, None, None, None),
+                    "carbs": {
+                        "total": c_g,
+                        "fibre": float(ps.get("fibre") or 0.0),
+                        "net": float(ps.get("net_carbs_g") if ps.get("net_carbs_g") is not None else c_g),
+                        "net_method": "total_minus_fibre",
+                        "energy_share": round((c_g * 4.0) / e_kcal, 3) if e_kcal > 0 else None,
+                    },
+                    "portion_grams": 200.0,
+                    "servings": float(r.get("servings") or 1),
+                    "rows": [{"line": line} for line in r.get("_lines", [])],
+                    "not_counted": [],
+                    "weighed": [{"grams": 200.0}],
+                    "uncounted_food": [],
+                    "missing": [],
+                }
             r["_quality"] = assess(r, self.estimates[rid])
             r["_keto"] = keto(r, self.estimates[rid])
 

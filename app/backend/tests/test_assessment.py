@@ -199,7 +199,10 @@ def test_indian_everyday_meals_prioritised_and_weekly_plan_scales_and_rotates(tm
     save(client, **ADULT, diet="vegetarian", no_exclusions=True)
     day = client.post("/api/plan", json={}).json()
     assert day["day_totals"]["comparison"]["target"] == [2290, 2290]
-    assert day["day_totals"]["counted"] == day["day_totals"]["meals"]
+    # Dishes without a per-serving estimate are no longer hidden (that removed most Indian dishes); they are
+    # shown as uncounted. So "counted" must equal exactly the meals that have a scaled portion, never more.
+    assert day["day_totals"]["counted"] == sum(1 for m in day["meals"] if m["portion"] and m["portion"]["energy"] is not None)
+    assert day["day_totals"]["counted"] >= 1
     indian_meals = [m for m in day["meals"] if m["recipe"] and (INDIAN & set(m["recipe"]["cuisines"]))]
     assert len(indian_meals) >= 2
 

@@ -132,6 +132,7 @@ export type Assessment = {
 export type Meal = {
   slot: Slot; label: string; time: string; recipe: Card | null; reasons: string[]; missing: string[]
   alternatives: Card[]; start_by: string | null; note: string | null; portion: Portion | null
+  share_kcal?: number; approved?: boolean
 }
 export type Plan = { assessment: Assessment | null; day_totals: DayTotals | null; meals: Meal[]; exclusions: { food: string; removed: number }[]; not_used: string[]; notices: string[]
   applied: null | { exclusions: string[]; dislikes: string[]; diet: string } }
@@ -143,6 +144,7 @@ export type Profile = {
   display_name: string; diet: Diet; eggs: boolean; everyday: boolean; max_minutes: number; no_exclusions: boolean
   age: number | null; keto: boolean; make_ahead: boolean
   sex: '' | 'female' | 'male'; height_cm: number | null; weight_kg: number | null; target_kg: number | null
+  location: string; regions: string[]; excluded_cuisines: string[]
   goal: '' | 'loss' | 'gain' | 'maintain'; activity: '' | 'sedentary' | 'light' | 'moderate' | 'active' | 'very_active'; clinician_kcal: number | null
   pantry: string[]; health: Record<HealthKey, Answer>
   cuisines: string[]; favourite_foods: string[]; favourite_dishes: { id: string; title: string }[]
@@ -188,4 +190,83 @@ export const api = {
   libraryOptions: (diet = '') => request<LibraryOptions>(`/api/library/options${diet ? `?diet=${encodeURIComponent(diet)}` : ''}`),
   libraryRecipe: (id: string) => request<LibraryRecipe>(`/api/library/${encodeURIComponent(id)}`),
   keto: () => request<KetoCollection>('/api/keto'),
+}
+
+
+export type Comparison = { status: 'close' | 'below' | 'above' | 'unknown'; difference: number; target: number[] }
+export type PlanTotals = { counted: number; meals: number; energy: number | null; protein: number | null; carbohydrate: number | null; fat: number | null; fibre: number | null; comparison?: Comparison }
+export type DietDay = { meals: Meal[]; day_totals: PlanTotals | null; not_used: string[] }
+export type WeekSummary = {
+  days: number; days_complete: number; average: null | { energy: number | null; protein: number | null; carbohydrate: number | null; fat: number | null }
+  target: number[] | null; meals_total: number; meals_planned: number; meals_counted: number; repeats: string[]; distinct: number
+  statuses: null | Record<'close' | 'below' | 'above' | 'unknown', number>
+}
+export type DietWeek = { status: 'draft' | 'approved'; created: string; approved_at?: string; start_date?: string; target: number[] | null; days: DietDay[]; summary: WeekSummary; notices?: string[] }
+export type ChatBlock = { kind: string; title: string; summary?: string; columns: string[]; rows: (string | number)[][]; notes?: string[] }
+export type ChatMessage = { role: 'user' | 'assistant'; content: string; blocks?: ChatBlock[] }
+export type LogEntry = { day_index: number; slot: Slot; status: 'eaten' | 'skipped' | 'replaced'; title: string | null; servings: number | null; energy: number | null; planned_energy: number | null; ate: string | null; rating: number | null; note: string | null }
+export type Progress = {
+  has_plan: boolean; start_date: string | null; today_index: number | null; recorded: number
+  counts: Record<'eaten' | 'skipped' | 'replaced', number>; adherence: null | { eaten: number; of: number }
+  days: { day_index: number; meals: number; recorded: number; planned_energy: number | null; planned_counted: number; eaten_energy: number | null; eaten_counted: number; entries: LogEntry[] }[]
+  weights: { kg: number; on: string }[]; weight_change: number | null; ratings: null | { n: number; average: number }
+}
+export type DietitianAssessment = Assessment & { supported: boolean; energy_target: number | null; fat_g: null; carb_g: null; other_targets?: string }
+export interface DietitianState {
+  consultation: { messages: ChatMessage[] }
+  assessment: DietitianAssessment
+  assessment_reviewed: boolean
+  needs_reassessment: boolean
+  focus: { day: number; slot: Slot; recipe_id: string } | null
+  pending: { action: 'replace' | 'portion'; day: number; slot: Slot } | null
+  opening: string
+  plan_draft: DietWeek | null
+  plan_approved: DietWeek | null
+  today_index: number | null
+  progress: Progress
+  profile_summary: {
+    has_profile: boolean; name: string; diet: string | null; eggs: boolean | null; goal: string | null; location: string
+    exclusions: string[]; cuisines: string[]; regions: string[]; excluded_cuisines: string[]; missing_fields: string[]; region_notes: string[]
+  }
+}
+
+async function requestJson<T>(url: string, init: RequestInit = {}, timeoutMs = 120_000): Promise<T> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(url, { ...init, credentials: 'include', signal: controller.signal })
+    const text = await res.text()
+    let data: any = null
+    try {
+      data = text ? JSON.parse(text) : {}
+    } catch {
+      throw new Error(`Invalid JSON response (${res.status})`)
+    }
+    if (!res.ok) {
+      throw new Error(data?.detail || data?.message || `Request failed (${res.status})`)
+    }
+    return data as T
+  } catch (err: any) {
+    if (err?.name === 'AbortError') {
+      throw new Error('Request timed out while waiting for the AI assistant. Please retry.')
+    }
+    throw err instanceof Error ? err : new Error(String(err))
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+const post = (body: unknown = {}) => ({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+type Planned = { plan: DietWeek; plan_draft: DietWeek | null; plan_approved: DietWeek | null }
+export const dietitianApi = {
+  state: () => requestJson<DietitianState>('/api/dietitian/state'),
+  consult: (message: string) => requestJson<{ reply: string; messages: ChatMessage[] }>('/api/dietitian/consult', post({ message })),
+  assess: () => requestJson<{ assessment: DietitianAssessment; assessment_reviewed: boolean }>('/api/dietitian/assess', { method: 'POST' }),
+  generatePlan: () => requestJson<{ plan: DietWeek }>('/api/dietitian/plan', { method: 'POST' }),
+  options: (day: number, slot: Slot) => requestJson<{ options: { card: Card; portion: Portion | null }[] }>(`/api/dietitian/plan/options?day_index=${day}&slot=${slot}`),
+  adjust: (body: Record<string, unknown>) => requestJson<Planned>('/api/dietitian/plan/adjust', post(body)),
+  log: (body: Record<string, unknown>) => requestJson<{ entry: LogEntry; progress: Progress }>('/api/dietitian/log', post(body)),
+  weight: (kg: number) => requestJson<{ progress: Progress }>('/api/dietitian/weight', post({ kg })),
+  focus: (day: number, slot: Slot) => requestJson<{ focus: unknown }>('/api/dietitian/focus', post({ day_index: day, slot })),
+  clear: () => requestJson<{ cleared: boolean }>('/api/dietitian/state', { method: 'DELETE' }),
 }

@@ -35,3 +35,33 @@
 1. **Missing Keto Flours & Indian Gourds:** `almond flour`, `coconut flour`, `psyllium husk`, `flaxseed meal`, `bottle gourd`, `ridge gourd`, `snake gourd` (`0` exact records in `USDA`/`CoFID`).
 2. **Missing Indian Vegetarian Keto Meals:** `0` Indian vegetarian keto meals in `keto_recipes.jsonl`; parse & verify shortlisted `Wikibooks` (`Baingan Bartha`, `Gobi Bhagi`, `Cauliflower Rice`) and `Batch 4` external datasets.
 3. **Unlicensed Indian Composition Data:** `poha` (`IFCT 2017`) remains excluded due to redistribution licensing.
+
+
+---
+
+## Unified RecipeLibrary Final Counts (2026-12-18)
+- **Total `RecipeLibrary` records:** `3,776` (`3,763` Wikibooks + `10` First-Party `FP-*` + `3` Forkue `FK-*`).
+- **Keto API (`GET /api/keto`):** `19` verified keto-compatible recipes (`5` vegetarian, `9` egg, `5` non-vegetarian).
+- **Remaining limitations:** `FK-*` (Forkue) records do not include preparation instructions or ingredient-level gram breakdowns from the Forkue API (source URLs and per-serving nutrition are preserved).
+
+
+---
+
+## Final Corrected Counts (2026-12-18)
+- **Keto API (`GET /api/keto`):** `18` verified keto-compatible recipes (`4` vegetarian, `9` egg, `5` non-vegetarian). `FP-IND-VEG-07` remains `portion_dependent` and is excluded.
+
+
+---
+
+## Dietitian Persistence (2026-12-18)
+- Added `dietitian.sqlite3` (`DietitianStore`) for consultation, deterministic assessment, and draft/approved 7-day meal plan persistence. No new food or recipe datasets were added.
+
+
+---
+
+## Acceptance Audit Note (2026-12-18)
+- `My Progress` (`#/progress`) displays only verified assessment targets and draft/approved plan status; consumption logging is not implemented and no fabricated adherence metrics are shown.
+
+## Integration changes (2026-12-19)
+- No datasets added or changed. The 3,776 recipe records and their provenance are untouched; Settings shows live counts from `/api/library/options` instead of fixed numbers.
+- `dietitian.sqlite3` now stores `assessment_reviewed`, `plan_draft`, `plan_approved`, `log` (meal records) and `weights`, plus consultation messages (deleted with the profile or via Settings). `profiles.sqlite3` gained `location`, `regions`, `excluded_cuisines`.

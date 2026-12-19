@@ -37,7 +37,7 @@ SPECS = [
             {"food_id": "usda_sr-171413", "name": "Olive oil", "grams": 15, "state": "raw"},
             {"food_id": "usda_sr-170427", "name": "Sweet green pepper", "grams": 80, "state": "raw"},
         ],
-        "instructions": ["Coat paneer and pepper cubes in oil and spices.", "Grill or pan-sear until charred."],
+        "instructions": ["Coat paneer and pepper cubes in olive oil.", "Grill or pan-sear until charred."],
     },
     {
         "id": "FP-IND-VEG-03",
@@ -63,7 +63,7 @@ SPECS = [
             {"food_id": "usda_sr-169228", "name": "Eggplant, raw", "grams": 300, "state": "raw"},
             {"food_id": "usda_sr-171413", "name": "Olive oil", "grams": 20, "state": "raw"},
         ],
-        "instructions": ["Roast eggplant until soft, peel and mash.", "Saute in oil with spices."],
+        "instructions": ["Roast eggplant until soft, peel and mash.", "Saute in olive oil."],
     },
     {
         "id": "FP-IND-VEG-05",
@@ -102,7 +102,7 @@ SPECS = [
             {"food_id": "usda_sr-172451", "name": "Tofu", "grams": 200, "state": "raw"},
             {"food_id": "usda_sr-171413", "name": "Olive oil", "grams": 15, "state": "raw"},
         ],
-        "instructions": ["Crumble tofu.", "Saute in oil with turmeric and cumin for 5 minutes."],
+        "instructions": ["Crumble tofu.", "Saute in olive oil for 5 minutes."],
     },
     {
         "id": "FP-IND-NV-01",
@@ -115,7 +115,7 @@ SPECS = [
             {"food_id": "usda_sr-171077", "name": "Chicken breast, raw", "grams": 300, "state": "raw"},
             {"food_id": "usda_sr-171413", "name": "Olive oil", "grams": 20, "state": "raw"},
         ],
-        "instructions": ["Cube chicken breast.", "Sear in oil with spices until cooked through."],
+        "instructions": ["Cube chicken breast.", "Sear in olive oil until cooked through."],
     },
     {
         "id": "FP-IND-NV-02",
@@ -128,7 +128,7 @@ SPECS = [
             {"food_id": "usda_sr-175167", "name": "Salmon, Atlantic, wild, raw", "grams": 300, "state": "raw"},
             {"food_id": "usda_sr-171413", "name": "Olive oil", "grams": 15, "state": "raw"},
         ],
-        "instructions": ["Rub fish with turmeric and salt.", "Pan-fry in oil 4 minutes per side."],
+        "instructions": ["Pat fish dry.", "Pan-fry in olive oil 4 minutes per side."],
     },
     {
         "id": "FP-IND-NV-03",

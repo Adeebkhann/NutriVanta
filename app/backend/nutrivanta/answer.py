@@ -558,6 +558,10 @@ def ask(corpus: Corpus, provider: Provider, question: str, comp=None, explorer=N
     return _rag(corpus, provider, resolved_q, index)
 
 
+_UNGROUNDED = {"good", "great", "healthy", "healthier", "benefit", "benefits", "helpful", "useful", "bad", "okay", "safe", "best", "better", "important",
+               "food", "foods", "suggest", "recommend", "reason", "diet", "weight", "gain", "loss", "eating", "protein", "calories", "provide", "about"}
+
+
 def _composite(corpus, provider, question, tasks, comp, explorer, index=None, person=None) -> dict:
     blocks: list[dict] = []
     statements: list[dict] = []
@@ -565,12 +569,27 @@ def _composite(corpus, provider, question, tasks, comp, explorer, index=None, pe
     rejected = 0
     asked_model = False
 
+    # In a question that also asks for a food's numbers, a passage is kept only if it is about that food or about a subject the
+    # explanation part names itself. "Why is it good?" has no subject of its own, so it cannot be answered from unrelated passages.
+    def ground(text: str) -> set[str]:
+        return {(w[:-1] if w.endswith("s") and len(w) > 3 else w)[:5] for w in re.findall(r"[a-z]+", text.lower()) if len(w) > 2 and w not in _FILLER}
+
+    foods = {w for t in tasks if t.kind != "knowledge" for f in t.foods for w in ground(f)}
+    mixed = any(t.kind not in ("knowledge", "clarify") for t in tasks)
+
     def explain(part: str) -> None:
         nonlocal rejected, asked_model
         asked_model = True
+        own = ground(part) - ground(" ".join(_UNGROUNDED)) - {"why", "how", "what", "does", "this", "that", "with"}
+        anchors = foods | own
+        if mixed and not anchors:
+            unanswered.append({"question": part, "message": "I can't tell what that refers to, so I won't attach an unrelated explanation to the numbers above."})
+            return
         reply = _rag(corpus, provider, part, index)
         if reply["status"] == "answered":
-            statements.extend(s for s in reply["statements"] if all(s["text"] != x["text"] for x in statements))
+            kept = [s for s in reply["statements"] if not mixed or ground(s["text"]) & anchors]
+            rejected += len(reply["statements"]) - len(kept)
+            statements.extend(s for s in kept if all(s["text"] != x["text"] for x in statements))
             rejected += reply.get("rejected_statements", 0)
         else:
             unanswered.append({"question": part, "message": reply.get("message", INSUFFICIENT)})

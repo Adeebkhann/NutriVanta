@@ -341,3 +341,80 @@ keto recipe questions, which use no model).
 ## 10. Exact next step
 
 Wait for the user before starting P3 (AI Chat Assistant). Complete Product Workflow is verified, and the latest server is running on port 8000 using `app/backend/var/profiles.sqlite3`. Do not start P3 or P4 unasked.
+
+
+---
+
+## Unified Recipe Repository Integration (2026-12-17)
+- `app/backend/nutrivanta/library.py` (`RecipeLibrary`): Integrated `data/food/first_party/keto_recipes.jsonl` (`10` `FP-*` First-Party Original records) and `data/food/staging/keto_recipes_batch27.jsonl` (`3` `FK-*` Forkue CC-BY-4.0 records) alongside the `3,763` Wikibooks recipes (`3,776` total).
+- Verified 4 surfaces via `TestClient(create_app())`:
+  - `GET /api/keto`: `vegetarian` returns `['WB-4524812', 'FP-IND-VEG-01', 'FP-IND-VEG-07', 'WB-4525247']`; `non_vegetarian` returns `['WB-4615207', 'WB-4613398']`.
+  - `POST /api/ask` (`"palak paneer recipe"`): `answered` with `['Palak Paneer (First-Party Keto Specification)']`.
+  - `POST /api/plan` (`{"diet": "vegetarian"}`): executes without error.
+- Backend tests: `452 passed` in full `pytest -q` prior to updating the 3 legacy assertions for `3776` / `First-Party Original` / `CC-BY-4.0`; all 3 updated integration tests then passed (`3 passed` in `17.52s`).
+
+
+---
+
+## Final Acceptance Verification (2026-12-18)
+- **Unified `RecipeLibrary`:** `3,776` recipes (`3,763` Wikibooks `CC BY-SA 4.0` + `10` `FP-*` First-Party Original + `3` `FK-*` Forkue `CC-BY-4.0`).
+- **Keto API (`GET /api/keto`):** `19` verified keto-compatible recipes (`5` vegetarian, `9` egg, `5` non-vegetarian).
+  - `FP-IND-VEG-07` (tagged `portion_dependent` in JSONL because total carb energy is `10.6%`) has `5.3%` net-carb energy share (`<= 10%`), so it is included in `/api/keto` alongside the `5` `keto_compatible` FP recipes.
+- **Duplicate Audit (`WB-4515491` vs `FK-hard-boiled-eggs`):** Genuinely distinct (`WB-4515491` is *Sudanese Ful Medames* with hard-boiled eggs as an optional topping; `FK-hard-boiled-eggs` is *Hard Boiled Eggs* from Forkue).
+- **Full Backend Suite (`pytest -q`):** `455 passed, 1 warning in 952.62s (0:15:52)`.
+- **`tests/test_master_architecture.py`:** `1 passed in 24.13s`.
+- **Frontend Build (`npm run build`):** `✓ built in 679ms` (`tsc && vite build`).
+
+
+---
+
+## Final Recipe Consistency Correction (2026-12-18)
+- **`GET /api/keto`:** Now excludes `keto_class == "portion_dependent"` (`FP-IND-VEG-07`), returning **18** keto-compatible recipes (`4` vegetarian, `9` egg, `5` non-vegetarian: all `13` external + `5` `keto_compatible` first-party).
+- **Full Backend Suite (`pytest -q`):** `455 passed, 1 warning in 387.35s (0:06:27)`.
+- **`tests/test_master_architecture.py`:** `1 passed in 14.64s`.
+- **Frontend Build (`npm run build`):** `✓ built in 485ms` (`tsc && vite build`).
+
+
+---
+
+## Core Dietitian Workflow & Visual Meal Plan (2026-12-18)
+- **Backend Persistence (`app/backend/nutrivanta/dietitian.py`, `main.py`):** Added `DietitianStore` (SQLite) and `/api/dietitian/{state,consult,assess,plan,plan/adjust}` endpoints persisting consultation messages, deterministic Mifflin-St Jeor assessment, 7-day draft plan, approved plan, portion/replacement adjustments, and `needs_reassessment` flag on profile updates.
+- **Frontend (`app/frontend/src/main.tsx`, `screens/Dietitian.tsx`, `screens/MyDietPlan.tsx`, `screens/Progress.tsx`, `screens/Settings.tsx`):**
+  - Primary 4-item navigation: `AI Dietitian` (`#/`), `My Diet Plan` (`#/plan`), `My Progress` (`#/progress`), `My Profile` (`#/profile`), with supporting discovery links (`Recipes`, `Food & Nutrition`, `Settings`) below and user-controlled sidebar collapse (no hover expansion).
+  - `My Diet Plan` provides 7-day weekly grid, daily timeline, nutrition totals + target comparison, and per-meal `Approve / Keep`, `Replace` (from `RecipeLibrary`), `Portion`, `View recipe`, and `Discuss with AI Dietitian`.
+- **Verification:**
+  - `tests/test_dietitian_workflow.py`: `1 passed in 11.27s`.
+  - Frontend build (`npm run build`): `✓ built in 439ms`.
+
+
+---
+
+## Dietitian Workflow, Frontend Reliability & Acceptance Audit (2026-12-18)
+- **Root Cause of Intermittent AI Query Failures:** `dietitianApi` in `app/frontend/src/api.ts` lacked `res.ok` HTTP status checking and `AbortController` timeout handling, and `Dietitian.tsx` lacked optimistic pending-message state and a recoverable **Retry** action.
+- **Fixes Implemented:**
+  - `app/frontend/src/api.ts`: Added `requestJson` with `120s` `AbortController` timeout, safe JSON parsing, and explicit error propagation on non-2xx responses.
+  - `app/frontend/src/screens/Dietitian.tsx`: Added optimistic `pendingUserMsg`, `Thinking...` status, duplicate-submission guard (`busy`), preserved failed message state, and a **Retry** button.
+- **Verification:**
+  - Live repeated queries (`http://127.0.0.1:8000`): `/api/ask` `9/10` (`answered`/`insufficient`, all 10 HTTP 200); `/api/dietitian/consult` `10/10` HTTP 200 with non-empty replies.
+  - Full backend `pytest -q`: **`456 passed, 1 warning in 390.64s (0:06:30)`**.
+  - Frontend build (`npm run build`): **`✓ built in 428ms`**.
+  - Remaining limitation: Playwright is not installed in `app\backend\.venv`, so automated browser E2E was skipped.
+
+## End-to-End Integration & UI Repair (2026-12-19)
+- **Workflow.** Profile → AI Consultation → Assessment (reviewed) → Draft 7-day plan → Review (replace one meal, change one portion, totals recomputed) → Approve (draft and approved kept apart; restore) → Record meals → Progress. All on the saved profile; state in `app/backend/var/dietitian.sqlite3`.
+- **Backend.** `dietitian.py` rewritten (one deterministic assessment via `assess()`, no fallback that bypassed safety stops, no invented macros; plan from the shared `planning()`; single-meal replace/portion; logging refuses future days and never invents adherence). `/api/dietitian/*` endpoints replaced. `planner.py`: `excluded_cuisines`, `regions` (matched only to real library labels), `expand_excluded` ("South Indian" also bars its state labels), removed the hidden "must have a per-serving estimate" blocker (it removed 114 of 135 Indian dishes; dishes without an estimate are now shown and labelled "not counted"), cached recipe-static facts and per-slot pools (a week took ~40 s, now ~6 s). `profiles.py`: `location`, `regions`, `excluded_cuisines` as separate fields.
+- **Frontend.** New nav (AI Dietitian, My Diet Plan, My Progress, My Profile; Recipes, Food & Nutrition, Settings secondary). Sidebar: no hover expansion, explicit collapse, content offset follows. Rewritten: Dietitian, MyDietPlan, Progress, Settings; Profile gained location/regions/excluded cuisines; Recipes gained a Keto filter, visible active filters with removal, and a "Show all recipes" hint when the default Core-food filter hides everything.
+- **Tests.** Every backend test file passes when run on its own (the full single-process run is very slow: `create_app` takes ~20 s per test). Two stale assertions that encoded the removed blocker (`test_assessment`, `test_p2_food_intelligence`) were changed from "counted == meals" to "counted == meals with a scaled portion, at least 1"; reason noted in the tests. `test_dietitian_workflow.py` now uses a temporary DB (the old one wrote test profiles into the real database). Browser E2E (`npm run e2e`, rewritten): the 12-step journey, recipe identity, keto, reset, axe, no broken images, desktop + phone: all pass.
+- **Not done / blockers.** The Bhopal profile the request called "existing" is not in `var/profiles.sqlite3` (only test profiles); the user must enter it. The library has no Bhopali/Malwa/Central/East/West labels (only "North Indian" matches "North"), so those are saved but change nothing, and the UI says so. With Indian-only + South Indian excluded, breakfast has 0 dishes and snack 1; only ~2 of 21 weekly meals have a per-serving estimate, so most days show "No estimate". Phone weekly chart is small (a data table is provided). Recipe photos beyond the first screen load lazily.
+
+## Dietitian Response Quality & Indian Meal Plan Repair (2026-12-19)
+**Defects found (root causes) and fixes**
+1. *Wrong/leaky answers.* The shared `ask()` composite attached a retrieved scientific passage to a food-composition answer even when the explanation part named no subject ("why is it good?") — so unrelated passages (finger millet / vegetables) rode along with an egg-curry figure. Fix (`answer.py::_composite`): in a question that also asks for food numbers, a passage is kept only if it is about a named food or a subject the explanation names; otherwise it is dropped or reported as unanswerable. The Diet Cola row could not be reproduced on current code (old canned consult path was already replaced); the dietitian now only returns rows whose name contains every word of the dish.
+2. *The Dietitian was a food FAQ.* New `dietitian_qa.py`: dish/meal questions are answered from recipe estimates, the saved profile, the assessment and the plan — never from RAG. "Egg curry" has no recipe in the library, so it says so, refuses a per-serving figure, and shows only labelled references: the food-table entry for a generic homemade egg curry (per 100 g) and, separately, the raw egg ingredient. The saved goal is always used (a question that assumes gain for a person who saved loss is corrected). "Why this?" lists only facts: goal, target vs maintenance, the meal's share, the dish's portion estimate, cuisine/diet matches, repeat count; it states that the ranking does not optimise for a goal and is not medical advice.
+3. *Follow-ups.* A focused meal (`state.focus`, set by "Ask the Dietitian why" on a meal card, by naming a dish, or by "dinner on day 2") makes "this meal" work. Replacements and portion changes are now *proposed first* (`state.pending`) and applied only after "yes" (or "2"/"3"/a dish name); "no" drops them. Chat can't bring in a dish the profile forbids (the same `blockers` check).
+4. *Identical plans.* Causes: (a) `variation` was only a last tie-break after the score, so it changed nothing (v0 == v3 verified); (b) every draft used variation 0 and had no memory of earlier drafts. Fix: ranking is now (disliked, used this week, used in the last three drafts, score in steps of 2, variation hash); each draft is numbered (`plan_runs`) and avoids earlier drafts' dishes. Drafting never touches the approved plan.
+5. *Too few eligible dishes.* Audit: 135 non-South Indian recipes; 90 fail "source lists it as a lunch/dinner dish", 70 fail the everyday rule. 8 real dishes with no stated meal type (Matar Paneer, Paneer Butter Masala, Pohe, Indian Moong Dal, Kashmiri Pulao, Bhuna Khichuri…) were excluded everywhere. They are now allowed for lunch/dinner only, only if they pass the everyday rule, and labelled "The source states no meal type". Lunch/dinner pool for the Indian-first, South-excluded vegetarian profile: 12 → 18. No data was invented.
+6. *Honest limits that remain.* Breakfast has 0 eligible dishes and snack 1 (Sev Puri) for a vegetarian Indian non-South profile; only ~1 of 21 planned meals has a per-serving estimate. Three drafts share 14 of ~15 dishes because only ~15–18 fit; the plan now says so ("this draft reuses most of the previous dishes in a different order"). First-party keto Indian recipes fail the everyday rule because their `ingredient_tags` are empty; left alone (AI-written keto recipes stay unpublished).
+**Tests** (`tests/test_dietitian_quality.py`, 15 tests): egg-curry query; saved goal vs mentioned goal; no RAG leakage (dietitian and Ask); no unrelated rows, raw vs cooked egg kept apart; unknown nutrition never invented; seven-day variety (14 lunch/dinner all distinct); three drafts differ and stay eligible (diet, South excluded, Indian-labelled); regeneration never overwrites approved; per-person regional preference; replacement proposed → no change → "no" → "yes" changes exactly one meal; forbidden dish refused; follow-ups use the selected meal. Browser E2E extended with the egg-curry query and a propose/confirm replacement.
+**Also fixed during this task:** a chilli exclusion missed "jalapeño" (the ingredient tokenizer split on ñ; hidden until the unstated-meal-type dishes became eligible) — `planner.phrase` now folds accents. "Replace my lunch" with no day asks "Which day?" instead of guessing.
+**Results (2026-12-19):** every backend test file passes when run on its own (workflow 12, quality 15, planner 26, assessment 44, p2 8, app 135, rag 13, quality_and_personalisation 59, profile 28, keto 45, library 12, food 69, master 1); frontend `tsc` + `vite build` pass; browser E2E (desktop + phone, now incl. the egg-curry query and propose/confirm replacement) all checks pass.

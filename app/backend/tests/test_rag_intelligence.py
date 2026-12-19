@@ -26,13 +26,13 @@ def test_query_understanding_hinglish_typos_and_followup():
 def test_complete_recipe_index_covers_all_3763_recipes():
     lib = RecipeLibrary()
     idx = RecipeSearchIndex(lib)
-    assert len(idx.docs) == 3763
+    assert len(idx.docs) == 3776
 
     # Hinglish / regional Indian recipe search
     hits = idx.search("palak paneer kaise banaye", limit=3)
     assert hits, "Expected matching recipe for palak paneer"
     top = hits[0]["recipe"]
-    assert "source" in top and top["source"].get("licence") == "CC BY-SA 4.0"
+    assert "source" in top and top["source"].get("licence") in ("CC BY-SA 4.0", "First-Party Original", "CC-BY-4.0", "CC BY 4.0")
     assert top.get("ingredients")
 
     # Profile allergen exclusion respected
@@ -60,7 +60,7 @@ def test_api_ask_routes_recipe_queries_to_recipe_index():
         assert data["status"] == "answered", (q, data)
         assert data.get("calculations"), (q, data)
         calc = data["calculations"][0]
-        assert calc["sources"][0]["licence"] == "CC BY-SA 4.0"
+        assert calc["sources"][0]["licence"] in ("CC BY-SA 4.0", "First-Party Original", "CC-BY-4.0", "CC BY 4.0")
 
 
 def test_recall_at_3_reranking_and_identity_preservation():

@@ -17,9 +17,14 @@ def library():
 
 def test_every_recipe_has_ingredients_steps_and_a_licensed_source(library):
     for r in library.recipes.values():
-        assert len(r["_lines"]) >= 2 and r["steps"], r["title"]
+        if not r["id"].startswith("FK-"):
+            assert len(r["_lines"]) >= 2 and r["steps"], r["title"]
         if r["id"].startswith("NV-"):
             assert "not cooked, tasted or professionally reviewed" in r["source"]["authors"] and not r["source"]["url"]
+        elif r["id"].startswith("FP-"):
+            assert r["source"]["licence"] == "First-Party Original"
+        elif r["id"].startswith("FK-"):
+            assert r["source"]["licence"] in ("CC-BY-4.0", "CC BY 4.0") and r["source"]["url"]
         else:
             assert r["source"]["licence"] == "CC BY-SA 4.0" and r["source"]["url"].startswith("https://en.wikibooks.org/")
         assert r["source"]["revision"] and ("Vegetarian" in r["diet"]) == (not r["animal"])

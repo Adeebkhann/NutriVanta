@@ -48,7 +48,10 @@ CREATE TABLE IF NOT EXISTS about (
 # Everything added after the first version lives in `about`, so an existing database needs no rebuild.
 HEALTH_FLAGS = ("allergy", "intolerance", "condition", "medication", "pregnancy", "diabetes", "kidney", "eating_disorder")
 ABOUT = {"eggs": False, "age": None, "sex": "", "height_cm": None, "weight_kg": None, "target_kg": None, "goal": "",
-         "activity": "", "clinician_kcal": None, "keto": False, "make_ahead": False, "pantry": [],
+         "activity": "", "clinician_kcal": None,
+         # Where the person lives, the regions they prefer (their words; the library may have no recipe for them) and the
+         # cuisines they never want suggested. Location and cuisine preference are separate on purpose.
+         "location": "", "regions": [], "excluded_cuisines": [], "keto": False, "make_ahead": False, "pantry": [],
          "health": dict.fromkeys(HEALTH_FLAGS, "not_asked")}
 # Collected by an earlier version and used by nothing, so removed from anything already saved.
 DROPPED = ("$.weight_date", "$.health.supplement")
@@ -66,6 +69,14 @@ def clean_name(text: str) -> str:
         raise Rejected("Use a short name without numbers or email addresses.")
     if HEALTH.search(text):
         raise Rejected("Don't put health details in your name.")
+    return text
+
+
+def clean_place(text: str) -> str:
+    """A town, state or region name: words only, never an address, number or contact detail."""
+    text = " ".join(text.split())
+    if len(text) > 60 or re.search(r"[\d@<>/\\]", text) or (text and not re.fullmatch(r"[^\W\d_][^\W\d_ ,.'’-]*(?:[ ,.'’-]+[^\W\d_][^\W\d_ ,.'’-]*)*", text)):
+        raise Rejected("Use a place or region name in words, such as a city or state, without numbers or an address.")
     return text
 
 
@@ -177,6 +188,7 @@ def plan_arguments(profile: dict, request: dict, sent: set[str]) -> dict:
     for field in ("everyday", "max_minutes", "times", "slots", "keto", "make_ahead"):
         if field not in sent:
             out[field] = profile[field]
+    out.update(excluded_cuisines=profile["excluded_cuisines"], regions=profile["regions"])
     out.update(dislikes=profile["dislikes"], favourites=profile["favourite_foods"],
                favourite_ids=profile["favourite_dishes"], preferred_cuisines=profile["cuisines"])
     return out
@@ -270,4 +282,25 @@ def conflicts(profile: dict, planner: Planner) -> list[str]:
             why.append("it is not vegan by ingredient names" if vegan else "it is outside your food pattern")
         if why:
             out.append(f"“{r['title']}” is a favourite but will not be suggested: {'; '.join(why)}.")
+    out.extend(region_notes(profile, planner))
+    return out
+
+
+def region_notes(profile: dict, planner: Planner) -> list[str]:
+    """What the library can and cannot do for the regions and cuisines saved. Said plainly, never guessed."""
+    out = []
+    matched = planner.region_labels(profile["regions"])
+    missing = [name for name, label in matched.items() if label is None]
+    if missing:
+        out.append(f"No recipe in the library is labelled {', '.join(missing)}, so those regions cannot be matched. "
+                   "They are saved but change nothing.")
+    for name, label in matched.items():
+        if label and label not in ("Indian",):
+            count = sum(label in r["cuisines"] for r in planner.library.recipes.values())
+            out.append(f"“{name}” matches the library label “{label}” ({count} recipes).")
+    barred = planner.expand_excluded(profile["excluded_cuisines"])
+    if barred:
+        count = sum(bool(barred & set(r["cuisines"])) for r in planner.library.recipes.values())
+        out.append(f"Never suggested: {', '.join(profile['excluded_cuisines'])}"
+                   f"{' (including its state labels)' if 'South Indian' in barred else ''}. {count} recipes are ruled out of plans.")
     return out

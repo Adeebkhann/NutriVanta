@@ -12,7 +12,7 @@ const NOT_ASKED: Record<HealthKey, Answer> = {
   diabetes: 'not_asked', kidney: 'not_asked', eating_disorder: 'not_asked',
 }
 const BLANK: ProfileInput = {
-  display_name: '', diet: 'vegetarian', eggs: false, everyday: true, max_minutes: 0, no_exclusions: false, cuisines: [],
+  display_name: '', diet: 'vegetarian', eggs: false, everyday: true, max_minutes: 0, no_exclusions: false, cuisines: [], location: '', regions: [], excluded_cuisines: [],
   age: null, sex: '', height_cm: null, weight_kg: null, target_kg: null, goal: '', activity: '', clinician_kcal: null, keto: false, make_ahead: false, pantry: [], health: NOT_ASKED,
   favourite_foods: [], favourite_dishes: [], dislikes: [], exclusions: [],
   times: { breakfast: '08:00', lunch: '13:00', snack: '17:00', dinner: '20:00' }, slots: ['breakfast', 'lunch', 'snack', 'dinner'],
@@ -32,6 +32,25 @@ const ACTIVITY_NAMES = {
 }
 const STEPS = ['About you', 'Food', 'Daily life']
 const input = (a: Account): ProfileInput => a.profile ? { ...a.profile, favourite_dishes: a.profile.favourite_dishes.map(d => d.id) } : BLANK
+
+function Words({ label, value, onChange }: { label: string; value: string[]; onChange: (v: string[]) => void }) {
+  const [draft, setDraft] = useState('')
+  const add = () => {
+    const w = draft.trim().replace(/\s+/g, ' ')
+    if (w && !value.some(v => v.toLowerCase() === w.toLowerCase()) && value.length < 12) onChange([...value, w])
+    setDraft('')
+  }
+  return (
+    <div>
+      <div className="chips">{value.map(v => <button type="button" key={v} className="chip on" aria-label={`Remove ${v}`} onClick={() => onChange(value.filter(x => x !== v))}>{v} <X size={12} aria-hidden /></button>)}</div>
+      <div className="btn-row">
+        <input type="text" maxLength={40} value={draft} aria-label={label} placeholder="Add a region" onChange={e => setDraft(e.target.value)}
+          onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); add() } }} />
+        <button type="button" className="btn secondary small" onClick={add}><Plus size={14} aria-hidden />Add</button>
+      </div>
+    </div>
+  )
+}
 
 export function Favourite({ id, account, onAccount }: { id: string; account: Account; onAccount: Change }) {
   const [busy, setBusy] = useState(false)
@@ -225,7 +244,9 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
             <div><dt>Never include (strict)</dt><dd>{saved.exclusions.join(', ') || (saved.no_exclusions ? 'Nothing, as you told us' : 'Not told')}</dd></div>
             <div><dt>Dislikes (avoided)</dt><dd>{saved.dislikes.join(', ') || 'None'}</dd></div>
             <div><dt>Favourites (preferred)</dt><dd>{[...saved.favourite_foods, ...saved.favourite_dishes.map(d => d.title)].join(', ') || 'None'}</dd></div>
-            <div><dt>Cuisines (preferred)</dt><dd>{saved.cuisines.join(', ') || 'Any'}</dd></div>
+            <div><dt>Location</dt><dd>{saved.location || 'Not told'}</dd></div>
+            <div><dt>Cuisines (preferred)</dt><dd>{[...saved.cuisines, ...saved.regions].join(', ') || 'Any'}</dd></div>
+            <div><dt>Cuisines (left out)</dt><dd>{saved.excluded_cuisines.join(', ') || 'None'}</dd></div>
             <div><dt>Meals</dt><dd>{saved.slots.map(s => `${SLOT_NAMES[s]} ${saved.times[s]}`).join(', ')}</dd></div>
           </dl>
           {[...account.conflicts, ...account.notices].map(c => <p key={c} className="tag warn">{c}</p>)}
@@ -314,14 +335,30 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
         </section>
 
         <section className="card" aria-labelledby="cuisines">
-          <h2 id="cuisines">Preferred cuisines</h2>
-          <p className="fine">Chosen more often. Other cuisines can still appear.</p>
+          <h2 id="cuisines">Where you live and what you like to eat</h2>
+          <p className="fine">Your location and your cuisine choices are separate. Living in a place does not mean you want its food.</p>
+          <label>Location (city and state, optional)
+            <input type="text" maxLength={60} value={form.location} autoComplete="off" onChange={e => change({ location: e.target.value })} /></label>
+          <h3>Preferred cuisines</h3>
+          <p className="fine">Chosen more often. Choosing an Indian cuisine keeps the plan to Indian dishes.</p>
           {options.error && <Failure message={options.error} retry={options.retry} />}
           <div className="chips">
             {options.data?.cuisines.map(c => {
               const on = form.cuisines.includes(c.name)
               return <button type="button" key={c.name} className={on ? 'chip on' : 'chip'} aria-pressed={on} disabled={!on && form.cuisines.length >= 12}
-                onClick={() => change({ cuisines: on ? form.cuisines.filter(x => x !== c.name) : [...form.cuisines, c.name] })}>{c.name}</button>
+                onClick={() => change({ cuisines: on ? form.cuisines.filter(x => x !== c.name) : [...form.cuisines, c.name], excluded_cuisines: form.excluded_cuisines.filter(x => x !== c.name) })}>{c.name}</button>
+            })}
+          </div>
+          <h3>Regional cuisines in your own words</h3>
+          <p className="fine">For example Bhopali or Malwa. A region is matched only to a cuisine label that really exists in the recipe library; otherwise it is saved and the plan says it could not be matched.</p>
+          <Words label="Regions" value={form.regions} onChange={regions => change({ regions })} />
+          <h3>Cuisines to leave out</h3>
+          <p className="fine">Dishes with one of these labels are not planned. Excluding South Indian also leaves out Tamil, Kerala, Andhra, Karnataka and Hyderabadi.</p>
+          <div className="chips">
+            {options.data?.cuisines.map(c => {
+              const on = form.excluded_cuisines.includes(c.name)
+              return <button type="button" key={`x-${c.name}`} className={on ? 'chip on' : 'chip'} aria-pressed={on} disabled={!on && form.excluded_cuisines.length >= 12}
+                onClick={() => change({ excluded_cuisines: on ? form.excluded_cuisines.filter(x => x !== c.name) : [...form.excluded_cuisines, c.name], cuisines: form.cuisines.filter(x => x !== c.name) })}>{on ? 'Not ' : ''}{c.name}</button>
             })}
           </div>
         </section>

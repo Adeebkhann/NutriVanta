@@ -2,6 +2,7 @@
 a person chooses to save (profiles.py)."""
 from __future__ import annotations
 
+import copy
 import os
 import sqlite3
 from pathlib import Path
@@ -23,7 +24,7 @@ from .llm import Provider, provider_from_env
 from .assessment import assess
 from .personal import Person
 from .planner import compare, Planner
-from .profiles import (HEALTH_FLAGS, MAX_ITEMS, ProfileStore, Rejected, blocked, clean_foods, clean_name, conflicts,
+from .profiles import (region_notes, HEALTH_FLAGS, MAX_ITEMS, ProfileStore, Rejected, blocked, clean_foods, clean_place, clean_name, conflicts,
                        keto_blocked, notices, plan_arguments)
 from .quality import KETO_SHARE, KETO_SOURCE, fits
 
@@ -123,6 +124,9 @@ class ProfileBody(BaseModel):
     goal: Literal["", "loss", "gain", "maintain"] = ""
     activity: Literal["", "sedentary", "light", "moderate", "active", "very_active"] = ""
     clinician_kcal: int | None = Field(default=None, ge=1000, le=4500)
+    location: str = Field(default="", max_length=60)
+    regions: list[Annotated[str, Field(max_length=40)]] = Field(default_factory=list, max_length=12)
+    excluded_cuisines: list[Annotated[str, Field(max_length=40)]] = Field(default_factory=list, max_length=12)
     keto: bool = False
     make_ahead: bool = False
     pantry: FoodList = Field(default_factory=list)
@@ -143,6 +147,11 @@ class SwapRequest(FilterRequest):
     current: str = Field(max_length=20)
 
 
+from . import dietitian_qa
+from .dietitian import (PORTION_STEPS, dish_counts, DietitianStore, add_weight, adjust as dietitian_adjust, approve, build_assessment,
+                        extract_details, fill_missing, new_plan, options as dietitian_options, parse_intent, profile_signature,
+                        progress, record as record_meal, today_index, _meal as plan_meal)
+
 def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
                provider: Provider | None = None, composition: Composition | None = None,
                vector_index: VectorIndex | None = None, profiles: ProfileStore | None = None) -> FastAPI:
@@ -155,6 +164,7 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
     explorer.library = library
     planner = Planner(library)
     profiles = profiles or ProfileStore()
+    dietitian_store = DietitianStore(profiles.path.parent / "dietitian.sqlite3")
     provider = provider or provider_from_env()
     app = FastAPI(title="NutriVanta V1", docs_url=None, redoc_url=None, openapi_url=None)
 
@@ -278,6 +288,8 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             e = library.estimates.get(rid)
             if not e or not e["available"] or e["basis"] != "serving":
                 continue
+            if r.get("keto_class") == "portion_dependent":
+                continue
             share = e["carbs"]["energy_share"]
             if share is None or share > KETO_SHARE:
                 continue
@@ -368,6 +380,8 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
         data = body.model_dump()
         try:
             data["display_name"] = clean_name(data["display_name"])
+            data["location"] = clean_place(data["location"])
+            data["regions"] = list(dict.fromkeys(clean_place(x) for x in data["regions"] if x.strip()))
             for field in ("favourite_foods", "dislikes", "exclusions", "pantry"):
                 data[field] = clean_foods(data[field])
         except Rejected as error:
@@ -375,19 +389,28 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
         known = {c["name"] for c in library.options()["cuisines"]}
         if not set(data["cuisines"]) <= known or not set(data["favourite_dishes"]) <= set(library.recipes):
             raise HTTPException(422, "That cuisine or dish is not in the recipe library.")
+        if not set(data["excluded_cuisines"]) <= known or set(data["excluded_cuisines"]) & set(data["cuisines"]):
+            raise HTTPException(422, "Excluded cuisines must be library cuisines and cannot also be preferred.")
+        data["excluded_cuisines"] = list(dict.fromkeys(data["excluded_cuisines"]))
         for field in ("cuisines", "favourite_dishes", "slots"):
             data[field] = list(dict.fromkeys(data[field]))
         data["no_exclusions"] = data["no_exclusions"] and not data["exclusions"]
         data["eggs"] = data["eggs"] and data["diet"] != "vegan"
         token = profiles.save(request.cookies.get(COOKIE), data)
         response.set_cookie(COOKIE, token, max_age=365 * 24 * 3600, httponly=True, samesite="strict", path="/")
-        return described(profiles.load(token))
+        saved_profile = profiles.load(token)
+        dietitian_store.adopt(request.cookies.get("nv_dietitian"), token)
+        dietitian_store.mark_profile_changed(token, profile_signature(saved_profile))
+        return described(saved_profile)
 
     @app.delete("/api/profile")
     def delete_profile(request: Request, response: Response):
         if token := request.cookies.get(COOKIE):
             profiles.delete(token)
+        for name in (COOKIE, "nv_dietitian"):
+            dietitian_store.delete(request.cookies.get(name))
         response.delete_cookie(COOKIE, path="/", httponly=True, samesite="strict")
+        response.delete_cookie("nv_dietitian", path="/", httponly=True, samesite="strict")
         return {"profile": None, "missing": False, "conflicts": [], "notices": []}
 
     @app.get("/recipe-images/{name}")
@@ -427,6 +450,260 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             "ingredient_records": len(library.ingredients_db.records),
             "excluded_proxies": len(library.ingredients_db.excluded_proxies),
         }
+
+    # ---- AI Dietitian: one saved profile, one assessment, one plan, one record of what was eaten ------------------------
+    def dietitian_token(request: Request, response: Response | None = None) -> str:
+        tok = request.cookies.get(COOKIE) or request.cookies.get("nv_dietitian")
+        if not tok:
+            tok = dietitian_store.new_token()
+            if response is not None:
+                response.set_cookie("nv_dietitian", tok, max_age=365 * 24 * 3600, httponly=True, samesite="strict", path="/")
+        return tok
+
+    def refused_value(error: ValueError) -> HTTPException:
+        return HTTPException(422, str(error))
+
+    def dietitian_context(request: Request, response: Response) -> tuple[str, dict | None, dict]:
+        tok = dietitian_token(request, response)
+        return tok, saved(request), dietitian_store.load(tok)
+
+    def opening_text(profile: dict | None, assessment: dict) -> str:
+        who = f"Hello{', ' + profile['display_name'] if profile and profile['display_name'] else ''}. "
+        base = who + "I am an AI assistant, not a human dietitian or a doctor. I work from your saved profile and fixed calculations, and I can answer food questions from the library."
+        if not profile:
+            return base + " I don't have a profile for you yet: please set one up in My Profile first, then I can estimate your needs and plan your week."
+        known = [f"{profile['diet']}{' with egg' if profile['eggs'] else ''}"]
+        if profile["location"]:
+            known.append(f"based in {profile['location']}")
+        if profile["goal"]:
+            known.append({"loss": "wanting to lose weight", "gain": "wanting to gain weight", "maintain": "keeping your weight"}[profile["goal"]])
+        if profile["exclusions"]:
+            known.append(f"never including {', '.join(profile['exclusions'])}")
+        base += f" I already have: {'; '.join(known)}."
+        if assessment["status"] == "needs_input":
+            base += f" To estimate your energy needs I still need: {', '.join(assessment['missing'])}. Tell me here in your own words or add them in My Profile."
+        return base
+
+    def dietitian_summary(profile: dict | None, assessment: dict) -> dict:
+        return {"has_profile": profile is not None, "name": profile["display_name"] if profile else "",
+                "diet": profile["diet"] if profile else None, "eggs": profile["eggs"] if profile else None,
+                "goal": profile["goal"] if profile else None, "location": profile["location"] if profile else "",
+                "exclusions": profile["exclusions"] if profile else [], "cuisines": profile["cuisines"] if profile else [],
+                "regions": profile["regions"] if profile else [], "excluded_cuisines": profile["excluded_cuisines"] if profile else [],
+                "missing_fields": assessment["missing"] if assessment["status"] == "needs_input" else [],
+                "region_notes": region_notes(profile, planner) if profile else []}
+
+    @app.get("/api/dietitian/state")
+    def get_dietitian_state(request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        assessment = build_assessment(profile)
+        signature = profile_signature(profile)
+        return {**state, "assessment": assessment, "assessment_reviewed": state["assessment_reviewed"] == signature,
+                "opening": opening_text(profile, assessment), "profile_summary": dietitian_summary(profile, assessment),
+                "today_index": today_index(state["plan_approved"]), "progress": progress(state)}
+
+    @app.post("/api/dietitian/assess")
+    def post_dietitian_assess(request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        if profile is None:
+            raise HTTPException(409, "Set up your profile first: the assessment is calculated from it.")
+        assessment = build_assessment(profile)
+        state["assessment_reviewed"], state["needs_reassessment"] = profile_signature(profile), False
+        dietitian_store.save(tok, state)
+        return {"assessment": assessment, "assessment_reviewed": True}
+
+    def draft_week(request: Request, state: dict) -> dict:
+        profile = saved(request)
+        if profile is None:
+            raise HTTPException(409, "Set up your profile first: the plan is built from it.")
+        arguments, target, shared = planning(PlanRequest(), request)
+        # Each draft is a new, numbered one. It avoids the dishes of the last drafts where other eligible dishes exist, so pressing
+        # "draft again" gives a different week, not the same one. The approved plan is never touched here.
+        avoid: dict[str, int] = {}
+        for earlier in state["draft_history"][-3:]:
+            for family, n in earlier.items():
+                avoid[family] = avoid.get(family, 0) + n
+        runs = state["plan_runs"] + 1
+        plan = new_plan(planner, arguments, target, avoid=avoid, variation=runs * 7)
+        plan["notices"] = shared["notices"] + region_notes(profile, planner)
+        previous = {m["recipe"]["id"] for d in (state["plan_draft"] or {}).get("days", []) for m in d["meals"] if m["recipe"]}
+        now = {m["recipe"]["id"] for d in plan["days"] for m in d["meals"] if m["recipe"]}
+        if previous:
+            prefs = planner.preferences(**{k: v for k, v in plan["arguments"].items() if k not in ("times", "slots", "variation")})
+            eligible = {s: len({planner.family(planner.library.recipes[r]) for r in planner.ranked(s, prefs, [], {})}) for s in ("lunch", "dinner")}
+            plan["variety"] = {"new_dishes": len(now - previous), "kept_dishes": len(now & previous), "eligible_lunch": eligible["lunch"], "eligible_dinner": eligible["dinner"]}
+            if len(now - previous) < 3:
+                plan["notices"].append(f"Only {eligible['lunch']} lunch and {eligible['dinner']} dinner dishes in the library fit your choices, so this draft reuses most "
+                                       "of the previous dishes in a different order. I do not add dishes that break your choices or invent new ones.")
+        state["draft_history"] = [*state["draft_history"][-2:], dish_counts(planner, plan)]
+        state["plan_runs"], state["plan_draft"], state["needs_reassessment"], state["pending"], state["focus"] = runs, plan, False, None, None
+        return plan
+
+    @app.post("/api/dietitian/plan")
+    def post_dietitian_plan(request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        plan = draft_week(request, state)
+        dietitian_store.save(tok, state)
+        return {"plan": plan}
+
+    @app.post("/api/dietitian/focus")
+    def post_dietitian_focus(body: dict, request: Request, response: Response):
+        """The person picked a meal to talk about ("Ask why" on a meal card): later questions about "this" mean it."""
+        tok, profile, state = dietitian_context(request, response)
+        meal = dietitian_qa.find_meal(dietitian_qa.current_plan(state), int(body.get("day_index", -1)), str(body.get("slot")))
+        if not meal or not meal["recipe"]:
+            raise HTTPException(404, "That meal is not in your plan.")
+        dietitian_qa.set_focus(state, int(body["day_index"]), meal)
+        state["pending"] = None
+        dietitian_store.save(tok, state)
+        return {"focus": state["focus"]}
+
+    @app.get("/api/dietitian/plan/options")
+    def get_dietitian_options(request: Request, response: Response, day_index: int, slot: str):
+        tok, profile, state = dietitian_context(request, response)
+        if not state["plan_draft"]:
+            raise HTTPException(404, "No meal plan found to adjust.")
+        try:
+            return {"options": dietitian_options(planner, state["plan_draft"], {"day_index": day_index, "slot": slot})}
+        except ValueError as error:
+            raise refused_value(error) from error
+
+    @app.post("/api/dietitian/plan/adjust")
+    def post_dietitian_adjust(body: dict, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        action = body.get("action")
+        try:
+            if action == "approve_plan":
+                return_plan = approve(state)
+            elif action == "restore_approved":
+                if not state["plan_approved"]:
+                    raise ValueError("No approved plan to restore.")
+                state["plan_draft"] = copy.deepcopy(state["plan_approved"])
+                state["plan_draft"]["status"] = "draft"
+                return_plan = state["plan_draft"]
+            else:
+                if not state["plan_draft"]:
+                    raise HTTPException(404, "No meal plan found to adjust.")
+                return_plan = dietitian_adjust(planner, state["plan_draft"], body)
+        except ValueError as error:
+            raise refused_value(error) from error
+        dietitian_store.save(tok, state)
+        return {"plan": return_plan, "plan_draft": state["plan_draft"], "plan_approved": state["plan_approved"]}
+
+    @app.post("/api/dietitian/log")
+    def post_dietitian_log(body: dict, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        try:
+            entry = record_meal(planner, state, body)
+        except ValueError as error:
+            raise refused_value(error) from error
+        dietitian_store.save(tok, state)
+        return {"entry": entry, "progress": progress(state)}
+
+    @app.post("/api/dietitian/weight")
+    def post_dietitian_weight(body: dict, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        try:
+            add_weight(state, body.get("kg"))
+        except ValueError as error:
+            raise refused_value(error) from error
+        dietitian_store.save(tok, state)
+        return {"progress": progress(state)}
+
+    @app.get("/api/dietitian/progress")
+    def get_dietitian_progress(request: Request, response: Response):
+        return progress(dietitian_context(request, response)[2])
+
+    @app.delete("/api/dietitian/state")
+    def delete_dietitian_state(request: Request, response: Response):
+        for name in (COOKIE, "nv_dietitian"):
+            dietitian_store.delete(request.cookies.get(name))
+        return {"cleared": True}
+
+    def chat_reply(message: str, request: Request, state: dict, tok: str) -> tuple[str, list[dict]]:
+        """What the dietitian says to one message. Details are read by fixed patterns, plan requests are carried out on the
+        draft plan, and anything else is a food question answered by the same code as Ask."""
+        profile, parts, blocks = saved(request), [], []
+        found, intent = extract_details(message), parse_intent(message)
+        if found and profile is None:
+            parts.append("I can't save those details without a profile. Please set one up in My Profile, then tell me again.")
+        elif found:
+            updates, applied, skipped = fill_missing(profile, found)
+            if updates:
+                profiles.save(request.cookies.get(COOKIE), {**profile, **updates})
+                profile = saved(request)
+                dietitian_store.mark_profile_changed(tok, profile_signature(profile))
+                parts.append(f"I've added to your profile: {'; '.join(applied)}.")
+            if skipped:
+                parts.append("I did not use some of what you said: " + "; ".join(skipped) + ".")
+            if updates or skipped:
+                assessment = build_assessment(profile)
+                if assessment["status"] == "needs_input":
+                    parts.append(f"I still need: {', '.join(assessment['missing'])}.")
+                elif assessment["target"]:
+                    low, high = assessment["target"]
+                    parts.append(f"With that, your estimated energy target is about {low if low == high else f'{low} to {high}'} kcal a day "
+                                 "(an estimate). Check the assessment on this page and press 'Use this assessment' if it looks right.")
+                else:
+                    parts.append(" ".join(assessment["reasons"]) or "I can't give a calorie figure for your profile.")
+        if intent:
+            action = intent["action"]
+            plan = state["plan_draft"]
+            if action == "assess":
+                if profile is None:
+                    parts.append("I need a saved profile before I can calculate anything.")
+                else:
+                    state["assessment_reviewed"] = profile_signature(profile)
+                    parts.append("I've recalculated your assessment; it is on this page for you to review.")
+            elif action == "generate":
+                if profile is None:
+                    parts.append("I need a saved profile before I can plan your week.")
+                else:
+                    try:
+                        plan = draft_week(request, state)
+                        parts.append(f"I've drafted a 7-day plan from your profile with {plan['summary']['meals_planned']} meals. "
+                                     f"{plan['summary']['meals_counted']} of them {'has' if plan['summary']['meals_counted'] == 1 else 'have'} a nutrition estimate. It is a draft until you approve it in My Diet Plan.")
+                    except HTTPException as error:
+                        parts.append(str(error.detail))
+        if not intent or intent["action"] not in ("generate", "assess"):
+            try:
+                args = planning(PlanRequest(), request)[0] if profile else None
+            except HTTPException:
+                args = None
+            handled = dietitian_qa.handle(message, {"planner": planner, "comp": composition, "state": state, "profile": profile,
+                                                    "assessment": build_assessment(profile) if profile else None, "args": args})
+            if handled:
+                parts += handled[0]
+                blocks += handled[1]
+        if not parts:
+            result = ask(corpus, provider, message, composition, explorer, index, person(profile),
+                         previous_question=next((m["content"] for m in reversed(state["consultation"]["messages"][:-1]) if m["role"] == "user"), None))
+            if result["status"] == "answered":
+                parts += [s["text"] for s in result.get("statements") or []]
+                blocks = [{k: c[k] for k in ("kind", "title", "summary", "columns", "rows", "notes") if k in c} for c in result.get("calculations") or []]
+                if not parts and blocks:
+                    parts.append(blocks[0]["summary"] or blocks[0]["title"])
+                if not parts:
+                    parts.append("I could not find a supported answer to that in the library.")
+            else:
+                parts.append(result.get("message") or "I could not find a supported answer to that in the library, so I won't guess.")
+        return "\n".join(parts), blocks
+
+    @app.post("/api/dietitian/consult")
+    def post_dietitian_consult(body: dict, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        message = " ".join(str(body.get("message") or "").split())
+        if not message:
+            raise HTTPException(422, "Message cannot be empty.")
+        if len(message) > 300:
+            raise HTTPException(422, "Questions must be 3 to 300 characters.")
+        messages = state["consultation"]["messages"]
+        messages.append({"role": "user", "content": message})
+        reply, blocks = chat_reply(message, request, state, tok)
+        messages.append({"role": "assistant", "content": reply, **({"blocks": blocks} if blocks else {})})
+        state["consultation"]["messages"] = messages[-30:]
+        dietitian_store.save(tok, state)
+        return {"reply": reply, "messages": state["consultation"]["messages"], "blocks": blocks}
 
     @app.get("/{path:path}")
     def spa(path: str):

@@ -7,7 +7,9 @@ Nothing here adds up a day's nutrition, prescribes a diet or calls a dish safe f
 from __future__ import annotations
 
 import hashlib
+import unicodedata
 import re
+from functools import lru_cache
 
 from .portions import portion_ingredients
 from .composition import stem, tokens
@@ -95,6 +97,8 @@ PLANT = re.compile(r"\b(?:coconut|soy|soya|almond|oat|rice|cashew|peanut|cocoa|a
 
 
 def phrase(text: str) -> frozenset[str]:
+    # "jalapeño" must read as "jalapeno": the tokenizer splits on the ñ, which let a chilli exclusion miss it.
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
     return frozenset("chilli" if w in ("chilly", "chile", "chili") else w for w in (stem(t) for t in tokens(text)))
 
 
@@ -163,9 +167,18 @@ def compare(totals: dict, target: list[int]) -> dict:
     return {"status": status, "difference": energy - round((low + high) / 2), "target": target}
 
 
+@lru_cache(maxsize=None)
+def _family_name(title: str) -> str:
+    name = re.sub(r"\([^)]*\)", " ", title)
+    return re.sub(r"\b[IVX]+\b", " ", name).strip().lower()
+
+
 class Planner:
     def __init__(self, library: RecipeLibrary):
         self.library = library
+        self._static: dict[str, tuple] = {}
+        self._pools: dict[str, list[str]] = {}
+        self.labels = sorted({c for r in library.recipes.values() for c in r["cuisines"]})
         self.lines: dict[str, list[frozenset[str]]] = {}
         self.plant_free: dict[str, list[frozenset[str]]] = {}
         self.unstated: dict[str, list[str]] = {}
@@ -208,28 +221,48 @@ class Planner:
     def unconfirmed(self, r: dict) -> list[str]:
         return self.unstated[r["id"]]
 
+    def course_ok(self, rid: str, slot: str) -> bool:
+        """The source lists it for this meal. A cooked dish whose source states no meal type at all (Matar Paneer, Pohe) may
+        still be a lunch or dinner, but only if it passes the everyday-food rule; it is labelled as such in the plan."""
+        meals = set(self.library.recipes[rid]["meals"])
+        if meals & SLOT_MEALS[slot]:
+            return True
+        return not meals and slot in ("lunch", "dinner") and self.static(rid)[3]
+
+    def static(self, rid: str) -> tuple[bool, bool, bool, bool]:
+        """Facts about a recipe alone (complete, not a meal, an accompaniment, passes the everyday rule), found once:
+        they were the slow part of planning a week."""
+        found = self._static.get(rid)
+        if found is None:
+            r = self.library.recipes[rid]
+            found = self._static[rid] = (self.usable(r), bool(set(r["meals"]) & NOT_A_MEAL or COMPONENT.search(r["title"])),
+                                         bool(ACCOMPANIMENT.search(r.get("description") or "")), everyday_meal({**r, "meals": ["Main dish"]}))
+        return found
+
     def blockers(self, rid: str, slot: str, prefs: dict) -> list[str]:
         """Why this recipe cannot be this meal. Empty means it can."""
         r = self.library.recipes[rid]
         meals = set(r["meals"])
         out = []
-        if not self.usable(r):
+        usable, not_meal, accompaniment, everyday_ok = self.static(rid)
+        if not usable:
             out.append("its record is incomplete (amounts or method are missing)")
-        if not meals & SLOT_MEALS[slot] or meals & NOT_A_MEAL or COMPONENT.search(r["title"]):
+        if not self.course_ok(rid, slot) or not_meal:
             out.append(f"the source does not list it as a {LABELS[slot].lower()} dish")
-        if ACCOMPANIMENT.search(r.get("description") or ""):
+        if accompaniment:
             out.append("the source describes it as a sauce or accompaniment")
         serving = self.library.per_serving(rid)
         if slot in ("lunch", "dinner") and serving and serving["basis"] == "serving" and serving["energy"] is not None \
                 and serving["energy"] < LIGHTEST_MEAL_KCAL:
             out.append(f"a serving is estimated at under {LIGHTEST_MEAL_KCAL} kcal, too little for a {LABELS[slot].lower()} by itself")
-        if prefs.get("target") and not (serving and serving["basis"] == "serving"):
-            out.append("it has no per-serving nutrition estimate for your calorie target")
         if not fits(r, prefs["diet"], prefs["eggs"]):
             out.append("it is not vegan by ingredient names" if prefs["diet"] == "vegan" else
                        "it contains egg" if r.get("animal") == ["egg"] else "it is not vegetarian")
         if prefs["cuisines"] and not set(prefs["cuisines"]) & set(r["cuisines"]):
             out.append("it is not one of your cuisines")
+        barred = set(prefs.get("excluded_cuisines") or ()) & set(r["cuisines"])
+        if barred:
+            out.append(f"it is labelled {', '.join(sorted(barred))}, a cuisine you excluded")
         if prefs["max_minutes"]:
             if not r["total_minutes"]:
                 out.append("it states no cooking time")
@@ -243,7 +276,7 @@ class Planner:
             if r["_keto"] != "compatible" and not (r["_keto"] == "candidate" and share is not None and share <= KETO_SHARE):
                 out.append("it is not within the keto carbohydrate limit (<= 10% of energy) by this app's calculation")
         # A snack is not one of the everyday meal kinds, so only the food rules apply here.
-        if prefs["everyday"] and not everyday_meal({**r, "meals": ["Main dish"]}):
+        if prefs["everyday"] and not everyday_ok:
             out.append("it does not pass the everyday-meals rule")
         if prefs["everyday"] and r["_quality"]["level"] == "occasional":
             out.append("it is classed as an occasional choice")
@@ -259,8 +292,7 @@ class Planner:
     @staticmethod
     def family(r: dict) -> str:
         """'Sambar I' and 'Sambar II (Kerala style)' are the same dish for repetition."""
-        name = re.sub(r"\([^)]*\)", " ", r["title"])
-        return re.sub(r"\b[IVX]+\b", " ", name).strip().lower()
+        return _family_name(r["title"])
 
     def overlap(self, a: dict, b: dict) -> float:
         union = a["_main"] | b["_main"]
@@ -288,17 +320,34 @@ class Planner:
         value -= 6.0 * max((self.overlap(r, other) for other in chosen), default=0.0)
         return value
 
+    def pool(self, slot: str) -> list[str]:
+        """Recipes that can ever be this meal, whatever the person's choices: complete, listed for the slot, not an accompaniment.
+        The same three tests `blockers` always applies, found once so a week is not planned from the whole library."""
+        found = self._pools.get(slot)
+        if found is None:
+            found = []
+            for rid, r in self.library.recipes.items():
+                usable, not_meal, accompaniment, _ = self.static(rid)
+                if usable and not not_meal and not accompaniment and self.course_ok(rid, slot):
+                    found.append(rid)
+            self._pools[slot] = found
+        return found
+
     def ranked(self, slot: str, prefs: dict, chosen: list[dict], shown: set[str]) -> list[str]:
         """Allowed recipes, best first: disliked foods last, unseen before shown, never one already in the day."""
         used = {self.family(r) for r in chosen}
         scored = []
-        for rid, r in self.library.recipes.items():
+        for rid in self.pool(slot):
+            r = self.library.recipes[rid]
             if self.family(r) in used or self.blockers(rid, slot, prefs):
                 continue
             tie = hashlib.sha256(f"{prefs['variation']}:{slot}:{rid}".encode()).hexdigest()
             disliked = any(self.names(rid, f) for f in prefs["dislikes"])
             times = shown.get(self.family(r), 0) if isinstance(shown, dict) else int(rid in shown)
-            scored.append((disliked, times, -self.score(rid, slot, prefs, chosen), tie, rid))
+            # Dishes already used this week come last; then dishes from the earlier drafts the person asked to replace; then the
+            # score, in steps of 2 so that near-equal dishes are ordered by the draft number (variation) instead of always the same way.
+            earlier = (prefs.get("avoid") or {}).get(self.family(r), 0)
+            scored.append((disliked, times, earlier, -round(self.score(rid, slot, prefs, chosen) / 2), tie, rid))
         return [x[-1] for x in sorted(scored)]
 
     def why_empty(self, slot: str, prefs: dict) -> str:
@@ -323,7 +372,8 @@ class Planner:
 
     def reasons(self, rid: str, slot: str, prefs: dict) -> list[str]:
         r = self.library.recipes[rid]
-        out = [f"The source lists it as: {', '.join(r['meals'])}."]
+        out = [f"The source lists it as: {', '.join(r['meals'])}." if r["meals"] else
+               "The source states no meal type for it, so it is offered only as a lunch or dinner."]
         preferred = [c for c in prefs["preferred_cuisines"] if c in r["cuisines"]]
         if preferred:
             out.append(f"{', '.join(preferred)}, which you prefer.")
@@ -375,12 +425,13 @@ class Planner:
             out.append("nutrition estimate")
         return out
 
-    def portion(self, rid: str, wanted: float) -> dict | None:
-        """Servings of this recipe nearest the meal's share of the day, with their estimated values."""
+    def portion(self, rid: str, wanted: float | None, servings: float | None = None) -> dict | None:
+        """Servings of this recipe nearest the meal's share of the day (or the servings asked for), with their estimates."""
         e = self.library.estimates.get(rid)
         if not e or not e["available"] or e["basis"] != "serving" or not e["per_serving"][0]:
             return None
-        servings = min(PORTIONS, key=lambda n: abs(n * e["per_serving"][0] - wanted))
+        if servings is None:
+            servings = min(PORTIONS, key=lambda n: abs(n * e["per_serving"][0] - (wanted or 0)))
         values = dict(zip(("energy", "protein", "carbohydrate", "fat", "fibre"), e["per_serving"]))
         return {"servings": servings,
                 "ingredients": portion_ingredients(self.library.recipes[rid]["_lines"], e["rows"], servings / e["servings"]),
@@ -399,14 +450,33 @@ class Planner:
 
     # ---- the day ----------------------------------------------------------------
 
-    def week(self, days: int = 7, variation: int = 0, **arguments) -> list[dict]:
+    def totals(self, meals: list[dict], keto: bool = False) -> dict:
+        """Day totals over the meals with a portion estimate. A missing figure leaves its total unknown, never zero."""
+        counted = [m["portion"] for m in meals if m["portion"]]
+        totals = {"counted": len(counted), "meals": len(meals)}
+        for key in ("energy", "protein", "carbohydrate", "fat", "fibre"):
+            values = [p[key] for p in counted]
+            # A figure missing for any counted meal leaves that total unknown; it is never taken as zero.
+            totals[key] = None if any(v is None for v in values) else round(sum(values))
+        if keto:
+            carb_share = round(totals["carbohydrate"] * 4 / totals["energy"], 3) if totals["energy"] and totals["carbohydrate"] is not None else None
+            complete = totals["counted"] == totals["meals"] and totals["meals"] > 0 and all(m["recipe"] is not None for m in meals)
+            all_weighed = bool(counted) and all(self.library.estimates[m["recipe"]["id"]]["weighed"] for m in meals if m["recipe"])
+            kstatus = ("complete_ketogenic" if complete and all_weighed and carb_share is not None and carb_share <= KETO_SHARE
+                       else "candidate_plan" if carb_share is not None and carb_share <= KETO_SHARE
+                       else "exceeds_keto" if carb_share is not None else "unknown")
+            totals["keto"] = {"status": kstatus, "carb_share": carb_share, "carbohydrate_g": totals["carbohydrate"],
+                              "complete": complete, "all_weighed": all_weighed}
+        return totals
+
+    def week(self, days: int = 7, variation: int = 0, avoid: dict[str, int] | None = None, **arguments) -> list[dict]:
         """A day at a time, preferring the dishes used least so far. A small pool repeats rather than being widened."""
         for key in ("keep", "swap", "to", "shown"):
             arguments.pop(key, None)
         used: dict[str, int] = {}
         out = []
         for day in range(days):
-            result = self.plan(**arguments, variation=variation + day, shown=used)
+            result = self.plan(**arguments, variation=variation + day, shown=used, avoid=avoid)
             out.append(result)
             for meal in result["meals"]:
                 if meal["recipe"]:
@@ -414,25 +484,57 @@ class Planner:
                     used[family] = used.get(family, 0) + 1
         return out
 
+    def region_labels(self, regions: list[str] | None) -> dict[str, str | None]:
+        """Each region the person named, matched only to a label the library really uses ("North" to "North Indian").
+        None means no recipe carries that label: nothing is guessed."""
+        known = {c.lower(): c for c in self.labels}
+        out = {}
+        for name in regions or []:
+            key = " ".join(name.lower().split())
+            out[name] = known.get(key) or known.get(f"{key} indian")
+        return out
+
+    def expand_excluded(self, labels: list[str] | None) -> set[str]:
+        """Excluding "South Indian" also excludes the library's labels for the southern states, so nothing slips through."""
+        out = set(labels or [])
+        if "South Indian" in out:
+            out |= SOUTH_INDIAN
+        return out
+
+    def preferences(self, *, diet="vegetarian", eggs=False, cuisines=None, excluded="", likes="", have="", max_minutes=0,
+                    everyday=True, variation=0, keto=False, make_ahead=False, target=None, dislikes=None, favourites=None,
+                    favourite_ids=None, preferred_cuisines=None, excluded_cuisines=None, regions=None) -> dict:
+        matched = [label for label in self.region_labels(regions).values() if label]
+        preferred_cuisines = list(dict.fromkeys([*(preferred_cuisines or []), *matched]))
+        barred = self.expand_excluded(excluded_cuisines)
+        preferred_cuisines = [c for c in preferred_cuisines if c not in barred]
+        prefs = {"diet": diet, "eggs": eggs and diet != "vegan", "cuisines": cuisines or [], "excluded": [Food(t) for t in parse_terms(excluded)],
+                 "likes": [Food(t) for t in parse_terms(likes)], "have": [Food(t) for t in parse_terms(have)],
+                 # A keto day is defined by its own rule; the core-foods rule would rule most of it out.
+                 "max_minutes": max_minutes, "everyday": everyday and not keto, "variation": variation,
+                 "keto": keto, "make_ahead": make_ahead, "target": target, "excluded_cuisines": barred,
+                 "dislikes": [Food(t) for t in dislikes or []], "favourites": [Food(t) for t in favourites or []],
+                 "favourite_ids": set(favourite_ids or []), "preferred_cuisines": preferred_cuisines}
+        preferred = set(preferred_cuisines)
+        if not prefs["cuisines"] and preferred & INDIAN:
+            prefs["cuisines"] = sorted((preferred | INDIAN) - barred)
+        return prefs
+
     def plan(self, diet: str = "vegetarian", cuisines: list[str] | None = None, excluded: str = "", likes: str = "",
              have: str = "", max_minutes: int = 0, everyday: bool = True, times: dict[str, str] | None = None,
              keep: dict[str, str] | None = None, swap: str | None = None, to: str | None = None,
              shown: list[str] | None = None, variation: int = 0, slots: list[str] | None = None,
              dislikes: list[str] | None = None, favourites: list[str] | None = None,
              favourite_ids: list[str] | None = None, preferred_cuisines: list[str] | None = None,
-             eggs: bool = False, keto: bool = False, make_ahead: bool = False, target: float | None = None) -> dict:
+             eggs: bool = False, keto: bool = False, make_ahead: bool = False, target: float | None = None,
+             excluded_cuisines: list[str] | None = None, regions: list[str] | None = None, avoid: dict[str, int] | None = None) -> dict:
         eaten = [s for s in SLOTS if slots is None or s in slots]
-        prefs = {"diet": diet, "eggs": eggs and diet != "vegan", "cuisines": cuisines or [], "excluded": [Food(t) for t in parse_terms(excluded)],
-                 "likes": [Food(t) for t in parse_terms(likes)], "have": [Food(t) for t in parse_terms(have)],
-                 # A keto day is defined by its own rule; the core-foods rule would rule most of it out.
-                 "max_minutes": max_minutes, "everyday": everyday and not keto, "variation": variation,
-                 "keto": keto, "make_ahead": make_ahead, "target": target,
-                 "dislikes": [Food(t) for t in dislikes or []], "favourites": [Food(t) for t in favourites or []],
-                 "favourite_ids": set(favourite_ids or []), "preferred_cuisines": preferred_cuisines or []}
+        prefs = self.preferences(diet=diet, eggs=eggs, cuisines=cuisines, excluded=excluded, likes=likes, have=have,
+                                 max_minutes=max_minutes, everyday=everyday, variation=variation, keto=keto, make_ahead=make_ahead,
+                                 target=target, dislikes=dislikes, favourites=favourites, favourite_ids=favourite_ids,
+                                 preferred_cuisines=preferred_cuisines, excluded_cuisines=excluded_cuisines, regions=regions)
+        prefs["avoid"] = avoid or {}
         at = {**TIMES, **(times or {})}
-        preferred = set(preferred_cuisines or [])
-        if not prefs["cuisines"] and preferred & INDIAN:
-            prefs["cuisines"] = sorted(preferred | INDIAN)
         keep, recipes = keep or {}, self.library.recipes
         seen = shown if isinstance(shown, dict) else set(shown or [])
         picks: dict[str, str] = {}
@@ -496,27 +598,12 @@ class Planner:
                             missing=self.missing(rid), start_by=self.start_by(at[slot], total_with_waiting(recipes[rid])),
                             alternatives=[self.library.card(recipes[a]) for a in alternatives])
                 if target:
-                    meal["portion"] = self.portion(rid, target * MEAL_SHARE[slot] / sum(MEAL_SHARE[s] for s in eaten))
+                    meal["share_kcal"] = target * MEAL_SHARE[slot] / sum(MEAL_SHARE[s] for s in eaten)
+                    meal["portion"] = self.portion(rid, meal["share_kcal"])
             meals.append(meal)
 
         exclusions = [{"food": f.text, "removed": sum(self.names(rid, f) for rid in recipes)} for f in prefs["excluded"]]
         unmatched = [f.text for key in ("likes", "have") for f in prefs[key]
                      if not any(self.names(rid, f) for rid in picks.values())]
-        totals = None
-        if target:
-            counted = [m["portion"] for m in meals if m["portion"]]
-            totals = {"counted": len(counted), "meals": len(meals)}
-            for key in ("energy", "protein", "carbohydrate", "fat", "fibre"):
-                values = [p[key] for p in counted]
-                # A figure missing for any counted meal leaves that total unknown; it is never taken as zero.
-                totals[key] = None if any(v is None for v in values) else round(sum(values))
-            if keto:
-                carb_share = round(totals["carbohydrate"] * 4 / totals["energy"], 3) if totals["energy"] and totals["carbohydrate"] is not None else None
-                complete = totals["counted"] == totals["meals"] and totals["meals"] > 0 and all(m["recipe"] is not None for m in meals)
-                all_weighed = bool(counted) and all(self.library.estimates[m["recipe"]["id"]]["weighed"] for m in meals if m["recipe"])
-                kstatus = ("complete_ketogenic" if complete and all_weighed and carb_share is not None and carb_share <= KETO_SHARE
-                           else "candidate_plan" if carb_share is not None and carb_share <= KETO_SHARE
-                           else "exceeds_keto" if carb_share is not None else "unknown")
-                totals["keto"] = {"status": kstatus, "carb_share": carb_share, "carbohydrate_g": totals["carbohydrate"],
-                                  "complete": complete, "all_weighed": all_weighed}
+        totals = self.totals(meals, keto) if target else None
         return {"day_totals": totals, "meals": meals, "exclusions": exclusions, "not_used": list(dict.fromkeys(unmatched))}

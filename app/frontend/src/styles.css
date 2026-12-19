@@ -409,42 +409,30 @@ a.recipe-card { padding: 0; overflow: hidden; display: flex; flex-direction: col
 .dietitian-body .ask-form { margin-bottom: 10px; }
 .dietitian-body .card { padding: 12px; }
 
-/* Hover-expandable editorial sidebar */
-.app-shell { display: flex; min-height: 100vh; width: 100%; }
-.app-main {
-  flex: 1; min-width: 0; margin-left: 72px;
-  width: calc(100% - 72px); max-width: calc(100% - 72px);
-  display: flex; flex-direction: column; min-height: 100vh;
-  overflow-x: hidden;
-}
-.app-main > main { flex: 1; }
+/* Sidebar: an explicit open/closed control, never expanding on hover and never over the page. The page is offset by the
+   sidebar's current width; on narrow screens the sidebar is a bar at the top whose menu pushes the page down. */
+.app-shell { --side-w: 248px; display: flex; min-height: 100vh; width: 100%; }
+.app-shell.side-closed { --side-w: 76px; }
+.app-main { flex: 1; min-width: 0; margin-left: var(--side-w); display: flex; flex-direction: column; min-height: 100vh; transition: margin-left 200ms var(--ease); }
+.app-main > main { flex: 1; width: 100%; }
 .side {
-  position: fixed; top: 0; bottom: 0; left: 0;
-  width: 72px; padding: 22px 12px;
-  background: #fbf9f4;
-  border-right: 1px solid #e6e1d6;
-  display: flex; flex-direction: column; gap: 18px;
-  overflow: hidden; z-index: 50;
-  transition: width 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1), padding 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  position: fixed; top: 0; bottom: 0; left: 0; width: var(--side-w); padding: 22px 14px;
+  background: #fbf9f4; border-right: 1px solid #e6e1d6;
+  display: flex; flex-direction: column; gap: 18px; overflow-y: auto; overflow-x: hidden; z-index: 50;
+  transition: width 200ms var(--ease);
 }
-.side.open {
-  width: 236px; padding: 22px 16px;
-  box-shadow: 12px 0 36px rgba(24, 34, 28, 0.08);
-}
+.side.closed { padding-inline: 12px; }
 .side-top {
   display: flex; align-items: center; min-height: 40px;
   padding: 2px 6px 14px;
   border-bottom: 1px solid rgba(228, 223, 213, 0.7);
 }
 .side-top .brand { display: flex; align-items: center; gap: 12px; white-space: nowrap; font-weight: 600; letter-spacing: -0.01em; }
-.side-brand-text, .nav-label {
-  opacity: 0; transform: translateX(-4px);
-  transition: opacity 180ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
-  pointer-events: none;
-}
-.side.open .side-brand-text, .side.open .nav-label {
-  opacity: 1; transform: translateX(0); pointer-events: auto;
-}
+.side.closed .side-brand-text, .side.closed .nav-label { display: none; }
+.side.closed .side-top { justify-content: center; padding-inline: 0; flex-direction: column; gap: 10px; }
+.side.closed .side-top .brand { gap: 0; }
+.side-toggle { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: #3a403c; }
+.side-toggle:hover { background: #eef3ee; }
 .side-nav { display: flex; flex-direction: column; gap: 6px; }
 .side-nav a {
   position: relative; display: flex; align-items: center; gap: 12px;
@@ -480,3 +468,100 @@ a.recipe-card { padding: 0; overflow: hidden; display: flex; flex-direction: col
 @media (prefers-reduced-motion: reduce) {
   .side, .side-brand-text, .nav-label, .side-nav a, .side-nav .nav-ico { transition: none; }
 }
+
+
+/* AI Dietitian & My Diet Plan */
+.page-shell { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.page-head { margin-bottom: 1.25rem; }
+.dietitian-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.macro-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 0.75rem; margin: 0.75rem 0; }
+.macro-row div { background: var(--bg-soft, #f6f4ef); padding: 0.6rem; border-radius: 8px; text-align: center; }
+.macro-row strong { display: block; font-size: 1.15rem; }
+.macro-row span { font-size: 0.8rem; opacity: 0.75; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.chat-log { max-height: 280px; overflow-y: auto; display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 0.75rem; }
+.chat-msg { padding: 0.6rem 0.8rem; border-radius: 8px; background: #f6f4ef; }
+.chat-msg.user { background: #e8efe9; align-self: flex-end; }
+.chat-form { display: flex; gap: 0.5rem; }
+.chat-form input { flex: 1; padding: 0.55rem 0.75rem; border-radius: 8px; border: 1px solid #d5d0c5; }
+.weekly-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
+.day-card { background: #fff; border: 1px solid #e5e0d5; border-radius: 12px; padding: 0.85rem; cursor: pointer; }
+.day-card.selected { border-color: #2f5d46; box-shadow: 0 0 0 2px rgba(47,93,70,0.15); }
+.compact-meals { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.85rem; }
+.compact-meals li { display: flex; align-items: center; gap: 0.4rem; }
+.slot-tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; background: #eef2ee; padding: 0.15rem 0.4rem; border-radius: 4px; }
+.thumb { width: 28px; height: 28px; border-radius: 4px; object-fit: cover; }
+.meal-card { margin-bottom: 0.75rem; }
+.meal-head { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
+.meal-photo { width: 88px; height: 66px; border-radius: 8px; object-fit: cover; }
+.progress-bar { height: 8px; background: #e5e0d5; border-radius: 999px; overflow: hidden; margin-top: 0.5rem; }
+.progress-fill { height: 100%; background: #2f5d46; }
+.alternatives-box { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #e5e0d5; }
+.alternatives-box ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.alternatives-box li { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.nav-divider { border: 0; border-top: 1px solid rgba(0,0,0,0.08); margin: 0.5rem 0; }
+.side-toggle { background: transparent; border: 0; cursor: pointer; padding: 0.25rem; color: inherit; }
+.notice-banner { background: #fff7e6; border: 1px solid #f0d58c; padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
+
+@media (max-width: 860px) {
+  .app-shell, .app-shell.side-closed { --side-w: 0px; display: block; }
+  .app-main { margin-left: 0; min-height: 0; }
+  .side, .side.closed { position: sticky; top: 0; bottom: auto; width: 100%; padding: 8px 14px; gap: 0; overflow: visible; border-right: 0; border-bottom: 1px solid #e6e1d6; }
+  .side-top, .side.closed .side-top { flex-direction: row; justify-content: space-between; padding: 0; border: 0; min-height: 44px; }
+  .side.closed .side-brand-text { display: inline; }
+  .side.closed .side-nav { display: none; }
+  .side.open .side-nav { padding: 10px 0 6px; max-height: calc(100vh - 80px); overflow-y: auto; }
+  .page-shell { padding-inline: 0; }
+}
+
+/* ---- AI Dietitian, My Diet Plan, My Progress ---------------------------------------------------------------------------- */
+.dietitian-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--s4); align-items: start; }
+@media (max-width: 1000px) { .dietitian-layout { grid-template-columns: 1fr; } }
+.chat-card { display: flex; flex-direction: column; gap: var(--s3); }
+.chat-log { max-height: 460px; min-height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: var(--s2); padding: 2px; }
+.chat-msg { white-space: pre-line; padding: .7rem .9rem; border-radius: var(--r-md); background: var(--sage-100); max-width: 92%; line-height: 1.5; }
+.chat-msg.user { background: var(--primary); color: #fff; align-self: flex-end; }
+.chat-msg .who { display: block; font: 600 var(--fs-xs) var(--sans); text-transform: uppercase; letter-spacing: .06em; opacity: .75; margin-bottom: 2px; }
+.chat-msg table { margin-top: var(--s2); border-collapse: collapse; font-size: var(--fs-sm); width: 100%; background: #fff; border-radius: var(--r-sm); color: var(--ink); }
+.chat-msg th, .chat-msg td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+.chat-form { display: flex; gap: var(--s2); }
+.chat-form input { flex: 1; min-height: 44px; padding: 0 var(--s3); border-radius: var(--r-md); border: 1px solid var(--hairline); background: #fff; font: inherit; }
+.suggest { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.status-chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; font: 600 var(--fs-xs) var(--sans); background: var(--sage-100); color: var(--primary-strong); }
+.status-chip.draft { background: #fbf1d9; color: #6b4e0a; }
+.status-chip.warn { background: #fbe6dc; color: #7a2e12; }
+.week-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--s2); }
+.day-tile { text-align: left; background: var(--raised-surface); border: 1px solid var(--hairline); border-radius: var(--r-md); padding: var(--s3); cursor: pointer; font: inherit; color: inherit; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.day-tile[aria-pressed="true"] { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(39, 74, 59, .18); }
+.day-tile h3 { margin: 0; font-size: var(--fs-md); }
+.day-tile .slot-line { display: flex; align-items: center; gap: 6px; font-size: var(--fs-xs); min-width: 0; }
+.day-tile .slot-line span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.day-tile .thumb { width: 26px; height: 26px; border-radius: 6px; object-fit: cover; flex: none; background: var(--sage-100); }
+.slot-abbr { font: 600 .66rem var(--sans); text-transform: uppercase; color: var(--muted); width: 2.4em; flex: none; }
+.meal-row { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: var(--s4); padding: var(--s4); }
+.meal-row .dish-photo { width: 168px; height: 126px; object-fit: cover; border-radius: var(--r-md); }
+.meal-row .placeholder { width: 168px; height: 126px; }
+@media (max-width: 640px) { .meal-row { grid-template-columns: 1fr; } .meal-row .dish-photo, .meal-row .placeholder { width: 100%; height: 180px; } }
+.meal-tools { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; margin-top: var(--s2); }
+.meal-tools label { display: flex; align-items: center; gap: 6px; font-size: var(--fs-sm); }
+.meal-tools select { min-height: 40px; border-radius: var(--r-sm); border: 1px solid var(--hairline); padding: 0 8px; background: #fff; font: inherit; }
+.options-panel { margin-top: var(--s3); padding: var(--s3); border: 1px dashed var(--hairline); border-radius: var(--r-md); background: var(--sage-100); }
+.options-panel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.options-panel li { display: flex; align-items: center; gap: var(--s3); background: #fff; border-radius: var(--r-sm); padding: 6px 10px; }
+.options-panel li .thumb { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; background: var(--sage-100); flex: none; }
+.options-panel li span.grow { flex: 1; min-width: 0; }
+.ing-list { margin: var(--s2) 0 0; padding-left: 1.2em; font-size: var(--fs-sm); }
+.ing-list .g { color: var(--muted); }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { font: 500 11px var(--sans); fill: var(--muted); }
+.chart .val { fill: var(--ink); font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: var(--s3); font-size: var(--fs-xs); color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; }
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: var(--s3); }
+.stat-row > div { background: var(--sage-100); border-radius: var(--r-md); padding: var(--s3); }
+.stat-row strong { display: block; font: 500 1.4rem var(--display); }
+.stat-row span { font-size: var(--fs-xs); color: var(--muted); }
+.record-row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; padding-top: var(--s2); border-top: 1px solid var(--hairline); margin-top: var(--s2); }
+.empty { text-align: left; padding: var(--s5); border: 1px dashed var(--hairline); border-radius: var(--r-lg); background: var(--raised-surface); }
+.tabs { display: flex; gap: var(--s2); flex-wrap: wrap; }
+.btn.small { min-height: 40px; padding: 0 var(--s3); font-size: var(--fs-sm); }

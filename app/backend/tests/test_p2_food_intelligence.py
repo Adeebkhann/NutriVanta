@@ -106,12 +106,16 @@ def test_diet_contradictions_and_targeted_planning_exclusion(library):
 
     planner = Planner(library)
     veg = planner.plan(diet="vegetarian", eggs=False, preferred_cuisines=["Indian"], target=1800)
-    assert veg["day_totals"]["counted"] == sum(1 for m in veg["meals"] if m["recipe"])
+    # A dish with no per-serving estimate is shown, not hidden, so "counted" is exactly the meals whose portion has an energy.
+    assert veg["day_totals"]["counted"] == sum(1 for m in veg["meals"] if m["portion"] and m["portion"]["energy"] is not None)
+    assert veg["day_totals"]["counted"] >= 1
     assert all(INDIAN & set(m["recipe"]["cuisines"]) for m in veg["meals"] if m["recipe"])
     assert sum(1 for m in veg["meals"] if m["recipe"]) >= 3  # breakfast (Khara Pongal), lunch, dinner
 
     nonveg = planner.plan(diet="non-vegetarian", eggs=True, preferred_cuisines=["Indian"], make_ahead=True, target=2000)
-    assert nonveg["day_totals"]["counted"] == sum(1 for m in nonveg["meals"] if m["recipe"])
+    # A dish with no per-serving estimate is shown, not hidden, so "counted" is exactly the meals whose portion has an energy.
+    assert nonveg["day_totals"]["counted"] == sum(1 for m in nonveg["meals"] if m["portion"] and m["portion"]["energy"] is not None)
+    assert nonveg["day_totals"]["counted"] >= 1
     assert all(INDIAN & set(m["recipe"]["cuisines"]) for m in nonveg["meals"] if m["recipe"])
     assert any(m["recipe"] and library.recipes[m["recipe"]["id"]]["animal"] for m in nonveg["meals"])
 
@@ -119,4 +123,9 @@ def test_diet_contradictions_and_targeted_planning_exclusion(library):
 def test_recipe_licensing_and_sharealike_attribution(library):
     for r in library.recipes.values():
         s = r["source"]
-        assert s["licence"] == "CC BY-SA 4.0" and s["url"] and s["licence_url"] and s["authors"]
+        if r["id"].startswith("FP-"):
+            assert s["licence"] == "First-Party Original" and s["authors"]
+        elif r["id"].startswith("FK-"):
+            assert s["licence"] in ("CC-BY-4.0", "CC BY 4.0") and s["url"] and s["authors"]
+        else:
+            assert s["licence"] == "CC BY-SA 4.0" and s["url"] and s["licence_url"] and s["authors"]
