@@ -35,7 +35,7 @@ _add("tomato paste", "Tomato products, canned, paste, without salt added (Includ
 _add("carrot", "Carrots, raw")
 _add("potato", "Potatoes, flesh and skin, raw")
 _add("sweet potato", "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)")
-_add("green bell pepper|bell pepper|capsicum|green pepper", "Peppers, sweet, green, raw")
+_add("green bell pepper|bell pepper|capsicum|green capsicum|green pepper", "Peppers, sweet, green, raw")
 _add("red bell pepper|red pepper", "Peppers, sweet, red, raw")
 _add("cucumber", "Cucumber, with peel, raw")
 _add("mushroom", "Mushrooms, white, raw")
@@ -78,7 +78,7 @@ _add("rice|white rice|long grain rice|basmati rice", "Rice, white, long-grain, r
      "Rice, white, long-grain, regular, enriched, cooked")
 _add("brown rice", "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)", "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)")
 _add("lentil|brown lentil|green lentil", "Lentils, raw", "Lentils, mature seeds, cooked, boiled, without salt")
-_add("red lentil|masoor dal", "Lentils, pink or red, raw")
+_add("red lentil|split red lentil|masoor dal", "Lentils, pink or red, raw")
 _add("chickpea|chick pea|garbanzo bean|garbanzo", "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
      "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt")
 _add("kidney bean|red kidney bean|rajma", "Beans, kidney, all types, mature seeds, raw",
@@ -276,7 +276,7 @@ SMALL = set((
     "salt|water|pepper|black pepper|white pepper|ground black pepper|ground pepper|cayenne|cayenne pepper|ground cayenne pepper|"
     "paprika|ground paprika|turmeric|ground turmeric|turmeric powder|cumin|ground cumin|cumin seed|cumin powder|coriander|"
     "ground coriander|coriander seed|coriander powder|mustard seed|fenugreek seed|curry leaf|curry leave|bay leaf|bay leave|bay|"
-    "cinnamon|cinnamon stick|ground cinnamon|nutmeg|ground nutmeg|clove|cardamom|asafoetida|hing|garam masala|chile powder|"
+    "haldi|zheera|cinnamon|cinnamon stick|ground cinnamon|nutmeg|ground nutmeg|clove|cardamom|asafoetida|hing|garam masala|chile powder|"
     "chili powder|chilli powder|red chile powder|red chili powder|red chilli powder|curry powder|oregano|dried oregano|basil|"
     "thyme|rosemary|sage|savory|dill|mint|parsley|cilantro|coriander leaf|coriander leave|italian seasoning|red pepper flake|"
     "vanilla|vanilla extract|pure vanilla extract|vanilla essence|yeast|active yeast|active dry yeast|instant yeast|dry yeast|"
@@ -496,10 +496,14 @@ def _is_weighed_line(line: str) -> bool:
     return bool(re.search(r"\(\s*(?:about |~)?\d+(?:\.\d+)?\s*(?:kg|g(?:rams?)?)\b", line, re.I))
 
 
-def estimate(recipe: dict, comp: Composition, by_name: dict[str, dict]) -> dict:
+# Lines with no stated amount for these may be left uncounted in a lower-bound estimate (the figure then understates).
+UNSTATED_OK = re.compile(r"\b(?:oil|ghee|butter|sugar|lemon juice|lime juice)\b", re.I)
+
+
+def estimate(recipe: dict, comp: Composition, by_name: dict[str, dict], lower_bound: bool = False) -> dict:
     """{"available": True, per_serving, rows, ...} or {"available": False, "reasons": [...]}."""
     servings = servings_count(recipe["servings"])
-    rows, not_counted, problems, uncounted_food = [], [], [], []
+    rows, not_counted, problems, uncounted_food, left_out = [], [], [], [], []
     salt_unknown = False
     # A recipe that states the weight of every ingredient needs no reading of its lines.
     weighed = recipe.get("weighed") or []
@@ -564,11 +568,17 @@ def estimate(recipe: dict, comp: Composition, by_name: dict[str, dict]) -> dict:
             if VAGUE_OK.search(line):
                 not_counted.append(line)
                 uncounted_food.append(line)
+            elif lower_bound and item["amount"] is None and UNSTATED_OK.search(item["name"]):
+                not_counted.append(line)
+                uncounted_food.append(line)
+                left_out.append(line)
             else:
                 problems.append(f"Weight can't be worked out for: {line}")
             continue
         rows.append({"ingredient": line, "food": food["name"], "grams": round(grams, 1), "id": food["food_id"],
                      "values": nutrient_values(comp, food)})
+    if lower_bound and (not servings or not left_out):
+        problems.append("Not a lower-bound case.")
     if problems or not rows:
         return {"available": False, "reasons": problems or ["No ingredient could be counted."]}
     totals = []
@@ -583,7 +593,7 @@ def estimate(recipe: dict, comp: Composition, by_name: dict[str, dict]) -> dict:
         sources[food["source"]] = comp.meta["sources"][food["source"]]["name"]
     is_weighed = bool(weighed) or (bool(rows) and all(_is_weighed_line(r["ingredient"]) for r in rows))
     return {"available": True, "basis": basis, "servings": servings, "columns": list(UNITS), "per_serving": totals,
-            "carbs": carbs, "weighed": is_weighed, "salt_unknown": salt_unknown, "uncounted_food": uncounted_food,
+            "carbs": carbs, "weighed": is_weighed, "salt_unknown": salt_unknown, "uncounted_food": uncounted_food, "left_out": left_out,
             "portion_grams": round(sum(r["grams"] for r in rows) / (servings or 1)),
             "rows": [{k: r[k] for k in ("ingredient", "food", "grams")} for r in rows], "not_counted": not_counted,
             "datasets": sorted(sources.values())}

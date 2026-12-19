@@ -65,3 +65,9 @@
 ## Integration changes (2026-12-19)
 - No datasets added or changed. The 3,776 recipe records and their provenance are untouched; Settings shows live counts from `/api/library/options` instead of fixed numbers.
 - `dietitian.sqlite3` now stores `assessment_reviewed`, `plan_draft`, `plan_approved`, `log` (meal records) and `weights`, plus consultation messages (deleted with the profile or via Settings). `profiles.sqlite3` gained `location`, `regions`, `excluded_cuisines`.
+
+## Meal-planning coverage (2026-12-19)
+- No data files changed. Derived at load time: first-party ingredient tags (from gram-specified ingredient names), per-recipe nutrition state (complete / lower_bound / unknown), zone mapping and name-evidence South Indian detection (`nutrivanta/regions.py`).
+- Eligible dishes (vegetarian, South Indian excluded, Indian regions): breakfast 1, lunch 14, snack 2, dinner 16; nutrition-complete among them 1 / 3 / 1 / 5. With no regional preference: 15 / 272 / 59 / 274 eligible, 7 / 38 / 7 / 40 complete.
+- First-party specs: 7 vegetarian specs are eligible by their stated meal (Tofu Bhurji breakfast; Mushroom Stir-Fry snack; Palak Paneer and Paneer Tikka dinner; Bhindi, Cauliflower Rice and Baingan Bharta are 109–130 kcal a serving, under the 150 kcal minimum for a lunch or dinner alone); the 3 non-veg specs are not "everyday" dishes. All are original specifications, not kitchen-tested.
+- Region labels in the library: 42, none for Central/Bhopali/Malwa. Gaps and unmapped-ingredient causes are listed in PROJECT_HANDOFF.md.

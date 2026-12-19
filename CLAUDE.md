@@ -5,6 +5,8 @@ meaningful task.
 
 ## Current status (2026-12-19)
 
+- Indian meal-planning completion done: literal Lunch/Dinner slots, first-party tags from real ingredients, zone mapping + name-evidence South exclusion, complete/lower_bound/unknown nutrition, `target_validated`. Breakfast/snack pools and nutrition coverage are still data-limited; see PROJECT_HANDOFF.md.
+
 - End-to-end Dietitian workflow (profile → assessment → 7-day plan → approve → record → progress) is built and passes the browser E2E; see PROJECT_HANDOFF.md.
 
 - Direction: a personalised nutrition and diet-planning app. Do not restart or rebuild; make the smallest change.

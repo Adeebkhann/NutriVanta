@@ -119,8 +119,10 @@ function MealRow({ day, meal, editable, busy, act, plan, onProgress, entry, canR
           {p ? (
             <p className="tag">{p.servings} {p.servings === 1 ? 'serving' : 'servings'}{p.grams ? ` (about ${p.grams} g)` : ''} · {kcal(p.energy)} · protein {g(p.protein)} · carbohydrate {g(p.carbohydrate)} · fat {g(p.fat)} (estimates)</p>
           ) : (
-            <p className="tag warn">{r.per_serving ? `Nutrition is only known for the whole recipe (${kcal(r.per_serving.energy)}), so no serving size can be set.` : 'No nutrition estimate for this dish: its serving size and calories are not known and it is not counted in the day.'}</p>
+            r.at_least ? <p className="tag warn">Nutrition not complete: at least {kcal(r.at_least.energy)} and {g(r.at_least.protein)} protein per serving, without the {r.at_least.left_out.join(', ').toLowerCase()} (amount not stated). Not counted toward your target.</p>
+            : <p className="tag warn">{r.per_serving ? `Nutrition is only known for the whole recipe (${kcal(r.per_serving.energy)}), so no serving size can be set.` : 'Nutrition unknown: it cannot be worked out from this recipe’s ingredient list, so it is not counted toward your target.'}</p>
           )}
+          {r.original_spec && <p className="fine">Original NutriVanta specification, not cooked and tasted in a kitchen. Its nutrition is calculated from the listed grams.</p>}
           {p && p.not_known.length > 0 && <p className="fine">Not counted in these figures: {p.not_known.join(', ')}.</p>}
           {meal.missing.length > 0 && <p className="fine">Not available for this recipe: {meal.missing.join(', ')}.</p>}
           <details open={open} onToggle={e => setOpen((e.target as HTMLDetailsElement).open)}>
@@ -273,6 +275,8 @@ export default function MyDietPlan() {
           <div><strong>{s.distinct}</strong><span>different dishes</span></div>
           {s.average && <div><strong>{s.average.energy != null ? Math.round(s.average.energy).toLocaleString('en-IN') : '—'} kcal</strong><span>average of the {s.days_complete} fully counted days</span></div>}
         </div>
+        {s.nutrition && <p className="tag" role="status">Nutrition completeness: {s.nutrition.complete} of {s.meals_planned} meals calculable, {s.nutrition.lower_bound} partial (lower bound), {s.nutrition.unknown} unknown. {s.nutrition.target_validated ? 'Every meal is calculable, so the week is checked against your estimate.' : 'The week is not validated against your target, because some meals have no calculable nutrition.'}</p>}
+        {s.limits && s.limits.length > 0 && <p className="fine">{s.limits.join(' ')}</p>}
         {s.days_complete === 0 && <p className="fine">No day has an estimate for every meal, so no weekly average or protein total is shown. Nothing has been filled in.</p>}
         {s.statuses && <p className="fine">Against your estimate: {s.statuses.close} close, {s.statuses.below} below, {s.statuses.above} above, {s.statuses.unknown} not comparable.</p>}
         {s.repeats.length > 0 && <p className="fine">Repeated because few dishes fit your choices: {s.repeats.join(', ')}.</p>}

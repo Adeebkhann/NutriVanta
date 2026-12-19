@@ -14,6 +14,7 @@ from functools import lru_cache
 from .portions import portion_ingredients
 from .composition import stem, tokens
 from .library import RecipeLibrary, everyday_meal, total_with_waiting
+from .regions import SOUTH_INDIAN, ZONES, south_by_name, zone_labels
 from .quality import KETO_SHARE, LEVELS, fits
 
 SLOTS = ("breakfast", "lunch", "snack", "dinner")
@@ -21,9 +22,9 @@ LABELS = {"breakfast": "Breakfast", "lunch": "Lunch", "snack": "Snack", "dinner"
 TIMES = {"breakfast": "08:00", "lunch": "13:00", "snack": "17:00", "dinner": "20:00"}
 SLOT_MEALS = {
     "breakfast": {"Breakfast"},
-    "lunch": {"Main dish", "Soup", "Salad"},
+    "lunch": {"Main dish", "Soup", "Salad", "Lunch"},
     "snack": {"Snack", "Salad"},
-    "dinner": {"Main dish", "Soup", "Salad"},
+    "dinner": {"Main dish", "Soup", "Salad", "Dinner"},
 }
 NOT_A_MEAL = {"Dessert", "Drink", "Sauce or dip"}
 # A recipe that waits this long (soaking, marinating, setting) has to be started well ahead.
@@ -144,7 +145,6 @@ class Food:
 MEAL_SHARE = {"breakfast": 0.25, "lunch": 0.35, "snack": 0.10, "dinner": 0.30}
 PORTIONS = (0.5, 1.0, 1.5, 2.0)
 # The library's labels for Indian cooking. A profile that prefers any of them is not given other cuisines to fill a slot.
-SOUTH_INDIAN = {"South Indian", "Tamil", "Kerala", "Andhra", "Karnataka", "Hyderabadi"}
 INDIAN = SOUTH_INDIAN | {"Indian", "North Indian", "Punjabi", "Bengali", "Gujarati", "Rajasthani", "Maharashtrian", "Goan", "Kashmiri"}
 # A day within this share of the estimate is called close to it. This app's choice, not a nutritional tolerance.
 CLOSE = 0.10
@@ -263,6 +263,8 @@ class Planner:
         barred = set(prefs.get("excluded_cuisines") or ()) & set(r["cuisines"])
         if barred:
             out.append(f"it is labelled {', '.join(sorted(barred))}, a cuisine you excluded")
+        elif "South Indian" in (prefs.get("excluded_cuisines") or ()) and south_by_name(r):
+            out.append("its name marks it as a South Indian dish (its source label is only “Indian”), a cuisine you excluded")
         if prefs["max_minutes"]:
             if not r["total_minutes"]:
                 out.append("it states no cooking time")
@@ -314,6 +316,7 @@ class Planner:
         if prefs.get("target"):
             serving = self.library.per_serving(rid)
             value += 6.0 * bool(serving and serving["basis"] == "serving")
+            value += 2.0 * (self.library.nutrition_status(rid) == "lower_bound")
         value += 1.0 * bool(r["photo"]) + 0.25 * bool(r["total_minutes"]) + 0.25 * bool(r["servings"])
         # Lunch and dinner lean to main dishes, the snack to recipes the source calls a snack.
         value += 0.75 * ({"lunch": "Main dish", "dinner": "Main dish", "snack": "Snack"}.get(slot) in r["meals"])
@@ -337,6 +340,7 @@ class Planner:
         """Allowed recipes, best first: disliked foods last, unseen before shown, never one already in the day."""
         used = {self.family(r) for r in chosen}
         scored = []
+        india_first = not prefs["preferred_cuisines"] or bool(set(prefs["preferred_cuisines"]) & INDIAN)
         for rid in self.pool(slot):
             r = self.library.recipes[rid]
             if self.family(r) in used or self.blockers(rid, slot, prefs):
@@ -347,7 +351,10 @@ class Planner:
             # Dishes already used this week come last; then dishes from the earlier drafts the person asked to replace; then the
             # score, in steps of 2 so that near-equal dishes are ordered by the draft number (variation) instead of always the same way.
             earlier = (prefs.get("avoid") or {}).get(self.family(r), 0)
-            scored.append((disliked, times, earlier, -round(self.score(rid, slot, prefs, chosen) / 2), tie, rid))
+            # Indian-first: a dish with an Indian label is chosen before any other, so asking for a new draft varies the Indian
+            # dishes first and only turns to other cuisines when the Indian ones that fit are used up.
+            foreign = india_first and not (INDIAN & set(r["cuisines"]))
+            scored.append((disliked, foreign, times, earlier, -round(self.score(rid, slot, prefs, chosen) / 2), tie, rid))
         return [x[-1] for x in sorted(scored)]
 
     def why_empty(self, slot: str, prefs: dict) -> str:
@@ -409,6 +416,15 @@ class Planner:
         out.append(f"{LEVELS[quality['level']]}: {' '.join(quality['reasons'])}")
         if self.library.highlights(rid):
             out.append(f"{' and '.join(self.library.highlights(rid))}, going by this app's estimate.")
+        status = self.library.nutrition_status(rid)
+        if status == "lower_bound":
+            out.append("Nutrition is a lower bound: the amount of " + ", ".join(self.library.lower_bound(rid)["left_out"]).lower()
+                       + " is not stated, so the figures are at least this and are not used to check your target.")
+        elif status == "unknown":
+            out.append("Nutrition cannot be worked out from its ingredient list, so it is not counted toward your target.")
+        if r["source"]["name"] == "First-Party Keto Specification":
+            out.append("An original NutriVanta specification with gram amounts. It has not been cooked and tasted in a kitchen; "
+                       "its nutrition is a calculation, not a lab result.")
         if prefs["excluded"]:
             out.append(f"Does not name {', '.join(f.text for f in prefs['excluded'])} in its title, ingredients or method.")
         if prefs["everyday"]:
@@ -469,6 +485,19 @@ class Planner:
                               "complete": complete, "all_weighed": all_weighed}
         return totals
 
+    PREF_KEYS = ("diet", "eggs", "cuisines", "excluded", "likes", "have", "max_minutes", "everyday", "keto", "make_ahead", "target",
+                 "dislikes", "favourites", "favourite_ids", "preferred_cuisines", "excluded_cuisines", "regions")
+
+    def eligible_counts(self, arguments: dict) -> dict[str, dict]:
+        """Per meal: how many dishes can be it under these choices, and how many of them have a complete per-serving estimate."""
+        prefs = self.preferences(**{k: v for k, v in arguments.items() if k in self.PREF_KEYS})
+        out = {}
+        for slot in SLOTS:
+            ok = [rid for rid in self.pool(slot) if not self.blockers(rid, slot, prefs)]
+            out[slot] = {"eligible": len(ok), "complete": sum(self.library.nutrition_status(r) == "complete" for r in ok),
+                         "lower_bound": sum(self.library.nutrition_status(r) == "lower_bound" for r in ok)}
+        return out
+
     def week(self, days: int = 7, variation: int = 0, avoid: dict[str, int] | None = None, **arguments) -> list[dict]:
         """A day at a time, preferring the dishes used least so far. A small pool repeats rather than being widened."""
         for key in ("keep", "swap", "to", "shown"):
@@ -494,6 +523,12 @@ class Planner:
             out[name] = known.get(key) or known.get(f"{key} indian")
         return out
 
+    def region_matches(self, regions: list[str] | None) -> dict[str, list[str]]:
+        """Every library label each named region stands for: a zone ("West") covers the labels in it. Empty means no recipe
+        carries one (Bhopali, Malwa and Central India today): nothing is guessed."""
+        exact, labels = self.region_labels(regions), set(self.labels)
+        return {name: sorted({exact[name]} - {None} | zone_labels(name, labels)) for name in regions or []}
+
     def expand_excluded(self, labels: list[str] | None) -> set[str]:
         """Excluding "South Indian" also excludes the library's labels for the southern states, so nothing slips through."""
         out = set(labels or [])
@@ -504,7 +539,7 @@ class Planner:
     def preferences(self, *, diet="vegetarian", eggs=False, cuisines=None, excluded="", likes="", have="", max_minutes=0,
                     everyday=True, variation=0, keto=False, make_ahead=False, target=None, dislikes=None, favourites=None,
                     favourite_ids=None, preferred_cuisines=None, excluded_cuisines=None, regions=None) -> dict:
-        matched = [label for label in self.region_labels(regions).values() if label]
+        matched = [label for labels in self.region_matches(regions).values() for label in labels]
         preferred_cuisines = list(dict.fromkeys([*(preferred_cuisines or []), *matched]))
         barred = self.expand_excluded(excluded_cuisines)
         preferred_cuisines = [c for c in preferred_cuisines if c not in barred]
@@ -588,12 +623,13 @@ class Planner:
         for slot in sorted(eaten, key=lambda s: (at[s], SLOTS.index(s))):
             rid = picks.get(slot)
             meal = {"slot": slot, "label": LABELS[slot], "time": at[slot], "recipe": None, "reasons": [], "missing": [],
-                    "alternatives": [], "start_by": None, "note": notes.get(slot), "portion": None}
+                    "alternatives": [], "start_by": None, "note": notes.get(slot), "portion": None, "nutrition": None}
             if rid is None:
                 meal["note"] = " ".join(filter(None, [notes.get(slot), self.why_empty(slot, prefs)]))
             else:
                 others = [recipes[p] for s, p in picks.items() if s != slot]
                 alternatives = [a for a in self.ranked(slot, prefs, others, seen) if a != rid][:3]
+                meal["nutrition"] = self.library.nutrition_status(rid)
                 meal.update(recipe=self.library.card(recipes[rid]), reasons=self.reasons(rid, slot, prefs),
                             missing=self.missing(rid), start_by=self.start_by(at[slot], total_with_waiting(recipes[rid])),
                             alternatives=[self.library.card(recipes[a]) for a in alternatives])

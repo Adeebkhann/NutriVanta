@@ -176,11 +176,16 @@ def test_when_nothing_fits_the_slot_is_empty_and_says_so(planner):
 
 
 def test_swap_with_no_other_fit_keeps_the_dish_and_says_so(planner):
+    # Two Indian snacks now exist (one an original NutriVanta specification): a swap gives the other, and only a lone fit stays.
     day = dishes(planner.plan(cuisines=["Indian"]))
     after = planner.plan(cuisines=["Indian"], keep=day, swap="snack")
     snack = next(m for m in after["meals"] if m["slot"] == "snack")
-    assert snack["alternatives"] == [] and snack["recipe"]["id"] == day["snack"]
-    assert snack["note"] == "No other recipe fits your choices, so this one stays."
+    fits = [rid for rid in planner.pool("snack") if not planner.blockers(rid, "snack", planner.preferences(cuisines=["Indian"]))]
+    if len(fits) == 1:
+        assert snack["alternatives"] == [] and snack["recipe"]["id"] == day["snack"]
+        assert snack["note"] == "No other recipe fits your choices, so this one stays."
+    else:
+        assert snack["recipe"]["id"] != day["snack"]
 
 
 def test_incomplete_records_are_never_planned(planner, library):

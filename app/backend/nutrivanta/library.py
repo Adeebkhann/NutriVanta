@@ -14,7 +14,7 @@ from pathlib import Path
 from .composition import ALIASES, DEFAULTS_STEMMED, LABELS, Composition, stem, tokens
 from .corpus import DATA_DIR, retrieve
 from .ingredients import IngredientDatabase
-from .quality import (ADDED_SUGAR, DEEP_FRIED, KETO, KETO_SHARE, KETO_SOURCE, LOW_CARB_SHARE, MEAL_KINDS, NOT_MEALS, STAPLES,
+from .quality import (ingredient_tags, ADDED_SUGAR, DEEP_FRIED, KETO, KETO_SHARE, KETO_SOURCE, LOW_CARB_SHARE, MEAL_KINDS, NOT_MEALS, STAPLES,
                       assess, fits, highlights, keto)
 from .serving import estimate
 
@@ -164,7 +164,7 @@ class RecipeLibrary:
                     "total_minutes": None,
                     "time_text": "",
                     "allergens": [],
-                    "ingredient_tags": [],
+                    "ingredient_tags": ingredient_tags([f"{i['name']} {i.get('composition_name') or ''}" for i in fp.get("ingredients", [])]),
                     "servings": str(fp.get("servings")) if fp.get("servings") is not None else None,
                     "ingredients": [{"text": f"{i['grams']} g {i['name']}", "name": i["name"], "quantity": f"{i['grams']} g"} for i in fp.get("ingredients", [])],
                     "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])],
@@ -173,11 +173,12 @@ class RecipeLibrary:
                     "per_serving": fp.get("per_serving"),
                     "keto_class": fp.get("keto_class"),
                     "provenance": fp.get("provenance"),
+                    "_fp_ingredients": fp.get("ingredients", []),
                     "_quality": assess({"title": fp["title"], "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])], "steps": fp.get("instructions") or [], "missing": [], "unknown_contents": []}),
                     "_title": set(tokens(fp["title"])),
                     "_ingredients": set(tokens(" ".join(f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])))),
                     "_main": set(tokens(" ".join(i["name"] for i in fp.get("ingredients", [])))) - MEASURE_STEMS - {"salt", "water", "oil", "sugar", "pepper", "powder", "seed"},
-                    "_everyday": everyday_meal({"meals": [fp.get("meal_category", "dinner").capitalize()], "ingredient_tags": [], "title": fp["title"], "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])], "steps": fp.get("instructions") or []}),
+                    "_everyday": everyday_meal({"meals": [fp.get("meal_category", "dinner").capitalize()], "ingredient_tags": ingredient_tags([f"{i['name']} {i.get('composition_name') or ''}" for i in fp.get("ingredients", [])]), "title": fp["title"], "_lines": [f"{i['grams']} g {i['name']}" for i in fp.get("ingredients", [])], "steps": fp.get("instructions") or []}),
                     "_wait": 0,
                     "_waits": [],
                     "_keto": fp.get("keto_class") == "keto_compatible",
@@ -238,6 +239,13 @@ class RecipeLibrary:
             if food["source"] != "cofid" or food["name"] == "Cheese, Paneer":
                 by_name.setdefault(food["name"], food)
         self.estimates = {rid: estimate(r, comp, by_name) for rid, r in self.recipes.items()}
+        # Recipes that only miss an amount for oil, ghee, butter, sugar or lemon juice: counted without them and labelled "at least".
+        self.partial = {}
+        for rid, r in self.recipes.items():
+            if not self.estimates[rid]["available"] and not r.get("per_serving"):
+                lenient = estimate(r, comp, by_name, lower_bound=True)
+                if lenient["available"] and lenient["basis"] == "serving" and lenient["left_out"]:
+                    self.partial[rid] = lenient
         for rid, r in self.recipes.items():
             if not self.estimates[rid]["available"] and r.get("per_serving"):
                 ps = r["per_serving"]
@@ -254,11 +262,13 @@ class RecipeLibrary:
                         "net_method": "total_minus_fibre",
                         "energy_share": round((c_g * 4.0) / e_kcal, 3) if e_kcal > 0 else None,
                     },
-                    "portion_grams": 200.0,
+                    "portion_grams": round(sum(i["grams"] for i in r.get("_fp_ingredients", [])) / float(r.get("servings") or 1)) or 200.0,
                     "servings": float(r.get("servings") or 1),
-                    "rows": [{"line": line} for line in r.get("_lines", [])],
+                    "rows": [{"ingredient": f"{i['grams']} g {i['name']}", "food": i.get("composition_name") or i["name"], "grams": i["grams"]}
+                             for i in r.get("_fp_ingredients", [])],
                     "not_counted": [],
-                    "weighed": [{"grams": 200.0}],
+                    "weighed": True,
+                    "salt_unknown": False,
                     "uncounted_food": [],
                     "missing": [],
                 }
@@ -267,6 +277,21 @@ class RecipeLibrary:
 
     def highlights(self, rid: str) -> list[str]:
         return highlights(self.estimates.get(rid))
+
+    def nutrition_status(self, rid: str) -> str:
+        """complete: every ingredient counted. lower_bound: counted without an unstated amount of oil, ghee, butter, sugar or
+        lemon juice, so every figure is at least that. unknown: it cannot be worked out. Unknown is never zero."""
+        e = self.estimates.get(rid)
+        if e and e["available"]:
+            return "complete"
+        return "lower_bound" if rid in getattr(self, "partial", {}) else "unknown"
+
+    def lower_bound(self, rid: str) -> dict | None:
+        e = getattr(self, "partial", {}).get(rid)
+        if not e:
+            return None
+        return {"energy": e["per_serving"][0], "protein": e["per_serving"][1], "carbohydrate": e["carbs"]["total"],
+                "left_out": [x for x in e["left_out"]]}
 
     def per_serving(self, rid: str) -> dict | None:
         e = self.estimates.get(rid)
@@ -280,7 +305,9 @@ class RecipeLibrary:
     def card(self, r: dict) -> dict:
         photo = r["photo"]
         return {
-            "id": r["id"], "title": r["title"], "per_serving": self.per_serving(r["id"]), "cuisines": r["cuisines"], "meals": r["meals"], "diet": r["diet"],
+            "id": r["id"], "title": r["title"], "per_serving": self.per_serving(r["id"]),
+            "nutrition": self.nutrition_status(r["id"]), "at_least": self.lower_bound(r["id"]),
+            "original_spec": r["source"]["name"] == "First-Party Keto Specification", "cuisines": r["cuisines"], "meals": r["meals"], "diet": r["diet"],
             "total_minutes": r["total_minutes"], "time_text": r["time_text"], "allergens": r["allergens"],
             "quality": r["_quality"]["level"], "highlights": self.highlights(r["id"]), "keto": r["_keto"],
             "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"],

@@ -68,6 +68,7 @@ export type Card = {
   id: string; title: string; cuisines: string[]; meals: string[]; diet: string[]; total_minutes: number | null; per_serving: null | { basis: 'serving' | 'recipe'; energy: number | null; protein: number | null; carbohydrate: number | null; net_carbohydrate: number | null }
   time_text: string | null; allergens: string[]; photo: null | { url: string; creator: string; licence: string; shows?: string | null }
   quality: Quality; highlights: string[]; keto: KetoStatus | null; wait_minutes: number; variant: Variant | null; collection: string
+  nutrition?: 'complete' | 'lower_bound' | 'unknown'; at_least?: null | { energy: number | null; protein: number | null; carbohydrate: number | null; left_out: string[] }; original_spec?: boolean
 }
 export type LibraryResult = { total: number; page: number; page_size: number; recipes: Card[]; hidden_by_profile: number }
 type Count = { name: string; count: number }
@@ -200,6 +201,8 @@ export type WeekSummary = {
   days: number; days_complete: number; average: null | { energy: number | null; protein: number | null; carbohydrate: number | null; fat: number | null }
   target: number[] | null; meals_total: number; meals_planned: number; meals_counted: number; repeats: string[]; distinct: number
   statuses: null | Record<'close' | 'below' | 'above' | 'unknown', number>
+  nutrition?: { complete: number; lower_bound: number; unknown: number; target_validated: boolean; status: 'complete' | 'partial' | 'not_calculable' }
+  pools?: Record<string, { eligible: number; complete: number; lower_bound: number }>; limits?: string[]
 }
 export type DietWeek = { status: 'draft' | 'approved'; created: string; approved_at?: string; start_date?: string; target: number[] | null; days: DietDay[]; summary: WeekSummary; notices?: string[] }
 export type ChatBlock = { kind: string; title: string; summary?: string; columns: string[]; rows: (string | number)[][]; notes?: string[] }

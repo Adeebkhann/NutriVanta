@@ -257,7 +257,14 @@ def week_summary(days: list[dict], target: list[int] | None) -> dict:
     if complete:
         average = {k: round(sum(t[k] for t in complete) / len(complete)) if all(t[k] is not None for t in complete) else None
                    for k in ("energy", "protein", "carbohydrate", "fat")}
-    return {"days": len(days), "days_complete": len(complete), "average": average, "target": target,
+    states = [("complete" if m["portion"] else m.get("nutrition") if m.get("nutrition") == "lower_bound" else "unknown")
+              for d in days for m in d["meals"] if m["recipe"]]
+    nutrition = {s: states.count(s) for s in ("complete", "lower_bound", "unknown")}
+    planned_n = len(states)
+    # Validated against the target only when every meal of the week has a calculable serving. Otherwise it is partial.
+    nutrition["target_validated"] = bool(target) and planned_n > 0 and nutrition["complete"] == planned_n == sum(len(d["meals"]) for d in days)
+    nutrition["status"] = "complete" if nutrition["target_validated"] else "partial" if nutrition["complete"] else "not_calculable"
+    return {"days": len(days), "days_complete": len(complete), "average": average, "target": target, "nutrition": nutrition,
             "meals_total": sum(len(d["meals"]) for d in days), "meals_planned": sum(1 for d in days for m in d["meals"] if m["recipe"]),
             "meals_counted": sum(t["counted"] for t in totals),
             "repeats": sorted(t for t, n in seen.items() if n > 1), "distinct": len(seen),
@@ -284,6 +291,11 @@ def new_plan(planner, arguments: dict, target: list[int] | None, avoid: dict[str
     plan = {"status": "draft", "created": datetime.now().isoformat(timespec="seconds"), "arguments": args, "target": target, "days": days,
             "variation": variation}
     plan["summary"] = week_summary(days, target)
+    pools = planner.eligible_counts(args)
+    plan["summary"]["pools"] = pools
+    names = {"breakfast": "breakfast", "lunch": "lunch", "snack": "snack", "dinner": "dinner"}
+    plan["summary"]["limits"] = [f"Only {v['eligible']} {names[s]} dish{'es' if v['eligible'] != 1 else ''} fit your choices, so {names[s]} "
+                                 f"repeats within the week and across drafts." for s, v in pools.items() if 0 < v["eligible"] < 7]
     return plan
 
 

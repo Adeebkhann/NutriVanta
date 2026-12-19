@@ -14,7 +14,7 @@ LEVELS = {
     "occasional": "Occasional choice",
     "insufficient": "Insufficient information",
 }
-MEAL_KINDS = {"Breakfast", "Soup", "Salad", "Main dish", "Side dish"}
+MEAL_KINDS = {"Lunch", "Dinner", "Breakfast", "Soup", "Salad", "Main dish", "Side dish"}
 NOT_MEALS = {"Dessert", "Drink", "Sauce or dip"}
 # Foods a meal can be built on. Red meat is deliberately not one of them.
 STAPLES = {"Uses pulses or legumes", "Uses whole grains", "Uses leafy greens", "Uses tofu, tempeh or paneer",
@@ -158,3 +158,28 @@ def highlights(estimate: dict | None) -> list[str]:
     if fibre is not None and fibre * 100 / energy >= 3:
         out.append("High fibre")
     return out
+
+
+def _words(pattern: str) -> re.Pattern:
+    return re.compile(rf"\b(?:{pattern})(?:e?s)?\b", re.I)
+
+
+# Kept in step with INGREDIENT_TAGS in data/_scripts/build_recipe_library.py (a test compares them). The same words decide a
+# recipe's tags there; first-party recipes get their tags here from their real ingredient names, never from a list written to pass a rule.
+INGREDIENT_TAG_PATTERNS = {
+    "Uses pulses or legumes": _words("lentil|dal|dhal|dahl|chickpea|chana|kidney bean|black bean|white bean|bean|mung|moong|rajma|pigeon pea|toor|urad|split pea|besan|gram flour|soybean"),
+    "Uses tofu, tempeh or paneer": _words("tofu|tempeh|paneer|seitan"),
+    "Uses whole grains": _words("whole[- ]wheat|whole[- ]grain|wholemeal|brown rice|oats?|oatmeal|quinoa|millet|ragi|jowar|bajra|barley|bulgur|buckwheat|wild rice"),
+    "Uses leafy greens": _words("spinach|kale|chard|collard|amaranth leaves|fenugreek leaves|methi|palak|lettuce|cabbage|mustard greens"),
+    "Uses nuts or seeds": _words("almond|cashew|walnut|pecan|pistachio|hazelnut|peanut|sesame|flax|chia|sunflower seed|pumpkin seed|poppy seed"),
+    "Uses vegetables": _words("onion|tomato|potato|carrot|pea|pepper|capsicum|eggplant|aubergine|brinjal|cauliflower|broccoli|okra|zucchini|courgette|pumpkin|squash|mushroom|spinach|cabbage|beetroot|radish|cucumber|celery|leek|corn"),
+    "Uses avocado": _words("avocado"),
+    "Uses berries": _words("strawberr[a-z]*|blueberr[a-z]*|raspberr[a-z]*|blackberr[a-z]*|cranberr[a-z]*|mulberr[a-z]*|gooseberr[a-z]*"),
+    "Uses olive oil": _words("olive oil"),
+    "Uses fruit": _words("apple|banana|mango|orange|lemon juice|lime juice|strawberr[a-z]*|berr[a-z]*|pineapple|coconut|date|raisin|fig|apricot|peach|pear|plum|grape|papaya|guava|melon"),
+}
+
+
+def ingredient_tags(names: list[str]) -> list[str]:
+    text = " . ".join(names)
+    return [tag for tag, pattern in INGREDIENT_TAG_PATTERNS.items() if pattern.search(text)]

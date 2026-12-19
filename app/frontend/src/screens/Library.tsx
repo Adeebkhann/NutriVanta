@@ -18,12 +18,14 @@ const RecipeCard = ({ recipe }: { recipe: Card }) => (
     <div className="photo-clip"><Photo recipe={recipe} /></div>
     <div className="card-body">
       <h3>{recipe.title}</h3>
-      <p className="meta">{[...recipe.cuisines, ...recipe.meals].join(' · ') || 'Cuisine and meal not stated'}{recipe.collection.startsWith('NutriVanta') && ' · NutriVanta recipe, untested'}</p>
+      <p className="meta">{[...recipe.cuisines, ...recipe.meals].join(' · ') || 'Cuisine and meal not stated'}{(recipe.original_spec || recipe.collection.startsWith('NutriVanta')) && ' · Original NutriVanta specification, not kitchen-tested'}</p>
       <p className="meta">{recipe.diet.join(' · ')}{recipe.time_text ? ` · ${recipe.time_text}` : ''}{recipe.wait_minutes ? ` · about ${duration(recipe.wait_minutes)} waiting` : ''}</p>
       {recipe.variant && <p className="meta">Without the animal food: {variantText(recipe.variant)}.</p>}
       {recipe.keto && <p className="tag">{KETO[recipe.keto]}</p>}
       <p className="meta">{[QUALITY[recipe.quality], ...recipe.highlights.map(h => `${h} (estimate)`)].join(' · ')}</p>
       {recipe.per_serving && <p className="tag">About {recipe.per_serving.energy === null ? 'energy not reported' : `${Math.round(recipe.per_serving.energy)} kcal`} · {recipe.per_serving.protein === null ? 'protein not reported' : `${Math.round(recipe.per_serving.protein)} g protein`} {recipe.per_serving.basis === 'serving' ? 'per serving' : 'in the whole recipe'} (estimate)</p>}
+      {!recipe.per_serving && recipe.at_least && <p className="tag warn">At least {Math.round(recipe.at_least.energy ?? 0)} kcal per serving (partial: {recipe.at_least.left_out.join(', ').toLowerCase()} amount not stated)</p>}
+      {!recipe.per_serving && !recipe.at_least && <p className="fine">Nutrition cannot be worked out from this recipe’s ingredients.</p>}
       {recipe.photo && <p className="fine credit">Photo: {recipe.photo.creator.slice(0, 60)}, {recipe.photo.licence}</p>}
     </div>
   </a>
