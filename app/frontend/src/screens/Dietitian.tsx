@@ -1,8 +1,11 @@
-import { CalendarDays, Send } from 'lucide-react'
+import { Cooking } from '../art'
+import { ArrowUp, CalendarDays, History, MessageSquarePlus } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { dietitianApi, type Account, type ChatMessage, type DietitianState } from '../api'
 import { EnergyEstimate } from '../assessment'
 import { Failure, Skeleton } from '../ui'
+import ThreadList from '../ThreadList'
+import { threadsApi } from '../api'
 
 const Bubble = ({ m }: { m: ChatMessage }) => (
   <div className={`chat-msg ${m.role}`}>
@@ -21,7 +24,7 @@ const Bubble = ({ m }: { m: ChatMessage }) => (
   </div>
 )
 
-export default function Dietitian({ account, refreshAccount }: { account: Account | undefined; refreshAccount: () => void }) {
+export default function Dietitian({ account, refreshAccount, embedded = false }: { account: Account | undefined; refreshAccount: () => void; embedded?: boolean }) {
   const [state, setState] = useState<DietitianState | null>(null)
   const [input, setInput] = useState('')
   const [busy, setBusy] = useState(false)
@@ -30,6 +33,8 @@ export default function Dietitian({ account, refreshAccount }: { account: Accoun
   const [error, setError] = useState('')
   const log = useRef<HTMLDivElement>(null)
   const latest = useRef(0)
+  const [history, setHistory] = useState(false)
+  const [version, setVersion] = useState(0)
 
   const load = async () => {
     const n = ++latest.current
@@ -41,6 +46,7 @@ export default function Dietitian({ account, refreshAccount }: { account: Accoun
   useEffect(() => { void load() }, [account?.profile])
   useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight }) }, [state?.consultation.messages.length, pending])
 
+  const changed = () => { setHistory(false); setVersion(v => v + 1); void load() }
   const run = async (work: () => Promise<unknown>) => {
     if (busy) return false
     setBusy(true); setError('')
@@ -70,12 +76,12 @@ export default function Dietitian({ account, refreshAccount }: { account: Accoun
     ]
 
   return (
-    <section className="page-shell">
-      <header className="page-head">
+    <section className={embedded ? 'chat-embedded' : 'page-shell'}>
+      {!embedded && <header className="page-head">
         <p className="eyebrow">Your personal nutrition assistant</p>
         <h1>AI Dietitian</h1>
-        <p className="lede">An AI assistant, not a clinician. It works from your saved profile, fixed calculations and the recipe library.</p>
-      </header>
+        <p className="lede">Ask about food, or about your plan.</p>
+      </header>}
 
       {state.needs_reassessment && (
         <div className="panel panel-caution" role="status">
@@ -89,29 +95,37 @@ export default function Dietitian({ account, refreshAccount }: { account: Accoun
         </div>
       )}
 
-      <div className="dietitian-layout">
-        <section className="card chat-card" aria-label="Consultation">
-          <h2>Consultation</h2>
-          <div className="chat-log" ref={log} role="log" aria-live="polite">
+      <div className={embedded ? undefined : 'dietitian-layout with-rail'}>
+        {!embedded && <aside className="card thread-rail" aria-label="Chat history"><ThreadList current={messages.length} version={version} onChanged={changed} /></aside>}
+        <section className={embedded ? 'chat-card' : 'card chat-card'} aria-label="Consultation">
+          {embedded && (
+            <div className="chat-bar">
+              <button type="button" className={`chip ${history ? 'on' : ''}`} aria-pressed={history} onClick={() => setHistory(h => !h)}><History size={16} aria-hidden />History</button>
+              <button type="button" className="chip" disabled={messages.length === 0} onClick={() => void threadsApi.start().then(changed)}><MessageSquarePlus size={16} aria-hidden />New chat</button>
+            </div>
+          )}
+          {embedded && history ? <ThreadList current={messages.length} version={version} onChanged={changed} /> : <>
+          {!embedded && <h2>Consultation</h2>}
+          <div className="chat-log" ref={log} role="log" aria-live="polite" aria-label="Conversation" tabIndex={0}>
             <div className="chat-msg assistant"><span className="who">AI Dietitian</span>{state.opening}</div>
             {messages.map((m, i) => <Bubble key={i} m={m} />)}
             {pending && <div className="chat-msg user"><span className="who">You</span>{pending}</div>}
-            {pending && busy && <div className="chat-msg assistant" role="status"><span className="who">AI Dietitian</span>Thinking…</div>}
+            {pending && busy && <div className="chat-msg assistant" role="status"><span className="who">AI Dietitian</span><Cooking size={64} /> Thinking…</div>}
           </div>
           <div className="suggest" aria-label="Suggestions">
             {chips.map(c => <button key={c} type="button" className="chip" disabled={busy} onClick={() => void send(c)}>{c}</button>)}
           </div>
-          <form className="chat-form" onSubmit={e => { e.preventDefault(); void send(input) }}>
+          <form className="chat-form composer" onSubmit={e => { e.preventDefault(); void send(input) }}>
             <input type="text" value={input} maxLength={300} onChange={e => setInput(e.target.value)} disabled={busy}
               placeholder={p.missing_fields.length ? 'For example: I am 34, female, 160 cm, 70 kg' : 'Ask about a food, or about your plan'}
               aria-label="Message to the AI Dietitian" />
-            <button type="submit" className="btn primary" disabled={busy || !input.trim()}><Send size={16} aria-hidden />Send</button>
+            <button type="submit" className="send" aria-label="Send" disabled={busy || !input.trim()}><ArrowUp size={18} aria-hidden /></button>
           </form>
-          <p className="fine">Details you give here are saved to your profile only where the profile is empty. Saved messages stay on this computer, unencrypted,
-            and are deleted with your profile. Use made-up details in this demonstration.</p>
+          <p className="fine">Use made-up details only. <a href="#/about">How your data is handled</a></p>
+          </>}
         </section>
 
-        <div className="stack">
+        {!embedded && <div className="stack">
           <section className="card" aria-label="What I know">
             <h2>What I know</h2>
             {p.has_profile ? (
@@ -147,7 +161,7 @@ export default function Dietitian({ account, refreshAccount }: { account: Accoun
               {approved && <p className="fine">You have an approved plan. A new draft does not change it until you approve the new one.</p>}
             </section>
           )}
-        </div>
+        </div>}
       </div>
     </section>
   )

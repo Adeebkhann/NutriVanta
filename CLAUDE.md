@@ -3,7 +3,9 @@
 Read [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md) before doing anything, follow its rules, and update it before finishing a
 meaningful task.
 
-## Current status (2026-12-19)
+## Current status (2026-12-20)
+
+- Upgrade done (uncommitted): tiered planner, decision records, reasoning engine, one-router chat orchestrator, evidence search, memory and non-adherence events. Suite 539 passed. See PROJECT_HANDOFF.md (latest section) for metrics and blockers (avocado/premium expansion not done).
 
 - Indian meal-planning completion done: literal Lunch/Dinner slots, first-party tags from real ingredients, zone mapping + name-evidence South exclusion, complete/lower_bound/unknown nutrition, `target_validated`. Breakfast/snack pools and nutrition coverage are still data-limited; see PROJECT_HANDOFF.md.
 

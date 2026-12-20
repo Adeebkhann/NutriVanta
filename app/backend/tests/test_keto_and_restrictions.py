@@ -145,7 +145,7 @@ def test_a_sauce_or_a_very_light_dish_is_not_offered_as_a_main_meal(library):
         for meal in planner.plan(variation=turn, everyday=turn % 2 == 0)["meals"]:
             if meal["recipe"] and meal["slot"] in ("lunch", "dinner"):
                 r, serving = library.recipes[meal["recipe"]["id"]], library.per_serving(meal["recipe"]["id"])
-                assert not ACCOMPANIMENT.search(r["description"]), r["title"]
+                assert not ACCOMPANIMENT.search(r.get("description") or ""), r["title"]
                 assert not serving or serving["basis"] != "serving" or serving["energy"] >= 150, r["title"]
 
 

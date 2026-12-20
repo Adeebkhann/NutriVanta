@@ -127,5 +127,7 @@ def test_recipe_licensing_and_sharealike_attribution(library):
             assert s["licence"] == "First-Party Original" and s["authors"]
         elif r["id"].startswith("FK-"):
             assert s["licence"] in ("CC-BY-4.0", "CC BY 4.0") and s["url"] and s["authors"]
+        elif r["id"].startswith("ML-"):
+            assert "Public domain" in s["licence"] and s["url"].startswith("https://medlineplus.gov/") and s["licence_url"] and s["authors"]
         else:
             assert s["licence"] == "CC BY-SA 4.0" and s["url"] and s["licence_url"] and s["authors"]

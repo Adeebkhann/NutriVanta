@@ -18,7 +18,7 @@ from contextlib import closing
 from datetime import date
 from pathlib import Path
 
-from .assessment import ACTIVITY
+from .assessment import ACTIVITY, assess
 from .library import ASKS_EGG, ASKS_MEAT
 from .planner import SLOTS, TIMES, Food, Planner, parse_terms, phrase
 from .quality import fits
@@ -192,6 +192,18 @@ def plan_arguments(profile: dict, request: dict, sent: set[str]) -> dict:
     out.update(dislikes=profile["dislikes"], favourites=profile["favourite_foods"],
                favourite_ids=profile["favourite_dishes"], preferred_cuisines=profile["cuisines"])
     return out
+
+
+def planning_arguments(profile: dict, request: dict, sent: set[str] | frozenset = frozenset()) -> tuple[dict, list[int] | None, dict]:
+    """The planner's arguments for a saved profile, the energy target range and the assessment. One place, shared by the API and the
+    evaluation, so both plan from the same inputs. The protein figure is the assessment's allowance, passed as a day-level target."""
+    arguments = plan_arguments(profile, request, set(sent))
+    assessment = assess(profile)
+    target = assessment["target"]
+    arguments["target"] = target and sum(target) / 2
+    arguments["target_range"] = target
+    arguments["protein_target"] = assessment.get("protein_g")
+    return arguments, target, assessment
 
 
 def blocked(profile: dict) -> str | None:

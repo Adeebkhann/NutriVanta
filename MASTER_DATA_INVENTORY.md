@@ -71,3 +71,12 @@
 - Eligible dishes (vegetarian, South Indian excluded, Indian regions): breakfast 1, lunch 14, snack 2, dinner 16; nutrition-complete among them 1 / 3 / 1 / 5. With no regional preference: 15 / 272 / 59 / 274 eligible, 7 / 38 / 7 / 40 complete.
 - First-party specs: 7 vegetarian specs are eligible by their stated meal (Tofu Bhurji breakfast; Mushroom Stir-Fry snack; Palak Paneer and Paneer Tikka dinner; Bhindi, Cauliflower Rice and Baingan Bharta are 109–130 kcal a serving, under the 150 kcal minimum for a lunch or dinner alone); the 3 non-veg specs are not "everyday" dishes. All are original specifications, not kitchen-tested.
 - Region labels in the library: 42, none for Central/Bhopali/Malwa. Gaps and unmapped-ingredient causes are listed in PROJECT_HANDOFF.md.
+
+
+## Upgrade note (2026-12-20)
+- No data files added or changed. Premium/keto/regional attributes remain derived from the canonical food composition records; keto per-serving values are recomputed from composition and grams (`first_party_keto.recalculate`, `RecipeLibrary.first_party_estimate`), never read from duplicated stored figures.
+- Not expanded: premium ingredients (no licensed price data) and avocado recipes (no licensed source or image tool; AI-written recipes stay unpublished).
+- Complete per-serving estimates remain ~130 of 3,776 recipes.
+
+## MedlinePlus recipes (2026-12-20)
+- `data/food/sourced_recipes/recipes.json`: 7 recipes (ids `ML-*`) from MedlinePlus Healthy Recipes, public domain per its usage policy; text only, no photographs. `medlineplus_parsed.json` holds the parsed pages. Nutrition is derived at load time from the canonical food tables, never stored. Library total 3,783 recipes.

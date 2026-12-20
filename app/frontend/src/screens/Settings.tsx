@@ -1,16 +1,15 @@
 import { useState } from 'react'
 import { api, dietitianApi } from '../api'
-import { Failure, useLoad } from '../ui'
+import { getAssistantStyle, setAssistantStyle, type AssistantStyle } from '../Assistant'
 
 export default function Settings() {
-  const options = useLoad(() => api.libraryOptions(), 'settings-options')
   const [msg, setMsg] = useState('')
   const [confirm, setConfirm] = useState(false)
   const clear = async () => {
     try { await dietitianApi.clear(); setMsg('Your AI Dietitian history, plans and records are cleared. Your profile is kept.'); setConfirm(false) }
     catch (e) { setMsg((e as Error).message) }
   }
-  const o = options.data
+  const [look, setLook] = useState<AssistantStyle>(getAssistantStyle)
   return (
     <section className="page-shell">
       <header className="page-head">
@@ -19,10 +18,16 @@ export default function Settings() {
         <p className="lede">Data sources, what is stored, and clearing it.</p>
       </header>
       <div className="card">
-        <h2>Recipe library</h2>
-        {options.error && <Failure message={options.error} retry={options.retry} />}
-        {o && <p>{o.total.toLocaleString('en-IN')} recipes, of which {o.with_nutrition.toLocaleString('en-IN')} have a nutrition estimate and {o.with_photo.toLocaleString('en-IN')} have a photo. Counts are read live from the library.</p>}
-        <p>Nutrition composition data comes from USDA SR Legacy and UK CoFID tables. Recipes come from Wikibooks Cookbook (CC BY-SA 4.0), first-party keto specifications and Forkue (CC-BY-4.0). <a href="#/sources">View the full source register</a></p>
+        <h2>Assistant</h2>
+        <p>How the AI Dietitian appears on every screen. This is kept in this browser only.</p>
+        <fieldset className="choice-row">
+          <legend className="sr-only">Assistant style</legend>
+          {([['nuti', 'Animated button'], ['clean', 'Simple button'], ['off', 'Hidden']] as const).map(([v, label]) => (
+            <label key={v} className={`chip ${look === v ? 'on' : ''}`}>
+              <input type="radio" name="assistant-style" className="sr-only" checked={look === v} onChange={() => { setLook(v); setAssistantStyle(v) }} />{label}
+            </label>
+          ))}
+        </fieldset>
       </div>
       <div className="card">
         <h2>What is stored</h2>

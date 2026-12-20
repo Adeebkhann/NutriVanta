@@ -16,6 +16,8 @@ from .composition import stem, tokens
 from .library import RecipeLibrary, everyday_meal, total_with_waiting
 from .regions import SOUTH_INDIAN, ZONES, south_by_name, zone_labels
 from .quality import KETO_SHARE, LEVELS, fits
+from . import decision
+from .selection import ENERGY_BAND, PORTIONS, Selector, tie_of
 
 SLOTS = ("breakfast", "lunch", "snack", "dinner")
 LABELS = {"breakfast": "Breakfast", "lunch": "Lunch", "snack": "Snack", "dinner": "Dinner"}
@@ -143,11 +145,10 @@ class Food:
 
 # How a day's energy is shared between meals, renormalised over the meals eaten. A convention, not a requirement.
 MEAL_SHARE = {"breakfast": 0.25, "lunch": 0.35, "snack": 0.10, "dinner": 0.30}
-PORTIONS = (0.5, 1.0, 1.5, 2.0)
 # The library's labels for Indian cooking. A profile that prefers any of them is not given other cuisines to fill a slot.
 INDIAN = SOUTH_INDIAN | {"Indian", "North Indian", "Punjabi", "Bengali", "Gujarati", "Rajasthani", "Maharashtrian", "Goan", "Kashmiri"}
 # A day within this share of the estimate is called close to it. This app's choice, not a nutritional tolerance.
-CLOSE = 0.10
+CLOSE = ENERGY_BAND
 
 
 def compare(totals: dict, target: list[int]) -> dict:
@@ -176,6 +177,7 @@ def _family_name(title: str) -> str:
 class Planner:
     def __init__(self, library: RecipeLibrary):
         self.library = library
+        self.selector = Selector(self)
         self._static: dict[str, tuple] = {}
         self._pools: dict[str, list[str]] = {}
         self.labels = sorted({c for r in library.recipes.values() for c in r["cuisines"]})
@@ -245,6 +247,8 @@ class Planner:
         meals = set(r["meals"])
         out = []
         usable, not_meal, accompaniment, everyday_ok = self.static(rid)
+        if rid in prefs.get("excluded_ids", ()):
+            out.append("you asked me to leave this dish out")
         if not usable:
             out.append("its record is incomplete (amounts or method are missing)")
         if not self.course_ok(rid, slot) or not_meal:
@@ -300,29 +304,6 @@ class Planner:
         union = a["_main"] | b["_main"]
         return len(a["_main"] & b["_main"]) / len(union) if union else 0.0
 
-    def score(self, rid: str, slot: str, prefs: dict, chosen: list[dict]) -> float:
-        r = self.library.recipes[rid]
-        value = 3.0 * sum(self.names(rid, f) for f in prefs["likes"] + prefs["favourites"])
-        value += 10.0 * (rid in prefs["favourite_ids"]) + 8.5 * bool(set(prefs["preferred_cuisines"]) & set(r["cuisines"]))
-        value += 2.0 * sum(self.names(rid, f) for f in prefs["have"])
-        value += {"everyday": 1.5, "considerations": 0.5}.get(r["_quality"]["level"], 0.0)
-        # A person who chose meat or fish gets one such dish among lunch and dinner where one fits.
-        # India-first: with no cuisine preference (or an Indian one), Indian everyday dishes stay ahead even with a target.
-        india_first = not prefs["preferred_cuisines"] or bool(set(prefs["preferred_cuisines"]) & INDIAN)
-        value += 8.0 * (india_first and bool(INDIAN & set(r["cuisines"])))
-        value += 7.5 * (prefs["diet"] == "non-vegetarian" and bool(r.get("animal")) and slot in ("lunch", "dinner")
-                        and not any(o.get("animal") for o in chosen))
-        # With an energy estimate to aim at, a dish whose serving can be counted is worth more than one that cannot.
-        if prefs.get("target"):
-            serving = self.library.per_serving(rid)
-            value += 6.0 * bool(serving and serving["basis"] == "serving")
-            value += 2.0 * (self.library.nutrition_status(rid) == "lower_bound")
-        value += 1.0 * bool(r["photo"]) + 0.25 * bool(r["total_minutes"]) + 0.25 * bool(r["servings"])
-        # Lunch and dinner lean to main dishes, the snack to recipes the source calls a snack.
-        value += 0.75 * ({"lunch": "Main dish", "dinner": "Main dish", "snack": "Snack"}.get(slot) in r["meals"])
-        value -= 6.0 * max((self.overlap(r, other) for other in chosen), default=0.0)
-        return value
-
     def pool(self, slot: str) -> list[str]:
         """Recipes that can ever be this meal, whatever the person's choices: complete, listed for the slot, not an accompaniment.
         The same three tests `blockers` always applies, found once so a week is not planned from the whole library."""
@@ -336,26 +317,32 @@ class Planner:
             self._pools[slot] = found
         return found
 
-    def ranked(self, slot: str, prefs: dict, chosen: list[dict], shown: set[str]) -> list[str]:
-        """Allowed recipes, best first: disliked foods last, unseen before shown, never one already in the day."""
-        used = {self.family(r) for r in chosen}
-        scored = []
-        india_first = not prefs["preferred_cuisines"] or bool(set(prefs["preferred_cuisines"]) & INDIAN)
-        for rid in self.pool(slot):
-            r = self.library.recipes[rid]
-            if self.family(r) in used or self.blockers(rid, slot, prefs):
+    def used_families(self, shown) -> dict[str, int]:
+        """How many times each dish family has been used so far: `shown` is a count by family, or a collection of recipe ids."""
+        if isinstance(shown, dict):
+            return shown
+        out: dict[str, int] = {}
+        for rid in shown or ():
+            if rid in self.library.recipes:
+                family = self.family(self.library.recipes[rid])
+                out[family] = out.get(family, 0) + 1
+        return out
+
+    def ranked(self, slot: str, prefs: dict, chosen: list[dict], shown) -> list[str]:
+        """Dishes that pass every hard check for this meal, best first, in the order the tiers apply: a dish whose serving can be counted
+        (when there is an energy estimate), a preferred region, dishes not yet used, then what the person likes and has accepted.
+        A dish whose family is already in the day is left out. Ties are broken by a seeded hash."""
+        used, avoid = self.used_families(shown), prefs.get("avoid") or {}
+        families = {self.family(r) for r in chosen}
+        need = bool(prefs.get("target"))
+        out = []
+        for rid, family, main, values, signals, _ in self.selector.eligible(slot, prefs):
+            if family in families:
                 continue
-            tie = hashlib.sha256(f"{prefs['variation']}:{slot}:{rid}".encode()).hexdigest()
-            disliked = any(self.names(rid, f) for f in prefs["dislikes"])
-            times = shown.get(self.family(r), 0) if isinstance(shown, dict) else int(rid in shown)
-            # Dishes already used this week come last; then dishes from the earlier drafts the person asked to replace; then the
-            # score, in steps of 2 so that near-equal dishes are ordered by the draft number (variation) instead of always the same way.
-            earlier = (prefs.get("avoid") or {}).get(self.family(r), 0)
-            # Indian-first: a dish with an Indian label is chosen before any other, so asking for a new draft varies the Indian
-            # dishes first and only turns to other cuisines when the Indian ones that fit are used up.
-            foreign = india_first and not (INDIAN & set(r["cuisines"]))
-            scored.append((disliked, foreign, times, earlier, -round(self.score(rid, slot, prefs, chosen) / 2), tie, rid))
-        return [x[-1] for x in sorted(scored)]
+            cls = 2 if used.get(family) else 1 if avoid.get(family) else 0
+            out.append((cls == 2, int(need and values is None), int(signals[3] == 0), cls, tuple(-x for x in signals), tie_of(prefs["variation"], slot, rid), rid))
+        out.sort()
+        return [x[-1] for x in out]
 
     def why_empty(self, slot: str, prefs: dict) -> str:
         """Which restriction, lifted alone, would let something through."""
@@ -486,7 +473,7 @@ class Planner:
         return totals
 
     PREF_KEYS = ("diet", "eggs", "cuisines", "excluded", "likes", "have", "max_minutes", "everyday", "keto", "make_ahead", "target",
-                 "dislikes", "favourites", "favourite_ids", "preferred_cuisines", "excluded_cuisines", "regions")
+                 "dislikes", "favourites", "favourite_ids", "preferred_cuisines", "excluded_cuisines", "regions", "target_range", "protein_target", "history", "excluded_ids")
 
     def eligible_counts(self, arguments: dict) -> dict[str, dict]:
         """Per meal: how many dishes can be it under these choices, and how many of them have a complete per-serving estimate."""
@@ -499,13 +486,18 @@ class Planner:
         return out
 
     def week(self, days: int = 7, variation: int = 0, avoid: dict[str, int] | None = None, **arguments) -> list[dict]:
-        """A day at a time, preferring the dishes used least so far. A small pool repeats rather than being widened."""
+        """A day at a time. A dish family already in the week ranks after every one that is not, so a small pool repeats rather than
+        being widened beyond what the person allows. The choices are read once for the whole week."""
         for key in ("keep", "swap", "to", "shown"):
             arguments.pop(key, None)
+        prefs = self.preferences(**{k: v for k, v in arguments.items() if k in self.PREF_KEYS or k in ("variation",)})
+        prefs["avoid"] = avoid or {}
+        times, slots = arguments.get("times"), arguments.get("slots")
         used: dict[str, int] = {}
         out = []
         for day in range(days):
-            result = self.plan(**arguments, variation=variation + day, shown=used, avoid=avoid)
+            prefs["variation"] = variation + day
+            result = self._day(prefs, times=times, slots=slots, used=used)
             out.append(result)
             for meal in result["meals"]:
                 if meal["recipe"]:
@@ -538,7 +530,8 @@ class Planner:
 
     def preferences(self, *, diet="vegetarian", eggs=False, cuisines=None, excluded="", likes="", have="", max_minutes=0,
                     everyday=True, variation=0, keto=False, make_ahead=False, target=None, dislikes=None, favourites=None,
-                    favourite_ids=None, preferred_cuisines=None, excluded_cuisines=None, regions=None) -> dict:
+                    favourite_ids=None, preferred_cuisines=None, excluded_cuisines=None, regions=None, target_range=None,
+                    protein_target=None, history=None, excluded_ids=None) -> dict:
         matched = [label for labels in self.region_matches(regions).values() for label in labels]
         preferred_cuisines = list(dict.fromkeys([*(preferred_cuisines or []), *matched]))
         barred = self.expand_excluded(excluded_cuisines)
@@ -548,12 +541,27 @@ class Planner:
                  # A keto day is defined by its own rule; the core-foods rule would rule most of it out.
                  "max_minutes": max_minutes, "everyday": everyday and not keto, "variation": variation,
                  "keto": keto, "make_ahead": make_ahead, "target": target, "excluded_cuisines": barred,
+                 "target_range": target_range or ([target, target] if target else None), "protein_target": protein_target,
                  "dislikes": [Food(t) for t in dislikes or []], "favourites": [Food(t) for t in favourites or []],
-                 "favourite_ids": set(favourite_ids or []), "preferred_cuisines": preferred_cuisines}
-        preferred = set(preferred_cuisines)
-        if not prefs["cuisines"] and preferred & INDIAN:
-            prefs["cuisines"] = sorted((preferred | INDIAN) - barred)
+                 "favourite_ids": set(favourite_ids or []), "preferred_cuisines": preferred_cuisines, "avoid": {}, "_cache": {}, "excluded_ids": set(excluded_ids or []),
+                 "_hist": self.history_counts(history)}
+        # A preferred region or cuisine is a ranking preference, never a filter. Only a cuisine the person explicitly asks for
+        # (`cuisines`) or one they exclude removes dishes. With no preference at all, or an Indian one, Indian dishes rank first.
+        prefs["india_first"] = not preferred_cuisines or bool(set(preferred_cuisines) & INDIAN)
         return prefs
+
+    def history_counts(self, history: dict | None) -> dict:
+        """What the person accepted and rejected before, by dish family and, for rejections, by main ingredients."""
+        out = {"rej_family": {}, "acc_family": {}, "rej_mains": []}
+        for kind, key in (("rejected", "rej_family"), ("accepted", "acc_family")):
+            for rid, n in ((history or {}).get(kind) or {}).items():
+                r = self.library.recipes.get(rid)
+                if r is None:
+                    continue
+                out[key][self.family(r)] = out[key].get(self.family(r), 0) + n
+                if kind == "rejected":
+                    out["rej_mains"].append((frozenset(r["_main"]), n))
+        return out
 
     def plan(self, diet: str = "vegetarian", cuisines: list[str] | None = None, excluded: str = "", likes: str = "",
              have: str = "", max_minutes: int = 0, everyday: bool = True, times: dict[str, str] | None = None,
@@ -562,18 +570,37 @@ class Planner:
              dislikes: list[str] | None = None, favourites: list[str] | None = None,
              favourite_ids: list[str] | None = None, preferred_cuisines: list[str] | None = None,
              eggs: bool = False, keto: bool = False, make_ahead: bool = False, target: float | None = None,
-             excluded_cuisines: list[str] | None = None, regions: list[str] | None = None, avoid: dict[str, int] | None = None) -> dict:
-        eaten = [s for s in SLOTS if slots is None or s in slots]
+             excluded_cuisines: list[str] | None = None, regions: list[str] | None = None, avoid: dict[str, int] | None = None,
+             target_range: list[int] | None = None, protein_target: float | None = None, history: dict | None = None,
+             excluded_ids: list[str] | None = None) -> dict:
         prefs = self.preferences(diet=diet, eggs=eggs, cuisines=cuisines, excluded=excluded, likes=likes, have=have,
                                  max_minutes=max_minutes, everyday=everyday, variation=variation, keto=keto, make_ahead=make_ahead,
                                  target=target, dislikes=dislikes, favourites=favourites, favourite_ids=favourite_ids,
-                                 preferred_cuisines=preferred_cuisines, excluded_cuisines=excluded_cuisines, regions=regions)
+                                 preferred_cuisines=preferred_cuisines, excluded_cuisines=excluded_cuisines, regions=regions,
+                                 target_range=target_range, protein_target=protein_target, history=history, excluded_ids=excluded_ids)
         prefs["avoid"] = avoid or {}
+        ids = set() if isinstance(shown, dict) else set(shown or [])
+        return self._day(prefs, times=times, keep=keep, swap=swap, to=to, used=self.used_families(shown), shown_ids=ids, slots=slots)
+
+    def nearest_servings(self, rid: str, share: float | None) -> float | None:
+        """The servings of a counted dish nearest this meal's share of the day; None for a dish whose serving cannot be counted."""
+        values = self.selector.values(rid)
+        if values is None or not share:
+            return None
+        return min(PORTIONS, key=lambda n: abs(n * values[0] - share))
+
+    def _day(self, prefs: dict, times: dict | None = None, keep: dict | None = None, swap: str | None = None, to: str | None = None,
+             used: dict | None = None, shown_ids=frozenset(), slots: list[str] | None = None) -> dict:
+        eaten = [s for s in SLOTS if slots is None or s in slots]
         at = {**TIMES, **(times or {})}
-        keep, recipes = keep or {}, self.library.recipes
-        seen = shown if isinstance(shown, dict) else set(shown or [])
-        picks: dict[str, str] = {}
+        keep, recipes, used, target = keep or {}, self.library.recipes, dict(used or {}), prefs["target"]
+        shares = {s: target * MEAL_SHARE[s] / sum(MEAL_SHARE[x] for x in eaten) for s in eaten} if target else {}
+        picks: dict[str, tuple[str, float | None]] = {}
+        origin: dict[str, str] = {}
         notes: dict[str, str] = {}
+
+        def families() -> set[str]:
+            return {self.family(recipes[rid]) for rid, _ in picks.values()}
 
         # First settle the dishes that stay, so that new ones are chosen around them.
         for slot in eaten:
@@ -581,65 +608,80 @@ class Planner:
             if not rid or slot == swap:
                 continue
             why = self.blockers(rid, slot, prefs) if rid in recipes else ["it is no longer in the library"]
-            if not why and self.family(recipes[rid]) in {self.family(recipes[p]) for p in picks.values()}:
+            if not why and self.family(recipes[rid]) in families():
                 why = ["it is already in this day"]
             if why:
                 title = recipes[rid]["title"] if rid in recipes else "The previous dish"
                 notes[slot] = f"{title} was removed: {'; '.join(why)}."
             else:
-                picks[slot] = rid
+                picks[slot], origin[slot] = (rid, self.nearest_servings(rid, shares.get(slot))), "kept"
 
         swap = swap if swap in eaten else None
-        order = ([swap] if swap else []) + [s for s in eaten if s != swap]
-        for slot in order:
-            if slot in picks:
-                continue
-            chosen = [recipes[p] for p in picks.values()]
-            old = keep.get(slot) if slot == swap else None
-            found = self.ranked(slot, prefs, chosen, seen | {old} if old else seen)
-            if slot == swap and to:
-                if to in found:
-                    picks[slot] = to
-                    continue
-                why = self.blockers(to, slot, prefs) if to in recipes else ["it is not in the library"]
-                notes[slot] = f"That dish can't be used: {'; '.join(why) or 'it is already in this day'}."
-                found = [old] if old in found else found
-            elif old:
-                others = [rid for rid in found if rid != old]
-                if others:
-                    found = others
-                    if others[0] in seen:
-                        notes[slot] = "Every other dish that fits has been shown, so this one is a repeat."
-                elif old in found:
-                    notes[slot] = "No other recipe fits your choices, so this one stays."
-                else:
-                    why = self.blockers(old, slot, prefs) if old in recipes else []
-                    if why:
-                        notes[slot] = f"{recipes[old]['title']} was removed: {'; '.join(why)}."
-            if found:
-                picks[slot] = found[0]
+        exclude: dict[str, set] = {}
+        old = keep.get(swap) if swap else None
+        if swap and to:
+            found = self.ranked(swap, prefs, [recipes[r] for r, _ in picks.values()], used)
+            if to in found:
+                picks[swap], origin[swap] = (to, self.nearest_servings(to, shares.get(swap))), "you_chose"
+            else:
+                why = self.blockers(to, swap, prefs) if to in recipes else ["it is not in the library"]
+                notes[swap] = f"That dish can't be used: {'; '.join(why) or 'it is already in this day'}."
+                if old in found:
+                    picks[swap], origin[swap] = (old, self.nearest_servings(old, shares.get(swap))), "kept"
+        elif swap and old:
+            exclude[swap] = {old}
+
+        open_slots = [s for s in eaten if s not in picks]
+        choice = None
+        if open_slots:
+            choice = self.selector.choose(open_slots, dict(picks), prefs, used, prefs.get("avoid") or {}, exclude, eaten, shares,
+                                          target, prefs.get("protein_target"), prefs.get("target_range"))
+            for slot, cand, servings in choice["best"].picks:
+                if slot in open_slots:
+                    picks[slot], origin[slot] = (cand.rid, servings), "planner"
+        if swap and swap not in picks and old:
+            why = self.blockers(old, swap, prefs) if old in recipes else []
+            if why:
+                notes[swap] = f"{recipes[old]['title']} was removed: {'; '.join(why)}."
+            elif old in recipes:
+                picks[swap], origin[swap] = (old, self.nearest_servings(old, shares.get(swap))), "kept"
+                notes[swap] = "No other recipe fits your choices, so this one stays."
+        elif swap and swap in picks and origin.get(swap) == "planner" and old:
+            rid = picks[swap][0]
+            if rid in shown_ids or used.get(self.family(recipes[rid])):
+                notes[swap] = "Every other dish that fits has been shown, so this one is a repeat."
 
         meals = []
         for slot in sorted(eaten, key=lambda s: (at[s], SLOTS.index(s))):
-            rid = picks.get(slot)
+            pick = picks.get(slot)
             meal = {"slot": slot, "label": LABELS[slot], "time": at[slot], "recipe": None, "reasons": [], "missing": [],
                     "alternatives": [], "start_by": None, "note": notes.get(slot), "portion": None, "nutrition": None}
-            if rid is None:
+            if pick is None:
                 meal["note"] = " ".join(filter(None, [notes.get(slot), self.why_empty(slot, prefs)]))
             else:
-                others = [recipes[p] for s, p in picks.items() if s != slot]
-                alternatives = [a for a in self.ranked(slot, prefs, others, seen) if a != rid][:3]
+                rid, servings = pick
+                others = [recipes[r] for s, (r, _) in picks.items() if s != slot]
+                alternatives = [a for a in self.ranked(slot, prefs, others, used) if a != rid][:3]
                 meal["nutrition"] = self.library.nutrition_status(rid)
                 meal.update(recipe=self.library.card(recipes[rid]), reasons=self.reasons(rid, slot, prefs),
                             missing=self.missing(rid), start_by=self.start_by(at[slot], total_with_waiting(recipes[rid])),
                             alternatives=[self.library.card(recipes[a]) for a in alternatives])
                 if target:
-                    meal["share_kcal"] = target * MEAL_SHARE[slot] / sum(MEAL_SHARE[s] for s in eaten)
-                    meal["portion"] = self.portion(rid, meal["share_kcal"])
+                    meal["share_kcal"] = shares[slot]
+                    meal["portion"] = self.portion(rid, shares[slot], servings=servings) if servings else None
             meals.append(meal)
 
         exclusions = [{"food": f.text, "removed": sum(self.names(rid, f) for rid in recipes)} for f in prefs["excluded"]]
-        unmatched = [f.text for key in ("likes", "have") for f in prefs[key]
-                     if not any(self.names(rid, f) for rid in picks.values())]
-        totals = self.totals(meals, keto) if target else None
-        return {"day_totals": totals, "meals": meals, "exclusions": exclusions, "not_used": list(dict.fromkeys(unmatched))}
+        chosen = [rid for rid, _ in picks.values()]
+        unmatched = [f.text for key in ("likes", "have") for f in prefs[key] if not any(self.names(rid, f) for rid in chosen)]
+        totals = self.totals(meals, prefs["keto"]) if target else None
+        if totals and prefs.get("target_range"):
+            totals["comparison"] = compare(totals, prefs["target_range"])
+        day = {"day_totals": totals, "meals": meals, "exclusions": exclusions, "not_used": list(dict.fromkeys(unmatched))}
+        for meal in meals:
+            if meal["recipe"]:
+                slot = meal["slot"]
+                meal["decision"] = decision.build(self, prefs, slot, meal["recipe"]["id"], meal, origin[slot], day, eaten,
+                                                  choice if origin[slot] == "planner" else None)
+                meal["explanation"] = decision.explanation(meal["decision"])
+        return day

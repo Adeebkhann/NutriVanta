@@ -197,3 +197,36 @@ def build_first_party_keto(comp: Composition | None = None) -> list[dict]:
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text("\n".join(json.dumps(r) for r in out), encoding="utf-8")
     return out
+
+
+def recalculate(rows: list[dict], comp: Composition | None = None) -> list[dict]:
+    """The same rows with per-serving figures, carbohydrate share and class worked out again from the food tables. The figures stored in
+    the file are a copy; whatever shows a figure or a keto class uses these, so a stale copy can never reach a person."""
+    comp = comp or Composition()
+    out = []
+    for row in rows:
+        fresh = _figures(row, comp)
+        if fresh is None:
+            continue  # an ingredient has no record or no energy/carbohydrate value: not shown rather than shown with an old figure
+        ps, pct = fresh
+        out.append({**row, "per_serving": ps, "carb_energy_pct": pct, "keto_class": "keto_compatible" if pct <= 10.0 else "portion_dependent"})
+    return out
+
+
+def _figures(spec: dict, comp: Composition) -> tuple[dict, float] | None:
+    tot = dict.fromkeys(("energy", "protein", "fat", "carbohydrate", "fibre", "net"), 0.0)
+    for ing in spec["ingredients"]:
+        f = comp.by_id.get(ing["food_id"])
+        nutr = (f or {}).get("nutrients") or {}
+        if not f or nutr.get("energy") is None or nutr.get("carbohydrate") is None:
+            return None
+        g, c, fib = ing["grams"] / 100.0, nutr["carbohydrate"], nutr.get("fibre") or 0.0
+        for key, value in (("energy", nutr["energy"]), ("protein", nutr.get("protein") or 0.0), ("fat", nutr.get("fat") or 0.0),
+                           ("carbohydrate", c), ("fibre", fib), ("net", c if f.get("source") == "cofid" else max(0.0, c - fib))):
+            tot[key] += value * g
+    if tot["energy"] <= 0:
+        return None
+    n = spec["servings"]
+    ps = {"energy": round(tot["energy"] / n, 1), "protein": round(tot["protein"] / n, 1), "fat": round(tot["fat"] / n, 1),
+          "carbohydrate": round(tot["carbohydrate"] / n, 1), "fibre": round(tot["fibre"] / n, 1), "net_carbs_g": round(tot["net"] / n, 1)}
+    return ps, round(4.0 * ps["carbohydrate"] / ps["energy"] * 100.0, 1)

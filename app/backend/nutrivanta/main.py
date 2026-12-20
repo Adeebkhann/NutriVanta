@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import copy
 import os
+import secrets
 import sqlite3
+import time
 from pathlib import Path
 from typing import Annotated, Literal
 
@@ -13,6 +15,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
+from .accounts import AccountStore, Refused as AccountRefused
 from .answer import ask
 from .chat_sessions import SessionStore
 from .composition import Composition
@@ -55,6 +58,7 @@ class LibraryRequest(BaseModel):
     quick: bool = False
     everyday: bool = False
     nutrition: bool = False
+    shuffle: str = Field(default="", max_length=40, pattern=r"^[A-Za-z0-9]*$")
     quality: Literal["", "everyday", "considerations", "occasional", "insufficient"] = ""
     highlight: Literal["", "High protein", "High fibre"] = ""
     keto: Literal["", "compatible", "candidate"] = ""
@@ -111,6 +115,13 @@ class HealthBody(BaseModel):
 assert tuple(HealthBody.model_fields) == HEALTH_FLAGS
 
 
+class Credentials(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    username: str = Field(max_length=40)
+    password: str = Field(max_length=128)
+    name: str = Field(default="", max_length=60)
+
+
 class ProfileBody(BaseModel):
     model_config = ConfigDict(extra="forbid")
     display_name: str = Field(default="", max_length=60)
@@ -148,13 +159,15 @@ class SwapRequest(FilterRequest):
 
 
 from . import dietitian_qa
-from .dietitian import (PORTION_STEPS, dish_counts, DietitianStore, add_weight, adjust as dietitian_adjust, approve, build_assessment,
+from .orchestrator import respond as orchestrate
+from .dietitian import (PORTION_STEPS, _meal as dietitian_meal, add_event, confirm as confirm_memory, edit_memory, forget as forget_memory, memory_arguments, memory_of, dish_counts, DietitianStore, add_weight, adjust as dietitian_adjust, approve, build_assessment,
                         extract_details, fill_missing, new_plan, options as dietitian_options, parse_intent, profile_signature,
                         progress, record as record_meal, today_index, _meal as plan_meal)
 
 def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
                provider: Provider | None = None, composition: Composition | None = None,
-               vector_index: VectorIndex | None = None, profiles: ProfileStore | None = None) -> FastAPI:
+               vector_index: VectorIndex | None = None, profiles: ProfileStore | None = None,
+               conversational: bool | None = None) -> FastAPI:
     corpus = corpus or Corpus()
     composition = composition or Composition()
     index = vector_index if vector_index is not None else (VectorIndex.from_cache(corpus) if os.environ.get("NUTRIVANTA_HYBRID", "1") == "1" else None)
@@ -164,8 +177,11 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
     explorer.library = library
     planner = Planner(library)
     profiles = profiles or ProfileStore()
+    accounts = AccountStore(profiles.path.parent / "accounts.sqlite3")
     dietitian_store = DietitianStore(profiles.path.parent / "dietitian.sqlite3")
     provider = provider or provider_from_env()
+    # One router call and tools, or (switched off, or no model) the fixed patterns. Tests that pin those patterns switch it off.
+    conversational = os.environ.get("NUTRIVANTA_ORCHESTRATOR", "1") == "1" if conversational is None else conversational
     app = FastAPI(title="NutriVanta V1", docs_url=None, redoc_url=None, openapi_url=None)
 
     @app.middleware("http")
@@ -257,6 +273,10 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
         return {**library.search(**filters, allowed=allowed),
                 "hidden_by_profile": 0 if allowed is None else len(library.recipes) - len(allowed)}
 
+    @app.get("/api/library/featured")
+    def get_library_featured(request: Request):
+        return {"recipes": library.featured(permitted(saved(request)))}
+
     @app.get("/api/library/options")
     def get_library_options(request: Request, diet: str = ""):
         return library.options(diet, permitted(saved(request)))
@@ -330,6 +350,8 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             if profile is None else notices(profile)}
         target = assessment and assessment["target"]
         arguments["target"] = target and sum(target) / 2
+        arguments["target_range"] = target
+        arguments["protein_target"] = assessment and assessment.get("protein_g")
         return arguments, target, shared
 
     def judged(result: dict, target: list[int] | None) -> dict:
@@ -372,7 +394,8 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
         token = request.cookies.get(COOKIE)
         profile = profiles.load(token) if token else None
         if profile is None:
-            return {"profile": None, "missing": bool(token), "conflicts": [], "notices": []}
+            # A signed-in account that has not saved yet is not a lost profile; only an anonymous token that vanished is.
+            return {"profile": None, "missing": bool(token) and accounts.who(token) is None, "conflicts": [], "notices": []}
         return described(profile)
 
     @app.put("/api/profile")
@@ -396,9 +419,12 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             data[field] = list(dict.fromkeys(data[field]))
         data["no_exclusions"] = data["no_exclusions"] and not data["exclusions"]
         data["eggs"] = data["eggs"] and data["diet"] != "vegan"
-        token = profiles.save(request.cookies.get(COOKIE), data)
+        before = request.cookies.get(COOKIE)
+        token = profiles.save(before, data)
         response.set_cookie(COOKIE, token, max_age=365 * 24 * 3600, httponly=True, samesite="strict", path="/")
         saved_profile = profiles.load(token)
+        accounts.rebind(before, token)
+        dietitian_store.adopt(before, token)
         dietitian_store.adopt(request.cookies.get("nv_dietitian"), token)
         dietitian_store.mark_profile_changed(token, profile_signature(saved_profile))
         return described(saved_profile)
@@ -450,6 +476,40 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             "ingredient_records": len(library.ingredients_db.records),
             "excluded_proxies": len(library.ingredients_db.excluded_proxies),
         }
+
+    # ---- sign-in: each account has its own profile and records ---------------------------------------------------------
+    def start_session(response: Response, token: str) -> None:
+        response.set_cookie(COOKIE, token, max_age=365 * 24 * 3600, httponly=True, samesite="strict", path="/")
+        response.delete_cookie("nv_dietitian", path="/", httponly=True, samesite="strict")
+
+    @app.post("/api/auth/register")
+    def auth_register(body: Credentials, response: Response):
+        try:
+            user, token = accounts.register(body.username, body.password, body.name)
+        except AccountRefused as error:
+            raise HTTPException(422, str(error)) from error
+        start_session(response, token)
+        return {"authenticated": True, "username": user, "name": body.name.strip()}
+
+    @app.post("/api/auth/login")
+    def auth_login(body: Credentials, response: Response):
+        try:
+            user, name, token = accounts.login(body.username, body.password)
+        except AccountRefused as error:
+            raise HTTPException(429 if "Too many" in str(error) else 401, str(error)) from error
+        start_session(response, token)
+        return {"authenticated": True, "username": user, "name": name}
+
+    @app.post("/api/auth/logout")
+    def auth_logout(response: Response):
+        for name in (COOKIE, "nv_dietitian"):
+            response.delete_cookie(name, path="/", httponly=True, samesite="strict")
+        return {"authenticated": False}
+
+    @app.get("/api/auth/me")
+    def auth_me(request: Request):
+        who = accounts.who(request.cookies.get(COOKIE))
+        return {"authenticated": who is not None, "username": who[0] if who else None, "name": who[1] if who else None}
 
     # ---- AI Dietitian: one saved profile, one assessment, one plan, one record of what was eaten ------------------------
     def dietitian_token(request: Request, response: Response | None = None) -> str:
@@ -517,6 +577,10 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
         if profile is None:
             raise HTTPException(409, "Set up your profile first: the plan is built from it.")
         arguments, target, shared = planning(PlanRequest(), request)
+        remembered = memory_arguments(state)  # confirmed preferences and what happened to earlier plans
+        arguments["dislikes"] = [*(arguments.get("dislikes") or []), *remembered["dislikes"]]
+        arguments["favourites"] = [*(arguments.get("favourites") or []), *remembered["favourites"]]
+        arguments["history"], arguments["excluded_ids"] = remembered["history"], remembered["excluded_ids"]
         # Each draft is a new, numbered one. It avoids the dishes of the last drafts where other eligible dishes exist, so pressing
         # "draft again" gives a different week, not the same one. The approved plan is never touched here.
         avoid: dict[str, int] = {}
@@ -532,7 +596,11 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             prefs = planner.preferences(**{k: v for k, v in plan["arguments"].items() if k not in ("times", "slots", "variation")})
             eligible = {s: len({planner.family(planner.library.recipes[r]) for r in planner.ranked(s, prefs, [], {})}) for s in ("lunch", "dinner")}
             plan["variety"] = {"new_dishes": len(now - previous), "kept_dishes": len(now & previous), "eligible_lunch": eligible["lunch"], "eligible_dinner": eligible["dinner"]}
-            if len(now - previous) < 3:
+            earlier = {family for h in state["draft_history"] for family in h}
+            fresh = {planner.family(planner.library.recipes[r]) for r in now} - earlier
+            main = lambda days: {m["recipe"]["id"] for d in days for m in d["meals"] if m["recipe"] and m["slot"] in ("lunch", "dinner")}
+            main_now, main_before = main(plan["days"]), main((state["plan_draft"] or {}).get("days", []))
+            if len(main_now - main_before) < 3 or (len(state["draft_history"]) >= 2 and len(fresh) < 3):
                 plan["notices"].append(f"Only {eligible['lunch']} lunch and {eligible['dinner']} dinner dishes in the library fit your choices, so this draft reuses most "
                                        "of the previous dishes in a different order. I do not add dishes that break your choices or invent new ones.")
         state["draft_history"] = [*state["draft_history"][-2:], dish_counts(planner, plan)]
@@ -584,7 +652,15 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             else:
                 if not state["plan_draft"]:
                     raise HTTPException(404, "No meal plan found to adjust.")
+                old = None
+                if action == "replace":
+                    try:
+                        old = (dietitian_meal(state["plan_draft"], body)[1]["recipe"] or {}).get("id")
+                    except ValueError:
+                        old = None
                 return_plan = dietitian_adjust(planner, state["plan_draft"], body)
+                if old and old != body.get("recipe_id"):  # a dish swapped out is a rejection: it tilts the next draft, it is not a saved preference
+                    add_event(state, "swapped_out", old, body.get("slot"), None, body.get("day_index"))
         except ValueError as error:
             raise refused_value(error) from error
         dietitian_store.save(tok, state)
@@ -613,6 +689,45 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
     @app.get("/api/dietitian/progress")
     def get_dietitian_progress(request: Request, response: Response):
         return progress(dietitian_context(request, response)[2])
+
+    def memory_view(state: dict) -> dict:
+        memory = memory_of(state)
+        return {"confirmed": memory["confirmed"], "suggestions": memory["suggestions"],
+                "note": "Only what you confirmed shapes later plans. Skips and swaps tilt a draft a little but are never saved as preferences."}
+
+    @app.get("/api/dietitian/memory")
+    def get_dietitian_memory(request: Request, response: Response):
+        return memory_view(dietitian_context(request, response)[2])
+
+    @app.post("/api/dietitian/memory/{item_id}/confirm")
+    def post_dietitian_memory_confirm(item_id: str, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        try:
+            confirm_memory(state, item_id)
+        except ValueError as error:
+            raise HTTPException(404, str(error)) from error
+        dietitian_store.save(tok, state)
+        return memory_view(state)
+
+    @app.patch("/api/dietitian/memory/{item_id}")
+    def patch_dietitian_memory(item_id: str, body: dict, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        try:
+            edit_memory(state, item_id, body.get("value"))
+        except ValueError as error:
+            raise HTTPException(400, str(error)) from error
+        dietitian_store.save(tok, state)
+        return memory_view(state)
+
+    @app.delete("/api/dietitian/memory/{item_id}")
+    def delete_dietitian_memory(item_id: str, request: Request, response: Response):
+        tok, profile, state = dietitian_context(request, response)
+        try:
+            forget_memory(state, item_id)
+        except ValueError as error:
+            raise HTTPException(404, str(error)) from error
+        dietitian_store.save(tok, state)
+        return memory_view(state)
 
     @app.delete("/api/dietitian/state")
     def delete_dietitian_state(request: Request, response: Response):
@@ -670,11 +785,24 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
                 args = planning(PlanRequest(), request)[0] if profile else None
             except HTTPException:
                 args = None
-            handled = dietitian_qa.handle(message, {"planner": planner, "comp": composition, "state": state, "profile": profile,
-                                                    "assessment": build_assessment(profile) if profile else None, "args": args})
-            if handled:
-                parts += handled[0]
-                blocks += handled[1]
+            assessment = build_assessment(profile) if profile else None
+            previous = next((m["content"] for m in reversed(state["consultation"]["messages"][:-1]) if m["role"] == "user"), None)
+            dctx = {"planner": planner, "comp": composition, "state": state, "profile": profile, "assessment": assessment, "args": args,
+                    "provider": provider, "corpus": corpus, "index": index,
+                    "ask": lambda q: ask(corpus, provider, q, composition, explorer, index, person(profile), previous_question=previous)}
+            done = dietitian_qa.answer_pending(message, dctx)  # a waiting change is confirmed or dropped before anything else is read
+            if done is not None:
+                parts += done
+            else:
+                said = orchestrate(message, dctx) if conversational else None
+                if said is not None:
+                    parts += said.parts
+                    blocks += said.blocks
+                else:  # the model is not available: the fixed patterns answer what they can
+                    handled = dietitian_qa.handle(message, dctx)
+                    if handled:
+                        parts += handled[0]
+                        blocks += handled[1]
         if not parts:
             result = ask(corpus, provider, message, composition, explorer, index, person(profile),
                          previous_question=next((m["content"] for m in reversed(state["consultation"]["messages"][:-1]) if m["role"] == "user"), None))
@@ -688,6 +816,56 @@ def create_app(corpus: Corpus | None = None, explorer: Explorer | None = None,
             else:
                 parts.append(result.get("message") or "I could not find a supported answer to that in the library, so I won't guess.")
         return "\n".join(parts), blocks
+
+    # ---- chat history: earlier conversations are kept and can be reopened ------------------------------------------------
+    def thread_title(messages: list[dict]) -> str:
+        first = next((m["content"] for m in messages if m["role"] == "user"), "New chat")
+        return first if len(first) <= 44 else first[:43].rstrip() + "…"
+
+    def archive_current(state: dict) -> None:
+        messages = state["consultation"]["messages"]
+        if messages:
+            state["threads"] = [{"id": secrets.token_hex(6), "title": thread_title(messages), "updated": time.time(), "messages": messages},
+                                *state.get("threads", [])][:30]
+        state["consultation"]["messages"] = []
+        state["consultation"].pop("working", None)  # what a chat was about does not carry into the next one
+        state["pending"] = None
+        state["focus"] = None
+
+    @app.get("/api/dietitian/threads")
+    def get_threads(request: Request, response: Response):
+        _, _, state = dietitian_context(request, response)
+        current = state["consultation"]["messages"]
+        return {"current": {"title": thread_title(current), "count": len(current)} if current else None,
+                "threads": [{"id": t["id"], "title": t["title"], "updated": t["updated"], "count": len(t["messages"])}
+                            for t in state.get("threads", [])]}
+
+    @app.post("/api/dietitian/threads/new")
+    def new_thread(request: Request, response: Response):
+        tok, _, state = dietitian_context(request, response)
+        archive_current(state)
+        dietitian_store.save(tok, state)
+        return {"started": True}
+
+    @app.post("/api/dietitian/threads/{thread_id}/open")
+    def open_thread(thread_id: str, request: Request, response: Response):
+        tok, _, state = dietitian_context(request, response)
+        found = next((t for t in state.get("threads", []) if t["id"] == thread_id), None)
+        if found is None:
+            raise HTTPException(404, "That conversation is no longer saved.")
+        rest = [t for t in state["threads"] if t["id"] != thread_id]
+        state["threads"] = rest
+        archive_current(state)
+        state["consultation"]["messages"] = found["messages"]
+        dietitian_store.save(tok, state)
+        return {"opened": True}
+
+    @app.delete("/api/dietitian/threads/{thread_id}")
+    def delete_thread(thread_id: str, request: Request, response: Response):
+        tok, _, state = dietitian_context(request, response)
+        state["threads"] = [t for t in state.get("threads", []) if t["id"] != thread_id]
+        dietitian_store.save(tok, state)
+        return {"deleted": True}
 
     @app.post("/api/dietitian/consult")
     def post_dietitian_consult(body: dict, request: Request, response: Response):

@@ -3,7 +3,7 @@ import { dietitianApi, type DietitianState } from '../api'
 import { Failure, Skeleton } from '../ui'
 
 const SLOT = { breakfast: 'Breakfast', lunch: 'Lunch', snack: 'Evening snack', dinner: 'Dinner' }
-const STATUS = { eaten: 'Ate it', skipped: 'Skipped', replaced: 'Ate something else' }
+const STATUS: Record<string, string> = { eaten: 'Ate it', partial: 'Ate part', skipped: 'Skipped', replaced: 'Ate something else' }
 const kcal = (n: number | null) => n == null ? 'not known' : `${Math.round(n).toLocaleString('en-IN')} kcal`
 
 export default function Progress() {

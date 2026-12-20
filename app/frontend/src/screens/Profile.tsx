@@ -1,4 +1,6 @@
-import { Heart, Plus, X } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Heart, Plus, X } from 'lucide-react'
+import { AnimatePresence, motion } from 'motion/react'
+import BodyLines from '../BodyLines'
 import { useState } from 'react'
 import { api, type Account, type Answer, type Diet, type HealthKey, type ProfileInput, type Slot } from '../api'
 import { Failure, useLoad } from '../ui'
@@ -30,7 +32,7 @@ const ACTIVITY_NAMES = {
   sedentary: 'Mostly sitting, little exercise', light: 'Light exercise 1 to 3 days a week', moderate: 'Moderate exercise 3 to 5 days a week',
   active: 'Hard exercise 6 to 7 days a week', very_active: 'Very hard exercise or a physical job',
 }
-const STEPS = ['About you', 'Food', 'Daily life']
+const CARDS = ['You', 'Health', 'Never include', 'Cuisines', 'Daily life']
 const input = (a: Account): ProfileInput => a.profile ? { ...a.profile, favourite_dishes: a.profile.favourite_dishes.map(d => d.id) } : BLANK
 
 function Words({ label, value, onChange }: { label: string; value: string[]; onChange: (v: string[]) => void }) {
@@ -91,7 +93,7 @@ function Foods({ title, help, values, draft, setDraft, set }: {
         </label>
         <button type="button" className="btn secondary" aria-label={`Add to ${title.toLowerCase()}`} onClick={add}><Plus size={18} aria-hidden />Add</button>
       </div>
-      <p className="fine">{help}</p>
+      {help && <p className="fine">{help}</p>}
       <div className="chips">
         {values.map(v => <button type="button" key={v} className="chip" aria-label={`Remove ${v} from ${title.toLowerCase()}`}
           onClick={() => set(values.filter(x => x !== v))}>{v}<X size={14} aria-hidden /></button>)}
@@ -136,7 +138,8 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
   const options = useLoad(api.libraryOptions, 'library-options')
   const [form, setForm] = useState(() => input(account))
   const [drafts, setDrafts] = useState<Record<ListKey, string>>({ favourite_foods: '', dislikes: '', exclusions: '', pantry: '' })
-  const [step, setStep] = useState(0)
+  const [card, setCard] = useState(0)
+  const [dir, setDir] = useState(1)
   const [titles, setTitles] = useState<Record<string, string>>(() => Object.fromEntries((account.profile?.favourite_dishes ?? []).map(d => [d.id, d.title])))
   const [status, setStatus] = useState('')
   const [error, setError] = useState('')
@@ -177,17 +180,15 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
     setBusy(true); setError('')
     try {
       const result = await api.deleteProfile()
-      setForm(BLANK); setTitles({}); setConfirming(false); setStep(0)
+      setForm(BLANK); setTitles({}); setConfirming(false); setCard(0)
       onAccount(result, true)
       setStatus('Your saved profile has been deleted.')
     } catch (e) { setError((e as Error).message) }
     setBusy(false)
   }
 
-  // A first profile is filled in a few steps at a time, and can be saved at any of them. A saved one shows everything.
+  // A first profile ends with a save that goes on to the day of meals it shapes.
   const guided = !saved && !account.missing
-  const show = (n: number) => !guided || step === n
-  const go = (n: number) => { setStep(n); window.scrollTo({ top: 0, behavior: 'instant' }) }
   const question = (key: HealthKey) => (
     <label key={key} className="field"><span>{QUESTIONS[key]}</span>
       <select value={form.health[key]} onChange={e => change({ health: { ...form.health, [key]: e.target.value as Answer } })}>
@@ -207,85 +208,37 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
       </select></label>
   )
 
-  return (
+  const last = CARDS.length - 1
+  const flip = (n: number) => { setDir(n > card ? 1 : -1); setCard(n); setStatus('') }
+  const bodies = [
     <>
-      <header className="page-head">
-        <p className="eyebrow">Profile and preferences</p>
-        <h1>Your food profile</h1>
-        <p className="lede">Saved choices are applied to every day of meals and every swap.</p>
-        <p className="fine">
-          Kept on the computer that runs this demonstration, unencrypted, and linked to this browser by a cookie. Anyone using
-          this browser can see and change it, and there is no sign-in. This is a demonstration: use made-up details, not your
-          real health or body information. Everything is optional.
-        </p>
-      </header>
-
-      {account.missing && <Failure message="Your saved profile couldn't be found. Check your choices and save them again." />}
-
-      <div className="profile-layout">
-      <div className="jump" aria-label={guided ? 'Setup steps' : 'Profile sections'} role="group">
-        {guided
-          ? STEPS.map((label, n) => <button key={label} type="button" aria-current={step === n ? 'step' : undefined} onClick={() => go(n)}>{n + 1}. {label}</button>)
-          : [['you', 'You'], ['health', 'Health'], ['keto-days', 'Keto days'], ['strict', 'Never include'], ['likes', 'Likes and dislikes'], ['cuisines', 'Cuisines'], ['schedule', 'Daily life']].map(([id, label]) => (
-            <button key={id} type="button" onClick={() => document.getElementById(id)?.closest('section')?.scrollIntoView({ block: 'start' })}>{label}</button>
-          ))}
-      </div>
-      <div className="stack">
-      {saved && (
-        <section className="card" aria-labelledby="overview">
-          <h2 id="overview">Overview{saved.display_name && `: ${saved.display_name}`}</h2>
-          <dl className="facts">
-            <div><dt>Food pattern</dt><dd>{DIET_NAMES[saved.diet]}{saved.diet !== 'vegan' && (saved.eggs ? ', egg included' : ', no egg')}</dd></div>
-            <div><dt>Age</dt><dd>{saved.age ?? 'Not told'}</dd></div>
-            <div><dt>Height and weight</dt><dd>{saved.height_cm ? `${saved.height_cm} cm` : 'Not told'}, {saved.weight_kg ? `${saved.weight_kg} kg` : 'Not told'}</dd></div>
-            <div><dt>Weight goal</dt><dd>{saved.goal ? GOAL_NAMES[saved.goal] : 'Not told'}{saved.target_kg && saved.goal !== 'maintain' ? `, to ${saved.target_kg} kg` : ''}</dd></div>
-            <div><dt>Keto days</dt><dd>{saved.keto ? 'Asked for' : 'No'}</dd></div>
-            <div><dt>Food allergy</dt><dd>{ANSWERS[saved.health.allergy]}</dd></div>
-            <div><dt>Never include (strict)</dt><dd>{saved.exclusions.join(', ') || (saved.no_exclusions ? 'Nothing, as you told us' : 'Not told')}</dd></div>
-            <div><dt>Dislikes (avoided)</dt><dd>{saved.dislikes.join(', ') || 'None'}</dd></div>
-            <div><dt>Favourites (preferred)</dt><dd>{[...saved.favourite_foods, ...saved.favourite_dishes.map(d => d.title)].join(', ') || 'None'}</dd></div>
-            <div><dt>Location</dt><dd>{saved.location || 'Not told'}</dd></div>
-            <div><dt>Cuisines (preferred)</dt><dd>{[...saved.cuisines, ...saved.regions].join(', ') || 'Any'}</dd></div>
-            <div><dt>Cuisines (left out)</dt><dd>{saved.excluded_cuisines.join(', ') || 'None'}</dd></div>
-            <div><dt>Meals</dt><dd>{saved.slots.map(s => `${SLOT_NAMES[s]} ${saved.times[s]}`).join(', ')}</dd></div>
-          </dl>
-          {[...account.conflicts, ...account.notices].map(c => <p key={c} className="tag warn">{c}</p>)}
-        </section>
-      )}
-
-      {saved && account.assessment && <EnergyEstimate a={account.assessment} />}
-
-      <form className="stack" onSubmit={e => { e.preventDefault(); save() }}>
-        {show(0) && <section className="card" aria-labelledby="you">
-          <h2 id="you">You</h2>
           <div className="filter-grid">
-            <label className="field wide"><span>Display name (optional)</span>
+            <label className="field wide"><span>First name</span>
               <input type="text" maxLength={40} value={form.display_name} autoComplete="off" onChange={e => change({ display_name: e.target.value })} /></label>
-            {number('age', 'Age in years', 18, 120)}
-            {choice('sex', 'Sex used by the energy equation', { female: 'Female', male: 'Male' })}
-            {number('height_cm', 'Height in cm', 120, 230)}
-            {number('weight_kg', 'Current weight in kg', 30, 300)}
+            {number('age', 'Age', 18, 120)}
+            {choice('sex', 'Sex', { female: 'Female', male: 'Male' })}
+          </div>
+          <BodyLines height={form.height_cm} weight={form.weight_kg} onHeight={v => change({ height_cm: v })} onWeight={v => change({ weight_kg: v })} />
+          <div className="filter-grid">
             {choice('goal', 'Weight goal', GOAL_NAMES)}
             {(form.goal === 'loss' || form.goal === 'gain') && number('target_kg', 'Target weight in kg', 30, 300)}
             {choice('activity', 'Activity level', ACTIVITY_NAMES)}
-            {number('clinician_kcal', 'Daily kcal from your clinician (only if given one)', 1000, 4500)}
+            {number('clinician_kcal', 'Daily kcal from your clinician, if given', 1000, 4500)}
           </div>
-          <p className="fine">Age, sex, height, weight and activity are what the energy equation needs. Without sex a range is shown.
-            The goal and target decide whether anything is added or taken off. All are optional: meals are still suggested without them.</p>
-        </section>}
-
-        {show(0) && <section className="card" aria-labelledby="health">
-          <h2 id="health">Health questions</h2>
-          <p className="fine">Asked for safety only. These decide whether a calorie figure or a keto day is appropriate, and whether
-            general diabetes food guidance is shown. NutriVanta gives no advice about medicines.</p>
+    </>,
+    <>
           <div className="filter-grid">
             {(['diabetes', 'kidney', 'eating_disorder', 'condition', 'medication', 'pregnancy'] as const)
               .filter(k => k !== 'pregnancy' || form.sex !== 'male').map(question)}
           </div>
-        </section>}
-
-        {show(1) && <><section className="card" aria-labelledby="pattern">
-          <h2 id="pattern">Food pattern and allergies</h2>
+      <h3>Keto days</h3>
+          <label className="check">
+            <input type="checkbox" checked={form.keto} onChange={e => change({ keto: e.target.checked })} />
+            Plan my days with keto-compatible recipes only
+          </label>
+          <p className="fine">Planned only with an age given and “No” to every health question.</p>
+    </>,
+    <>
           <div className="filter-grid">
             <label className="field"><span>Food pattern</span>
               <select value={form.diet} onChange={e => change({ diet: e.target.value as Diet, eggs: e.target.value === 'vegan' ? false : form.eggs })}>
@@ -300,47 +253,25 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
           </label>
           {(form.health.allergy === 'yes' || form.health.intolerance === 'yes') &&
             <p className="tag warn">Add those foods below. No meals are planned until at least one is listed, and leaving foods out is not an allergy check.</p>}
-        </section>
-
-        <section className="card" aria-labelledby="keto-days">
-          <h2 id="keto-days">Keto days</h2>
-          <label className="check">
-            <input type="checkbox" checked={form.keto} onChange={e => change({ keto: e.target.checked })} />
-            Plan my days with keto-compatible recipes only
-          </label>
-          <p className="fine">Not a recommendation. A ketogenic diet can be unsafe with some medical conditions and medicines and in
-            pregnancy or breastfeeding, so a keto day is planned only with an age given and “No” to each health question.</p>
-        </section>
-
-        <section className="card" aria-labelledby="strict">
-          <h2 id="strict">Never include (strict)</h2>
-          {foods('exclusions', 'Foods to leave out', 'A recipe naming one is never suggested, and neither is one with unstated contents. This is not an allergy check.')}
+          {foods('exclusions', 'Foods to leave out', 'Never suggested. Not an allergy check.')}
           <label className="check">
             <input type="checkbox" checked={form.no_exclusions && !form.exclusions.length} disabled={form.exclusions.length > 0}
               onChange={e => change({ no_exclusions: e.target.checked })} />
             I have nothing to leave out
           </label>
-          <p className="fine">Words such as meat, fish, seafood, egg, dairy, gluten or nuts leave out the whole group.</p>
-        </section>
-
-        <section className="card" aria-labelledby="likes">
-          <h2 id="likes">Likes and dislikes</h2>
+                <h3>Likes and dislikes</h3>
           <div className="stack">
-            {foods('dislikes', 'Dislikes', 'Avoided where another dish fits.')}
-            {foods('favourite_foods', 'Favourite foods', 'Recipes naming them are chosen more often.')}
+            {foods('dislikes', 'Dislikes', '')}
+            {foods('favourite_foods', 'Favourite foods', '')}
             <Dishes chosen={form.favourite_dishes} titles={titles}
               diet={form.diet === 'non-vegetarian' ? (form.eggs ? 'non-vegetarian' : '') : form.diet === 'vegan' ? 'vegan' : form.eggs ? 'eggs' : ''}
               set={(ids, id, title) => { change({ favourite_dishes: ids }); if (id && title) setTitles({ ...titles, [id]: title }) }} />
           </div>
-        </section>
-
-        <section className="card" aria-labelledby="cuisines">
-          <h2 id="cuisines">Where you live and what you like to eat</h2>
-          <p className="fine">Your location and your cuisine choices are separate. Living in a place does not mean you want its food.</p>
-          <label>Location (city and state, optional)
+    </>,
+    <>
+          <label>Location (city and state)
             <input type="text" maxLength={60} value={form.location} autoComplete="off" onChange={e => change({ location: e.target.value })} /></label>
           <h3>Preferred cuisines</h3>
-          <p className="fine">Chosen more often. Choosing an Indian cuisine keeps the plan to Indian dishes.</p>
           {options.error && <Failure message={options.error} retry={options.retry} />}
           <div className="chips">
             {options.data?.cuisines.map(c => {
@@ -349,11 +280,9 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
                 onClick={() => change({ cuisines: on ? form.cuisines.filter(x => x !== c.name) : [...form.cuisines, c.name], excluded_cuisines: form.excluded_cuisines.filter(x => x !== c.name) })}>{c.name}</button>
             })}
           </div>
-          <h3>Regional cuisines in your own words</h3>
-          <p className="fine">For example Bhopali or Malwa. A region is matched only to a cuisine label that really exists in the recipe library; otherwise it is saved and the plan says it could not be matched.</p>
+          <h3>Regions, in your words</h3>
           <Words label="Regions" value={form.regions} onChange={regions => change({ regions })} />
           <h3>Cuisines to leave out</h3>
-          <p className="fine">Dishes with one of these labels are not planned. Excluding South Indian also leaves out Tamil, Kerala, Andhra, Karnataka and Hyderabadi.</p>
           <div className="chips">
             {options.data?.cuisines.map(c => {
               const on = form.excluded_cuisines.includes(c.name)
@@ -361,12 +290,8 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
                 onClick={() => change({ excluded_cuisines: on ? form.excluded_cuisines.filter(x => x !== c.name) : [...form.excluded_cuisines, c.name], cuisines: form.cuisines.filter(x => x !== c.name) })}>{on ? 'Not ' : ''}{c.name}</button>
             })}
           </div>
-        </section>
-
-        </>}
-
-        {show(2) && <section className="card" aria-labelledby="schedule">
-          <h2 id="schedule">Daily life and eating schedule</h2>
+    </>,
+    <>
           {(Object.keys(SLOT_NAMES) as Slot[]).map(slot => {
             const on = form.slots.includes(slot)
             return (
@@ -397,19 +322,80 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
             <input type="checkbox" checked={form.make_ahead} onChange={e => change({ make_ahead: e.target.checked })} />
             I can start dishes hours ahead (soaking, marinating, setting)
           </label>
-          {foods('pantry', 'Foods you usually have', 'Recipes naming them are chosen more often. Food budget is not asked: there is no reliable price data.')}
-        </section>}
+          {foods('pantry', 'Foods you usually have', '')}
+    </>,
+  ]
+  const heads = ['You', 'Health', 'Never include', 'Cuisines', 'Daily life']
 
-        {error && <Failure message={error} />}
-        <div className={unsaved ? 'save-bar pending' : 'save-bar'}>
-          {guided && step > 0 && <button type="button" className="btn secondary" onClick={() => go(step - 1)}>Back</button>}
-          {guided && step < STEPS.length - 1 && <button type="button" className="btn secondary" onClick={() => go(step + 1)}>Next</button>}
-          <button type="submit" className="btn primary" disabled={busy}>{guided ? 'Save and see my meals' : 'Save profile'}</button>
-          {!guided && <a className="btn secondary" href="#/plan">Go to your meals</a>}
-          <p role="status" className="meta">{status || (unsaved ? 'You have changes that are not saved.' : '')}</p>
-        </div>
-      </form>
+  return (
+    <>
+      <header className="page-head">
+        <p className="eyebrow">Profile and preferences</p>
+        <h1>Your food profile</h1>
+        <p className="fine">Use made-up details. Everything is optional. <a href="#/about">How your data is handled</a></p>
+      </header>
 
+      {account.missing && <Failure message="Your saved profile couldn't be found. Check your choices and save them again." />}
+
+      <div className="deck-layout">
+        <nav className="deck-tabs" aria-label="Profile cards">
+          {CARDS.map((label, n) => (
+            <button key={label} type="button" aria-current={card === n ? 'step' : undefined} onClick={() => flip(n)}>
+              <i aria-hidden>{n + 1}</i><span>{label}</span>
+            </button>
+          ))}
+        </nav>
+        <form className="deck-stage" onSubmit={e => { e.preventDefault(); save() }}>
+          <div className="deck-back b2" aria-hidden /><div className="deck-back b1" aria-hidden />
+          <AnimatePresence mode="wait" initial={false} custom={dir}>
+            <motion.section key={card} custom={dir} className="card deck-card" aria-labelledby="deck-title"
+              variants={{
+                in: (d: number) => ({ opacity: 0, x: 70 * d, rotate: 2.5 * d, scale: .97 }),
+                on: { opacity: 1, x: 0, rotate: 0, scale: 1 },
+                out: (d: number) => ({ opacity: 0, x: -60 * d, rotate: -2.5 * d, scale: .97 }),
+              }}
+              initial="in" animate="on" exit="out" transition={{ duration: .3, ease: [0.22, 0.7, 0.2, 1] }}>
+              <h2 id="deck-title">{heads[card]}</h2>
+              {bodies[card]}
+            </motion.section>
+          </AnimatePresence>
+          {error && <Failure message={error} />}
+          <div className={unsaved ? 'save-bar deck-foot pending' : 'save-bar deck-foot'}>
+            <button type="button" className="arrow" aria-label="Previous card" disabled={card === 0} onClick={() => flip(card - 1)}><ChevronLeft size={16} aria-hidden /></button>
+            <div className="dots" aria-hidden>{CARDS.map((c, n) => <i key={c} className={n === card ? 'on' : n < card ? 'done' : ''} />)}</div>
+            <button type="button" className="arrow" aria-label="Next card" disabled={card === last} onClick={() => flip(card + 1)}><ChevronRight size={16} aria-hidden /></button>
+            <button type="submit" className="btn primary" disabled={busy}>{guided ? 'Save and see my meals' : 'Save'}</button>
+            <p role="status" className="meta">{status || (unsaved ? 'You have changes that are not saved.' : '')}</p>
+          </div>
+        </form>
+      </div>
+
+      <div className="stack deck-after">
+      {saved && (
+        <section className="card" aria-labelledby="overview">
+          <h2 id="overview">Overview{saved.display_name && `: ${saved.display_name}`}</h2>
+          <dl className="facts">
+            <div><dt>Food pattern</dt><dd>{DIET_NAMES[saved.diet]}{saved.diet !== 'vegan' && (saved.eggs ? ', egg included' : ', no egg')}</dd></div>
+            <div><dt>Age</dt><dd>{saved.age ?? 'Not told'}</dd></div>
+            <div><dt>Height and weight</dt><dd>{saved.height_cm ? `${saved.height_cm} cm` : 'Not told'}, {saved.weight_kg ? `${saved.weight_kg} kg` : 'Not told'}</dd></div>
+            <div><dt>Weight goal</dt><dd>{saved.goal ? GOAL_NAMES[saved.goal] : 'Not told'}{saved.target_kg && saved.goal !== 'maintain' ? `, to ${saved.target_kg} kg` : ''}</dd></div>
+            <div><dt>Keto days</dt><dd>{saved.keto ? 'Asked for' : 'No'}</dd></div>
+            <div><dt>Food allergy</dt><dd>{ANSWERS[saved.health.allergy]}</dd></div>
+            <div><dt>Never include (strict)</dt><dd>{saved.exclusions.join(', ') || (saved.no_exclusions ? 'Nothing, as you told us' : 'Not told')}</dd></div>
+            <div><dt>Dislikes (avoided)</dt><dd>{saved.dislikes.join(', ') || 'None'}</dd></div>
+            <div><dt>Favourites (preferred)</dt><dd>{[...saved.favourite_foods, ...saved.favourite_dishes.map(d => d.title)].join(', ') || 'None'}</dd></div>
+            <div><dt>Location</dt><dd>{saved.location || 'Not told'}</dd></div>
+            <div><dt>Cuisines (preferred)</dt><dd>{[...saved.cuisines, ...saved.regions].join(', ') || 'Any'}</dd></div>
+            <div><dt>Cuisines (left out)</dt><dd>{saved.excluded_cuisines.join(', ') || 'None'}</dd></div>
+            <div><dt>Meals</dt><dd>{saved.slots.map(s => `${SLOT_NAMES[s]} ${saved.times[s]}`).join(', ')}</dd></div>
+          </dl>
+          {[...account.conflicts, ...account.notices].map(c => <p key={c} className="tag warn">{c}</p>)}
+        </section>
+      )}
+
+      {saved && account.assessment && <EnergyEstimate a={account.assessment} />}
+
+      {saved && account.assessment && <EnergyEstimate a={account.assessment} />}
       {saved && (
         <section className="card" aria-labelledby="reset">
           <h2 id="reset">Reset or delete</h2>
@@ -425,7 +411,6 @@ export default function Profile({ account, onAccount }: { account: Account; onAc
           <p className="fine">Reset removes your choices and personal details, including what you never include.</p>
         </section>
       )}
-      </div>
       </div>
     </>
   )

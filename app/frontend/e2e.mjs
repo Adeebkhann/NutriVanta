@@ -16,7 +16,7 @@ const PROFILE = {
   goal: 'loss', activity: 'light', location: 'Bhopal, Madhya Pradesh', regions: ['Bhopali', 'Malwa', 'Central', 'North', 'East', 'West'],
   excluded_cuisines: ['South Indian'], cuisines: ['Indian'], no_exclusions: true, health: NO,
 }
-const ROUTES = { 'AI Dietitian': '#/', 'My Diet Plan': '#/plan', 'My Progress': '#/progress', 'My Profile': '#/profile', Recipes: '#/explore', Settings: '#/settings' }
+const ROUTES = { 'AI Dietitian': '#/dietitian', 'My Diet Plan': '#/plan', 'My Progress': '#/progress', 'My Profile': '#/profile', Recipes: '#/explore', Settings: '#/settings' }
 
 const browser = await chromium.launch({ channel: 'msedge' })
 
@@ -25,7 +25,7 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
   const page = await context.newPage()
   const errors = []
   const external = []
-  page.on('console', m => m.type() === 'error' && errors.push(`${m.text()} ${m.location().url}`))
+  page.on('console', m => m.type() === 'error' && !/api\/auth\/login/.test(m.location().url) && errors.push(`${m.text()} ${m.location().url}`))
   page.on('pageerror', e => errors.push(e.message))
   page.on('request', r => !r.url().startsWith(BASE) && !r.url().startsWith('data:') && external.push(r.url()))
   const shot = async name => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${label}-${name}.png`, fullPage: true }) }
@@ -40,12 +40,28 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
   }
   // Desktop: click the real navigation link. Phone: the sidebar is a collapsed bar, so set the route.
   const go = async name => {
-    if (label === 'desktop') await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name, exact: true }).click()
+    if (label === 'desktop' && name !== 'AI Dietitian') { await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name, exact: true }).click(); await page.mouse.move(700, 450) }
     else await page.evaluate(h => { location.hash = h }, ROUTES[name])
   }
 
-  // 0. A first-time visitor: no profile, an honest empty state, no raw field keys.
+  // 0a. A visitor who is not signed in sees the start page, can read About, and creates an account.
+  const user = `e2e-${label}-${Date.now()}`
   await page.goto(BASE)
+  await page.getByRole('heading', { level: 1, name: /Healthy food/ }).waitFor()
+  await audit('start')
+  await page.evaluate(() => { location.hash = '#/about' })
+  await page.getByRole('heading', { level: 1, name: 'About NutriVanta' }).waitFor()
+  await audit('about-public')
+  await page.evaluate(() => { location.hash = '#/register' })
+  await page.getByRole('heading', { level: 1, name: 'Create your account' }).waitFor()
+  await audit('register')
+  await page.getByLabel('Username').fill(user)
+  await page.getByLabel(/^Password/).fill('correct-horse-9')
+  await page.getByRole('button', { name: 'Create account' }).click()
+  await page.getByRole('heading', { level: 1, name: /Good (morning|afternoon|evening)/ }).waitFor()
+  check(true, `${label}: creating an account signs the person in`)
+  // 0b. A first-time user: no profile, an honest empty state, no raw field keys.
+  await page.goto(BASE + '#/dietitian')
   await page.getByRole('heading', { level: 1, name: 'AI Dietitian' }).waitFor()
   await page.getByText('No profile yet').waitFor()
   check(!(await page.getByText(/age_years|weight_kg/).count()), `${label}: no raw field names are shown`)
@@ -55,23 +71,23 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
     const side = page.locator('aside.side')
     const w0 = (await side.boundingBox()).width, m0 = (await page.locator('.app-main').boundingBox()).x
     await side.hover()
-    await page.waitForTimeout(500)
-    check((await side.boundingBox()).width === w0 && (await page.locator('.app-main').boundingBox()).x === m0, `${label}: hovering the sidebar does not resize it or move the content`)
-    await page.getByRole('button', { name: 'Collapse sidebar' }).click()
-    await page.waitForTimeout(500)
-    const narrow = (await side.boundingBox()).width
-    check(narrow < w0 && (await page.locator('.app-main').boundingBox()).x >= narrow, `${label}: the sidebar collapses on request and the content follows`)
-    await page.getByRole('button', { name: 'Expand sidebar' }).click()
+    await page.waitForTimeout(700)
+    const w1 = (await side.boundingBox()).width
+    check(w1 > w0 + 100 && (await page.locator('.app-main').boundingBox()).x >= w1 - 1, `${label}: the sidebar opens on hover and pushes the page instead of covering it`)
+    await page.mouse.move(700, 400)
+    await page.waitForTimeout(700)
+    check((await side.boundingBox()).width === w0 && (await page.locator('.app-main').boundingBox()).x === m0, `${label}: the sidebar closes when the pointer leaves and the page returns`)
   }
 
   // 1-2. Save a synthetic profile and open the AI Dietitian: it loads the profile.
   const saved = await context.request.put(`${BASE}/api/profile`, { data: PROFILE })
   check(saved.ok(), `${label}: synthetic profile saved (${saved.status()})`)
-  await page.goto(BASE)
+  await page.goto(BASE + '#/dietitian')
+  await page.reload()
   await page.getByRole('heading', { name: 'What I know' }).waitFor()
   check(await page.getByText('Bhopal, Madhya Pradesh').first().isVisible(), `${label}: the saved location is loaded`)
   check(await page.getByText('Bhopali').first().isVisible(), `${label}: the saved regions are loaded`)
-  check(await page.getByText(/not a clinician/i).first().isVisible(), `${label}: the dietitian says it is an AI`)
+  check(await page.getByText(/AI assistant/i).first().isVisible(), `${label}: the dietitian says it is an AI`)
   check(await page.getByText(/No recipe in the library is labelled/).first().isVisible(), `${label}: unmatched regions are stated honestly`)
   await audit('dietitian')
   await shot('ai-dietitian')
@@ -180,7 +196,7 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
   await page.getByText('no adherence figure').waitFor()
   await go('My Diet Plan')
   await page.getByRole('heading', { name: 'Week at a glance' }).waitFor()
-  const tabs = await page.locator('.tabs').innerText()
+  const tabs = await page.locator('.segmented').innerText()
   console.log('tabs:', tabs.replace(/\n/g, ' | '), '| record rows:', await page.locator('.record-row').count())
   await page.getByRole('button', { name: 'Ate it' }).first().click()
   await page.getByText('Saved.').first().waitFor()
@@ -192,24 +208,31 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
   // Recipes: exact identity, keto filter, active filters, reset.
   await go('Recipes')
   await page.getByRole('heading', { name: 'Recipe explorer' }).waitFor()
-  await page.getByRole('button', { name: /^Core-food meals only/ }).click()
+  await page.getByRole('button', { name: /^Core-food meals/ }).click()
   await page.getByLabel('Dish or ingredient').fill('palak paneer')
   await page.waitForFunction(() => /^[0-9]+ recipes?$/.test(document.querySelector('#results')?.textContent ?? '') && document.querySelectorAll('.grid h3').length <= 5, null, { timeout: 15000 })
   const hits = await page.locator('.grid h3').allInnerTexts()
   check(hits.length >= 1 && hits.every(t => /palak/i.test(t) && /paneer/i.test(t)), `${label}: "palak paneer" returns only Palak Paneer (${hits.join(' | ')})`)
   await page.getByRole('button', { name: 'Clear all' }).click()
-  const more = page.getByRole('button', { name: /More filters/ })
-  await page.waitForTimeout(500)
+  await page.waitForTimeout(600)
+  // One unified collection: no dietary toggle, filter or keto selector; keto and other dishes sit together; the order is stable.
+  check((await page.getByLabel('Food pattern').count()) === 0, `${label}: no food-pattern or Vegetarian/Keto toggle on Recipes`)
+  check((await page.getByRole('group', { name: 'Collection' }).count()) === 0, `${label}: the old collection toggle is gone`)
+  const more = page.getByRole('button', { name: /^Filters/ })
   if ((await more.getAttribute('aria-expanded')) !== 'true') await more.click()
   await page.locator('.filter-panel').waitFor()
-  await page.getByRole('button', { name: /^Core-food meals only/ }).click()
-  await page.locator('.filter-panel label', { hasText: /^Keto/ }).locator('select').selectOption('compatible')
-  await page.getByLabel('Food pattern').selectOption('non-vegetarian')
-  await page.waitForTimeout(1000)
-  const ketoTags = await page.locator('.grid .tag').allInnerTexts()
-  check(ketoTags.length > 0 && ketoTags.some(t => /Keto-compatible/.test(t)), `${label}: the keto filter lists keto-compatible recipes`)
-  check(await page.getByRole('button', { name: /Remove filter Keto/ }).isVisible(), `${label}: an active keto filter is visible and removable`)
-  check(/^\d[\d,]* recipes?$/.test(await page.locator('#results').innerText()), `${label}: a result count is shown`)
+  check((await page.locator('.filter-panel label', { hasText: /^Keto/ }).count()) === 0, `${label}: there is no Keto filter`)
+  check((await page.locator('.featured').count()) === 0, `${label}: the Recipes page has no featured slide`)
+  const gridBadges = (await page.locator('.grid').first().innerText())
+  check(/^\d/.test(await page.locator('#results').innerText()) || /^All recipes/.test(await page.locator('#results').innerText()), `${label}: the grid shows one All recipes count`)
+  const order1 = await page.locator('.grid h3').allInnerTexts()
+  await go('My Profile')
+  await go('Recipes')
+  await page.locator('.grid h3').first().waitFor()
+  const order2 = await page.locator('.grid h3').allInnerTexts()
+  check(order1.length > 0 && order1.join('|') === order2.join('|'), `${label}: the recipe order is the same on returning in one session`)
+  void gridBadges
+  check(/^\d[\d,]* recipes?$|^All recipes · \d[\d,]* recipes?$/.test(await page.locator('#results').innerText()), `${label}: a result count is shown`)
   await page.getByRole('button', { name: 'Clear all' }).click()
   await page.waitForTimeout(600)
   check((await page.getByRole('button', { name: /Remove filter/ }).count()) === 0, `${label}: reset clears every filter`)
@@ -225,10 +248,50 @@ for (const [label, viewport] of [['desktop', { width: 1280, height: 860 }], ['ph
   await audit('profile')
   await shot('profile')
 
-  await go('Settings')
-  await page.getByRole('heading', { name: 'Recipe library' }).waitFor()
+  await page.evaluate(() => { location.hash = '#/about' })
+  await page.getByRole('heading', { name: 'The recipe library' }).waitFor()
   await page.getByText(/recipes, of which/).waitFor({ timeout: 15000 }).catch(() => {})
-  check(await page.getByText(/recipes, of which/).isVisible(), `${label}: settings shows live library counts`)
+  check(await page.getByText(/recipes, of which/).isVisible(), `${label}: About shows the live library counts`)
+
+  // Dashboard and floating assistant.
+  await page.evaluate(() => { location.hash = '#/' })
+  await page.getByRole('heading', { level: 1, name: /Good (morning|afternoon|evening),\s*Test Person/ }).waitFor()
+  check(await page.getByRole('heading', { name: 'Today’s meals' }).isVisible(), `${label}: the dashboard shows today's meals`)
+  check(await page.getByText(/Nutrition (not calculable|known)|calculated|not calculable/).first().isVisible(), `${label}: the dashboard states nutrition completeness`)
+  await audit('dashboard')
+  await page.getByRole('button', { name: 'Ask the AI Dietitian' }).click()
+  await page.getByRole('dialog', { name: 'AI Dietitian chat' }).waitFor()
+  await page.getByLabel('Message to the AI Dietitian').waitFor()
+  check(await page.getByLabel('Message to the AI Dietitian').isVisible(), `${label}: the floating assistant opens the chat`)
+  await audit('assistant-open')
+  await page.keyboard.press('Escape')
+  check(await page.getByRole('dialog', { name: 'AI Dietitian chat' }).count() === 0, `${label}: Escape closes the assistant`)
+  await go('Settings')
+  await page.getByText('Simple button').click()
+  await page.getByRole('button', { name: 'Ask the AI Dietitian' }).waitFor()
+  check((await page.locator('.assistant-fab.alive').count()) === 0, `${label}: the assistant can be a simple button`)
+  await page.getByText('Animated button').click()
+  check((await page.locator('.assistant-fab.alive').count()) === 1, `${label}: the assistant button can be animated`)
+
+  // Sign out, then sign in again: the account keeps its own data.
+  await page.evaluate(() => { location.hash = '#/about' })
+  await page.getByRole('heading', { level: 1, name: 'About NutriVanta' }).waitFor()
+  await audit('about')
+  if (label === 'phone') await page.getByRole('button', { name: 'Expand sidebar' }).click()
+  if (label === 'desktop') await page.locator('aside.side').hover()
+  await page.getByRole('button', { name: 'Sign out' }).click()
+  await page.getByRole('heading', { level: 1, name: /Healthy food/ }).waitFor()
+  check(true, `${label}: signing out returns to the start page`)
+  await page.evaluate(() => { location.hash = '#/login' })
+  await page.getByLabel('Username').fill(user)
+  await page.getByLabel(/^Password/).fill('wrong-password-1')
+  await page.getByRole('button', { name: 'Sign in' }).click()
+  await page.getByRole('alert').waitFor()
+  check(true, `${label}: a wrong password is refused`)
+  await page.getByLabel(/^Password/).fill('correct-horse-9')
+  await page.getByRole('button', { name: 'Sign in' }).click()
+  await page.getByRole('heading', { level: 1, name: /Good (morning|afternoon|evening),\s*Test Person/ }).waitFor()
+  check(true, `${label}: signing in again restores the same profile`)
 
   check(errors.length === 0, `${label}: no console errors ${errors.slice(0, 3).join(' | ')}`)
   check(external.length === 0, `${label}: no request leaves the app ${external.slice(0, 3)}`)

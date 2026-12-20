@@ -7,6 +7,7 @@ No allergy judgements are produced.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -16,9 +17,23 @@ from .corpus import DATA_DIR, retrieve
 from .ingredients import IngredientDatabase
 from .quality import (ingredient_tags, ADDED_SUGAR, DEEP_FRIED, KETO, KETO_SHARE, KETO_SOURCE, LOW_CARB_SHARE, MEAL_KINDS, NOT_MEALS, STAPLES,
                       assess, fits, highlights, keto)
-from .serving import estimate
+from .serving import NUTRIENTS as NUTRIENT_ORDER, estimate
 
 PAGE_SIZE = 24
+ALCOHOL = re.compile(r"beer|wine|rum\b|vodka|whisk|brandy|liqueur|\bgin\b|punch|cocktail|bowle|sangria|mojito|margarita|toddy", re.I)
+SWEET_DRINK = re.compile(r"milkshake|eggnog|frapp|bubble|dalgona|float|cocoa|chocolate|hot chocolate|syrup", re.I)
+
+
+def kinds_of(r: dict) -> list[str]:
+    """Small informational labels, never filters: they are read from the recipe's own title, meals, cuisines and keto class."""
+    found = []
+    if re.search(r"avocado|guacamole", r["title"], re.I):
+        found.append("Avocado")
+    if "Drink" in r["meals"]:
+        found.append("Drink")
+    if "Indian" in r["cuisines"]:
+        found.append("Indian")
+    return found
 EVIDENCE = ("energy", "protein", "fibre", "iron", "calcium")
 MEASURES = set((
     "a an of the to plus about approximately optional cup teaspoon tablespoon tsp tbsp tbs g gram kg kilogram ml l "
@@ -109,6 +124,9 @@ class RecipeLibrary:
             loaded = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
             if own.is_file():
                 loaded += json.loads(own.read_text(encoding="utf-8"))
+            sourced = data_dir / "food/sourced_recipes/recipes.json"  # recipes added from public-domain sources; same record shape
+            if sourced.is_file():
+                loaded += json.loads(sourced.read_text(encoding="utf-8"))
             for recipe in loaded:
                 lines = [i["text"] for i in recipe["ingredients"] if "text" in i]
                 # Fix word-screen contradictions (e.g. vegan mayonnaise flagged by negated description, or "chicken eggs" tagged as chicken meat).
@@ -238,6 +256,7 @@ class RecipeLibrary:
             # USDA entries, plus paneer, which only the UK table has.
             if food["source"] != "cofid" or food["name"] == "Cheese, Paneer":
                 by_name.setdefault(food["name"], food)
+        self.comp, self.by_name = comp, by_name  # kept so a figure can be traced to the ingredient that brings it
         self.estimates = {rid: estimate(r, comp, by_name) for rid, r in self.recipes.items()}
         # Recipes that only miss an amount for oil, ghee, butter, sugar or lemon juice: counted without them and labelled "at least".
         self.partial = {}
@@ -248,32 +267,46 @@ class RecipeLibrary:
                     self.partial[rid] = lenient
         for rid, r in self.recipes.items():
             if not self.estimates[rid]["available"] and r.get("per_serving"):
-                ps = r["per_serving"]
-                e_kcal = float(ps.get("energy") or 0.0)
-                c_g = float(ps.get("carbohydrate") or 0.0)
-                self.estimates[rid] = {
-                    "available": True,
-                    "basis": "serving",
-                    "per_serving": (e_kcal, float(ps.get("protein") or 0.0), c_g, float(ps.get("fat") or 0.0), float(ps.get("fibre") or 0.0), None, None, None, None, None),
-                    "carbs": {
-                        "total": c_g,
-                        "fibre": float(ps.get("fibre") or 0.0),
-                        "net": float(ps.get("net_carbs_g") if ps.get("net_carbs_g") is not None else c_g),
-                        "net_method": "total_minus_fibre",
-                        "energy_share": round((c_g * 4.0) / e_kcal, 3) if e_kcal > 0 else None,
-                    },
-                    "portion_grams": round(sum(i["grams"] for i in r.get("_fp_ingredients", [])) / float(r.get("servings") or 1)) or 200.0,
-                    "servings": float(r.get("servings") or 1),
-                    "rows": [{"ingredient": f"{i['grams']} g {i['name']}", "food": i.get("composition_name") or i["name"], "grams": i["grams"]}
-                             for i in r.get("_fp_ingredients", [])],
-                    "not_counted": [],
-                    "weighed": True,
-                    "salt_unknown": False,
-                    "uncounted_food": [],
-                    "missing": [],
-                }
+                # A first-party specification names a food record and a weight for each ingredient. Its figures are calculated here from
+                # the canonical food tables, never read from the copy stored beside it, so the two cannot drift apart. A stub that
+                # stores figures but no ingredients cannot be recalculated, so it has no estimate at all (it is not counted or called keto).
+                computed = self.first_party_estimate(r, comp)
+                if computed:
+                    self.estimates[rid] = computed
+                    ps, share = computed["per_serving"], computed["carbs"]["energy_share"]
+                    r["per_serving"] = {"energy": ps[0], "protein": ps[1], "fat": ps[3], "carbohydrate": ps[2], "fibre": ps[4],
+                                        "net_carbs_g": computed["carbs"]["net"]}
+                    r["keto_class"] = "keto_compatible" if share <= KETO_SHARE else "portion_dependent"
+                    r["_keto"] = r["keto_class"] == "keto_compatible"
+        for rid, r in self.recipes.items():
             r["_quality"] = assess(r, self.estimates[rid])
             r["_keto"] = keto(r, self.estimates[rid])
+
+    @staticmethod
+    def first_party_estimate(r: dict, comp: Composition) -> dict | None:
+        ingredients, servings = r.get("_fp_ingredients") or [], float(r.get("servings") or 0)
+        if not ingredients or servings <= 0:
+            return None
+        totals: dict[str, float | None] = {k: 0.0 for k in NUTRIENT_ORDER}
+        rows = []
+        for i in ingredients:
+            food = comp.by_id.get(i.get("food_id"))
+            if food is None:
+                return None
+            rows.append({"ingredient": f"{i['grams']} g {i['name']}", "food": food["name"], "grams": i["grams"], "id": food["food_id"],
+                         "values": [comp.value(food, k) for k in NUTRIENT_ORDER]})
+            for k in NUTRIENT_ORDER:
+                v = comp.value(food, k)
+                totals[k] = None if totals[k] is None or v is None else totals[k] + v * i["grams"] / 100.0
+        per = tuple(None if totals[k] is None else round(totals[k] / servings, 2) for k in NUTRIENT_ORDER)
+        if per[0] is None or per[2] is None or not per[0]:
+            return None
+        carbs = per[2]
+        return {"available": True, "basis": "serving", "per_serving": per,
+                "carbs": {"total": carbs, "fibre": per[4] or 0.0, "net": round(carbs - (per[4] or 0.0), 2), "net_method": "total_minus_fibre",
+                          "energy_share": round(carbs * 4.0 / per[0], 3)},
+                "portion_grams": round(sum(i["grams"] for i in ingredients) / servings) or 200.0, "servings": servings, "rows": rows,
+                "not_counted": [], "weighed": True, "salt_unknown": False, "uncounted_food": [], "missing": []}
 
     def highlights(self, rid: str) -> list[str]:
         return highlights(self.estimates.get(rid))
@@ -310,10 +343,36 @@ class RecipeLibrary:
             "original_spec": r["source"]["name"] == "First-Party Keto Specification", "cuisines": r["cuisines"], "meals": r["meals"], "diet": r["diet"],
             "total_minutes": r["total_minutes"], "time_text": r["time_text"], "allergens": r["allergens"],
             "quality": r["_quality"]["level"], "highlights": self.highlights(r["id"]), "keto": r["_keto"],
-            "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"],
+            "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"], "kinds": kinds_of(r),
             "photo": None if photo is None else {"url": f"/recipe-images/{photo['file']}", "creator": photo["creator"],
                                                  "licence": photo["licence"], "shows": photo.get("shows")},
         }
+
+    def featured(self, allowed: set[str] | None = None) -> list[dict]:
+        """A short curated set drawn from the library by fixed rules: avocado dishes, dishes the keto rule classes as compatible,
+        a few Indian dishes and drinks. Nothing is added or changed; each card carries its own figures and licence. Drinks are not
+        called healthy: the library holds no verified criterion for that."""
+        def usable(r):
+            return allowed is None or r["id"] in allowed
+
+        def best(rows, key, n):
+            return [r for r in sorted(rows, key=key) if usable(r)][:n]
+        rows = list(self.recipes.values())
+        has_nutrition = lambda r: bool(self.per_serving(r["id"]))
+        avocado = best([r for r in rows if re.search(r"avocado|guacamole", r["title"], re.I)],
+                       lambda r: (r["photo"] is None, not has_nutrition(r), r["title"]), 4)
+        keto = best([r for r in rows if r["_keto"] == "compatible"], lambda r: (r["photo"] is None, r["id"]), 4)
+        indian = best([r for r in rows if "Indian" in r["cuisines"] and has_nutrition(r) and "Vegetarian" in r["diet"]
+                       and set(r["meals"]) & {"Main dish", "Breakfast", "Snack"}], lambda r: (r["photo"] is None, r["id"]), 3)
+        drinks = best([r for r in rows if "Drink" in r["meals"] and (r["photo"] or has_nutrition(r)) and not ALCOHOL.search(r["title"])
+                       and not SWEET_DRINK.search(r["title"])], lambda r: (r["photo"] is None, not has_nutrition(r), r["title"]), 3)
+        picked, seen = [], set()
+        for group in zip(*(g + [None] * (4 - len(g)) for g in (avocado, keto, indian, drinks))):  # mixed, not grouped
+            for r in group:
+                if r and r["id"] not in seen:
+                    seen.add(r["id"])
+                    picked.append(self.card(r))
+        return picked
 
     def options(self, diet: str = "", allowed: set[str] | None = None) -> dict:
         pattern = DIETS.get(diet, DIETS[""])
@@ -335,7 +394,7 @@ class RecipeLibrary:
     def search(self, q: str = "", cuisine: str = "", meal: str = "", diet: str = "", tag: str = "",
                exclude: str = "", photo_only: bool = False, quick: bool = False, page: int = 1,
                everyday: bool = False, nutrition: bool = False, quality: str = "", highlight: str = "", keto: str = "",
-               allowed: set[str] | None = None) -> dict:
+               allowed: set[str] | None = None, shuffle: str = "") -> dict:
         wanted = terms(q)
         # An exclusion is one ingredient per comma; every word of it must appear for a recipe to be removed.
         excluded = [terms(part) for part in exclude.split(",") if part.strip()]
@@ -367,6 +426,8 @@ class RecipeLibrary:
             found.append(r)
         if wanted:  # dish-name matches first
             found.sort(key=lambda r: -sum(bool(options & r["_title"]) for options in wanted))
+        elif shuffle:  # one seeded order for the whole collection, so every page of a visit agrees; dishes with a photo lead
+            found.sort(key=lambda r: (r["photo"] is None, hashlib.sha1(f"{shuffle}:{r['id']}".encode()).hexdigest()))
         start = (max(page, 1) - 1) * PAGE_SIZE
         return {"total": len(found), "page": max(page, 1), "page_size": PAGE_SIZE,
                 "recipes": [self.card(r) for r in found[start:start + PAGE_SIZE]]}

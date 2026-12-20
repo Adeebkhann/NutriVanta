@@ -26,7 +26,8 @@ def test_query_understanding_hinglish_typos_and_followup():
 def test_complete_recipe_index_covers_all_3763_recipes():
     lib = RecipeLibrary()
     idx = RecipeSearchIndex(lib)
-    assert len(idx.docs) == 3776
+    assert len(idx.docs) == len(lib.recipes) == 3776 + 7  # the recipe index follows the one library: 3,776 earlier recipes plus 7 MedlinePlus
+    assert {"ML-indian-lentils-and-pasta", "ML-watermelon-cooler"} <= {d["id"] for d in idx.docs}
 
     # Hinglish / regional Indian recipe search
     hits = idx.search("palak paneer kaise banaye", limit=3)

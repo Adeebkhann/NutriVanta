@@ -25,6 +25,10 @@ def test_every_recipe_has_ingredients_steps_and_a_licensed_source(library):
             assert r["source"]["licence"] == "First-Party Original"
         elif r["id"].startswith("FK-"):
             assert r["source"]["licence"] in ("CC-BY-4.0", "CC BY 4.0") and r["source"]["url"]
+        elif r["id"].startswith("ML-"):  # MedlinePlus Healthy Recipes: public domain, no revision number is published
+            assert "Public domain" in r["source"]["licence"] and r["source"]["url"].startswith("https://medlineplus.gov/recipes/")
+            assert ("Vegetarian" in r["diet"]) == (not r["animal"])
+            continue
         else:
             assert r["source"]["licence"] == "CC BY-SA 4.0" and r["source"]["url"].startswith("https://en.wikibooks.org/")
         assert r["source"]["revision"] and ("Vegetarian" in r["diet"]) == (not r["animal"])

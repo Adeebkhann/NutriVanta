@@ -47,7 +47,7 @@ export type Detail = Dish & {
 export type LibraryQuery = {
   q: string; cuisine: string; meal: string; diet: string; tag: string; exclude: string
   photo_only: boolean; quick: boolean; everyday: boolean; nutrition: boolean; page: number
-  quality: '' | Quality; highlight: '' | 'High protein' | 'High fibre'; keto: '' | KetoStatus
+  quality: '' | Quality; highlight: '' | 'High protein' | 'High fibre'; keto: '' | KetoStatus; shuffle?: string
 }
 export type KetoStatus = 'compatible' | 'candidate'
 export const KETO: Record<KetoStatus, string> = { compatible: 'Keto-compatible (calculated)', candidate: 'Low-carb candidate (estimate)' }
@@ -67,7 +67,7 @@ export type HealthKey = 'allergy' | 'intolerance' | 'condition' | 'medication' |
 export type Card = {
   id: string; title: string; cuisines: string[]; meals: string[]; diet: string[]; total_minutes: number | null; per_serving: null | { basis: 'serving' | 'recipe'; energy: number | null; protein: number | null; carbohydrate: number | null; net_carbohydrate: number | null }
   time_text: string | null; allergens: string[]; photo: null | { url: string; creator: string; licence: string; shows?: string | null }
-  quality: Quality; highlights: string[]; keto: KetoStatus | null; wait_minutes: number; variant: Variant | null; collection: string
+  kinds?: string[]; quality: Quality; highlights: string[]; keto: KetoStatus | null; wait_minutes: number; variant: Variant | null; collection: string
   nutrition?: 'complete' | 'lower_bound' | 'unknown'; at_least?: null | { energy: number | null; protein: number | null; carbohydrate: number | null; left_out: string[] }; original_spec?: boolean
 }
 export type LibraryResult = { total: number; page: number; page_size: number; recipes: Card[]; hidden_by_profile: number }
@@ -133,7 +133,7 @@ export type Assessment = {
 export type Meal = {
   slot: Slot; label: string; time: string; recipe: Card | null; reasons: string[]; missing: string[]
   alternatives: Card[]; start_by: string | null; note: string | null; portion: Portion | null
-  share_kcal?: number; approved?: boolean
+  share_kcal?: number; approved?: boolean; explanation?: string[]
 }
 export type Plan = { assessment: Assessment | null; day_totals: DayTotals | null; meals: Meal[]; exclusions: { food: string; removed: number }[]; not_used: string[]; notices: string[]
   applied: null | { exclusions: string[]; dislikes: string[]; diet: string } }
@@ -182,6 +182,7 @@ export const api = {
   ingredients: () => request<Ingredient[]>('/api/ingredients'),
   recipe: (id: string) => request<Detail>(`/api/recipes/${encodeURIComponent(id)}`),
   about: () => request<About>('/api/about'),
+  featured: () => request<{ recipes: Card[] }>('/api/library/featured'),
   library: (query: LibraryQuery) => request<LibraryResult>('/api/library', query),
   plan: (body: PlanRequest) => request<Plan>('/api/plan', body),
   week: (body: PlanRequest) => request<WeekPlan>('/api/week', body),
@@ -207,11 +208,12 @@ export type WeekSummary = {
 export type DietWeek = { status: 'draft' | 'approved'; created: string; approved_at?: string; start_date?: string; target: number[] | null; days: DietDay[]; summary: WeekSummary; notices?: string[] }
 export type ChatBlock = { kind: string; title: string; summary?: string; columns: string[]; rows: (string | number)[][]; notes?: string[] }
 export type ChatMessage = { role: 'user' | 'assistant'; content: string; blocks?: ChatBlock[] }
-export type LogEntry = { day_index: number; slot: Slot; status: 'eaten' | 'skipped' | 'replaced'; title: string | null; servings: number | null; energy: number | null; planned_energy: number | null; ate: string | null; rating: number | null; note: string | null }
+export type LogStatus = 'eaten' | 'partial' | 'skipped' | 'replaced'
+export type LogEntry = { day_index: number; slot: Slot; status: LogStatus; fraction?: number | null; reason?: string | null; title: string | null; servings: number | null; energy: number | null; planned_energy: number | null; ate: string | null; rating: number | null; note: string | null }
 export type Progress = {
   has_plan: boolean; start_date: string | null; today_index: number | null; recorded: number
-  counts: Record<'eaten' | 'skipped' | 'replaced', number>; adherence: null | { eaten: number; of: number }
-  days: { day_index: number; meals: number; recorded: number; planned_energy: number | null; planned_counted: number; eaten_energy: number | null; eaten_counted: number; entries: LogEntry[] }[]
+  counts: Record<LogStatus, number>; adherence: null | { eaten: number; partial?: number; of: number }
+  days: { day_index: number; meals: number; recorded: number; not_recorded?: number; statuses?: { slot: Slot; status: LogStatus | 'not_recorded' }[]; planned_energy: number | null; planned_counted: number; eaten_energy: number | null; eaten_counted: number; entries: LogEntry[] }[]
   weights: { kg: number; on: string }[]; weight_change: number | null; ratings: null | { n: number; average: number }
 }
 export type DietitianAssessment = Assessment & { supported: boolean; energy_target: number | null; fat_g: null; carb_g: null; other_targets?: string }
@@ -261,7 +263,13 @@ async function requestJson<T>(url: string, init: RequestInit = {}, timeoutMs = 1
 
 const post = (body: unknown = {}) => ({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
 type Planned = { plan: DietWeek; plan_draft: DietWeek | null; plan_approved: DietWeek | null }
+export type MemoryItem = { id: string; kind: 'avoid_dish' | 'avoid_food' | 'like_food'; value: string; text: string; recipe_id?: string | null }
+export type MemoryView = { confirmed: MemoryItem[]; suggestions: MemoryItem[]; note: string }
 export const dietitianApi = {
+  memory: () => requestJson<MemoryView>('/api/dietitian/memory'),
+  confirmMemory: (id: string) => requestJson<MemoryView>(`/api/dietitian/memory/${id}/confirm`, { method: 'POST' }),
+  editMemory: (id: string, value: string) => requestJson<MemoryView>(`/api/dietitian/memory/${id}`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ value }) }),
+  forgetMemory: (id: string) => requestJson<MemoryView>(`/api/dietitian/memory/${id}`, { method: 'DELETE' }),
   state: () => requestJson<DietitianState>('/api/dietitian/state'),
   consult: (message: string) => requestJson<{ reply: string; messages: ChatMessage[] }>('/api/dietitian/consult', post({ message })),
   assess: () => requestJson<{ assessment: DietitianAssessment; assessment_reviewed: boolean }>('/api/dietitian/assess', { method: 'POST' }),
@@ -272,4 +280,19 @@ export const dietitianApi = {
   weight: (kg: number) => requestJson<{ progress: Progress }>('/api/dietitian/weight', post({ kg })),
   focus: (day: number, slot: Slot) => requestJson<{ focus: unknown }>('/api/dietitian/focus', post({ day_index: day, slot })),
   clear: () => requestJson<{ cleared: boolean }>('/api/dietitian/state', { method: 'DELETE' }),
+}
+
+export type Me = { authenticated: boolean; username: string | null; name: string | null }
+export type ThreadItem = { id: string; title: string; updated: number; count: number }
+export const authApi = {
+  me: () => requestJson<Me>('/api/auth/me'),
+  login: (username: string, password: string) => requestJson<Me>('/api/auth/login', post({ username, password })),
+  register: (username: string, password: string, name: string) => requestJson<Me>('/api/auth/register', post({ username, password, name })),
+  logout: () => requestJson<Me>('/api/auth/logout', { method: 'POST' }),
+}
+export const threadsApi = {
+  list: () => requestJson<{ current: { title: string; count: number } | null; threads: ThreadItem[] }>('/api/dietitian/threads'),
+  start: () => requestJson<{ started: boolean }>('/api/dietitian/threads/new', { method: 'POST' }),
+  open: (id: string) => requestJson<{ opened: boolean }>(`/api/dietitian/threads/${id}/open`, { method: 'POST' }),
+  remove: (id: string) => requestJson<{ deleted: boolean }>(`/api/dietitian/threads/${id}`, { method: 'DELETE' }),
 }

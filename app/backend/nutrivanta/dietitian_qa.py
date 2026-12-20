@@ -308,10 +308,10 @@ def propose_replacement(ctx, day: int, meal: dict, indian_only: bool = False) ->
     planner, state = ctx["planner"], ctx["state"]
     plan = state["plan_draft"]
     body = {"day_index": day, "slot": meal["slot"]}
-    choices = plan_options(planner, plan, body, limit=12)
+    choices = plan_options(planner, plan, body, limit=400 if indian_only else 12)  # the cuisine is asked for in so many words: look through them all
     if indian_only:
         from .planner import INDIAN
-        choices = [c for c in choices if INDIAN & set(c["card"]["cuisines"])]
+        choices = [c for c in choices if INDIAN & set(c["card"]["cuisines"])][:12]
     set_focus(state, day, meal)
     if not choices:
         state["pending"] = None

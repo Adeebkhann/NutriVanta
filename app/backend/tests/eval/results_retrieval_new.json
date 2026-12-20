@@ -1,0 +1,314 @@
+{
+ "summary": {
+  "mode": "new",
+  "questions": 30,
+  "recall_at_5": 0.867,
+  "precision": 0.456,
+  "irrelevant_rate": 0.333,
+  "wrong_document_rate": 0.367,
+  "nothing_returned": 0.0,
+  "passages_per_question": 3.0
+ },
+ "rows": [
+  {
+   "id": "R01",
+   "style": "plain",
+   "question": "Does boiling vegetables reduce their vitamin C?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R03",
+   "style": "paraphrase",
+   "question": "Which minerals do vegetables keep after being cooked at home?",
+   "returned": 3,
+   "hit": false,
+   "relevant": 0,
+   "irrelevant": 3,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R05",
+   "style": "paraphrase",
+   "question": "Does soaking and sprouting pulses lower anti-nutrients?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R07",
+   "style": "paraphrase",
+   "question": "Do different kinds of lentils differ in protein and fibre?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R09",
+   "style": "plain",
+   "question": "Are millets rich in calcium and iron?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 3,
+   "irrelevant": 0,
+   "wrong_doc": 0
+  },
+  {
+   "id": "R11",
+   "style": "paraphrase",
+   "question": "How does vitamin C help the body take up iron from plant foods?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 1,
+   "wrong_doc": 0
+  },
+  {
+   "id": "R13",
+   "style": "plain",
+   "question": "How do soy, almond and oat drinks compare with cow's milk for protein?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 0,
+   "wrong_doc": 2
+  },
+  {
+   "id": "R15",
+   "style": "plain",
+   "question": "Is brown rice more nutritious than white rice?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R17",
+   "style": "paraphrase",
+   "question": "Which grains and legumes have a lower glycaemic index?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R19",
+   "style": "plain",
+   "question": "Are lentil and chickpea proteins good quality?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R21",
+   "style": "paraphrase",
+   "question": "Which foods give vegetarians and vegans their protein and micronutrients?",
+   "returned": 3,
+   "hit": false,
+   "relevant": 0,
+   "irrelevant": 3,
+   "wrong_doc": 3
+  },
+  {
+   "id": "R23",
+   "style": "plain",
+   "question": "Do older vegetarians and vegans eat enough protein?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R25",
+   "style": "paraphrase",
+   "question": "How does roasting change the nutrients in almonds?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R27",
+   "style": "plain",
+   "question": "What is the nutrient composition of pearl millet?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R29",
+   "style": "plain",
+   "question": "What is soluble fibre good for?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R31",
+   "style": "plain",
+   "question": "Why is iron deficiency common in India?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R33",
+   "style": "plain",
+   "question": "What does a food label's serving size tell me?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R35",
+   "style": "plain",
+   "question": "What is the difference between heme and non-heme iron absorption?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R37",
+   "style": "plain",
+   "question": "Do germinated brown rice grains have more bioactive compounds?",
+   "returned": 3,
+   "hit": false,
+   "relevant": 0,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R39",
+   "style": "plain",
+   "question": "Are fermented millet foods more nutritious?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 3,
+   "irrelevant": 0,
+   "wrong_doc": 0
+  },
+  {
+   "id": "R41",
+   "style": "indirect",
+   "question": "Is dal healthy to eat every day?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R43",
+   "style": "indirect",
+   "question": "What can replace milk in tea or cereal?",
+   "returned": 3,
+   "hit": false,
+   "relevant": 0,
+   "irrelevant": 1,
+   "wrong_doc": 3
+  },
+  {
+   "id": "R45",
+   "style": "indirect",
+   "question": "Do sprouts have less phytate than dry beans?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 2
+  },
+  {
+   "id": "R47",
+   "style": "indirect",
+   "question": "What's the best way to cook greens so they keep their nutrients?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 0
+  },
+  {
+   "id": "R49",
+   "style": "plain",
+   "question": "How much fibre should adults eat and where does it come from?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R51",
+   "style": "plain",
+   "question": "What are antinutrients in beans and how are they removed?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R53",
+   "style": "paraphrase",
+   "question": "Which vegetables lose the most minerals when boiled?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 2,
+   "wrong_doc": 2
+  },
+  {
+   "id": "R55",
+   "style": "plain",
+   "question": "What is the role of tempeh and natto in a plant-based diet?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 1,
+   "irrelevant": 0,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R57",
+   "style": "plain",
+   "question": "Do kids need special millet foods?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  },
+  {
+   "id": "R59",
+   "style": "indirect",
+   "question": "Are processed or ready-made foods lower in nutrients than home cooked?",
+   "returned": 3,
+   "hit": true,
+   "relevant": 2,
+   "irrelevant": 1,
+   "wrong_doc": 1
+  }
+ ]
+}

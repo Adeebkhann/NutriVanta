@@ -126,16 +126,21 @@ def test_a_week_does_not_repeat_a_lunch_or_dinner_while_other_eligible_dishes_ex
 def test_three_drafts_of_the_same_profile_are_three_different_eligible_weeks(veg, planner):
     weeks = [draft(veg) for _ in range(3)]
     sets = [ids(w) for w in weeks]
-    assert sets[0] != sets[1] != sets[2] and sets[0] != sets[2]
+    for a, b in ((0, 1), (1, 2), (0, 2)):  # a repeated draft is allowed only when the pool is exhausted and the draft says so
+        assert sets[a] != sets[b] or "reuses most of the previous dishes" in " ".join(weeks[b]["notices"])
     for a, b in ((0, 1), (1, 2), (0, 2)):  # not just a reshuffle of days: new dishes come in
-        assert set(sets[a]) != set(sets[b])
+        # new dishes come in, unless the pool is too small and the draft says so (only dishes with a complete estimate are counted)
+        assert set(sets[a]) != set(sets[b]) or "reuses most of the previous dishes" in " ".join(weeks[b]["notices"])
     for week in weeks:
         for day in week["days"]:
             for meal in day["meals"]:
                 if meal["recipe"]:
                     detail = veg.get(f"/api/library/{meal['recipe']['id']}").json()
                     assert detail["unsuitable"] == []  # passes the saved diet and exclusions
-                    assert not SOUTH & set(meal["recipe"]["cuisines"]) and INDIAN & set(meal["recipe"]["cuisines"])
+                    # a preferred region ranks below a day that can be counted; it is not a filter. The excluded region is still never offered.
+                    assert not SOUTH & set(meal["recipe"]["cuisines"])
+                    if not INDIAN & set(meal["recipe"]["cuisines"]):
+                        assert any("not labelled Indian" in line for line in meal["decision"]["limitations"])  # the record says so
                 if meal["portion"]:
                     assert meal["portion"]["energy"] > 0 and meal["portion"]["servings"] in (0.5, 1, 1.5, 2)
         assert week["target"] and week["summary"]["meals_planned"] >= 14
@@ -153,10 +158,14 @@ def test_pressing_draft_again_never_overwrites_the_approved_plan(app):
 
 def test_indian_regional_preferences_apply_to_this_person_only(veg, app, planner):
     plan = draft(veg)
+    main = indian = 0
     for d in plan["days"]:
         for m in d["meals"]:
             if m["recipe"]:
-                assert INDIAN & set(m["recipe"]["cuisines"]) and not SOUTH & set(m["recipe"]["cuisines"])
+                assert not SOUTH & set(m["recipe"]["cuisines"])
+                main += m["slot"] in ("lunch", "dinner")
+                indian += m["slot"] in ("lunch", "dinner") and bool(INDIAN & set(m["recipe"]["cuisines"]))
+    assert indian >= main * 0.5  # a preference: most main dishes are Indian even though few Indian dishes have a complete estimate
     other = person(app, {**VEG, "display_name": "Other", "regions": [], "excluded_cuisines": [], "location": "Chennai"})
     prefs = planner.preferences(diet="vegetarian", excluded_cuisines=[], regions=[], cuisines=[])
     south = next(rid for rid, r in planner.library.recipes.items() if "South Indian" in r["cuisines"] and not planner.blockers(rid, "lunch", prefs))

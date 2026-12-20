@@ -1,41 +1,68 @@
-import { ArrowLeft, ExternalLink, ImageOff, Search, SlidersHorizontal } from 'lucide-react'
+import { ArrowLeft, Clock, ExternalLink, ImageOff, Search, SlidersHorizontal } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, duration, KETO, QUALITY, variantText, type Account, type Card, type LibraryQuery, type Meal, type Quality } from '../api'
 import { Favourite } from './Profile'
-import { Failure, Skeleton, useLoad } from '../ui'
+import { Failure, Skeleton, tint, useLoad } from '../ui'
 
 export const EMPTY_QUERY: LibraryQuery = {
-  q: '', cuisine: '', meal: '', diet: '', tag: '', exclude: '', photo_only: false, quick: false, everyday: true, nutrition: false, page: 1,
+  q: '', cuisine: '', meal: '', diet: 'non-vegetarian', tag: '', exclude: '', photo_only: false, quick: false, everyday: false, nutrition: false, page: 1,
   quality: '', highlight: '', keto: '',
 }
 
 export const Photo = ({ recipe, eager }: { recipe: Pick<Card, 'title' | 'photo'>; eager?: boolean }) => recipe.photo
   ? <img className="dish-photo" src={recipe.photo.url} alt={recipe.photo.shows ? `Photo of this kind of dish: ${recipe.title}` : `Photo from the source page for ${recipe.title}`} loading={eager ? undefined : 'lazy'} />
-  : <div className="dish-photo placeholder" role="img" aria-label="No photo available"><ImageOff size={28} aria-hidden /><span>No photo available</span></div>
+  : <div className="dish-photo placeholder" role="img" aria-label="No photo available" style={{ background: tint(recipe.title) }}>
+    <b className="initial" aria-hidden>{recipe.title.trim()[0]?.toUpperCase()}</b><span><ImageOff size={14} aria-hidden /> No photo available</span></div>
 
-const RecipeCard = ({ recipe }: { recipe: Card }) => (
-  <a className="card dish recipe-card" href={`#/dish/${recipe.id}`}>
-    <div className="photo-clip"><Photo recipe={recipe} /></div>
-    <div className="card-body">
-      <h3>{recipe.title}</h3>
-      <p className="meta">{[...recipe.cuisines, ...recipe.meals].join(' · ') || 'Cuisine and meal not stated'}{(recipe.original_spec || recipe.collection.startsWith('NutriVanta')) && ' · Original NutriVanta specification, not kitchen-tested'}</p>
-      <p className="meta">{recipe.diet.join(' · ')}{recipe.time_text ? ` · ${recipe.time_text}` : ''}{recipe.wait_minutes ? ` · about ${duration(recipe.wait_minutes)} waiting` : ''}</p>
-      {recipe.variant && <p className="meta">Without the animal food: {variantText(recipe.variant)}.</p>}
-      {recipe.keto && <p className="tag">{KETO[recipe.keto]}</p>}
-      <p className="meta">{[QUALITY[recipe.quality], ...recipe.highlights.map(h => `${h} (estimate)`)].join(' · ')}</p>
-      {recipe.per_serving && <p className="tag">About {recipe.per_serving.energy === null ? 'energy not reported' : `${Math.round(recipe.per_serving.energy)} kcal`} · {recipe.per_serving.protein === null ? 'protein not reported' : `${Math.round(recipe.per_serving.protein)} g protein`} {recipe.per_serving.basis === 'serving' ? 'per serving' : 'in the whole recipe'} (estimate)</p>}
-      {!recipe.per_serving && recipe.at_least && <p className="tag warn">At least {Math.round(recipe.at_least.energy ?? 0)} kcal per serving (partial: {recipe.at_least.left_out.join(', ').toLowerCase()} amount not stated)</p>}
-      {!recipe.per_serving && !recipe.at_least && <p className="fine">Nutrition cannot be worked out from this recipe’s ingredients.</p>}
-      {recipe.photo && <p className="fine credit">Photo: {recipe.photo.creator.slice(0, 60)}, {recipe.photo.licence}</p>}
-    </div>
-  </a>
-)
+const RecipeCard = ({ recipe }: { recipe: Card }) => {
+  const ps = recipe.per_serving
+  const spec = recipe.original_spec || recipe.collection.startsWith('NutriVanta')
+  const place = [...recipe.cuisines.slice(0, 2), ...recipe.meals.slice(0, 1)].join(' · ')
+  return (
+    <a className="card dish recipe-card" href={`#/dish/${recipe.id}`}>
+      <div className="photo-clip">
+        <Photo recipe={recipe} />
+        {(spec || recipe.keto || recipe.kinds?.length) && <span className="badges">
+          {spec && <span className="badge spec">Original spec · not kitchen-tested</span>}
+          {recipe.keto && <span className="badge tag">{KETO[recipe.keto]}</span>}
+          {recipe.kinds?.map(k => <span key={k} className="badge">{k}</span>)}
+        </span>}
+      </div>
+      <div className="card-body">
+        <p className="kicker">{place || 'Cuisine and meal not stated'}</p>
+        <h3>{recipe.title.replace(' (First-Party Keto Specification)', '')}</h3>
+        <p className="facts-line">
+          <span><Clock size={14} aria-hidden />{recipe.time_text || 'Time not stated'}{recipe.wait_minutes ? ` + ${duration(recipe.wait_minutes)} waiting` : ''}</span>
+          <span>{recipe.diet.join(' · ')}</span>
+        </p>
+        {ps ? <p className="state ok">{ps.energy === null ? 'Energy not reported' : `${Math.round(ps.energy)} kcal`}{ps.protein === null ? '' : ` · ${Math.round(ps.protein)} g protein`} {ps.basis === 'serving' ? 'per serving' : 'whole recipe'}</p>
+          : recipe.at_least ? <p className="state part">At least {Math.round(recipe.at_least.energy ?? 0)} kcal per serving · partial</p>
+          : <p className="state unk">Nutrition not calculable</p>}
+        {recipe.variant && <p className="meta">Without the animal food: {variantText(recipe.variant)}.</p>}
+        {(recipe.quality !== 'insufficient' || recipe.highlights.length > 0) && <p className="quality">{[recipe.quality !== 'insufficient' ? QUALITY[recipe.quality] : '', ...recipe.highlights.map(h => `${h} (estimate)`)].filter(Boolean).join(' · ')}</p>}
+        {recipe.photo && <p className="fine credit" title={`Photo: ${recipe.photo.creator}, ${recipe.photo.licence}`}>Photo: {recipe.photo.creator.slice(0, 40)}, {recipe.photo.licence}</p>}
+      </div>
+    </a>
+  )
+}
+
+/* One order per visit: chosen on first load and kept for the browser session, so paging and returning to the page agree. */
+const visitSeed = () => {
+  try {
+    const kept = sessionStorage.getItem('nv-recipe-order')
+    if (kept) return kept
+    const fresh = Math.random().toString(36).slice(2, 10)
+    sessionStorage.setItem('nv-recipe-order', fresh)
+    return fresh
+  } catch { return Math.random().toString(36).slice(2, 10) }
+}
 
 export default function Library({ query, setQuery }: { query: LibraryQuery; setQuery: (q: LibraryQuery) => void }) {
-  const options = useLoad(() => api.libraryOptions(query.diet), `library-options ${query.diet}`)
+  const options = useLoad(() => api.libraryOptions('non-vegetarian'), 'library-options')
+  const [seed] = useState(visitSeed)
   const [typed, setTyped] = useState({ q: query.q, exclude: query.exclude })
   const key = JSON.stringify(query)
-  const found = useLoad(() => api.library(query), key)
+  const found = useLoad(() => api.library({ ...query, diet: 'non-vegetarian', keto: '', shuffle: seed }), key)
 
   // Search as you type, after a short pause.
   useEffect(() => {
@@ -55,54 +82,37 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
     </label>
   )
   const pages = found.data ? Math.ceil(found.data.total / found.data.page_size) : 0
-  const narrowed = [query.cuisine, query.meal, query.tag, query.quality, query.highlight, query.exclude, query.keto].filter(Boolean).length
+  const narrowed = [query.cuisine, query.meal, query.tag, query.quality, query.highlight, query.exclude].filter(Boolean).length
   const [open, setOpen] = useState(narrowed > 0)
 
   return (
     <>
-      <header className="page-head">
-        <p className="eyebrow">Recipes</p>
-        <h1>Recipe explorer</h1>
-        <p className="lede">
-          {options.data
-            ? `${options.data.total} recipes for this food pattern, ${options.data.with_photo} with a photo, from the Wikibooks Cookbook.`
-            : 'Recipes from the Wikibooks Cookbook.'}
-        </p>
-        <p className="fine">
-          Wikibooks recipes are written by volunteers. None has been tested. Diet, allergen and
-          ingredient labels come from ingredient names only and can be wrong.
-        </p>
+      <header className="lib-head">
+        <div>
+          <p className="eyebrow">Recipes</p>
+          <h1>Recipe explorer</h1>
+          <p className="lede">Find a dish, then see what is inside.</p>
+        </div>
       </header>
 
       <section className="card search-card" aria-label="Search and filters">
-        <div className="search-row">
-          <label className="field">
-            <span><Search size={16} aria-hidden /> Dish or ingredient</span>
-            <input type="search" maxLength={80} value={typed.q} placeholder="for example bhindi, chickpea, soup"
-              onChange={e => setTyped({ ...typed, q: e.target.value })} />
-          </label>
-          <label className="field">
-            <span>Food pattern</span>
-            <select value={query.diet} onChange={e => change({ diet: e.target.value })}>
-              <option value="">Vegetarian, no egg</option>
-              <option value="eggs">Vegetarian with egg</option>
-              <option value="vegan">Vegan by ingredient names</option>
-              <option value="non-vegetarian">Non-vegetarian and all</option>
-            </select>
-          </label>
-          <button className="btn secondary" aria-expanded={open} onClick={() => setOpen(!open)}>
-            <SlidersHorizontal size={16} aria-hidden />More filters{narrowed ? ` (${narrowed})` : ''}
+        <div className="search-bar">
+          <Search size={20} aria-hidden />
+          <input type="search" aria-label="Dish or ingredient" maxLength={80} value={typed.q} placeholder="Search a dish or ingredient, for example bhindi or soup"
+            onChange={e => setTyped({ ...typed, q: e.target.value })} />
+          <button type="button" className="filters-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
+            <SlidersHorizontal size={16} aria-hidden />Filters{narrowed ? <b>{narrowed}</b> : null}
           </button>
         </div>
         <div className="chips">
           <button className={query.everyday ? 'chip on' : 'chip'} aria-pressed={query.everyday}
-            onClick={() => change({ everyday: !query.everyday })}>Core-food meals only{options.data ? ` (${options.data.everyday})` : ''}</button>
+            onClick={() => change({ everyday: !query.everyday })}>Core-food meals</button>
           <button className={query.nutrition ? 'chip on' : 'chip'} aria-pressed={query.nutrition}
-            onClick={() => change({ nutrition: !query.nutrition })}>With nutrition estimate{options.data ? ` (${options.data.with_nutrition})` : ''}</button>
+            onClick={() => change({ nutrition: !query.nutrition })}>With nutrition estimate</button>
           <button className={query.photo_only ? 'chip on' : 'chip'} aria-pressed={query.photo_only}
             onClick={() => change({ photo_only: !query.photo_only })}>With photo</button>
           <button className={query.quick ? 'chip on' : 'chip'} aria-pressed={query.quick}
-            onClick={() => change({ quick: !query.quick })}>30 minutes or less, waiting included</button>
+            onClick={() => change({ quick: !query.quick })} title="Waiting time is included">30 min or less</button>
           <button className="link" onClick={() => { setTyped({ q: '', exclude: '' }); setQuery(EMPTY_QUERY) }}>Clear all</button>
         </div>
         {open && (
@@ -124,14 +134,6 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
                 </select>
               </label>
               <label className="field">
-                <span>Keto</span>
-                <select value={query.keto} onChange={e => change({ keto: e.target.value as LibraryQuery['keto'] })}>
-                  <option value="">Any</option>
-                  <option value="compatible">{KETO.compatible}</option>
-                  <option value="candidate">{KETO.candidate}</option>
-                </select>
-              </label>
-              <label className="field">
                 <span>Protein and fibre (estimate)</span>
                 <select value={query.highlight} onChange={e => change({ highlight: e.target.value as LibraryQuery['highlight'] })}>
                   <option value="">Any</option>
@@ -149,7 +151,6 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
           if (query.meal) active.push([`Meal: ${query.meal}`, () => change({ meal: '' })])
           if (query.tag) active.push([`Contains: ${query.tag}`, () => change({ tag: '' })])
           if (query.exclude) active.push([`Leaving out: ${query.exclude}`, () => { setTyped({ ...typed, exclude: '' }); setQuery({ ...query, exclude: '', page: 1 }) }])
-          if (query.keto) active.push([KETO[query.keto], () => change({ keto: '' })])
           if (query.quality) active.push([`Suitability: ${QUALITY[query.quality]}`, () => change({ quality: '' })])
           if (query.highlight) active.push([query.highlight, () => change({ highlight: '' })])
           return active.length > 0 && (
@@ -158,9 +159,7 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
             </div>
           )
         })()}
-        {query.everyday && <p className="fine">Core-food meals: breakfast, soup, salad, main or side dishes using vegetables, pulses, whole
-          grains, egg, chicken or fish, with no sweetener listed and no deep-frying. It does not mean the recipe is healthy; see each
-          recipe’s suitability. Turn it off to see desserts, drinks and everything else.</p>}
+
         {(query.exclude || typed.exclude) && <p className="fine">Leaving out an ingredient is a preference filter, not an allergy check.</p>}
       </section>
 
@@ -168,7 +167,7 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
       {!found.data && !found.error && <Skeleton cards={6} label="Searching recipes" />}
       {found.data && (
         <section aria-labelledby="results">
-          <div className="section-head"><h2 id="results" role="status">{found.data.total} {found.data.total === 1 ? 'recipe' : 'recipes'}</h2></div>
+          <div className="section-head"><h2 id="results" role="status">{query.q || query.cuisine || query.meal || query.tag || query.exclude || query.quality || query.highlight || query.nutrition || query.photo_only || query.quick || query.everyday ? '' : 'All recipes · '}{found.data.total} {found.data.total === 1 ? 'recipe' : 'recipes'}</h2></div>
           {found.data.hidden_by_profile > 0 && <p className="meta">{found.data.hidden_by_profile} recipes are hidden by your saved food
             pattern and the foods you never include. <a href="#/profile">Edit profile</a></p>}
           {found.data.total === 0 && <div className="panel panel-neutral"><ImageOff size={20} aria-hidden /><p>Nothing in the library matches. This is a gap in the library, not a sign that no such dish exists.{query.everyday && ' “Core-food meals only” is on and hides desserts, drinks and some dishes.'}</p>
@@ -235,17 +234,17 @@ export function DishDetail({ id, account, onAccount, from, selectedMeal }: Detai
           <h1>{d.title}</h1>
           {account && !account.missing && <Favourite id={d.id} account={account} onAccount={onAccount} />}
           {d.description && <p>{d.description}</p>}
-          <dl className="tiles">
-            <div><dt>Cuisine</dt><dd>{d.cuisines.join(', ') || 'Not stated'}</dd></div>
-            <div><dt>Meal</dt><dd>{d.meals.join(', ') || 'Not stated'}</dd></div>
-            <div><dt>Time</dt><dd>{d.time_text ?? 'Not stated'}</dd></div>
-            {d.wait_minutes > 0 && <div><dt>Waiting</dt><dd>About {duration(d.wait_minutes)} of {d.waits.join(' and ')}</dd></div>}
-            <div><dt>Servings</dt><dd>{d.servings ?? 'Not stated'}</dd></div>
-            <div><dt>Diet</dt><dd>{d.diet.join(', ')} (from ingredient names)</dd></div>
-            <div><dt>Ingredient tags</dt><dd>{d.ingredient_tags.join(', ') || 'None'}</dd></div>
-          </dl>
-          {d.contains_alcohol && <p className="tag warn">Contains alcohol</p>}
-          {d.missing.length > 0 && <p className="meta">Missing from the source: {d.missing.join(', ')}.</p>}
+        <dl className="tiles">
+          <div><dt>Cuisine</dt><dd>{d.cuisines.join(', ') || 'Not stated'}</dd></div>
+          <div><dt>Meal</dt><dd>{d.meals.join(', ') || 'Not stated'}</dd></div>
+          <div><dt>Time</dt><dd>{d.time_text ?? 'Not stated'}</dd></div>
+          {d.wait_minutes > 0 && <div><dt>Waiting</dt><dd>About {duration(d.wait_minutes)} of {d.waits.join(' and ')}</dd></div>}
+          <div><dt>Servings</dt><dd>{d.servings ?? 'Not stated'}</dd></div>
+          <div><dt>Diet</dt><dd>{d.diet.join(', ')} (from ingredient names)</dd></div>
+          <div><dt>Ingredient tags</dt><dd>{d.ingredient_tags.join(', ') || 'None'}</dd></div>
+        </dl>
+        {d.contains_alcohol && <p className="tag warn">Contains alcohol</p>}
+        {d.missing.length > 0 && <p className="meta">Missing from the source: {d.missing.join(', ')}.</p>}
         </div>
       </header>
 

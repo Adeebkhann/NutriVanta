@@ -135,7 +135,7 @@ def test_progress_shows_only_what_was_recorded(journey):
     assert r.status_code == 200
     journey.post("/api/dietitian/log", json={"day_index": 0, "slot": skipped["slot"], "status": "skipped"})
     p = journey.get("/api/dietitian/progress").json()
-    assert p["counts"] == {"eaten": 1, "skipped": 1, "replaced": 0} and p["adherence"] == {"eaten": 1, "of": 2}
+    assert p["counts"] == {"eaten": 1, "partial": 0, "skipped": 1, "replaced": 0} and p["adherence"] == {"eaten": 1, "partial": 0, "of": 2}
     assert p["ratings"] == {"n": 1, "average": 4.0}
     day0 = p["days"][0]
     assert day0["recorded"] == 2

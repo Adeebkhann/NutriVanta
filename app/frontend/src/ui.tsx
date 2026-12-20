@@ -1,3 +1,4 @@
+import { Cooking } from './art'
 import { AlertCircle, RotateCw } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 
@@ -25,8 +26,16 @@ export const Failure = ({ message, retry }: { message: string; retry?: () => voi
   </div>
 )
 
-export const Skeleton = ({ cards = 3, label }: { cards?: number; label: string }) => (
-  <div className="grid" role="status" aria-label={label}>
-    {Array.from({ length: cards }, (_, i) => <div key={i} className="skeleton card-skeleton" />)}
+export const Skeleton = ({ label }: { cards?: number; label: string }) => (
+  <div className="cooking-wrap" role="status" aria-label={label}>
+    <Cooking />
+    <p className="cooking-label" aria-hidden>{label.replace(/\.*$/, '')}…</p>
   </div>
 )
+
+// A dish with no photograph gets a plain coloured tile with its initial, so a thin record still looks intentional.
+const TINTS = ['#1F1F1F','#2B2B2B','#15803D','#333333','#14532D','#262626']
+export const tint = (title: string) => TINTS[[...title].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7) % TINTS.length]
+export const Thumb = ({ title, photo, size = 64 }: { title: string; photo?: { url: string } | null; size?: number }) => photo
+  ? <img className="thumb" src={photo.url} alt="" width={size} height={size} loading="lazy" />
+  : <div className="thumb" style={{ background: tint(title), width: size, height: size }} aria-hidden>{title.trim()[0]?.toUpperCase()}</div>

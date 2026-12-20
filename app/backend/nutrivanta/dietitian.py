@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from .assessment import ACTIVITY, assess as assess_profile
+from . import decision
 from .library import total_with_waiting
 
 
@@ -66,6 +67,9 @@ class DietitianStore:
             "draft_history": [],
             "focus": None,
             "pending": None,
+            "threads": [],
+            "events": [],
+            "memory": {"confirmed": [], "suggestions": []},
         }
 
     def load(self, token: str | None) -> dict[str, Any]:
@@ -339,6 +343,7 @@ def adjust(planner, plan: dict, body: dict) -> dict:
     day, meal = _meal(plan, body)
     target, keto = plan.get("target"), bool(plan["arguments"].get("keto"))
     library = planner.library
+    portion_changed, replaced_out = False, None
     if action == "approve_meal":
         meal["approved"] = True
         return plan
@@ -352,6 +357,7 @@ def adjust(planner, plan: dict, body: dict) -> dict:
         if sized is None:
             raise ValueError("This dish has no per-serving estimate, so its portion cannot be sized.")
         meal["portion"], meal["approved"] = sized, False
+        portion_changed = True
     elif action == "replace":
         rid = body.get("recipe_id")
         if rid not in library.recipes:
@@ -365,6 +371,7 @@ def adjust(planner, plan: dict, body: dict) -> dict:
         if clash:
             raise ValueError("That dish is already in this day.")
         recipe = library.recipes[rid]
+        replaced_out = meal["recipe"]["id"] if meal["recipe"] else None
         others = [library.recipes[m["recipe"]["id"]] for m in day["meals"] if m is not meal and m["recipe"]]
         alternatives = [a for a in planner.ranked(meal["slot"], prefs, others, set()) if a != rid][:3]
         meal.update(recipe=library.card(recipe), reasons=planner.reasons(rid, meal["slot"], prefs), missing=planner.missing(rid),
@@ -374,6 +381,15 @@ def adjust(planner, plan: dict, body: dict) -> dict:
     else:
         raise ValueError("That action is not supported.")
     judge(planner, day, target, keto)
+    # The meal card and the chat read the same record. A dish the person chose is recorded as theirs; a change of portion keeps the
+    # original reasoning and brings the day's figures up to date.
+    prefs = planner.preferences(**{k: v for k, v in plan["arguments"].items() if k not in ("times", "slots", "variation")})
+    if action == "replace":
+        meal["decision"] = decision.build(planner, prefs, meal["slot"], rid, meal, "you_chose", day, [m["slot"] for m in day["meals"]], None)
+        meal["explanation"] = decision.explanation(meal["decision"])
+        meal["swapped_out"] = replaced_out
+    if portion_changed or action == "replace":
+        decision.refresh_day(planner, prefs, day)
     plan["summary"] = week_summary(plan["days"], target)
     return plan
 
@@ -388,31 +404,52 @@ def today_index(plan: dict | None) -> int | None:
     return n if 0 <= n < len(plan["days"]) else None
 
 
+STATUS_ALIASES = {"eaten": "eaten", "ate": "eaten", "partial": "partial", "partly": "partial", "skipped": "skipped", "replaced": "replaced"}
+FRACTIONS = (0.25, 0.5, 0.75)
+REASONS = {"did_not_like": "I did not like it", "ingredients_unavailable": "I did not have the ingredients",
+           "too_much_prep": "It needed too much preparation", "ate_something_else": "I ate something else"}
+EVENT_CAP = 500
+
+
 def record(planner, state: dict, body: dict) -> dict:
+    """One meal of the approved plan: ate it, ate part of it, skipped it or ate something else. A meal nobody records stays
+    `not recorded`: a generated plan is never counted as eaten. The planned figures are copied beside the recorded ones, never over them."""
     plan = state.get("plan_approved")
     if not plan:
         raise ValueError("Approve a plan first: meals are recorded against the plan you approved.")
-    status = body.get("status")
-    if status not in ("eaten", "skipped", "replaced"):
-        raise ValueError("Say whether you ate it, skipped it or ate something else.")
+    status = STATUS_ALIASES.get(body.get("status"))
+    if status is None:
+        raise ValueError("Say whether you ate it, ate part of it, skipped it or ate something else.")
     day, meal = _meal(plan, body)
     now = (date.today() - date.fromisoformat(plan["start_date"])).days
     if int(body["day_index"]) > now:
         raise ValueError("That day has not happened yet.")
+    reason = body.get("reason") or None
+    if reason is not None and reason not in REASONS:
+        raise ValueError("Pick one of the listed reasons, or leave it out.")
+    portion = meal["portion"] or {}
     entry = {"day_index": int(body["day_index"]), "slot": meal["slot"], "status": status,
              "title": meal["recipe"]["title"] if meal["recipe"] else None, "recipe_id": meal["recipe"]["id"] if meal["recipe"] else None,
-             "planned_servings": (meal["portion"] or {}).get("servings"), "planned_energy": (meal["portion"] or {}).get("energy"),
-             "servings": None, "energy": None, "ate": None, "rating": None, "note": None,
-             "at": datetime.now().isoformat(timespec="seconds")}
-    if status == "eaten":
+             "planned_servings": portion.get("servings"), "planned_energy": portion.get("energy"), "planned_protein": portion.get("protein"),
+             "servings": None, "energy": None, "protein": None, "carbohydrate": None, "fat": None, "fibre": None, "fraction": None,
+             "reason": reason, "ate": None, "rating": None, "note": None, "at": datetime.now().isoformat(timespec="seconds")}
+    if status in ("eaten", "partial"):
         servings = float(body.get("servings") or entry["planned_servings"] or 1.0)
         if servings not in PORTION_STEPS:
             raise ValueError(f"Choose {', '.join(f'{s:g}' for s in PORTION_STEPS)} servings.")
-        entry["servings"] = servings
+        fraction = 1.0
+        if status == "partial":
+            fraction = float(body.get("fraction") or 0.5)
+            if fraction not in FRACTIONS:
+                raise ValueError("Say how much you ate: a quarter, half or three quarters.")
+        entry["servings"], entry["fraction"] = servings, fraction
         sized = planner.portion(entry["recipe_id"], None, servings=servings) if entry["recipe_id"] else None
-        entry["energy"] = sized["energy"] if sized else None   # None when the dish has no estimate: never a guess
+        # None when the dish has no estimate: never a guess, never zero
+        for key in ("energy", "protein", "carbohydrate", "fat", "fibre"):
+            entry[key] = None if not sized or sized[key] is None else round(sized[key] * fraction, 1)
     if status == "replaced":
         entry["ate"] = " ".join(str(body.get("ate") or "").split())[:80] or None
+        entry["reason"] = reason or "ate_something_else"
     if body.get("rating") not in (None, ""):
         rating = int(body["rating"])
         if not 1 <= rating <= 5:
@@ -421,7 +458,99 @@ def record(planner, state: dict, body: dict) -> dict:
     entry["note"] = " ".join(str(body.get("note") or "").split())[:200] or None
     log = [e for e in state["log"] if not (e["day_index"] == entry["day_index"] and e["slot"] == entry["slot"])]
     state["log"] = [*log, entry]
+    add_event(state, status, entry["recipe_id"], entry["slot"], entry["reason"], entry["day_index"])
+    if reason == "did_not_like" and entry["recipe_id"]:
+        suggest(state, "avoid_dish", entry["recipe_id"], entry["title"])
     return entry
+
+
+# ---- events, and what is remembered about a person ----------------------------------------------------------------------------
+# Events are a record of what happened. They tilt the next plan a little (a dish eaten ranks higher, a dish swapped out or disliked
+# ranks lower) but they are never turned into a standing preference by themselves: that needs an explicit yes (`confirm`).
+
+def add_event(state: dict, kind: str, recipe_id: str | None, slot: str, reason: str | None = None, day_index: int | None = None) -> None:
+    state["events"] = [*state.get("events", []), {"kind": kind, "recipe_id": recipe_id, "slot": slot, "reason": reason, "day_index": day_index,
+                                                    "at": datetime.now().isoformat(timespec="seconds")}][-EVENT_CAP:]
+
+
+def history_of(state: dict) -> dict:
+    """{"accepted": {recipe_id: n}, "rejected": {recipe_id: n}} for the planner. Accepted: eaten, or at least half of it. Rejected: the
+    person swapped it out of a draft, or recorded that they did not like it. A skip or a replacement with another reason says nothing
+    about the dish (no time, no ingredients), so it is not held against it."""
+    accepted: dict[str, int] = {}
+    rejected: dict[str, int] = {}
+    fractions = {(e["day_index"], e["slot"]): e.get("fraction") for e in state.get("log", [])}
+    for e in state.get("events", []):
+        rid = e.get("recipe_id")
+        if not rid:
+            continue
+        if e["kind"] == "eaten" or (e["kind"] == "partial" and (fractions.get((e.get("day_index"), e["slot"])) or 0) >= 0.5):
+            accepted[rid] = accepted.get(rid, 0) + 1
+        elif e["kind"] == "swapped_out" or e.get("reason") == "did_not_like":
+            rejected[rid] = rejected.get(rid, 0) + 1
+    for item in state.get("memory", {}).get("confirmed", []):
+        if item["kind"] == "avoid_dish" and item.get("recipe_id"):
+            rejected[item["recipe_id"]] = rejected.get(item["recipe_id"], 0) + 3
+    return {"accepted": accepted, "rejected": rejected}
+
+
+def memory_of(state: dict) -> dict:
+    state.setdefault("memory", {"confirmed": [], "suggestions": []})
+    state["memory"].setdefault("confirmed", [])
+    state["memory"].setdefault("suggestions", [])
+    return state["memory"]
+
+
+def suggest(state: dict, kind: str, value: str, title: str | None = None) -> dict | None:
+    """Offer to remember something. It is stored as a suggestion only; nothing changes until the person confirms."""
+    memory = memory_of(state)
+    key = (kind, value.lower())
+    if any((i["kind"], (i.get("recipe_id") or i["value"]).lower()) == key for i in memory["confirmed"] + memory["suggestions"]):
+        return None
+    texts = {"avoid_dish": f"Leave out {title or value} from future plans?", "avoid_food": f"Leave {value} out of future plans?",
+             "like_food": f"Prefer {value} in future plans?"}
+    item = {"id": secrets.token_hex(4), "kind": kind, "value": title or value, "recipe_id": value if kind == "avoid_dish" else None,
+            "text": texts[kind], "at": datetime.now().isoformat(timespec="seconds")}
+    memory["suggestions"] = [*memory["suggestions"], item][-20:]
+    return item
+
+
+def confirm(state: dict, sid: str) -> dict:
+    memory = memory_of(state)
+    item = next((i for i in memory["suggestions"] if i["id"] == sid), None)
+    if item is None:
+        raise ValueError("That suggestion is no longer there.")
+    memory["suggestions"] = [i for i in memory["suggestions"] if i["id"] != sid]
+    saved = {**item, "confirmed_at": datetime.now().isoformat(timespec="seconds"), "source": "you confirmed it"}
+    memory["confirmed"] = [*memory["confirmed"], saved]
+    return saved
+
+
+def forget(state: dict, mid: str) -> None:
+    memory = memory_of(state)
+    before = len(memory["confirmed"]) + len(memory["suggestions"])
+    memory["confirmed"] = [i for i in memory["confirmed"] if i["id"] != mid]
+    memory["suggestions"] = [i for i in memory["suggestions"] if i["id"] != mid]
+    if len(memory["confirmed"]) + len(memory["suggestions"]) == before:
+        raise ValueError("That item is not in what I remember.")
+
+
+def edit_memory(state: dict, mid: str, value: str) -> dict:
+    value = " ".join(str(value or "").split())[:60]
+    item = next((i for i in memory_of(state)["confirmed"] if i["id"] == mid and i["kind"] in ("avoid_food", "like_food")), None)
+    if item is None or not value:
+        raise ValueError("Only a food you asked me to leave out or prefer can be edited.")
+    item["value"] = value
+    item["text"] = f"Leave {value} out of future plans?" if item["kind"] == "avoid_food" else f"Prefer {value} in future plans?"
+    return item
+
+
+def memory_arguments(state: dict) -> dict:
+    """What the saved preferences add to the planner's arguments: foods to leave out, foods to prefer, and the event history."""
+    memory = memory_of(state)
+    return {"dislikes": [i["value"] for i in memory["confirmed"] if i["kind"] == "avoid_food"],
+            "favourites": [i["value"] for i in memory["confirmed"] if i["kind"] == "like_food"], "history": history_of(state),
+            "excluded_ids": [i["recipe_id"] for i in memory["confirmed"] if i["kind"] == "avoid_dish" and i.get("recipe_id")]}
 
 
 def add_weight(state: dict, kg) -> dict:
@@ -440,10 +569,10 @@ def progress(state: dict) -> dict:
     """Planned against recorded, from the entries the person made. With none recorded, nothing is claimed."""
     plan, log, weights = state.get("plan_approved"), state["log"], sorted(state["weights"], key=lambda w: w["on"])
     out = {"has_plan": bool(plan), "start_date": plan.get("start_date") if plan else None, "today_index": today_index(plan),
-           "recorded": len(log), "counts": {s: sum(1 for e in log if e["status"] == s) for s in ("eaten", "skipped", "replaced")},
+           "recorded": len(log), "counts": {s: sum(1 for e in log if e["status"] == s) for s in ("eaten", "partial", "skipped", "replaced")},
            "adherence": None, "days": [], "weights": weights, "weight_change": None, "ratings": None}
     if log:
-        out["adherence"] = {"eaten": out["counts"]["eaten"], "of": len(log)}
+        out["adherence"] = {"eaten": out["counts"]["eaten"], "partial": out["counts"]["partial"], "of": len(log)}
         rated = [e["rating"] for e in log if e["rating"]]
         out["ratings"] = {"n": len(rated), "average": round(sum(rated) / len(rated), 1)} if rated else None
     if len(weights) >= 2:
@@ -451,8 +580,11 @@ def progress(state: dict) -> dict:
     for i, day in enumerate(plan["days"] if plan else []):
         entries = [e for e in log if e["day_index"] == i]
         planned = [m["portion"]["energy"] for m in day["meals"] if m["portion"] and m["portion"]["energy"] is not None]
-        eaten = [e["energy"] for e in entries if e["status"] == "eaten" and e["energy"] is not None]
+        eaten = [e["energy"] for e in entries if e["status"] in ("eaten", "partial") and e["energy"] is not None]
+        statuses = {e["slot"]: e["status"] for e in entries}
         out["days"].append({"day_index": i, "meals": len(day["meals"]), "recorded": len(entries),
+                            "statuses": [{"slot": m["slot"], "status": statuses.get(m["slot"], "not_recorded")} for m in day["meals"]],
+                            "not_recorded": len(day["meals"]) - len(entries),
                             "planned_energy": round(sum(planned)) if planned else None, "planned_counted": len(planned),
                             "eaten_energy": round(sum(eaten)) if eaten else None, "eaten_counted": len(eaten),
                             "entries": entries})

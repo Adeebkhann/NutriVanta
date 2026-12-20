@@ -1,0 +1,480 @@
+[
+ {
+  "id": "ML-indian-lentils-and-pasta",
+  "title": "Indian Lentils and Pasta",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "1 Tablespoon vegetable oil"
+   },
+   {
+    "text": "1 large onion, chopped"
+   },
+   {
+    "text": "2 cloves garlic finely chopped or 1/2 teaspoon garlic powder"
+   },
+   {
+    "text": "3 cups water"
+   },
+   {
+    "text": "1 can (15 ounces) diced tomatoes, with juice"
+   },
+   {
+    "text": "1/2 cup dry lentils, rinsed"
+   },
+   {
+    "text": "1 teaspoon ground cumin"
+   },
+   {
+    "text": "1 teaspoon turmeric"
+   },
+   {
+    "text": "1/4 teaspoon red pepper flakes (optional)"
+   },
+   {
+    "text": "1/2 cup orzo or tiny pasta"
+   },
+   {
+    "text": "1/4 cup fresh cilantro, chopped"
+   }
+  ],
+  "steps": [
+   "Heat oil in a large skillet over medium heat (300 °F in an electric skillet). Add onion and garlic and cook 3 to 4 minutes.",
+   "Stir in water, diced tomatoes with juice, lentils, cumin, turmeric, and red pepper flakes, if desired.",
+   "Bring to a boil. Cover and reduce heat to low (250 °F in an electric skillet). Simmer for 25 minutes.",
+   "Add pasta and cook uncovered until pasta is tender, about 10 minutes.",
+   "Sprinkle with cilantro and serve warm.",
+   "Refrigerate leftovers within 2 hours."
+  ],
+  "time_text": "55 minutes",
+  "total_minutes": 55,
+  "servings": "6",
+  "cuisines": [
+   "Indian"
+  ],
+  "meals": [
+   "Main dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan status not confirmed"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses pulses or legumes",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "unknown_contents": [
+   "pasta"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Indian Lentils and Pasta",
+   "url": "https://medlineplus.gov/recipes/indian-lentils-and-pasta/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-roasted-parsnips-and-carrots",
+  "title": "Roasted Parsnips and Carrots",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "3/4 pound parsnips"
+   },
+   {
+    "text": "3/4 pound carrots"
+   },
+   {
+    "text": "1 Tablespoon vegetable oil"
+   },
+   {
+    "text": "1/8 teaspoon salt"
+   },
+   {
+    "text": "1/8 teaspoon garlic powder"
+   },
+   {
+    "text": "1/8 teaspoon pepper"
+   }
+  ],
+  "steps": [
+   "Preheat oven to 400 °F.",
+   "Scrub the parsnips and carrots with a clean vegetable brush under running water and peel if needed.",
+   "Cut the vegetables into 3 inch x 1/2 inch sticks or 1 inch thick slices. Aim for pieces that are about the same size.",
+   "Transfer the cut vegetables to a large bowl. Add the oil, salt, garlic powder and pepper and stir to evenly coat the pieces.",
+   "Place vegetables in a single layer on large baking sheet with at least 1/4 inch between the pieces.",
+   "Roast the vegetables in the preheated oven for 10 to 15 minutes, then stir and roast for another 10 to 15 minutes until tender and golden with some browning.",
+   "Refrigerate leftovers within 2 hours."
+  ],
+  "time_text": "35 minutes",
+  "total_minutes": 35,
+  "servings": "6",
+  "cuisines": [],
+  "meals": [
+   "Side dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses vegetables"
+  ],
+  "allergens": [],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Roasted Parsnips and Carrots",
+   "url": "https://medlineplus.gov/recipes/roasted-parsnips-and-carrots/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-stovetop-bulgur",
+  "title": "Stovetop Bulgur",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "1 cup bulgur"
+   },
+   {
+    "text": "2 cups water"
+   }
+  ],
+  "steps": [
+   "Wash hands with soap and water.",
+   "In a saucepan, combine bulgur and water; bring to a boil. Cover the pan, reduce heat to simmer and cook until tender, about 12 minutes.",
+   "Drain off excess liquid, fluff with a fork and serve as desired.",
+   "Refrigerate leftovers within 2 hours."
+  ],
+  "time_text": "15 minutes",
+  "total_minutes": 15,
+  "servings": "4",
+  "cuisines": [],
+  "meals": [
+   "Side dish"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses whole grains"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Stovetop Bulgur",
+   "url": "https://medlineplus.gov/recipes/stovetop-bulgur/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-watermelon-cooler",
+  "title": "Watermelon Cooler",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "3 cups cubed watermelon, with seeds removed"
+   },
+   {
+    "text": "1/2 cup orange juice"
+   }
+  ],
+  "steps": [
+   "Place watermelon and juice in blender. Put lid on tightly.",
+   "Blend until smooth.",
+   "Drink immediately.",
+   "Refrigerate leftovers within 2 hours.",
+   "Juice from 2 oranges (about 1/2 cup)"
+  ],
+  "time_text": "5 minutes",
+  "total_minutes": 5,
+  "servings": "3",
+  "cuisines": [],
+  "meals": [
+   "Drink"
+  ],
+  "diet": [
+   "Vegetarian",
+   "Vegan"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses fruit"
+  ],
+  "allergens": [],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Watermelon Cooler",
+   "url": "https://medlineplus.gov/recipes/watermelon-cooler/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-peanut-power-smoothie",
+  "title": "Peanut Power Smoothie",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "1/4 cup peanut butter"
+   },
+   {
+    "text": "1 3/4 cups banana (or any other fresh or canned and drained fruit)"
+   },
+   {
+    "text": "1/4 cup nonfat dry milk powder"
+   },
+   {
+    "text": "1 1/2 cups cold water"
+   }
+  ],
+  "steps": [
+   "Put all ingredients in blender. Blend on low until smooth, and serve.",
+   "Refrigerate leftovers within 2 hours."
+  ],
+  "time_text": "10 minutes",
+  "total_minutes": 10,
+  "servings": "4",
+  "cuisines": [],
+  "meals": [
+   "Drink"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses fruit"
+  ],
+  "allergens": [
+   "milk",
+   "peanut"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Peanut Power Smoothie",
+   "url": "https://medlineplus.gov/recipes/peanut-power-smoothie/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-tofu-scramble",
+  "title": "Tofu Scramble",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "14 ounces extra firm tofu"
+   },
+   {
+    "text": "1 cup onion, chopped"
+   },
+   {
+    "text": "1 cup bell pepper, chopped (any color)"
+   },
+   {
+    "text": "1 teaspoon oil"
+   },
+   {
+    "text": "10 ounces frozen chopped spinach, thawed/drained"
+   },
+   {
+    "text": "1 teaspoon garlic powder or 4 garlic cloves, minced"
+   },
+   {
+    "text": "1/2 teaspoon salt"
+   },
+   {
+    "text": "1/2 teaspoon pepper"
+   },
+   {
+    "text": "1 ounce (1/4 cup) cheddar cheese"
+   }
+  ],
+  "steps": [
+   "Drain and press tofu to remove extra liquid. Crumble; set aside.",
+   "In a medium skillet over medium heat, sauté onion and bell pepper in oil until tender, 5-7 minutes.",
+   "Add spinach, garlic, salt and pepper. Stir to combine.",
+   "Add tofu; cook and stir until heated through. Sprinkle cheese over the top. Serve hot.",
+   "Refrigerate leftovers within 2 hours."
+  ],
+  "time_text": "20 minutes",
+  "total_minutes": 20,
+  "servings": "5",
+  "cuisines": [],
+  "meals": [
+   "Breakfast"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses tofu, tempeh or paneer",
+   "Uses leafy greens",
+   "Uses vegetables"
+  ],
+  "allergens": [
+   "milk",
+   "soy"
+  ],
+  "unknown_contents": [],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Tofu Scramble",
+   "url": "https://medlineplus.gov/recipes/tofu-scramble/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ },
+ {
+  "id": "ML-summer-breeze-smoothie",
+  "title": "Summer Breeze Smoothie",
+  "description": "",
+  "ingredients": [
+   {
+    "text": "1 cup nonfat plain yogurt"
+   },
+   {
+    "text": "6 medium strawberries"
+   },
+   {
+    "text": "1 cup pineapple, crushed, canned in juice"
+   },
+   {
+    "text": "1 medium banana"
+   },
+   {
+    "text": "1 tsp vanilla extract"
+   },
+   {
+    "text": "4 ice cubes"
+   }
+  ],
+  "steps": [
+   "Place all ingredients in blender, and puree until smooth.",
+   "Serve in frosted glasses."
+  ],
+  "time_text": "5 minutes",
+  "total_minutes": 5,
+  "servings": "3",
+  "cuisines": [],
+  "meals": [
+   "Drink"
+  ],
+  "diet": [
+   "Vegetarian"
+  ],
+  "animal": [],
+  "variant": null,
+  "processed_meat": false,
+  "ingredient_tags": [
+   "Uses berries",
+   "Uses fruit"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "unknown_contents": [
+   "extract"
+  ],
+  "contains_alcohol": false,
+  "missing": [],
+  "photo_file": null,
+  "photo": null,
+  "source": {
+   "name": "MedlinePlus Healthy Recipes",
+   "dataset": "MedlinePlus Healthy Recipes",
+   "page_title": "Summer Breeze Smoothie",
+   "url": "https://medlineplus.gov/recipes/summer-breeze-smoothie/",
+   "authors": "MedlinePlus (U.S. National Library of Medicine)",
+   "licence": "Public domain (MedlinePlus healthy recipes)",
+   "licence_url": "https://medlineplus.gov/about/using/usingcontent/",
+   "revision": null,
+   "retrieved": "2026-12-20",
+   "changes": "Ingredient lines and steps copied as published; no photograph used; nutrition calculated by NutriVanta from the ingredient lines, not copied."
+  }
+ }
+]

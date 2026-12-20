@@ -166,7 +166,8 @@ def ask(corpus: Corpus, provider: Provider, question: str, comp=None, explorer=N
         from pathlib import Path
         fp_path = Path(__file__).resolve().parents[3] / "data/food/first_party/keto_recipes.jsonl"
         if fp_path.is_file():
-            fp_rows = [json.loads(l) for l in fp_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+            from .first_party_keto import recalculate
+            fp_rows = recalculate([json.loads(l) for l in fp_path.read_text(encoding="utf-8").splitlines() if l.strip()], comp)
             want_veg = bool(re.search(r"\bvegetarian\b", resolved_q, re.I))
             filtered = [
                 r for r in fp_rows
@@ -329,7 +330,8 @@ def ask(corpus: Corpus, provider: Provider, question: str, comp=None, explorer=N
         from pathlib import Path
         fp_path = Path(__file__).resolve().parents[3] / "data/food/first_party/keto_recipes.jsonl"
         if fp_path.is_file():
-            fp_rows = [json.loads(l) for l in fp_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+            from .first_party_keto import recalculate
+            fp_rows = recalculate([json.loads(l) for l in fp_path.read_text(encoding="utf-8").splitlines() if l.strip()], comp)
             want_veg = bool(re.search(r"\bvegetarian\b", resolved_q, re.I))
             filtered = [
                 r for r in fp_rows
