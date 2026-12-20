@@ -1,5 +1,5 @@
 import { Cooking } from '../art'
-import { ArrowUp, CalendarDays, History, MessageSquarePlus } from 'lucide-react'
+import { Apple, ArrowUp, CalendarDays, History, Lightbulb, MessageSquarePlus, Shuffle, Sparkles } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { dietitianApi, type Account, type ChatMessage, type DietitianState } from '../api'
 import { EnergyEstimate } from '../assessment'
@@ -7,10 +7,46 @@ import { Failure, Skeleton } from '../ui'
 import ThreadList from '../ThreadList'
 import { threadsApi } from '../api'
 
-const Bubble = ({ m }: { m: ChatMessage }) => (
+/* A new answer appears word by word. The whole text is in the page at once (so reading, copying and tests see all of it);
+   only the fade-in of each word is staggered, and it is skipped when reduced motion is requested. */
+function Words({ text }: { text: string }) {
+  const parts = text.split(/(\s+)/)
+  const count = parts.filter(p => p.trim()).length
+  const step = Math.min(34, 2600 / Math.max(count, 1))
+  let n = 0
+  return <>{parts.map((p, i) => p.trim() ? <span key={i} className="w" style={{ animationDelay: `${n++ * step}ms` }}>{p}</span> : p)}</>
+}
+
+/* Types example questions into the empty message box, one after another; a still first line when motion is reduced. */
+export function useTypewriter(lines: string[], on: boolean) {
+  const [text, setText] = useState(lines[0])
+  useEffect(() => {
+    if (!on || matchMedia('(prefers-reduced-motion: reduce)').matches) { setText(lines[0]); return }
+    let i = 0, j = 0, erasing = false, t = 0
+    const step = () => {
+      const line = lines[i]
+      if (!erasing) {
+        j++; setText(line.slice(0, j))
+        if (j === line.length) { erasing = true; t = window.setTimeout(step, 1800); return }
+        t = window.setTimeout(step, 42)
+      } else {
+        j--; setText(line.slice(0, j))
+        if (j === 0) { erasing = false; i = (i + 1) % lines.length; t = window.setTimeout(step, 350); return }
+        t = window.setTimeout(step, 20)
+      }
+    }
+    t = window.setTimeout(step, 600)
+    return () => clearTimeout(t)
+  }, [on])
+  return text || ' '
+}
+
+const EXAMPLES = ['Ask about a food, or about your plan', 'Try: protein in 100 g of paneer', 'Try: swap my dinner on day 2', 'Try: why did you pick this lunch?']
+
+const Bubble = ({ m, typed }: { m: ChatMessage; typed?: boolean }) => (
   <div className={`chat-msg ${m.role}`}>
     <span className="who">{m.role === 'user' ? 'You' : 'AI Dietitian'}</span>
-    {m.content}
+    {typed ? <Words text={m.content} /> : m.content}
     {m.blocks?.map((b, i) => (
       <div key={i}>
         <strong>{b.title}</strong>
@@ -35,6 +71,8 @@ export default function Dietitian({ account, refreshAccount, embedded = false }:
   const latest = useRef(0)
   const [history, setHistory] = useState(false)
   const [version, setVersion] = useState(0)
+  const typed = useTypewriter(EXAMPLES, embedded && !!state && state.profile_summary.missing_fields.length === 0)
+  const typedFrom = useRef(Infinity)  // messages from this index on were written in this visit and appear word by word
 
   const load = async () => {
     const n = ++latest.current
@@ -46,7 +84,7 @@ export default function Dietitian({ account, refreshAccount, embedded = false }:
   useEffect(() => { void load() }, [account?.profile])
   useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight }) }, [state?.consultation.messages.length, pending])
 
-  const changed = () => { setHistory(false); setVersion(v => v + 1); void load() }
+  const changed = () => { typedFrom.current = Infinity; setHistory(false); setVersion(v => v + 1); void load() }
   const run = async (work: () => Promise<unknown>) => {
     if (busy) return false
     setBusy(true); setError('')
@@ -56,6 +94,7 @@ export default function Dietitian({ account, refreshAccount, embedded = false }:
     const message = text.trim()
     if (!message || busy) return
     setFailed(null); setPending(message)
+    typedFrom.current = state?.consultation.messages.length ?? Infinity
     const ok = await run(async () => { await dietitianApi.consult(message); setInput(''); refreshAccount() })
     if (!ok) setFailed(message)
     setPending(null)
@@ -108,20 +147,32 @@ export default function Dietitian({ account, refreshAccount, embedded = false }:
           {!embedded && <h2>Consultation</h2>}
           <div className="chat-log" ref={log} role="log" aria-live="polite" aria-label="Conversation" tabIndex={0}>
             <div className="chat-msg assistant"><span className="who">AI Dietitian</span>{state.opening}</div>
-            {messages.map((m, i) => <Bubble key={i} m={m} />)}
+            {messages.map((m, i) => <Bubble key={i} m={m} typed={m.role === 'assistant' && i >= typedFrom.current} />)}
             {pending && <div className="chat-msg user"><span className="who">You</span>{pending}</div>}
-            {pending && busy && <div className="chat-msg assistant" role="status"><span className="who">AI Dietitian</span><Cooking size={64} /> Thinking…</div>}
+            {embedded && messages.length === 0 && !pending && chips.length > 0 && (
+              <div className="starters" aria-label="Ways to start">
+                {chips.slice(0, 4).map((c, i) => { const Icon = [CalendarDays, Shuffle, Apple, Lightbulb][i % 4]
+                  return <button key={c} type="button" className="starter" disabled={busy} onClick={() => void send(c)} style={{ animationDelay: `${i * 70}ms` }}>
+                    <span className="st-ico"><Icon size={18} aria-hidden /></span><span>{c}</span></button> })}
+              </div>
+            )}
+            {pending && busy && <div className="chat-msg assistant" role="status"><span className="who">AI Dietitian</span>{embedded ? <span className="typing" aria-hidden><i /><i /><i /></span> : <Cooking size={64} />} Thinking…</div>}
           </div>
-          <div className="suggest" aria-label="Suggestions">
+          {embedded && busy && <i className="busy-line" aria-hidden />}
+          <div className={embedded && messages.length === 0 && !pending ? 'suggest hide' : 'suggest'} aria-label="Suggestions">
             {chips.map(c => <button key={c} type="button" className="chip" disabled={busy} onClick={() => void send(c)}>{c}</button>)}
           </div>
           <form className="chat-form composer" onSubmit={e => { e.preventDefault(); void send(input) }}>
+            <span className="cm-lead" aria-hidden><Sparkles size={18} /></span>
             <input type="text" value={input} maxLength={300} onChange={e => setInput(e.target.value)} disabled={busy}
-              placeholder={p.missing_fields.length ? 'For example: I am 34, female, 160 cm, 70 kg' : 'Ask about a food, or about your plan'}
+              placeholder={p.missing_fields.length ? 'For example: I am 34, female, 160 cm, 70 kg' : embedded ? typed : 'Ask about a food, or about your plan'}
               aria-label="Message to the AI Dietitian" />
-            <button type="submit" className="send" aria-label="Send" disabled={busy || !input.trim()}><ArrowUp size={18} aria-hidden /></button>
+            {input.trim() && !busy && <kbd className="cm-hint" aria-hidden>Enter ↵</kbd>}
+            <button type="submit" className={input.length > 270 ? 'send near' : 'send'} aria-label="Send" disabled={busy || !input.trim()}>
+              <svg className="cm-ring" viewBox="0 0 44 44" aria-hidden><circle cx="22" cy="22" r="20" style={{ strokeDashoffset: 125.7 * (1 - Math.min(1, input.length / 300)) }} /></svg>
+              <ArrowUp size={18} aria-hidden />
+            </button>
           </form>
-          <p className="fine">Use made-up details only. <a href="#/about">How your data is handled</a></p>
           </>}
         </section>
 

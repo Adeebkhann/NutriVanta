@@ -55,3 +55,12 @@ def test_drinks_are_not_alcohol_or_sweet_treats(library):
     for c in library.featured():
         if "Drink" in c["kinds"]:
             assert not any(w in c["title"].lower() for w in ("beer", "wine", "punch", "milkshake", "eggnog"))
+
+
+def test_cards_carry_main_ingredients_read_only_from_the_recipe():
+    from nutrivanta.library import main_ingredients
+    lib = RecipeLibrary()
+    for r in list(lib.recipes.values())[:400]:
+        words = main_ingredients(r)
+        text = (r["title"] + " " + " ".join(i.get("text") or "" for i in r.get("ingredients", []))).lower()
+        assert len(words) <= 2 and all(w.lower()[:4] in text for w in words), (r["id"], words)

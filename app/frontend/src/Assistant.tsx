@@ -10,6 +10,8 @@ export const getAssistantStyle = (): AssistantStyle => (localStorage.getItem(KEY
 export const setAssistantStyle = (s: AssistantStyle) => { localStorage.setItem(KEY, s); window.dispatchEvent(new Event('nv-assistant-style')) }
 
 
+const HINTS = ['Swap a meal', 'Check my protein', 'Plan my week', 'Explain a dish']
+
 export default function Assistant({ account, refreshAccount, hidden }: { account: Account | undefined; refreshAccount: () => void; hidden: boolean }) {
   const [style, setStyle] = useState<AssistantStyle>(getAssistantStyle)
   const [open, setOpen] = useState(false)
@@ -17,6 +19,7 @@ export default function Assistant({ account, refreshAccount, hidden }: { account
   const launcher = useRef<HTMLButtonElement>(null)
   const panel = useRef<HTMLElement>(null)
   const nudged = useRef(false)
+  const [hint, setHint] = useState(0)
 
   useEffect(() => {
     const restyle = () => setStyle(getAssistantStyle())
@@ -30,7 +33,26 @@ export default function Assistant({ account, refreshAccount, hidden }: { account
     if (open) { setNudge(''); panel.current?.focus() }
   }, [open])
   useEffect(() => { if (hidden) setOpen(false) }, [hidden])
+  // A rotating hint under the label; stops while the chat is open and when motion is reduced.
+  useEffect(() => {
+    if (open || hidden || style !== 'nuti' || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const t = setInterval(() => setHint(h => (h + 1) % HINTS.length), 3600)
+    return () => clearInterval(t)
+  }, [open, hidden, style])
+  // The button leans a little toward the pointer.
+  const lean = (e: React.PointerEvent<HTMLButtonElement>) => {
+    const r = e.currentTarget.getBoundingClientRect()
+    e.currentTarget.style.setProperty('--tx', `${((e.clientX - r.left) / r.width - .5) * 10}px`)
+    e.currentTarget.style.setProperty('--ty', `${((e.clientY - r.top) / r.height - .5) * 8}px`)
+  }
+  const settle = (e: React.PointerEvent<HTMLButtonElement>) => { e.currentTarget.style.removeProperty('--tx'); e.currentTarget.style.removeProperty('--ty') }
   const close = () => { setOpen(false); launcher.current?.focus() }
+  useEffect(() => {  // Escape closes the chat even when focus has moved off a control that became disabled
+    if (!open) return
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }
+    addEventListener('keydown', key)
+    return () => removeEventListener('keydown', key)
+  }, [open])
 
   if (style === 'off' && !open) return null
   return (
@@ -39,7 +61,7 @@ export default function Assistant({ account, refreshAccount, hidden }: { account
       {open && (
         <aside className="assistant-panel" ref={panel} tabIndex={-1} role="dialog" aria-label="AI Dietitian chat"
           onKeyDown={e => { if (e.key === 'Escape') close() }}>
-          <header><strong><i className="orb sm" aria-hidden /> AI Dietitian</strong>
+          <header>
             <button type="button" className="icon-btn" aria-label="Close chat" onClick={close}><X size={18} aria-hidden /></button></header>
           <div className="assistant-body"><Dietitian embedded account={account} refreshAccount={refreshAccount} /></div>
           <p className="fine assistant-foot">AI can be wrong. I only suggest; nothing changes until you say yes.</p>
@@ -52,8 +74,11 @@ export default function Assistant({ account, refreshAccount, hidden }: { account
             <button type="button" onClick={() => setNudge('')}>Not now</button></div>
         )}
         <div className="assistant-dock">
-          <button ref={launcher} type="button" className={`assistant-fab ${style === 'nuti' ? 'alive' : ''}`} onClick={() => setOpen(true)} aria-label="Ask the AI Dietitian">
-            <span className="orb" aria-hidden><Sparkles size={16} /></span><span className="fab-label">Ask the Dietitian</span>{nudge && <i className="dot" aria-hidden />}
+          <button ref={launcher} type="button" className={`assistant-fab ${style === 'nuti' ? 'alive' : ''}`} onClick={() => setOpen(true)} aria-label="Ask the AI Dietitian"
+            onPointerMove={style === 'nuti' ? lean : undefined} onPointerLeave={style === 'nuti' ? settle : undefined}>
+            <span className="orb" aria-hidden><i className="sat s1" /><i className="sat s2" /><Sparkles size={18} /></span>
+            <span className="fab-text"><span className="fab-label">Ask the Dietitian</span>
+              {style === 'nuti' && <small className="fab-hint" key={hint} aria-hidden>{HINTS[hint]}</small>}</span>{nudge && <i className="dot" aria-hidden />}
           </button>
         </div>
       </>}

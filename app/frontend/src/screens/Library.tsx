@@ -1,18 +1,21 @@
-import { ArrowLeft, Clock, ExternalLink, ImageOff, Search, SlidersHorizontal } from 'lucide-react'
+import { DishArt } from '../DishArt'
+import { ArrowLeft, Clock, ExternalLink, ImageOff, Search, SlidersHorizontal, X } from 'lucide-react'
+import { useTypewriter } from './Dietitian'
 import { useEffect, useState } from 'react'
 import { api, duration, KETO, QUALITY, variantText, type Account, type Card, type LibraryQuery, type Meal, type Quality } from '../api'
 import { Favourite } from './Profile'
 import { Failure, Skeleton, tint, useLoad } from '../ui'
+
+const HINTS = ['bhindi', 'palak paneer', 'lentil soup', 'mango lassi', 'oats breakfast', 'avocado salad']
 
 export const EMPTY_QUERY: LibraryQuery = {
   q: '', cuisine: '', meal: '', diet: 'non-vegetarian', tag: '', exclude: '', photo_only: false, quick: false, everyday: false, nutrition: false, page: 1,
   quality: '', highlight: '', keto: '',
 }
 
-export const Photo = ({ recipe, eager }: { recipe: Pick<Card, 'title' | 'photo'>; eager?: boolean }) => recipe.photo
+export const Photo = ({ recipe, eager }: { recipe: Pick<Card, 'title' | 'photo'> & Partial<Pick<Card, 'meals' | 'cuisines' | 'diet' | 'main_ingredients'>> & { keto?: unknown }; eager?: boolean }) => recipe.photo
   ? <img className="dish-photo" src={recipe.photo.url} alt={recipe.photo.shows ? `Photo of this kind of dish: ${recipe.title}` : `Photo from the source page for ${recipe.title}`} loading={eager ? undefined : 'lazy'} />
-  : <div className="dish-photo placeholder" role="img" aria-label="No photo available" style={{ background: tint(recipe.title) }}>
-    <b className="initial" aria-hidden>{recipe.title.trim()[0]?.toUpperCase()}</b><span><ImageOff size={14} aria-hidden /> No photo available</span></div>
+  : <DishArt ingredients={recipe.main_ingredients} title={recipe.title} meals={recipe.meals} cuisines={recipe.cuisines} diet={recipe.diet} keto={typeof recipe.keto === 'object' ? (recipe.keto as { status?: string } | null)?.status : (recipe.keto as string | null | undefined)} />
 
 const RecipeCard = ({ recipe }: { recipe: Card }) => {
   const ps = recipe.per_serving
@@ -22,7 +25,7 @@ const RecipeCard = ({ recipe }: { recipe: Card }) => {
     <a className="card dish recipe-card" href={`#/dish/${recipe.id}`}>
       <div className="photo-clip">
         <Photo recipe={recipe} />
-        {(spec || recipe.keto || recipe.kinds?.length) && <span className="badges">
+        {(spec || recipe.keto || !!recipe.kinds?.length) && <span className="badges">
           {spec && <span className="badge spec">Original spec · not kitchen-tested</span>}
           {recipe.keto && <span className="badge tag">{KETO[recipe.keto]}</span>}
           {recipe.kinds?.map(k => <span key={k} className="badge">{k}</span>)}
@@ -61,6 +64,7 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
   const options = useLoad(() => api.libraryOptions('non-vegetarian'), 'library-options')
   const [seed] = useState(visitSeed)
   const [typed, setTyped] = useState({ q: query.q, exclude: query.exclude })
+  const hint = useTypewriter(HINTS, !typed.q)
   const key = JSON.stringify(query)
   const found = useLoad(() => api.library({ ...query, diet: 'non-vegetarian', keto: '', shuffle: seed }), key)
 
@@ -97,9 +101,11 @@ export default function Library({ query, setQuery }: { query: LibraryQuery; setQ
 
       <section className="card search-card" aria-label="Search and filters">
         <div className="search-bar">
-          <Search size={20} aria-hidden />
-          <input type="search" aria-label="Dish or ingredient" maxLength={80} value={typed.q} placeholder="Search a dish or ingredient, for example bhindi or soup"
+          <Search size={20} aria-hidden className="sb-icon" />
+          <input type="text" inputMode="search" autoComplete="off" aria-label="Dish or ingredient" maxLength={80} value={typed.q}
+            placeholder={`Search a dish or ingredient, for example ${hint}`}
             onChange={e => setTyped({ ...typed, q: e.target.value })} />
+          {typed.q && <button type="button" className="sb-clear" aria-label="Clear search" onClick={() => setTyped({ ...typed, q: '' })}><X size={16} aria-hidden /></button>}
           <button type="button" className="filters-btn" aria-expanded={open} onClick={() => setOpen(!open)}>
             <SlidersHorizontal size={16} aria-hidden />Filters{narrowed ? <b>{narrowed}</b> : null}
           </button>

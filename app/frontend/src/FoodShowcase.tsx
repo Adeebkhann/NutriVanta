@@ -1,3 +1,4 @@
+import { DishArt } from './DishArt'
 import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react'
@@ -22,7 +23,7 @@ export function facts(c: Card): string[] {
 export function Disc({ c, className = '', eager }: { c: Card; className?: string; eager?: boolean }) {
   return c.photo
     ? <img className={`disc ${className}`} src={c.photo.url} alt="" loading={eager ? undefined : 'lazy'} />
-    : <span className={`disc blank ${className}`} style={{ background: tint(c.title) }} aria-hidden><b>{clean(c.title).trim()[0]?.toUpperCase()}</b></span>
+    : <span className={`disc art-disc ${className}`}><DishArt ingredients={c.main_ingredients} title={c.title} meals={c.meals} cuisines={c.cuisines} diet={c.diet} keto={c.keto} /></span>
 }
 
 export default function FoodShowcase({ items, label, href }: { items: Card[]; label: string; href?: (c: Card) => string }) {

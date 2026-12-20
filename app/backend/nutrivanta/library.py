@@ -34,6 +34,33 @@ def kinds_of(r: dict) -> list[str]:
     if "Indian" in r["cuisines"]:
         found.append("Indian")
     return found
+FOODS = ("paneer cheese tofu spinach palak avocado tomato potato aloo onion garlic ginger carrot cabbage cauliflower broccoli mushroom okra bhindi eggplant brinjal "
+         "cucumber zucchini pumpkin squash corn peas beetroot lettuce kale mint basil coriander methi chickpea chana lentil dal rajma beans moong rice oats quinoa pasta "
+         "noodles bread roti naan paratha dosa idli egg chicken lamb mutton beef pork fish salmon tuna shrimp prawn yogurt curd milk butter cream coconut almond peanut "
+         "cashew walnut sesame chocolate coffee honey lemon lime orange mango banana apple pear peach strawberry blueberry cranberry pineapple watermelon berries "
+         "tamarind jaggery").split()
+SEASONING = set("onion garlic ginger mint basil coriander butter cream milk honey sesame lemon lime tamarind jaggery".split())
+FOOD_RE = re.compile(r"\b(" + "|".join(FOODS) + r")(?:s|es)?\b", re.I)
+
+
+def main_ingredients(r: dict) -> list[str]:
+    """Up to two main foods, read only from the recipe's own title and ingredient lines. A food named in the title comes first; otherwise
+    the first foods listed in the ingredients, skipping seasonings and pantry items. Nothing is inferred or added."""
+    found: list[str] = []
+    for m in FOOD_RE.finditer(r["title"]):
+        w = m.group(1).lower()
+        if w not in found:
+            found.append(w)
+    for ing in r.get("ingredients", []):
+        for m in FOOD_RE.finditer(ing.get("text") or ""):
+            w = m.group(1).lower()
+            if w not in found and w not in SEASONING:
+                found.append(w)
+    if "curd" in found and "yogurt" in found:
+        found.remove("yogurt")
+    return [w.capitalize() for w in found[:2]]
+
+
 EVIDENCE = ("energy", "protein", "fibre", "iron", "calcium")
 MEASURES = set((
     "a an of the to plus about approximately optional cup teaspoon tablespoon tsp tbsp tbs g gram kg kilogram ml l "
@@ -343,7 +370,7 @@ class RecipeLibrary:
             "original_spec": r["source"]["name"] == "First-Party Keto Specification", "cuisines": r["cuisines"], "meals": r["meals"], "diet": r["diet"],
             "total_minutes": r["total_minutes"], "time_text": r["time_text"], "allergens": r["allergens"],
             "quality": r["_quality"]["level"], "highlights": self.highlights(r["id"]), "keto": r["_keto"],
-            "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"], "kinds": kinds_of(r),
+            "wait_minutes": r["_wait"], "variant": r.get("variant"), "collection": r["source"]["name"], "kinds": kinds_of(r), "main_ingredients": main_ingredients(r),
             "photo": None if photo is None else {"url": f"/recipe-images/{photo['file']}", "creator": photo["creator"],
                                                  "licence": photo["licence"], "shows": photo.get("shows")},
         }
@@ -496,6 +523,7 @@ class RecipeLibrary:
         if r is None:
             return None
         public = {k: v for k, v in r.items() if not k.startswith("_") and k not in ("photo_file", "weighed")}
+        public["main_ingredients"] = main_ingredients(r)
         public["photo"] = None if r["photo"] is None else {**r["photo"], "url": f"/recipe-images/{r['photo']['file']}"}
         nutrition = self.estimates.get(recipe_id) or {"available": False, "reasons": ["Estimates have not been worked out."]}
         return {**public, "quality": r["_quality"], "highlights": self.highlights(recipe_id), "nutrition": nutrition, "per_serving": self.per_serving(recipe_id), "evidence": self.evidence(r, comp), "alternatives": self.alternatives(r, allowed=allowed),

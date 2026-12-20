@@ -67,7 +67,7 @@ export type HealthKey = 'allergy' | 'intolerance' | 'condition' | 'medication' |
 export type Card = {
   id: string; title: string; cuisines: string[]; meals: string[]; diet: string[]; total_minutes: number | null; per_serving: null | { basis: 'serving' | 'recipe'; energy: number | null; protein: number | null; carbohydrate: number | null; net_carbohydrate: number | null }
   time_text: string | null; allergens: string[]; photo: null | { url: string; creator: string; licence: string; shows?: string | null }
-  kinds?: string[]; quality: Quality; highlights: string[]; keto: KetoStatus | null; wait_minutes: number; variant: Variant | null; collection: string
+  kinds?: string[]; main_ingredients?: string[]; quality: Quality; highlights: string[]; keto: KetoStatus | null; wait_minutes: number; variant: Variant | null; collection: string
   nutrition?: 'complete' | 'lower_bound' | 'unknown'; at_least?: null | { energy: number | null; protein: number | null; carbohydrate: number | null; left_out: string[] }; original_spec?: boolean
 }
 export type LibraryResult = { total: number; page: number; page_size: number; recipes: Card[]; hidden_by_profile: number }
